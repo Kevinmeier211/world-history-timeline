@@ -8,6 +8,7 @@ import fs from 'node:fs/promises';
 import process from 'node:process';
 import console from 'node:console';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImagePath } from './print-image-path.mjs';
 const root = process.env.ATLAS_URL;
 if (!root) throw Error('Use the isolated candidate browser runner.');
 const out = process.env.ATLAS_REPORT_DIR + '/exchange';
@@ -137,7 +138,7 @@ try {
     if (id === 'aksum')
       await expect(page.locator('.reader-image img').first()).toHaveAttribute(
         'src',
-        /beta-samati-coins\.webp$/,
+        printImagePath('/atlas/media/beta-samati-coins.webp'),
       );
     await page.evaluate(async () => {
       await document.fonts.ready;

@@ -6,7 +6,7 @@ import {
   parseJourneyDetails,
 } from '../../src/atlas/journey-details';
 
-/** Delivery projection only: canonical journeys and all print fields stay intact. */
+/** Delivery projection only: canonical journeys and print-only fields stay intact. */
 export function buildJourneyBootstrap(corpus: Corpus) {
   const journeys: JourneySummary[] = [];
   const ids = new Set<string>();
@@ -41,6 +41,9 @@ export function buildJourneyBootstrap(corpus: Corpus) {
         prompt: journey.evidence.prompt,
         options: journey.evidence.options.map((option) => ({ ...option })),
       },
+      ...(journey.familyEvidence
+        ? { familyEvidence: structuredClone(journey.familyEvidence) }
+        : {}),
     };
     // Retained membership/order and all web reading contribute to this journey's
     // identity. Print-only changes do not invalidate unrelated web requests.

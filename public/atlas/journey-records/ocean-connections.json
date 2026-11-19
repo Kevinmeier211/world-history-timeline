@@ -1,6 +1,6 @@
 {
   "journey": "ocean-connections",
-  "revision": "b5f778168fa8aad8d391e94d9e3b4e605817d03a829edaae0e65490869b10898",
+  "revision": "ff7adaba3867be42616dc57c70637ea085800ce6c86e99dae6ed42fc141182ea",
   "stops": [
     {
       "index": 0,
@@ -36,20 +36,38 @@
     "prompt": "What is a defensible use of Coen’s 1621 letter?",
     "options": [
       {
-        "text": "Treat it as a neutral account of every Bandanese person’s experience.",
-        "supported": false,
-        "feedback": "The author was a company official writing to superiors. His purposes and omissions matter."
-      },
-      {
-        "text": "Use it to investigate company policy and resistance, while seeking other perspectives.",
+        "text": "Read the letter for company decisions and reported resistance, then seek Bandanese accounts.",
         "supported": true,
-        "feedback": "The letter supports a limited analysis of decisions and reported resistance; it cannot replace the experiences of those attacked."
+        "feedback": "Coen’s position and audience define what the letter can disclose. Other accounts can add perspectives on how decisions were experienced and resisted."
       },
       {
-        "text": "Assume that profitable exchange benefited everyone equally.",
+        "text": "Use the company reports to reconstruct how Bandanese households decided where to move.",
         "supported": false,
-        "feedback": "The documented killing, enslavement and displacement directly challenge that assumption."
+        "feedback": "The letter reports company actions and resistance from an official perspective. Decisions in particular households require other evidence."
+      },
+      {
+        "text": "Use the letter’s account of resistance to determine which families consented to the new trade terms.",
+        "supported": false,
+        "feedback": "The letter records an official’s account of events. Consent and family decisions would need attributed testimony or other records from the people concerned."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Explain whose decisions this report describes and whose perspective you would seek next.",
+    "returnPrompt": "Name another perspective you would seek before retelling the event.",
+    "feedback": "The letter can reveal company policy and resistance. Its official’s perspective does not replace the experiences of people attacked.",
+    "title": "Read a company official’s report",
+    "object": null,
+    "text": "Coen wrote to the Dutch East India Company’s directors on 6 May 1621. The archive’s transcription describes resistance, food and company manpower, including the use of hunger against opponents. An official reported his own decisions to superiors.",
+    "citations": [
+      {
+        "source": "banda-archive",
+        "locator": "Coen letter; VOC 1.04.02, inventory 1073"
+      }
+    ],
+    "notice": [
+      "Who wrote the report, and for whom?",
+      "Whose account would you add before telling the whole history?"
     ]
   }
 }

@@ -1,6 +1,6 @@
 {
   "journey": "networks-disruption",
-  "revision": "67f1044d94205e1a2ef6d15272b75d4b7e1791e0cc35a1c0def96d03b5c1a126",
+  "revision": "26ab638a20ee4499a1ed5f2dd5f793ef008ed17a1d16ed0720f20323da7f6aca",
   "stops": [
     {
       "index": 0,
@@ -32,20 +32,38 @@
     "prompt": "What can the Hittite drought study support?",
     "options": [
       {
-        "text": "A severe environmental stress occurred near the political transformation; direct causation remains unproved.",
+        "text": "The tree rings are enough to identify drought as the main cause of the Hittite political transformation.",
+        "supported": false,
+        "feedback": "Tree rings reconstruct environmental conditions. A claim about the main cause also needs evidence about how communities and institutions acted during those years."
+      },
+      {
+        "text": "Severe drought was close in date to the Hittite transformation, making it a stress worth investigating.",
         "supported": true,
-        "feedback": "The authors explicitly preserve that distinction. Other political, social and regional evidence still matters."
+        "feedback": "The tree-ring record supports a period of unusual dryness. The authors distinguish that timing from a finding of direct political causation."
       },
       {
-        "text": "Exactly the same disaster ended every society in the world in 1200 BCE.",
+        "text": "The timbers provide a date for the last occupation of each excavated district of the Hittite capital.",
         "supported": false,
-        "feedback": "The evidence is regional, and other societies had different chronologies. A shared date on an atlas creates no shared cause."
-      },
-      {
-        "text": "Every place at Hattusha was occupied and destroyed simultaneously.",
-        "supported": false,
-        "feedback": "The archaeological abstract emphasizes changing areas of occupation and warns against treating the combined plan as one moment."
+        "feedback": "The timbers were recovered at Gordion and preserve environmental information. The occupation history of Hattusha depends on archaeological records from the capital."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Explain what was measured and what remains unproved about political decisions.",
+    "returnPrompt": "Name another source that could test a connection between drought and political decisions.",
+    "feedback": "The study supports severe environmental stress near a political transformation. It does not directly measure why leaders acted or prove a single cause.",
+    "title": "Read a study summary",
+    "object": null,
+    "text": "Researchers studied tree rings and carbon isotopes in juniper timbers from Gordion. They identified severe drought around 1198–1196 BCE, with ±3-year dating uncertainty. These measurements concern environmental conditions, rather than decisions made at Hattusha.",
+    "citations": [
+      {
+        "source": "hittite-drought",
+        "locator": "Printed pp. 719–722: Gordion, dating and causation"
+      }
+    ],
+    "notice": [
+      "Name what was measured and where.",
+      "What further evidence would help connect environmental stress with political decisions?"
     ]
   }
 }

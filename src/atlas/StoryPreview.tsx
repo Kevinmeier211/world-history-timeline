@@ -3,6 +3,7 @@ import { formatYear } from '../lib/years';
 import { includesYear } from './chronology';
 import { Citations } from './Evidence';
 import { explorationObject } from './exploration';
+import { dateMeaningLabel } from './interval-kind';
 import { ObjectImage } from './MediaFigure';
 import type { MediaSummary, RuntimeCorpus, Subject } from './model';
 import { useSubjectMedia } from './useMediaDetails';
@@ -77,12 +78,16 @@ export function StoryPreview({
   year,
   openSubject,
   priority = false,
+  startLesson,
+  locateRegion,
 }: {
   corpus: RuntimeCorpus;
   subject: Subject;
   year: number;
   openSubject: (subject: Subject, object?: string) => void;
   priority?: boolean;
+  startLesson?: () => void;
+  locateRegion?: string;
 }) {
   const object = explorationObject(subject, corpus.media);
   const [notes, setNotes] = useState(false);
@@ -108,7 +113,8 @@ export function StoryPreview({
         <h2 tabIndex={-1}>{subject.question}</h2>
         <p className="preview-name">{subject.name}</p>
         <p className="preview-dates">
-          <strong>Case:</strong> {subject.interval.label}
+          <strong>{dateMeaningLabel(subject.interval) ?? 'Case'}:</strong>{' '}
+          {subject.interval.label}
         </p>
         {object && (
           <p className="preview-dates">
@@ -117,15 +123,30 @@ export function StoryPreview({
         )}
         {!includesYear(subject.interval, year) && (
           <p className="preview-date-note">
-            Different dates: this case does not span {formatYear(year)}.
+            {subject.interval.meaning === 'event-window'
+              ? `The estimated window excludes ${formatYear(year)}.`
+              : `Different dates: this case does not span ${formatYear(year)}.`}
           </p>
         )}
-        <button
-          className="preview-read"
-          onClick={() => openSubject(subject, object?.id)}
-        >
-          Read this story →
-        </button>
+        <div className="preview-actions">
+          <button
+            className="preview-read"
+            onClick={() => openSubject(subject, object?.id)}
+          >
+            Read this case →
+          </button>
+          {startLesson && (
+            <button className="preview-lesson" onClick={startLesson}>
+              Start the 200 CE lesson
+              <small>About 8 minutes</small>
+            </button>
+          )}
+        </div>
+        {locateRegion && (
+          <a className="preview-locate" href={`#${locateRegion}`}>
+            Find {subject.region} on the timeline ↓
+          </a>
+        )}
         <details className="preview-overview">
           <summary>Story overview</summary>
           <p>{subject.summary}</p>

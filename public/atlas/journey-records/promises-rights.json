@@ -1,6 +1,6 @@
 {
   "journey": "promises-rights",
-  "revision": "48e83a5775ade6be1269f6589621b97f2c8986ee263336418ee53ba7d476c932",
+  "revision": "687cac5d4f8367b8f3526201e9d3658ad8288dd5ee2ec20303044c217c7482ad",
   "stops": [
     {
       "index": 0,
@@ -20,15 +20,33 @@
     "prompt": "Which statement respects the distinction between promise and outcome?",
     "options": [
       {
-        "text": "A constitutional right states a commitment; evidence of implementation must be investigated separately.",
-        "supported": true,
-        "feedback": "The legal text is strong evidence of the obligation. It does not itself measure whether everyone can exercise the right."
+        "text": "The constitutional date marks when the listed rights became accessible in each community.",
+        "supported": false,
+        "feedback": "A date in the constitutional record dates a legal milestone. Local evidence can test differences in access and timing."
       },
       {
-        "text": "A signature proves identical understanding and universal consent.",
+        "text": "The signatures on the treaty provide a common reading of its terms across the signing meetings.",
         "supported": false,
-        "feedback": "The treaty record includes differing texts, refusals and uneven opportunities to sign."
+        "feedback": "The account distinguishes different texts, multiple meetings and different decisions about signing. Interpretations require direct evidence from the relevant participants."
+      },
+      {
+        "text": "The constitution states a legal commitment. Records of practice help assess its effects.",
+        "supported": true,
+        "feedback": "The Bill of Rights is evidence of an obligation. Implementation, access and remedies depend on how people and institutions applied the law."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Read a commitment — editorial paraphrase",
+    "object": null,
+    "text": "South Africa’s Bill of Rights protects everyone’s equality before the law. It separately gives political rights to citizens, including the right of adult citizens to vote. This is a paraphrase, not the full constitutional wording or a measure of outcomes.",
+    "citations": [{ "source": "sa-rights", "locator": "Sections 9 and 19" }],
+    "notice": [
+      "Who holds each right in the paraphrase?",
+      "Separate the commitment from evidence of an outcome."
+    ],
+    "claimPrompt": "Choose one commitment. What later evidence could help test whether a person could exercise it?",
+    "returnPrompt": "Read the linked section and compare its exact wording.",
+    "feedback": "The text establishes a commitment with particular wording. People’s experiences and later institutional records help test its exercise; the commitment alone does not measure that outcome."
   }
 }

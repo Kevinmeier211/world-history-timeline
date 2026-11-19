@@ -5,14 +5,17 @@ import { loadSubject } from './data';
 import { MediaFigure } from './MediaFigure';
 import { useSubjectMedia } from './useMediaDetails';
 import { Citations } from './Evidence';
+import { EvidencePassage } from './EvidencePassage';
 import { comparisonPartners } from './comparisons';
-import { locationQuery, worldContext } from './navigation';
+import { locationQuery, readLocation, worldContext } from './navigation';
 import { PlaceMap } from './PlaceMap';
 import { ReferenceTimeline } from './ReferenceTimeline';
 import { glossaryReading } from './glossary-reading';
 import { GlossaryText, GlossaryDefinition } from './GlossaryReading';
 import { storyObject } from './story-selection';
+import { dateMeaningLabel } from './interval-kind';
 import chapterLearning from './chapter-learning.json';
+import learningThemes from './learning-themes.json';
 export function useSubject(id: string | null, corpus: RuntimeCorpus) {
   const [attempt, setAttempt] = useState(0);
   const [loaded, setLoaded] = useState<{
@@ -73,6 +76,7 @@ export function Dossier({
 }) {
   const { subject: s, loading, error, retry } = useSubject(location.subject, corpus);
   const readingTitle = useRef<HTMLHeadingElement>(null);
+  const activity = useRef<HTMLDetailsElement>(null);
   const bootstrap = corpus.subjects.find((subject) => subject.id === location.subject);
   const objects = useMemo(
     () => corpus.media.filter((media) => bootstrap?.objectIds.includes(media.id)),
@@ -115,7 +119,14 @@ export function Dossier({
       </aside>
     );
   const related = corpus.relations.filter((r) => r.from === s.id || r.to === s.id);
+  const dateMeaning = dateMeaningLabel(s.interval);
   const learning = chapterLearning.find((row) => row.subject === s.id);
+  const linkedTheme = learningThemes
+    .find((theme) => theme.id === location.journeyFilters?.theme)
+    ?.stops.find((stop) => stop.subject === s.id && stop.section === location.section);
+  const fromJourneys =
+    location.returnTo && readLocation(location.returnTo).destination === 'journeys';
+  const closeLabel = fromJourneys ? '← Back to Journeys' : '← Back to atlas';
   // Keep a diagram's inspection mounted while its longer reading arrives.
   const readingSections =
     s.sections.length || object?.depiction !== 'explanatory diagram'
@@ -149,7 +160,9 @@ export function Dossier({
         </p>
       )}
       <div className="dossier-top">
-        <button onClick={close}>← Back to atlas</button>
+        <button onClick={close} aria-label={closeLabel}>
+          {closeLabel}
+        </button>
         <button
           onClick={() => navigate({ evidence: !location.evidence })}
           aria-pressed={location.evidence}
@@ -165,8 +178,29 @@ export function Dossier({
         {s.name}
       </h1>
       <p className="date-label">{s.interval.label}</p>
+      {dateMeaning && <p className="date-meaning">{dateMeaning}</p>}
       <p className="place-label">⌖ {s.place}</p>
       <p className="question">{s.question}</p>
+      {s.deeperReading && (
+        <nav className="reader-contents" aria-label="In this case">
+          <a href="#main-explanation">Read the case</a>
+          {s.familyActivity && (
+            <a
+              href="#case-activity"
+              onClick={() => {
+                if (activity.current) activity.current.open = true;
+              }}
+            >
+              Try the activity
+            </a>
+          )}
+          {s.contextIds?.length ? <a href="#wider-context">Time and place</a> : null}
+          <a href="#deeper-reading">Go deeper</a>
+          <a href={`?print=reader&subject=${s.id}`} target="_blank" rel="noreferrer">
+            Print this case
+          </a>
+        </nav>
+      )}
       <div
         className={`dossier-opening ${object && object.depiction !== 'explanatory diagram' ? 'has-image' : ''}`}
       >
@@ -194,7 +228,7 @@ export function Dossier({
         </p>
       </div>
       {s.familyActivity && (
-        <details className="family-start">
+        <details className="family-start" id="case-activity" ref={activity}>
           <summary>
             {s.familyActivity.duration} · {s.familyActivity.title}
           </summary>
@@ -251,16 +285,6 @@ export function Dossier({
         <p className="reader-word-help">
           Dotted words open a short definition without leaving the story.
         </p>
-      )}
-      {s.deeperReading && (
-        <nav className="reader-contents" aria-label="In this investigation">
-          <a href="#main-explanation">Read the story</a>
-          {s.contextIds?.length ? <a href="#wider-context">Time and place</a> : null}
-          <a href="#deeper-reading">Go deeper</a>
-          <a href={`?print=reader&subject=${s.id}`} target="_blank" rel="noreferrer">
-            Print this investigation
-          </a>
-        </nav>
       )}
       {object?.depiction !== 'explanatory diagram' &&
         record &&
@@ -323,10 +347,29 @@ export function Dossier({
           </button>
         </div>
       )}
+      {settled &&
+        location.section &&
+        !s.sections.some((section) => section.title === location.section) && (
+          <p role="status">
+            The saved passage is unavailable. The complete case is open.
+          </p>
+        )}
       <div id="main-explanation" />
       {readingSections.map((section, i) => (
         <section className="dossier-section" key={i}>
-          {section.title && <h2>{section.title}</h2>}
+          {section.title && (
+            <h2
+              data-reading-passage={section.title === location.section ? '' : undefined}
+              tabIndex={section.title === location.section ? -1 : undefined}
+            >
+              {section.title}
+            </h2>
+          )}
+          {linkedTheme?.section === section.title && (
+            <p className="scope-note">
+              <strong>Theme question</strong> · {linkedTheme.prompt}
+            </p>
+          )}
           {section.text && (
             <p>
               <GlossaryText parts={mainReading[i + 1]!} define={define} />
@@ -399,7 +442,7 @@ export function Dossier({
           {s.evidenceReading.items.map((item) => (
             <article key={item.label}>
               <h3>{item.label}</h3>
-              <blockquote>{item.text}</blockquote>
+              <EvidencePassage item={item} sources={corpus.sources} />
               <p>{item.interpretation}</p>
               <Citations citations={item.citations} sources={corpus.sources} />
             </article>

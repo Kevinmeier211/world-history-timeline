@@ -1,6 +1,6 @@
 {
   "journey": "institutions-images",
-  "revision": "7ff1e375d2db44199462d378ae10b8f6f891716defc4dda7f44ad09008da630a",
+  "revision": "29f8243f21bdd40468ad490bad6c6d011879b196b3210c3d94b1e4b4a071ec26",
   "stops": [
     {
       "index": 0,
@@ -32,15 +32,33 @@
     "prompt": "Why should Nalanda’s early remains and institutional dates be separated?",
     "options": [
       {
-        "text": "A site can contain earlier activity than the particular institution being investigated.",
-        "supported": true,
-        "feedback": "The detailed synthesis distinguishes the fifth–thirteenth-century institution from earlier remains."
+        "text": "The earliest objects mark the institution’s founding because they were recovered at its later site.",
+        "supported": false,
+        "feedback": "The location shows spatial association. To identify a founding phase, look for evidence connecting those early objects to the institution’s activities."
       },
       {
-        "text": "Any ancient object proves a modern-style university operated from the earliest date.",
+        "text": "Activity at a site can predate the institution whose growth and organization we are studying.",
+        "supported": true,
+        "feedback": "Separate the earlier remains at the site from the dates of the institution discussed in the synthesis."
+      },
+      {
+        "text": "The institution’s later chronology provides the best date for the earliest remains in the area.",
         "supported": false,
-        "feedback": "The kind of institution and the meaning of the earliest archaeological remains need separate evidence."
+        "feedback": "Earlier remains have their own contexts. Their dates should be established independently of the institution’s later history."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Use the summary to explain why the photograph and the institution need different dates.",
+    "returnPrompt": "Find another example where a photograph’s date differs from the history it helps investigate.",
+    "feedback": "Earlier archaeology and the dated institution concern different things. A 2023 photograph does not turn conserved remains into one complete ancient moment.",
+    "title": "Two dates for different things",
+    "object": "nalanda-brick-photo",
+    "text": "UNESCO distinguishes earlier remains at Nalanda from the fifth–thirteenth-century monastic and scholastic institution. This photograph records conserved brick remains in 2023; it does not show every building at one ancient moment.",
+    "citations": [{ "source": "nalanda", "locator": "Brief synthesis; Authenticity" }],
+    "notice": [
+      "Find walls and openings in the photograph.",
+      "Which date belongs to a photograph, and which range describes an institution?"
     ]
   }
 }

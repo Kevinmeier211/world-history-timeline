@@ -1,0 +1,108 @@
+.lesson-200 {
+  max-width: 66rem;
+  margin: 0 auto;
+  padding: clamp(16px, 4vw, 48px);
+}
+.lesson-heading {
+  max-width: 47rem;
+  margin-bottom: 26px;
+}
+.lesson-heading h1 {
+  font-size: clamp(34px, 6vw, 54px);
+  margin-bottom: 12px;
+}
+.lesson-heading > p:last-child {
+  font-size: 18px;
+}
+.lesson-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: 20px;
+}
+.lesson-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+.lesson-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  align-items: start;
+  gap: clamp(14px, 3vw, 32px);
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.lesson-panel .image-open img {
+  width: 100%;
+  height: clamp(165px, 30vw, 315px);
+  object-fit: contain;
+}
+.lesson-panel h2,
+.lesson-response h2 {
+  margin: 0 0 10px;
+}
+.lesson-panel details,
+.lesson-response details {
+  margin: 14px 0;
+}
+.lesson-panel summary,
+.lesson-response summary {
+  min-height: 44px;
+  padding: 10px 0;
+}
+.lesson-evidence {
+  padding: 4px 0 0 14px;
+  border-left: 2px solid var(--line);
+}
+.lesson-dates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 0 0 14px;
+}
+.lesson-dates dt {
+  font-weight: 600;
+}
+.lesson-dates dd {
+  margin: 0;
+}
+.lesson-response {
+  max-width: 48rem;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.lesson-response textarea {
+  display: block;
+  width: 100%;
+  margin: 4px 0 10px;
+}
+.lesson-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.lesson-pair figure {
+  margin: 0;
+  padding: 8px;
+  background: var(--object);
+  text-align: center;
+  border-radius: 5px;
+}
+.lesson-pair img {
+  display: block;
+  width: 100%;
+  height: clamp(72px, 16vw, 138px);
+  object-fit: contain;
+}
+@media (max-width: 560px) {
+  .lesson-panel {
+    grid-template-columns: 1fr;
+  }
+  .lesson-panel .object-figure {
+    max-width: 360px;
+    margin-inline: auto;
+  }
+}

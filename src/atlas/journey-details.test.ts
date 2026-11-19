@@ -85,6 +85,25 @@ describe('validated journey reading deltas', () => {
     expect(parse(input).evidence.options[0]!.feedback).toBe('The marks are visible.');
   });
 
+  it('validates a family task and preserves a deliberately text-only source', () => {
+    const familyEvidence = {
+      title: 'Read the account together',
+      text: 'The letter records a request for supplies.',
+      claimPrompt: 'What would help establish whether the supplies arrived?',
+      notice: ['Find the request first.'],
+      citations: [{ source: 'local-account', locator: 'Letter 1' }],
+      object: null,
+    };
+    const reading = parse({ ...envelope(), familyEvidence });
+    const merged = mergeJourneyDetails(reading, summary());
+    expect(merged.familyEvidence).toEqual(familyEvidence);
+    merged.familyEvidence!.notice.push('Caller edit');
+    expect(reading.familyEvidence?.notice).toEqual(familyEvidence.notice);
+    expect(() =>
+      parse({ ...envelope(), familyEvidence: { ...familyEvidence, notice: [''] } }),
+    ).toThrow('incomplete');
+  });
+
   it.each([
     null,
     [],

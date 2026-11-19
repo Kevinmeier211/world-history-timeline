@@ -140,6 +140,7 @@
         "items": [
           {
             "label": "Walled wards in a seminar summary",
+            "voice": "paraphrase",
             "text": "Heng’s seminar summary describes gates and curfew; reconstruction of interiors remains conjectural.",
             "interpretation": "A spatial rule helps explain constrained movement. It does not supply the pictured musician’s address.",
             "citations": [
@@ -151,6 +152,7 @@
           },
           {
             "label": "A catalogue classifies a figure",
+            "voice": "catalogue-paraphrase",
             "text": "Met 1978.345 is seventh–eighth-century tomb pottery with pigment and a percussion-like implement.",
             "interpretation": "Catalogue identification and visible features support a funerary representation of performance, not a personal biography.",
             "citations": [
@@ -159,6 +161,7 @@
           },
           {
             "label": "A building was rebuilt",
+            "voice": "paraphrase",
             "text": "The pagoda’s first foundation and its early-eighth-century rebuilding are separate in Waugh’s account.",
             "interpretation": "A founding date does not date all standing fabric. A modern photograph needs the same care.",
             "citations": [
@@ -366,6 +369,7 @@
         "items": [
           {
             "label": "The vessel has an attribution",
+            "voice": "catalogue-paraphrase",
             "text": "The Met dates 1977.126 to the tenth century and attributes it to Iraq.",
             "interpretation": "This is broader than a known workshop or excavated palace context. The catalogue locates the blessing on the foot; the two supplied photographs show the decorated interior, not that inscription.",
             "citations": [
@@ -374,12 +378,14 @@
           },
           {
             "label": "Fieldwork tests places of production",
+            "voice": "paraphrase",
             "text": "Petersen reports kiln-related material and competing production-center interpretations around early Basra.",
             "interpretation": "Evidence from clay and kilns cannot be transferred automatically to every similar-looking bowl.",
             "citations": [{ "source": "basrah-fieldwork", "locator": "Ceramics" }]
           },
           {
             "label": "A book has a much later date",
+            "voice": "catalogue-paraphrase",
             "text": "Accession 57.51.21 is dated 1224 CE and attributed to Baghdad.",
             "interpretation": "A copy/illustration date is distinct from the underlying treatise and earlier translation work. Its pictured activity is not direct observation.",
             "citations": [
@@ -672,6 +678,7 @@
         "items": [
           {
             "label": "A schematic organizes forms, not a visitor’s experience",
+            "voice": "observation-and-paraphrase",
             "text": "Indon’s 2007 schematic shows square and circular forms and stair-like projections. It has no north arrow or scale. Setyawan separately records an east-start clockwise relief-reading convention.",
             "interpretation": "The diagram supports visible form comparisons; the study supplies a documented research/reading convention. Neither recovers one required ancient itinerary, exact panel coordinates or every visitor’s thoughts. No inspected measured survey lies behind this adoption.",
             "citations": [
@@ -687,6 +694,7 @@
           },
           {
             "label": "Depicted roofs require comparison and interpretation",
+            "voice": "paraphrase",
             "text": "Setyawan compares roof forms and story settings to interpret several kinds of wooden buildings, including dwellings and storage or gathering places. The study explicitly limits what a partial depiction can recover.",
             "interpretation": "Architectural distinctions make practical settings legible in narratives. A scene is not a measured household plan, a population count or direct proof of the homes beside Borobudur. The study’s inconsistent six/seven roof-type totals are not resolved by the reader or adopted as a count.",
             "citations": [
@@ -698,6 +706,7 @@
           },
           {
             "label": "An upkeep interpretation is not a complete foundation record",
+            "voice": "paraphrase",
             "text": "BorobudurPedia connects Tri Tepusan 842 and Sri Kahulunan with land privileges for religious upkeep. The different Kayumwungan edition has only two consulted English stanzas, outside a complete translated grant section.",
             "interpretation": "The institutional interpretation supports a question about resources sustaining religion. It does not establish a certain founder, fulfilled payments or a complete local labor system. The partial English edition cannot fill those gaps by being treated as the same document.",
             "citations": [
@@ -884,18 +893,21 @@
         "items": [
           {
             "label": "The account changes its setting",
+            "voice": "paraphrase",
             "text": "At page 65 the preceding rituals are assigned to Tamralipti; Nalanda follows separately with endowed lands.",
             "interpretation": "The earlier guest and room rules are not silently made Nalanda’s regulations.",
             "citations": [{ "source": "yijing-1896", "locator": "Printed pp. 63–65" }]
           },
           {
             "label": "People move between halls",
+            "voice": "paraphrase",
             "text": "The Nalanda passage describes a chant leader accompanied by assistants and children.",
             "interpretation": "This explains a practice involving several roles, not an exact census or a map of excavated buildings.",
             "citations": [{ "source": "yijing-1896", "locator": "Printed pp. 154–155" }]
           },
           {
             "label": "A photograph records conserved ruins",
+            "voice": "paraphrase",
             "text": "Sumit Surai’s image dates to 9 October 2023. UNESCO describes archaeological fabric and protective additions.",
             "interpretation": "The visible opening is not independently identified as a classroom. A modern photograph does not date all its bricks.",
             "citations": [
@@ -1146,6 +1158,7 @@
         "items": [
           {
             "label": "A deciphered ownership relationship",
+            "voice": "catalogue-paraphrase",
             "text": "The museum reads a named person’s drinking cup, with part of the name uncertain, and says the inscription gives no polity. It considers the pictured figure possibly the owner.",
             "interpretation": "The photograph supplies incised forms; the ownership reading depends on the museum’s epigraphic interpretation. Keep Baje(?) and Kaan/Chan alternatives. A named owner does not identify the maker or establish a complete court scene.",
             "citations": [
@@ -1157,6 +1170,7 @@
           },
           {
             "label": "Cacao use is argued by comparison",
+            "voice": "paraphrase",
             "text": "Doyle compares the vessel form with cacao preparation depicted on other cups, and describes shared dipping as presumable. The selected short ownership phrase does not itself identify cacao.",
             "interpretation": "This is a curatorial interpretation connecting form, imagery and other scenes. No residue assay for this specimen was consulted. Do not turn a reconstructed serving practice into an observed event or copy the separately copyrighted rollout/drawings.",
             "citations": [
@@ -1172,6 +1186,7 @@
           },
           {
             "label": "Households supplied goods through several domains",
+            "voice": "paraphrase",
             "text": "Sheets’s Cerén abstract distinguishes production for household use, part-time surplus exchange with other households and acquisition of some goods through elite centers. The 2020 botanical abstract describes gardens and outfields.",
             "interpretation": "These are source-qualified findings from a separately excavated village. They extend the inquiry to provisioning and exchange without locating this cup there or making all Maya households alike. Only exposed abstracts/selected first-page text were read.",
             "citations": [
@@ -1402,6 +1417,7 @@
         "items": [
           {
             "label": "Observation",
+            "voice": "paraphrase",
             "text": "Archaeological mapping records connected water-management features.",
             "interpretation": "A mapped connection is evidence about infrastructure. Its exact date and changing use still require investigation.",
             "citations": [
@@ -1413,6 +1429,7 @@
           },
           {
             "label": "Test",
+            "voice": "paraphrase",
             "text": "The model changes flow through a reconstructed network and tracks damage.",
             "interpretation": "The model tests a mechanism under its assumptions; it does not replay a recorded medieval flood.",
             "citations": [
@@ -1421,6 +1438,7 @@
           },
           {
             "label": "Interpretation",
+            "voice": "paraphrase",
             "text": "Network vulnerability could have contributed to Angkor’s transformation.",
             "interpretation": "The careful claim leaves room for political, economic and religious explanations and for continued occupation.",
             "citations": [
@@ -1571,7 +1589,7 @@
         "start": 960,
         "end": 1279,
         "label": "Song dynastic frame, 960–1279 CE",
-        "note": "Northern Song 960–1127; Southern Song1127–1279. Simultaneous Liao and Jin states are distinct, not erased by this frame.",
+        "note": "The Northern Song lasted from 960 to 1127 and the Southern Song from 1127 to 1279. The Liao and Jin states have their own chronologies.",
         "precision": "approximate"
       },
       "packs": ["C5", "C6"],
@@ -1685,6 +1703,7 @@
         "items": [
           {
             "label": "A seasonal policy",
+            "voice": "paraphrase",
             "text": "The 1069 memorial proposes lending before harvest and repayment with later tax collections.",
             "interpretation": "This explains intended timing, not the observed debt or consent of every household.",
             "citations": [
@@ -1693,12 +1712,14 @@
           },
           {
             "label": "A finished surface",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies stoneware with hare’s-fur glaze and an eleventh–twelfth-century range.",
             "interpretation": "Material and date attribution do not identify the maker, buyer or loan used to make it.",
             "citations": [{ "source": "met-42455", "locator": "Artwork details" }]
           },
           {
             "label": "A modern historical argument",
+            "voice": "paraphrase",
             "text": "Hartman challenges a political history limited to emperor and literati.",
             "interpretation": "An attributed interpretation helps frame questions without becoming a contemporary Song witness.",
             "citations": [
@@ -1939,6 +1960,7 @@
         "items": [
           {
             "label": "Masonry faces are visible; the whole building system is interpreted",
+            "voice": "observation-and-paraphrase",
             "text": "The supplied photograph shows arranged stone courses and wood over openings. NPS separately describes rubble-core/faced masonry and modern conservation treatments.",
             "interpretation": "The photograph supports close observation of materials and arrangement. It does not expose every core, identify all modern repairs, restore missing floors or establish each room’s use, occupants or original construction year.",
             "citations": [
@@ -1952,6 +1974,7 @@
           },
           {
             "label": "Three positive samples support a bounded ingredient inference",
+            "voice": "paraphrase",
             "text": "The earlier checked 2009 study tested fragments representing five vessels; three probable cylinder jars yielded theobromine, interpreted as cacao evidence.",
             "interpretation": "Presence in these samples is not evidence of universal access, a fixed serving event, an exact route or a field’s crop yield. The actual earlier 27 October consultation is retained; the 29 October consultation did not reread inaccessible full text or reproduce its separately copyrighted figure.",
             "citations": [
@@ -1963,6 +1986,7 @@
           },
           {
             "label": "A council speaks about continuing significance",
+            "voice": "paraphrase",
             "text": "Page 1 of APCG 2025-02 describes Greater Chaco’s continuing spiritual, historical and cultural significance to many Pueblos and Tribes including Hopi.",
             "interpretation": "This is a dated community-authored statement about living relationships. It does not date a wall, represent each individual’s view, establish current law or imply community assent to this atlas or one archaeological interpretation.",
             "citations": [
@@ -2645,19 +2669,19 @@
         "prompt": "What evidence would best test whether residents could actually make the errand shown in the Chang’an diagram after a ward gate closed?",
         "options": [
           {
-            "text": "The diagram shows a straight street.",
+            "text": "A street plan connected to the actual site and the distances along the depicted route.",
             "supported": false,
-            "feedback": "A street’s shape does not establish permission or actual movement after closing."
+            "feedback": "A plan can help check the physical route. Evidence of access after closure also depends on gate operation and exceptions."
           },
           {
-            "text": "Dated rules about gates together with records or archaeological evidence of actual access.",
+            "text": "Dated gate rules and local evidence of movement after closing, such as a recorded exception.",
             "supported": true,
-            "feedback": "The claim concerns a particular time and practice. Rules establish intended arrangements; further evidence tests how access worked."
+            "feedback": "Written rules establish the expected arrangement. A record of an exception or other evidence of after-hours movement helps test what residents could actually do."
           },
           {
-            "text": "The tomb figure has detailed clothing.",
+            "text": "An account of the city’s daytime markets plus the approximate duration of the errand shown.",
             "supported": false,
-            "feedback": "The figure is evidence of funerary representation. It does not establish a route through a closed gate."
+            "feedback": "These sources can help reconstruct the purpose and timing of a trip. After-hours access depends on the operation of the gate."
           }
         ],
         "citations": [

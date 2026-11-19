@@ -14,7 +14,7 @@ import {
   posterLabelWidth,
   posterSourceGroups,
 } from './poster-layout';
-import { PosterNotes } from './WorldPoster';
+import { PosterNotes, WorldPoster } from './WorldPoster';
 
 const c: Corpus = JSON.parse(readFileSync('public/atlas/corpus.json', 'utf8'));
 describe('Proportional world poster and its source companion', () => {
@@ -32,6 +32,12 @@ describe('Proportional world poster and its source companion', () => {
     expect(posterRows(c)).toHaveLength(7);
     expect(new Set(posterEntries(c).map((e) => e.key)).size).toBe(25);
     expect(JSON.stringify(c)).toBe(before);
+  });
+  it('explains the meaning of estimated, rival and unknown dates in the printed key', () => {
+    const html = renderToStaticMarkup(createElement(WorldPoster, { c, footer: null }));
+    expect(html).toContain('An estimated date gives a range for one event');
+    expect(html).toContain('dates record separate proposals');
+    expect(html).toContain('Undated cases have no mark.');
   });
   it('uses continuous elapsed time across BCE/CE without a year zero', () => {
     expect(posterPosition(2000)).toBe(1);

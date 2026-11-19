@@ -7,6 +7,7 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -181,7 +182,10 @@ try {
     await page.goto(
       `${root}/?journey=${journey.id}&step=0&pack=C4&subject=dongson&scale=local&year=-200`,
     );
-    await expect(page.locator('.dossier h1')).toBeFocused();
+    await expect(page.locator('[data-journey-title]')).toBeFocused();
+    await expect(page.locator('.dossier h1')).toHaveText(
+      c.subjects.find((s) => s.id === journey.stops[0].subject).name,
+    );
     for (let i = 1; i < journey.stops.length; i++) {
       await page.getByRole('button', { name: 'Next stop →', exact: true }).click();
       await expect(page.locator('[data-journey-title]')).toBeFocused();
@@ -205,7 +209,7 @@ try {
     if (id === 'colima') {
       const figure = page
         .locator('.reader-image')
-        .filter({ has: page.locator('img[src$="/317600-0.webp"]') });
+        .filter({ has: printImageLocator(page, '/atlas/media/317600-0.webp') });
       verifyPins(await pinGeometry(figure));
       const notes = page.locator('.reader-print > .annotation-notes');
       for (const item of c.media.find((m) => m.id === 'met-317600').annotations.items)
@@ -213,7 +217,10 @@ try {
       assert.ok(!(await notes.innerText()).includes('[0]'));
     }
     if (id === 'hopewell-earthworks') {
-      const image = page.locator('img[src$="/hopewell-moundcity-1848.webp"]');
+      const image = printImageLocator(
+        page,
+        '/atlas/media/hopewell-moundcity-1848.webp',
+      );
       const width = await image.evaluate(
         (img) => (img.getBoundingClientRect().width * 25.4) / 96,
       );

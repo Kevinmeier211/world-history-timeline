@@ -65,11 +65,9 @@ export function TimelineFrames({
 }) {
   const { lanes, overflow } = frameBands(frames, year, axis);
   if (!lanes.length) return null;
+  const namedFrame = lanes[0]?.[0]?.frame;
   const mobileOverflow = [
-    ...lanes
-      .slice(1)
-      .flat()
-      .map(({ frame }) => frame),
+    ...lanes.flat().flatMap(({ frame }) => (frame === namedFrame ? [] : [frame])),
     ...overflow,
   ];
   const more = (hidden: HistoricalContext[], mode: string) =>
@@ -86,6 +84,15 @@ export function TimelineFrames({
   return (
     <div className="living-frame-grid">
       <div className="timeline-frame-options">
+        {namedFrame && (
+          <button
+            className="timeline-frame-name"
+            aria-haspopup="dialog"
+            onClick={(event) => openNotes([namedFrame], event.currentTarget)}
+          >
+            {namedFrame.title.split(':')[0]}
+          </button>
+        )}
         {more(overflow, 'desktop')}
         {more(mobileOverflow, 'mobile')}
       </div>

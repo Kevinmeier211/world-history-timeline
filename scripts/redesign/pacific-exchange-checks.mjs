@@ -10,14 +10,17 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { waitForVisibleImages } from './wait-for-visible-images.mjs';
+import { printImageLocator, printImagePath } from './print-image-path.mjs';
+import { reviewedImageHash } from './reviewed-media-baseline.mjs';
 
 const root = process.env.ATLAS_URL,
   report = process.env.ATLAS_REPORT_DIR;
 if (!root || !report)
   throw Error('Use an isolated Pacific exchange preview and report.');
 const c = JSON.parse(await fs.readFile('public/atlas/corpus.json', 'utf8'));
-const intervalLabels = JSON.parse(
-  await fs.readFile('src/atlas/reviewed-interval-labels.json', 'utf8'),
+const intervalUpdates = JSON.parse(
+  await fs.readFile('src/atlas/reviewed-interval-updates.json', 'utf8'),
 );
 const baseline = JSON.parse(
   await fs.readFile('src/atlas/pacific-baseline.json', 'utf8'),
@@ -82,13 +85,13 @@ for (const image of baseline.imageBytes)
     createHash('sha256')
       .update(await fs.readFile(`public${image.path}`))
       .digest('hex'),
-    image.sha256,
+    reviewedImageHash(image),
     image.path,
   );
 for (const original of baseline.intervals) {
   const expected = {
     ...original.interval,
-    label: intervalLabels[original.id] ?? original.interval.label,
+    ...intervalUpdates[original.id],
   };
   assert.deepEqual(subject(original.id).interval, expected, original.id);
 }
@@ -129,32 +132,20 @@ async function fresh(viewport) {
   page.on('pageerror', (error) => errors.push(error.message));
   return { context, page };
 }
-async function visibleImages(page) {
-  await expect.poll(() => page.evaluate(() => document.fonts.status)).toBe('loaded');
-  await expect
-    .poll(
-      () =>
-        page.evaluate(() =>
-          [...document.images]
-            .filter((image) => image.getClientRects().length > 0)
-            .every((image) => image.complete && image.naturalWidth > 0),
-        ),
-      { timeout: 15000 },
-    )
-    .toBe(true);
-}
 async function ready(page, object) {
   await expect(page.locator('.dossier')).toHaveAttribute('data-reading-ready', 'true');
   const figure = page.locator('.object-figure');
   if (!object) {
     await expect(figure).toHaveCount(0);
-    await visibleImages(page);
+    await waitForVisibleImages(page);
     return null;
   }
   await expect(figure).toHaveAttribute('data-media-id', object.id);
   await expect(figure).toHaveAttribute('data-media-status', 'ready');
   await expect(figure.locator('.image-open img')).toHaveAttribute('src', object.image);
-  await visibleImages(page);
+  await figure.locator('.image-open img').scrollIntoViewIfNeeded();
+  await figure.locator('.image-open img').evaluate((image) => image.decode());
+  await waitForVisibleImages(page);
   await expect(figure.locator('.image-open img')).toHaveAttribute('alt', object.alt);
   const dimensions = await figure.locator('.image-open img').evaluate((image) => ({
     width: image.getBoundingClientRect().width,
@@ -476,9 +467,7 @@ try {
         await expect(inquiry.locator('[data-journey-title]')).toHaveText(
           journey.stops[i].title,
         );
-        await expect(
-          i ? inquiry.locator('[data-journey-title]') : page.locator('.dossier h1'),
-        ).toBeFocused();
+        await expect(inquiry.locator('[data-journey-title]')).toBeFocused();
         await expect(inquiry).toContainText(journey.stops[i].narrative);
         await ready(
           page,
@@ -491,8 +480,16 @@ try {
       const ending = page.locator('.journey-ending');
       await expect(ending).toContainText(journey.conclusion);
       await expect(ending.locator('.question')).toHaveText(journey.returnPrompt);
+      await ending
+        .getByLabel('Your reasoning')
+        .fill(
+          'Observing one detail helps me frame a question about what the source can support.',
+        );
       for (const option of journey.evidence.options) {
         await ending.getByRole('button', { name: option.text, exact: true }).click();
+        await ending
+          .getByRole('button', { name: 'Check my choice', exact: true })
+          .click();
         await expect(ending.locator('.feedback')).toContainText(option.feedback);
       }
       for (let i = journey.stops.length - 2; i >= 0; i--) {
@@ -531,7 +528,7 @@ try {
         object = row.object ? media(row.object) : null;
       await page.goto(`${root}/?print=reader&subject=${row.id}`);
       await page.locator('.reader-bibliography').waitFor();
-      await visibleImages(page);
+      await waitForVisibleImages(page);
       await assertReaderMap(page);
       await expect(page.locator('.reader-print .place-map-canvas')).toHaveCount(
         row.id === 'banda-1621' ? 1 : 0,
@@ -559,7 +556,7 @@ try {
       if (object) {
         const figure = page
           .locator('.reader-image')
-          .filter({ has: page.locator(`img[src$="${object.image}"]`) });
+          .filter({ has: printImageLocator(page, object.image) });
         for (const value of [
           object.date.label,
           object.caption,
@@ -600,7 +597,7 @@ try {
     await page.goto(`${root}/?print=family&pack=C7`);
     const sheet = page.locator(`.family-sheet[data-journey="${journey.id}"]`);
     await sheet.waitFor();
-    await visibleImages(page);
+    await waitForVisibleImages(page);
     await page.emulateMedia({ media: 'print' });
     const familyBounds = await page.locator('.family-sheet').evaluateAll((nodes) =>
       nodes.map((node) => ({
@@ -618,7 +615,10 @@ try {
       'All existing and new family sheets retain Letter bounds',
     );
     const lead = media(journey.familyEvidence.object);
-    await expect(sheet.locator('img')).toHaveAttribute('src', lead.image);
+    await expect(sheet.locator('img')).toHaveAttribute(
+      'src',
+      printImagePath(lead.image),
+    );
     for (const key of ['text', 'claimPrompt', 'returnPrompt', 'feedback'])
       await expect(sheet).toContainText(journey.familyEvidence[key]);
     for (const note of journey.familyEvidence.notice)

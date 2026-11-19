@@ -187,7 +187,9 @@ try {
           if (exemplars.has(record.id)) {
             for (const [idx, item] of subject.evidenceReading.items.entries()) {
               const article = page.locator('.evidence-reading article').nth(idx);
-              await expect(article.locator('blockquote')).toHaveText(item.text);
+              await expect(article.locator('[data-evidence-text]')).toHaveText(
+                item.text,
+              );
               await expect(article).toContainText(item.interpretation);
               await article.locator('summary').click();
               const links = await article

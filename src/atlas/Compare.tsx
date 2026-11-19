@@ -7,8 +7,8 @@ import authoredNotes from './comparison-reading-notes.json';
 import {
   comparisonDefinition,
   comparisonPartnerGroups,
+  comparisonScope,
   dimensionLabels,
-  sharedDimensions,
 } from './comparisons';
 const readingNotes: Record<string, { text: string; sections: string[] }> =
   authoredNotes;
@@ -18,6 +18,7 @@ export function Compare({
   right,
   setRight,
   close,
+  closeLabel = '← Return to subject',
   save,
   onReady,
 }: {
@@ -26,6 +27,7 @@ export function Compare({
   right: string;
   setRight: (id: string) => void;
   close: () => void;
+  closeLabel?: string;
   save: () => void;
   onReady?: () => void;
 }) {
@@ -54,7 +56,9 @@ export function Compare({
   return (
     <section className="comparison">
       <div className="actions">
-        <button onClick={close}>← Return to subject</button>
+        <button onClick={close} aria-label={closeLabel}>
+          {closeLabel}
+        </button>
         <button onClick={save}>Save comparison</button>
       </div>
       <p className="eyebrow">Two subjects · one question at a time</p>
@@ -76,44 +80,26 @@ export function Compare({
         <select value={right} onChange={(e) => setRight(e.target.value)}>
           {partnerGroups.map(({ label, cases }) => (
             <optgroup key={label} label={label}>
-              {cases.map((s) => {
-                const topics = a.subject ? sharedDimensions(a.subject, s).length : 0;
-                return (
-                  <option key={s.id} value={s.id}>
-                    {s.name}
-                    {topics > 0
-                      ? ` · ${topics} shared ${topics === 1 ? 'topic' : 'topics'}`
-                      : ''}
-                  </option>
-                );
-              })}
+              {cases.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.name}
+                  {a.subject && ` · ${comparisonScope(corpus, a.subject, s)}`}
+                </option>
+              ))}
             </optgroup>
           ))}
         </select>
       </label>
-      <div className="compare-pair">
+      <div className="compare-pair compare-roster">
         {subjects.map((s) => {
-          const object = corpus.media.find((m) => s.objectIds.includes(m.id));
           return (
             <article key={s.id}>
-              {object && <ObjectImage object={object} thumb />}
-              <p className="eyebrow">{s.region}</p>
               <h2>{s.name}</h2>
               <p>{s.interval.label}</p>
-              <p>{s.place}</p>
-              <p>{s.summary}</p>
             </article>
           );
         })}
       </div>
-      {note && (
-        <section className="revisit" aria-label="Reading the two sources together">
-          <p>{note.text}</p>
-          {!a.loading && !b.loading && noteCitations.length > 0 && (
-            <Citations citations={noteCitations} sources={corpus.sources} />
-          )}
-        </section>
-      )}
       {(a.loading || b.loading) && (
         <p role="status">Loading supported comparison dimensions…</p>
       )}
@@ -151,11 +137,36 @@ export function Compare({
           </div>
         </section>
       ))}
+      {note && (
+        <section className="revisit" aria-label="Reading the two sources together">
+          <p>{note.text}</p>
+          {!a.loading && !b.loading && noteCitations.length > 0 && (
+            <Citations citations={noteCitations} sources={corpus.sources} />
+          )}
+        </section>
+      )}
+      <details className="compare-background">
+        <summary>Case background, places and objects</summary>
+        <div className="compare-pair">
+          {subjects.map((s) => {
+            const object = corpus.media.find((m) => s.objectIds.includes(m.id));
+            return (
+              <article key={s.id}>
+                {object && <ObjectImage object={object} thumb />}
+                <h2>{s.name}</h2>
+                <p>
+                  {s.interval.label} · {s.place}
+                </p>
+                <p>{s.summary}</p>
+              </article>
+            );
+          })}
+        </div>
+      </details>
       {!a.loading && !b.loading && !a.error && !b.error && common.length === 0 && (
         <p className="scope-note">
-          The current dossiers do not support the same comparison dimension. Compare
-          their defined dates, places and surviving evidence above; a matched account of
-          institutions or daily life would require further research.
+          This pair supports a comparison of dates and places. Open the case background
+          to see what survives for each subject.
         </p>
       )}
       {!a.loading &&

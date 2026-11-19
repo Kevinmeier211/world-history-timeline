@@ -1,5 +1,5 @@
 import { fromT, toT } from '../lib/years';
-import { includesYear, nearbyYearLimit, nearestSubject } from './chronology';
+import { nearbyYearLimit, nearestSubject } from './chronology';
 import { regions, type MediaSummary, type RuntimeCorpus, type Subject } from './model';
 import { storyObject } from './story-selection';
 
@@ -31,10 +31,10 @@ export function explorationSelection(
 ) {
   return (
     subjects.find((subject) => subject.id === requested) ??
-    subjects.find(
-      (subject) =>
-        includesYear(subject.interval, year) &&
-        explorationObject(subject, corpus.media),
+    nearestSubject(
+      subjects.filter((subject) => explorationObject(subject, corpus.media)),
+      year,
+      0,
     ) ??
     regionalStartingPoints(subjects, year)[0]
   );

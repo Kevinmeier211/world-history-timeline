@@ -55,11 +55,20 @@ try {
     );
     if (i < 7) await page.getByRole('button', { name: 'Next stop' }).click();
   }
+  const corpus = JSON.parse(await fs.readFile('public/atlas/corpus.json', 'utf8'));
+  const answer = corpus.journeys
+    .find((journey) => journey.id === 'world-200')
+    .evidence.options.find((option) => option.supported);
+  await page
+    .getByLabel('Your reasoning')
+    .fill('The photographs show roofs on both models.');
   await page
     .getByRole('button', {
-      name: 'The models help investigate buildings, social meanings and possible ritual uses.',
+      name: answer.text,
+      exact: true,
     })
     .click();
+  await page.getByRole('button', { name: 'Check my choice', exact: true }).click();
   assert.match(await page.locator('.feedback').textContent(), /defensible claim/);
   results.push('All 8 real journey stops and reasoning feedback pass.');
   for (const [width, height] of [

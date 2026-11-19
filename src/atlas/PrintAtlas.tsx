@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { Corpus, Pack, Media } from './model';
-import { asset } from './data';
+import { loadCorpus } from './data';
 import { ReaderPrint } from './ReaderPrint';
 import { WorldPoster, PosterNotes } from './WorldPoster';
 import { dimensionLabels } from './comparisons';
@@ -19,6 +19,7 @@ import { AnnotatedImage, AnnotationNotes } from './AnnotatedImage';
 import { printMedia } from './print-media';
 import { PrintCatalog } from './PrintCatalog';
 import { RegionalPrint } from './RegionalPrint';
+import { PrintLesson200 } from './PrintLesson200';
 function PrintImage({ m, c }: { m: Media; c: Corpus }) {
   return (
     <figure className="print-object">
@@ -310,20 +311,35 @@ function Family({ c, p }: { c: Corpus; p: Pack }) {
   );
 }
 export function PrintAtlas() {
+  const q = new URLSearchParams(window.location.search);
+  const mode = q.get('print');
+  if (mode === 'catalog')
+    return (
+      <main className="print-document print-catalog">
+        <div className="print-toolbar">
+          <a href="?">Return to atlas</a>
+        </div>
+        <PrintCatalog />
+      </main>
+    );
+  return <PrintComposition query={q} mode={mode} />;
+}
+
+function PrintComposition({
+  query: q,
+  mode,
+}: {
+  query: URLSearchParams;
+  mode: string | null;
+}) {
   const [c, setC] = useState<Corpus | null>(null);
   const [error, setError] = useState('');
   useEffect(() => {
-    fetch(asset('/atlas/corpus.json'))
-      .then((r) => {
-        if (!r.ok) throw Error('Content could not load');
-        return r.json();
-      })
+    loadCorpus(true)
       .then(setC)
       .catch((e) => setError(e.message));
   }, []);
-  const q = new URLSearchParams(window.location.search),
-    mode = q.get('print'),
-    packs = c?.packs.filter((p) => !q.get('pack') || p.id === q.get('pack')) ?? [];
+  const packs = c?.packs.filter((p) => !q.get('pack') || p.id === q.get('pack')) ?? [];
   if (!c)
     return (
       <main>
@@ -333,7 +349,11 @@ export function PrintAtlas() {
   return (
     <main className={`print-document print-${mode}`}>
       <div className="print-toolbar">
-        <a href="?">Return to atlas</a>
+        {mode === 'lesson-200' ? (
+          <a href="?page=lesson-200">Return to the 200 CE lesson</a>
+        ) : (
+          <a href="?">Return to atlas</a>
+        )}
         <button onClick={() => window.print()}>Print or save PDF</button>
         <p>
           {mode === 'overview'
@@ -352,8 +372,8 @@ export function PrintAtlas() {
           </a>
         )}
       </div>
-      {mode === 'catalog' ? (
-        <PrintCatalog />
+      {mode === 'lesson-200' ? (
+        <PrintLesson200 corpus={c} />
       ) : mode === 'regional' ? (
         <RegionalPrint corpus={c} chapter={q.get('pack')} />
       ) : mode === 'reader' ? (

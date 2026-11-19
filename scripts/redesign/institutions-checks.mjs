@@ -8,6 +8,7 @@ import fs from 'node:fs/promises';
 import process from 'node:process';
 import console from 'node:console';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -265,9 +266,9 @@ try {
     });
     await assertReaderMap(page);
     if (id === 'nimrud-palace') {
-      const plan = page
-        .locator('.reader-image')
-        .filter({ has: page.locator('img[src$="/nimrud-palace-plan.webp"]') });
+      const plan = page.locator('.reader-image').filter({
+        has: printImageLocator(page, '/atlas/media/nimrud-palace-plan.webp'),
+      });
       await expect(plan).toHaveCount(1);
       await expect(plan.locator('figcaption')).toContainText(/composite/i);
       await expect(plan.locator('figcaption')).toContainText(/anteroom F/);
@@ -281,9 +282,9 @@ try {
       await expect(plan.locator(`a[href="${ccSa}"]`)).toHaveCount(1);
     }
     if (id === 'taharqo') {
-      const workshop = page
-        .locator('.reader-image')
-        .filter({ has: page.locator('img[src$="/sanam-workshop-view.webp"]') });
+      const workshop = page.locator('.reader-image').filter({
+        has: printImageLocator(page, '/atlas/media/sanam-workshop-view.webp'),
+      });
       await expect(workshop).toHaveAttribute(
         'data-depiction',
         'annotated excavation photograph',

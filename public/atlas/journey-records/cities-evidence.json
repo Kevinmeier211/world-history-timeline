@@ -1,6 +1,6 @@
 {
   "journey": "cities-evidence",
-  "revision": "7c53523ba488b6f978017960b04c4cee5fdbc102a28e955744a8c973925a3de9",
+  "revision": "ac636d326dcaf45364a6e0070d1e520f916cc766d96940701e15efb733c9a047",
   "stops": [
     {
       "index": 0,
@@ -25,6 +25,10 @@
     {
       "index": 5,
       "narrative": "Consider hearths, beds and a tool of uncertain use. Explain which evidence supports a conclusion and what may be missing."
+    },
+    {
+      "index": 6,
+      "narrative": "Follow a small ditch into a larger one. Compare what each excavation reveals about moving or holding water. The selected year sits at the rounded edge of the sampled early ditch horizon."
     }
   ],
   "conclusion": "Early communities become visible through many kinds of evidence. Records, monuments and surviving houses illuminate different people and activities. A serious atlas can compare them without ranking their worth or pretending they share one political lineage.",
@@ -32,20 +36,35 @@
     "prompt": "Which statement makes the strongest supported distinction?",
     "options": [
       {
-        "text": "Every ancient sign can be translated if we imagine what its maker wanted.",
-        "supported": false,
-        "feedback": "Imagination is not a translation method. The Indus signs remain incompletely read, while even the grain tablet’s interpretation has limits."
-      },
-      {
-        "text": "A building, a tablet and a burial object can support different questions about a society.",
+        "text": "A building, tablet and burial object preserve different kinds of evidence about work.",
         "supported": true,
-        "feedback": "Their materials, contexts and purposes preserve different information. Compare the questions each can answer."
+        "feedback": "The building plan can show how space was organized, the tablet records an account and the burial object offers evidence of choices about what to include with the dead."
       },
       {
-        "text": "Monumental buildings prove that everyone in a community had equal power.",
+        "text": "The tablet and burial object can identify the workers who organized the building project.",
         "supported": false,
-        "feedback": "Coordinated work does not establish equality. Differentiated spaces and burials may instead prompt questions about hierarchy."
+        "feedback": "The sources come from different settings. To identify the organizers, look for a dated construction account connected with the building."
+      },
+      {
+        "text": "The building plan and burial object can establish how grain was recorded and distributed.",
+        "supported": false,
+        "feedback": "These objects can frame a question about grain. To identify accounting rules or actual distributions, examine dated records of those transactions."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Read a record of grain",
+    "object": "met-327384",
+    "text": "The museum interprets this tablet as a probable account of barley and emmer, dated about 3100–2900 BCE. Missing verbs limit a precise reading. Visible marks and a catalogue interpretation supply different kinds of information.",
+    "citations": [
+      { "source": "met-327384", "locator": "Description and Artwork Details" }
+    ],
+    "notice": [
+      "Find a repeated mark.",
+      "Separate what you see from the museum’s interpretation."
+    ],
+    "claimPrompt": "Explain what this tablet might record. What makes a precise reading uncertain?",
+    "returnPrompt": "Name another record that could help identify a recipient.",
+    "feedback": "The marks survive; their precise meaning needs interpretation. A probable grain account does not identify every recipient or describe all household work."
   }
 }

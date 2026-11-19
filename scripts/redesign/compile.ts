@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import process from 'node:process';
 import { pathToFileURL } from 'node:url';
@@ -26,7 +27,14 @@ export async function compile({
   const journeyBootstrap = buildJourneyBootstrap(corpus);
   const dir = directory;
   await fs.mkdir(path.join(dir, 'subjects'), { recursive: true });
-  await fs.writeFile(path.join(dir, 'corpus.json'), JSON.stringify(corpus));
+  const compiled = JSON.stringify(corpus);
+  await fs.writeFile(path.join(dir, 'corpus.json'), compiled);
+  await fs.writeFile(
+    path.join(dir, 'print-revision.json'),
+    JSON.stringify({
+      corpusSHA256: createHash('sha256').update(compiled).digest('hex'),
+    }),
+  );
   const mediaRecordsDir = path.join(dir, 'media-records');
   // This directory contains only generated delivery records. Never clean the
   // neighbouring image, reference, research or earlier export directories.
@@ -114,6 +122,7 @@ export async function compile({
         sections: [],
         claims: [],
         dimensions: {},
+        dimensionKeys: s.dimensionKeys ?? Object.keys(s.dimensions),
         deeperReading: undefined,
         familyActivity: undefined,
         evidenceReading: undefined,

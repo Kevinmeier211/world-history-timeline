@@ -1,6 +1,6 @@
 import { orientationYears } from './regional-reading-contract';
 import type { Corpus, Citation } from './model';
-import { regions } from './model';
+import { evidenceVoices, regions } from './model';
 import { toT } from '../lib/years';
 import { comparisonPartners, sharedDimensions } from './comparisons';
 import { isCompleteMedia, validAdditionalImageAlts } from './media-details';
@@ -153,6 +153,15 @@ export function validateCorpus(c: Corpus, complete = false): string[] {
       fail(`${s.id}: reversed interval`);
     if (d.ongoing && d.end !== null)
       fail(`${s.id}: ongoing identity has a manufactured end`);
+    if (
+      d.meaning !== undefined &&
+      (d.meaning !== 'event-window' ||
+        !d.start ||
+        !d.end ||
+        d.start >= d.end ||
+        !['approximate', 'range', 'disputed'].includes(d.precision))
+    )
+      fail(`${s.id}: invalid estimated event window`);
     if (!d.note || !d.label) fail(`${s.id}: unexplained interval`);
     if (!s.geographicPrecision) fail(`${s.id}: unexplained map precision`);
     for (const alternative of s.interval.alternatives ?? [])
@@ -168,8 +177,11 @@ export function validateCorpus(c: Corpus, complete = false): string[] {
     for (const sec of s.sections) citations(sec.citations, `${s.id}/${sec.title}`);
     for (const sec of s.deeperReading ?? [])
       citations(sec.citations, `${s.id}/${sec.title}`);
-    for (const item of s.evidenceReading?.items ?? [])
+    for (const item of s.evidenceReading?.items ?? []) {
       citations(item.citations, `${s.id}/${item.label}`);
+      if (item.voice !== undefined && !evidenceVoices.includes(item.voice))
+        fail(`${s.id}/${item.label}: invalid evidence voice`);
+    }
     for (const id of s.contextIds ?? [])
       if (!contextIds.has(id)) fail(`${s.id}: missing historical context ${id}`);
     if (
@@ -448,10 +460,27 @@ export function validateCorpus(c: Corpus, complete = false): string[] {
       fail(`${p.id}: missing orientation`);
     for (const r of regions) {
       const cell = p.coverage[r];
-      if (!cell || !cell.reason) fail(`${p.id}/${r}: absent editorial assessment`);
-      else
-        for (const id of cell.subjects)
-          if (!subjects.has(id)) fail(`${p.id}/${r}: missing covered subject`);
+      if (!cell || !cell.reason) {
+        fail(`${p.id}/${r}: absent editorial assessment`);
+        continue;
+      }
+      for (const id of cell.subjects)
+        if (!subjects.has(id)) fail(`${p.id}/${r}: missing covered subject`);
+      const linked = new Set<string>();
+      for (const passage of cell.passages ?? []) {
+        const subject = c.subjects.find((s) => s.id === passage.subject);
+        if (
+          linked.has(passage.subject) ||
+          !subject ||
+          subject.region === r ||
+          !cell.subjects.includes(subject.id) ||
+          !subject.packs.includes(p.id) ||
+          !subject.sections.some((s) => s.title === passage.section) ||
+          !passage.label?.trim()
+        )
+          fail(`${p.id}/${r}: invalid regional passage ${passage.subject}`);
+        linked.add(passage.subject);
+      }
     }
   }
   if (complete) {

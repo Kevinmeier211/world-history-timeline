@@ -2,7 +2,9 @@
 
 Current implementation: [completion status](IMPLEMENTATION-2026-11-04.md), [task tracker](COMPLETION-TRACKER-2026-11-04.json), and [generated inventory](CURRENT-STATE.json). The November 5 continuation completes local review preparation and records remaining human/provider gates separately.
 
-Current authored coverage is **77 dossiers, 589 sources, 105 media records, 78 reference contexts, 56 regional readings, 84 snapshots, 33 journeys, 76 comparisons and 82 glossary terms**. All dossiers and media have bounded author-side review; independent historical/community and human acceptance remain open. Rights qualifications, source conflicts and deliberate textual evidence remain explicit. See the [glossary context review](review/GLOSSARY-CONTEXT-2026-11-05.md) and [human review packet](review/human-2026-11-05/README.md).
+Current authored coverage is **78 dossiers, 590 sources, 105 media records, 78 reference contexts, 56 regional readings, 84 snapshots, 33 journeys, 77 comparisons and 82 glossary terms**. All dossiers and media have bounded author-side review. Independent historical, community and human review remain open. Rights qualifications, source conflicts and deliberate textual evidence remain explicit. See the [glossary context review](review/GLOSSARY-CONTEXT-2026-11-05.md) and [human review packet](review/human-2026-11-05/README.md).
+
+The November 19 Kuk Swamp case adds early Phase 3 drainage to chapter C1 and compares excavated water management with Dholavira. Southeast Asia/Oceania’s C1 coverage now has a limited case alongside its regional reading. The early ditch dates describe dated fill and stratigraphy. Broader regional and community perspectives remain open. [Kuk source chronology](https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml) · [Excavated drainage networks](https://press-files.anu.edu.au/downloads/press/n2540/html/ch13.xhtml?page=22&referer=)
 
 ## Historical checkpoints
 

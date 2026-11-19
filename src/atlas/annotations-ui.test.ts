@@ -14,7 +14,7 @@ import { ReaderPrint } from './ReaderPrint';
 import { PrintAtlas } from './PrintAtlas';
 import { Dossier } from './Dossier';
 import { initialLocation } from './navigation';
-import { loadMediaDetails, loadSubject } from './data';
+import { loadCorpus, loadMediaDetails, loadSubject } from './data';
 import { regions } from './model';
 import type {
   Corpus,
@@ -28,6 +28,7 @@ import type {
 
 vi.mock('./data', () => ({
   asset: (url: string) => `/portable/${url.replace(/^\//, '')}`,
+  loadCorpus: vi.fn(),
   loadMediaDetails: vi.fn(),
   loadSubject: vi.fn(),
   loadReferenceContexts: vi.fn(),
@@ -555,10 +556,7 @@ describe('Annotation print integration', () => {
     };
     c.packs = [p];
     window.history.replaceState({}, '', '/?print=family&pack=C3');
-    vi.stubGlobal(
-      'fetch',
-      vi.fn().mockResolvedValue({ ok: true, json: async () => c }),
-    );
+    vi.mocked(loadCorpus).mockResolvedValue(c);
     const { container } = render(h(PrintAtlas));
     await screen.findByRole('heading', { name: 'Look closely. Ask a good question.' });
     expect(

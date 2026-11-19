@@ -28,6 +28,39 @@ function citations(value: unknown): Citation[] {
   });
 }
 
+function familyEvidence(value: unknown): NonNullable<Journey['familyEvidence']> {
+  if (
+    !record(value) ||
+    !onlyKeys(value, [
+      'title',
+      'text',
+      'notice',
+      'citations',
+      'object',
+      'claimPrompt',
+      'returnPrompt',
+      'feedback',
+    ]) ||
+    !Array.isArray(value.notice) ||
+    !value.notice.length
+  )
+    throw incomplete();
+  return {
+    title: text(value.title),
+    text: text(value.text),
+    notice: Array.from(value.notice, text),
+    citations: citations(value.citations),
+    claimPrompt: text(value.claimPrompt),
+    ...(value.object === undefined
+      ? {}
+      : { object: value.object === null ? null : text(value.object) }),
+    ...(value.returnPrompt === undefined
+      ? {}
+      : { returnPrompt: text(value.returnPrompt) }),
+    ...(value.feedback === undefined ? {} : { feedback: text(value.feedback) }),
+  };
+}
+
 /** Validate retained navigation/save data independently from reading readiness. */
 function readSummary(value: unknown): JourneySummary {
   if (!record(value) || !Array.isArray(value.stops) || !value.stops.length)
@@ -65,7 +98,7 @@ function readSummary(value: unknown): JourneySummary {
 function readDetails(value: unknown): JourneyDetails {
   if (
     !record(value) ||
-    !onlyKeys(value, ['id', 'stops', 'conclusion', 'evidence']) ||
+    !onlyKeys(value, ['id', 'stops', 'conclusion', 'evidence', 'familyEvidence']) ||
     !Array.isArray(value.stops) ||
     !value.stops.length ||
     !record(value.evidence) ||
@@ -113,6 +146,9 @@ function readDetails(value: unknown): JourneyDetails {
     stops,
     conclusion: text(value.conclusion),
     evidence: { prompt: text(value.evidence.prompt), options },
+    ...(value.familyEvidence === undefined
+      ? {}
+      : { familyEvidence: familyEvidence(value.familyEvidence) }),
   };
 }
 
@@ -131,7 +167,14 @@ export function parseJourneyDetails(
 ): JourneyDetails {
   if (
     !record(value) ||
-    !onlyKeys(value, ['journey', 'revision', 'stops', 'conclusion', 'evidence']) ||
+    !onlyKeys(value, [
+      'journey',
+      'revision',
+      'stops',
+      'conclusion',
+      'evidence',
+      'familyEvidence',
+    ]) ||
     !nonblank(id) ||
     !validRevision(revision) ||
     value.journey !== id ||
@@ -143,6 +186,7 @@ export function parseJourneyDetails(
     stops: value.stops,
     conclusion: value.conclusion,
     evidence: value.evidence,
+    familyEvidence: value.familyEvidence,
   });
 }
 
@@ -169,6 +213,7 @@ export function mergeJourneyDetails(
     })),
     conclusion: reading.conclusion,
     evidence: { ...reading.evidence, citations: retained.evidence.citations },
+    ...(reading.familyEvidence ? { familyEvidence: reading.familyEvidence } : {}),
   };
 }
 
@@ -188,6 +233,7 @@ export function isCompleteJourney(value: JourneySummary): value is Journey {
         prompt: full.evidence.prompt,
         options: full.evidence.options,
       },
+      familyEvidence: full.familyEvidence,
     });
     return true;
   } catch {

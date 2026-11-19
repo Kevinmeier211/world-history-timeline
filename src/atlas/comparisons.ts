@@ -41,6 +41,13 @@ export function comparisonDefinition(corpus: RuntimeCorpus, a: string, b: string
     (pair) => pair.subjects.includes(a) && pair.subjects.includes(b),
   );
 }
+export function comparisonScope(corpus: RuntimeCorpus, a: Subject, b: Subject) {
+  if (comparisonDefinition(corpus, a.id, b.id)) return 'Guided comparison';
+  const topics = sharedDimensions(a, b).length;
+  return topics
+    ? `${topics} shared ${topics === 1 ? 'topic' : 'topics'}`
+    : 'Dates and places';
+}
 function authoredPartners(corpus: RuntimeCorpus, id: string) {
   return (corpus.comparisons ?? [])
     .filter((pair) => pair.subjects.includes(id))

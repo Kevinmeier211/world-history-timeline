@@ -211,8 +211,14 @@ try {
         await p.getByRole('button', { name: 'Next stop →', exact: true }).click();
     }
     await p.getByRole('button', { name: 'Make your claim ↓', exact: true }).click();
+    await p
+      .getByLabel('Your reasoning')
+      .fill(
+        'Observing one detail helps me frame a question about what the source can support.',
+      );
     for (const o of j.evidence.options) {
       await p.getByRole('button', { name: o.text, exact: true }).click();
+      await p.getByRole('button', { name: 'Check my choice', exact: true }).click();
       await expect(p.locator('.evidence-exercise')).toContainText(o.feedback);
     }
     await p.getByRole('button', { name: 'Save this question', exact: true }).click();

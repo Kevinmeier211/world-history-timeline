@@ -10,6 +10,7 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -54,7 +55,7 @@ const citedIds = (row) => {
 };
 
 assert.equal(new Set(ids).size, 17);
-assert.equal(corpus.subjects.length, 77);
+assert.equal(corpus.subjects.length, 78);
 for (const id of ids) {
   const row = subject(id);
   assert.ok(row, id);
@@ -260,7 +261,7 @@ try {
     }
     if (object) {
       const figure = page.locator('.reader-image').filter({
-        has: page.locator(`img[src$="${object.image.split('/').pop()}"]`),
+        has: printImageLocator(page, object.image),
       });
       for (const value of [
         object.date.label,

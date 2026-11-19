@@ -1,6 +1,6 @@
 {
   "journey": "spaces-skills-learning",
-  "revision": "5eb7483b2b02006e54ce416196ab3914a73b9a5203b3921acc76c9f3912fdbc7",
+  "revision": "9ec771b9c9acc2aa9810d3986a262863f1a1451643890c855923d061c5caa23b",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "What evidence would best test whether residents could actually make the errand shown in the Chang’an diagram after a ward gate closed?",
     "options": [
       {
-        "text": "The diagram shows a straight street.",
+        "text": "A street plan connected to the actual site and the distances along the depicted route.",
         "supported": false,
-        "feedback": "A street’s shape does not establish permission or actual movement after closing."
+        "feedback": "A plan can help check the physical route. Evidence of access after closure also depends on gate operation and exceptions."
       },
       {
-        "text": "Dated rules about gates together with records or archaeological evidence of actual access.",
+        "text": "Dated gate rules and local evidence of movement after closing, such as a recorded exception.",
         "supported": true,
-        "feedback": "The claim concerns a particular time and practice. Rules establish intended arrangements; further evidence tests how access worked."
+        "feedback": "Written rules establish the expected arrangement. A record of an exception or other evidence of after-hours movement helps test what residents could actually do."
       },
       {
-        "text": "The tomb figure has detailed clothing.",
+        "text": "An account of the city’s daytime markets plus the approximate duration of the errand shown.",
         "supported": false,
-        "feedback": "The figure is evidence of funerary representation. It does not establish a route through a closed gate."
+        "feedback": "These sources can help reconstruct the purpose and timing of a trip. After-hours access depends on the operation of the gate."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A modern guide to a practical constraint",
+    "object": "tang-access-diagram",
+    "text": "This modern diagram uses a ward gate, public street and market to pose an imagined errand. The cited seminar summary describes gates and curfew. The guide is schematic, not a measured plan or a record of one resident’s actual journey.",
+    "citations": [
+      {
+        "source": "tang-wards",
+        "locator": "Walled wards, gates, curfew and reconstruction limits"
+      }
+    ],
+    "notice": [
+      "Trace the imagined errand to the gate.",
+      "Find the boundary that constrains movement."
+    ],
+    "claimPrompt": "What evidence would test whether a resident could actually pass after the gate closed?",
+    "returnPrompt": "Compare an intended rule with evidence about daily practice.",
+    "feedback": "A gate and curfew describe intended arrangements. Further dated evidence is needed to test enforcement, exceptions and a particular resident’s access."
   }
 }

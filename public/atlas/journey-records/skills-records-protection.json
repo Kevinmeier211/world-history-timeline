@@ -1,6 +1,6 @@
 {
   "journey": "skills-records-protection",
-  "revision": "1e2b114c34a342204fec421bd5673426b147496ad2f927db23451e9e05658a4e",
+  "revision": "4bf34fe5fc2f11f7a777d5691ebbd993b494e04ff127dd7f625ef966f4edad6f",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,39 @@
     "prompt": "Which conclusion distinguishes the supplied records carefully?",
     "options": [
       {
-        "text": "A source may explain a skill or report an investigation without proving effective protection for everyone.",
+        "text": "The orderly work in the Tomioka print establishes the daily hours and choices of the workers it depicts.",
+        "supported": false,
+        "feedback": "The artist shows a working arrangement. Hours, limits on movement and other employment conditions require records tied to those claims."
+      },
+      {
+        "text": "The Hine photograph and the date of a later report show that the photograph caused the legal change.",
+        "supported": false,
+        "feedback": "These objects have distinct dates. Causation would require evidence about who saw the image and how it shaped the decisions under study."
+      },
+      {
+        "text": "A training record can document skills and an inspection can document action. Protection needs evidence of outcomes.",
         "supported": true,
-        "feedback": "The records have defined purposes and scopes. Evidence of training or an investigative action is not automatically a complete account of working conditions or outcomes."
-      },
-      {
-        "text": "Orderly rows in the Tomioka print prove that every worker could rest or leave whenever she wished.",
-        "supported": false,
-        "feedback": "A published artistic arrangement does not establish every worker’s hours or freedom. Those questions require appropriate records and attributed accounts."
-      },
-      {
-        "text": "The Hine photograph alone proves that it caused a later law and that every factory complied.",
-        "supported": false,
-        "feedback": "The photograph, caption, law and administration report have separate dates and evidentiary roles. A single image cannot supply that causal or universal outcome claim."
+        "feedback": "Teaching sources, photographs, inspection records and later reports have distinct scopes. Claims about protection need evidence of circumstances and enforcement."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A drawing of work is one kind of record",
+    "object": "tomioka-reeling-print",
+    "text": "This woodblock print arranges workers and equipment; it is not a photograph. NDL catalogues it as [1872]. A separate account describes learned silk reeling. The image does not establish hours or freedom.",
+    "citations": [
+      {
+        "source": "tomioka-ndl-print",
+        "locator": "Selected composition; NDL catalogue attribution"
+      },
+      {
+        "source": "tomioka-instructors-2022",
+        "locator": "Exposed Introduction: learning reeling operations"
+      }
+    ],
+    "notice": ["Find the two rows, the passage and a repeated roof support."],
+    "claimPrompt": "Describe one pattern. What other source could explain a worker’s hours or choices?",
+    "returnPrompt": "Return with one source you would seek to investigate that question.",
+    "feedback": "Rows and roof supports are visible. Working hours and freedom need other evidence. Separate records supply the print’s date and account of learning."
   }
 }

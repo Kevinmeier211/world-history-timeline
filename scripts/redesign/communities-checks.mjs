@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator, printImagePath } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -305,9 +306,7 @@ try {
       await expect(inquiry.locator('[data-journey-title]')).toHaveText(
         journey.stops[i].title,
       );
-      await expect(
-        i ? inquiry.locator('[data-journey-title]') : page.locator('.dossier h1'),
-      ).toBeFocused();
+      await expect(inquiry.locator('[data-journey-title]')).toBeFocused();
       await expect(inquiry).toContainText(journey.stops[i].narrative);
       await ready(
         page,
@@ -325,7 +324,7 @@ try {
       width,
       completeJourney: true,
       explicitSelectedMedia: true,
-      coldDossierThenStopHeadingFocus: true,
+      journeyStopHeadingFocus: true,
       ocmulgeeEndpointsRemainUnknown: true,
     });
     await context.close();
@@ -342,7 +341,7 @@ try {
     for (const media of c.media.filter((m) => subject.objectIds.includes(m.id))) {
       const figure = page
         .locator('.reader-image')
-        .filter({ has: page.locator(`img[src$="${media.image}"]`) });
+        .filter({ has: printImageLocator(page, media.image) });
       await expect(figure).toContainText(media.date.label);
       await expect(figure).toContainText(media.caption);
       await expect(figure).toContainText(media.credit);
@@ -371,8 +370,10 @@ try {
               Number.parseFloat(style.marginBottom),
           };
         });
+        // A page break can suppress outside block margins. The complete figure
+        // and caption must fit together in the Letter content area.
         assert.ok(
-          bounds.totalHeight <= 1056 - (28 / 25.4) * 96 + 1,
+          bounds.height <= 1056 - (28 / 25.4) * 96 + 1,
           `${media.id}: complete source plan and caption fit one Letter content area.`,
         );
         sourcePlanBounds.push({ id: media.id, ...bounds });
@@ -423,7 +424,7 @@ try {
     'New and existing C6 family sheets retain Letter bounds.',
   );
   const plan = c.media.find((m) => m.id === 'chaco-plan-1850');
-  await expect(sheet.locator('img')).toHaveAttribute('src', plan.image);
+  await expect(sheet.locator('img')).toHaveAttribute('src', printImagePath(plan.image));
   await expect(sheet).toContainText(journey.familyEvidence.title);
   for (const key of ['text', 'claimPrompt', 'returnPrompt', 'feedback'])
     await expect(sheet).toContainText(journey.familyEvidence[key]);

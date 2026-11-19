@@ -4,6 +4,7 @@ import { readLocation } from './navigation';
 import {
   editNote,
   reviseNote,
+  downloadNotebook,
   parseNotebook,
   type Note,
   type NoteDraft,
@@ -58,15 +59,7 @@ export function NotebookView({
     (n) => !activeFilter || (n.collection || 'Household') === activeFilter,
   );
   function download() {
-    const blob = new Blob([JSON.stringify(book, null, 2)], {
-      type: 'application/json',
-    });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'chronos-household-notebook.json';
-    a.click();
-    URL.revokeObjectURL(url);
+    downloadNotebook(book);
     setMessage(
       'Notebook exported, including saved revisions and context. Keep the file to restore it on another device.',
     );
@@ -513,6 +506,16 @@ export function NotebookView({
               <button onClick={() => navigate(readLocation(n.location))}>
                 Return to this moment
               </button>
+              {readLocation(n.location).destination === 'lesson-200' && (
+                <button
+                  onClick={() => {
+                    setRevealed((ids) => ids.filter((id) => id !== n.id));
+                    navigate({ ...readLocation(n.location), lessonRevisit: true });
+                  }}
+                >
+                  Try the method on another object
+                </button>
+              )}
               <button onClick={() => begin(n, 'thinking')}>Revise thinking</button>
               <button onClick={() => begin(n, 'details')}>Edit details</button>
               <button

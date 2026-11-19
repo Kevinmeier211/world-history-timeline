@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Finite editorial triage of the current 77 dossiers. Planning judgments, not renewed source verification or approval. Current case IDs and dates must survive subsequent reference work.",
+  "scope": "Editorial triage of the current atlas. The registry records source consultation, coverage limits and open review. Preserve current case IDs and documented date bounds when adding references.",
   "columns": [
     "id",
     "currentRole",
@@ -547,6 +547,13 @@
       "review",
       "Ghana independence and early government, 1948–1964",
       "New local account: add named market organizers, opposition voices and British Togoland/Ewe evidence."
+    ],
+    [
+      "kuk-wetland-cultivation",
+      "case + reference",
+      "review",
+      "Kuk’s early Phase 3 drainage, c. 2400–2030 BCE",
+      "Review the date model, drainage interpretation and teaching comparison with highland New Guinea archaeological and community reviewers. Seek a reusable excavation visual if the existing source link and text activity need more support."
     ]
   ]
 }

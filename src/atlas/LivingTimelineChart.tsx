@@ -9,12 +9,13 @@ import {
 } from './chronology';
 import { ComparePinButton, type ComparePinControls } from './ComparisonPins';
 import { explorationObject, regionalStartingPoints } from './exploration';
-import { intervalKind } from './interval-kind';
+import { dateMeaningLabel, intervalKind } from './interval-kind';
 import { ObjectImage } from './MediaFigure';
 import {
   regions,
   type HistoricalContext,
   type RuntimeCorpus,
+  type Region,
   type Subject,
 } from './model';
 import type { Location } from './navigation';
@@ -25,6 +26,10 @@ import {
   TimelineGrid,
   type TimelineAxis,
 } from './TimelineFrames';
+
+export function timelineRegionId(region: Region) {
+  return `timeline-${region.toLowerCase().replace(/[^a-z]+/g, '-')}`;
+}
 
 export function LivingTimelineChart({
   corpus,
@@ -48,22 +53,22 @@ export function LivingTimelineChart({
   pins?: ComparePinControls;
 }) {
   const [showAll, setShowAll] = useState(false);
+  const [openRegions, setOpenRegions] = useState<Region[]>([]);
   const [frameNotes, setFrameNotes] = useState<HistoricalContext[] | null>(null);
   const frameTrigger = useRef<HTMLButtonElement>(null);
   const starting = regionalStartingPoints(available, year);
   const rows = regions
     .filter((region) => location.region === 'all' || location.region === region)
     .map((region) => {
-      const active = available
-        .filter(
-          (subject) =>
-            subject.region === region && includesYear(subject.interval, year),
-        )
+      const all = available
+        .filter((subject) => subject.region === region)
         .sort(
           (a, b) =>
-            (a.interval.start ?? a.interval.end!) -
-            (b.interval.start ?? b.interval.end!),
+            (a.interval.start ?? a.interval.end ?? Infinity) -
+              (b.interval.start ?? b.interval.end ?? Infinity) ||
+            a.name.localeCompare(b.name),
         );
+      const active = all.filter((subject) => includesYear(subject.interval, year));
       const near =
         selected?.region === region &&
         distanceFromInterval(selected.interval, year) <= nearbyYearLimit
@@ -78,6 +83,7 @@ export function LivingTimelineChart({
       const frames = corpus.contexts?.filter((frame) => frame.region === region) ?? [];
       return {
         region,
+        all,
         cases,
         frames,
         covered:
@@ -86,6 +92,7 @@ export function LivingTimelineChart({
       };
     });
   const caseCount = rows.reduce((count, row) => count + row.cases.length, 0);
+  const availableCount = rows.reduce((count, row) => count + row.all.length, 0);
   const renderCase = (subject: Subject) => (
     <div key={subject.id} className="living-case">
       <LivingCaseTrack
@@ -102,8 +109,36 @@ export function LivingTimelineChart({
   return (
     <section
       className="living-chart"
+      data-chart-scale={location.scale}
       aria-label="Case studies and wider frames on a proportional time axis"
     >
+      <div className="living-legend">
+        <p>
+          The vertical line marks <strong>{formatYear(year)}</strong>.
+        </p>
+        <ul aria-label="Timeline legend">
+          <li className="legend-frame">Wider frame</li>
+          <li className="legend-case">Case study</li>
+          <li className="legend-approximate">Approximate dates</li>
+          <li className="legend-event-window">Possible date of one event</li>
+          <li className="legend-rival-dates">Competing date estimates</li>
+          <li className="legend-gap">Not yet covered</li>
+        </ul>
+      </div>
+      {availableCount > caseCount && (
+        <button
+          className="living-show-all"
+          aria-expanded={showAll}
+          onClick={() => {
+            if (showAll) setOpenRegions([]);
+            setShowAll(!showAll);
+          }}
+        >
+          {showAll
+            ? 'Show regional starting points'
+            : `Browse all ${availableCount} case studies in this view`}
+        </button>
+      )}
       <div className="living-axis">
         <span>Places &amp; people</span>
         <div>
@@ -114,51 +149,62 @@ export function LivingTimelineChart({
           ))}
         </div>
       </div>
-      {showAll
-        ? available.map(renderCase)
-        : rows.map(({ region, cases, frames, covered }) => (
-            <section key={region} className="living-region" data-region={region}>
-              <h2>{region}</h2>
-              {covered ? (
-                <>
-                  <TimelineFrames
-                    frames={frames}
-                    year={year}
-                    axis={axis}
-                    openNotes={(notes, trigger) => {
-                      frameTrigger.current = trigger;
-                      setFrameNotes(notes);
-                    }}
-                  />
-                  {cases.map(renderCase)}
-                </>
-              ) : (
-                <p className="living-coverage coverage-gap" data-region={region}>
-                  {coverageGap}
-                </p>
+      {rows.map(({ region, cases, all, frames, covered }) => {
+        const expanded = showAll || openRegions.includes(region);
+        const id = timelineRegionId(region);
+        return (
+          <section
+            key={region}
+            className="living-region"
+            data-region={region}
+            aria-labelledby={id}
+          >
+            <header className="living-region-heading">
+              <h2 id={id} tabIndex={-1}>
+                {region}
+              </h2>
+              {!showAll && all.length > cases.length && (
+                <button
+                  className="living-expand-region"
+                  aria-controls={`${id}-cases`}
+                  aria-expanded={expanded}
+                  aria-label={
+                    expanded
+                      ? `Show fewer cases in ${region}`
+                      : `Browse ${all.length} cases in ${region}`
+                  }
+                  onClick={() =>
+                    setOpenRegions((current) =>
+                      expanded
+                        ? current.filter((item) => item !== region)
+                        : [...current, region],
+                    )
+                  }
+                >
+                  {expanded ? 'Show fewer' : `${all.length} cases`}
+                </button>
               )}
-            </section>
-          ))}
-      <div className="living-legend">
-        <p>The vertical line marks {formatYear(year)}.</p>
-        <ul aria-label="Timeline legend">
-          <li className="legend-frame">Wider frame</li>
-          <li className="legend-case">Case study</li>
-          <li className="legend-approximate">Approximate dates</li>
-          <li className="legend-gap">Not yet covered</li>
-        </ul>
-      </div>
-      {available.length > caseCount && (
-        <button
-          className="living-show-all"
-          aria-expanded={showAll}
-          onClick={() => setShowAll(!showAll)}
-        >
-          {showAll
-            ? 'Show regional starting points'
-            : `Browse all ${available.length} case studies in this view`}
-        </button>
-      )}
+            </header>
+            {(covered || expanded || location.scale === 'world') && (
+              <TimelineFrames
+                frames={frames}
+                year={year}
+                axis={axis}
+                openNotes={(notes, trigger) => {
+                  frameTrigger.current = trigger;
+                  setFrameNotes(notes);
+                }}
+              />
+            )}
+            {!covered && (
+              <p className="living-coverage coverage-gap" data-region={region}>
+                {coverageGap}
+              </p>
+            )}
+            <div id={`${id}-cases`}>{(expanded ? all : cases).map(renderCase)}</div>
+          </section>
+        );
+      })}
       <FrameNotes
         corpus={corpus}
         frames={frameNotes}
@@ -227,6 +273,9 @@ function LivingCaseTrack({
           </small>
           {kind === 'undated' && (
             <small className="undated-chip">Undated: chronology under revision</small>
+          )}
+          {(kind === 'event-window' || kind === 'rival-dates') && (
+            <small>{dateMeaningLabel(subject.interval)}</small>
           )}
           {nearby && <small>Nearby reading · {nearby}</small>}
         </span>

@@ -1,6 +1,11 @@
 import { useId, useState } from 'react';
 import { formatYear, fromT, parseYearQuery, toT } from '../lib/years';
-import { coverageGap, nearbyDateLabel, worldAtTime } from './chronology';
+import {
+  caseAtYearLabel,
+  coverageGap,
+  nearbyDateLabel,
+  worldAtTime,
+} from './chronology';
 import { adjacentMoments, timeMoments } from './time-navigation';
 import { regions, type RuntimeCorpus, type Subject } from './model';
 
@@ -70,8 +75,7 @@ export function TimeNavigator({
           navigation history.
         </p>
       )}
-      <details className="date-more">
-        <summary>More date controls</summary>
+      <div className="time-date-row">
         <form
           className="date-jump"
           onSubmit={(event) => {
@@ -95,48 +99,57 @@ export function TimeNavigator({
           />
           <button>Go</button>
         </form>
+        <details className="date-more">
+          <summary>More date controls</summary>
+          <div className="moment-steps">
+            <button
+              disabled={earlier === undefined}
+              onClick={() => earlier !== undefined && goYear(earlier)}
+            >
+              ← Earlier context
+              <small>
+                {earlier === undefined ? 'Start of atlas' : formatYear(earlier)}
+              </small>
+            </button>
+            <button
+              disabled={later === undefined}
+              onClick={() => later !== undefined && goYear(later)}
+            >
+              Later context →
+              <small>{later === undefined ? 'End of atlas' : formatYear(later)}</small>
+            </button>
+          </div>
+          <div className="actions time-anchors" aria-label="Time shortcuts">
+            {[200, 1200, 1950].map((y) => (
+              <button key={y} aria-pressed={y === year} onClick={() => goYear(y)}>
+                {formatYear(y)}
+              </button>
+            ))}
+            <button
+              disabled={year <= -3300}
+              onClick={() => goYear(fromT(toT(year) - 1))}
+            >
+              Previous year
+            </button>
+            <button
+              disabled={year >= 2000}
+              onClick={() => goYear(fromT(toT(year) + 1))}
+            >
+              Next year
+            </button>
+          </div>
+          <p className="scope-note">
+            Earlier and later context step through dates described in the atlas. Use the
+            slider or enter a date such as 1200 BCE. The calendar moves from 1 BCE to 1
+            CE.
+          </p>
+        </details>
         {error && (
-          <p id={`${id}-error`} role="alert">
+          <p className="date-error" id={`${id}-error`} role="alert">
             {error}
           </p>
         )}
-        <div className="moment-steps">
-          <button
-            disabled={earlier === undefined}
-            onClick={() => earlier !== undefined && goYear(earlier)}
-          >
-            ← Earlier context
-            <small>
-              {earlier === undefined ? 'Start of atlas' : formatYear(earlier)}
-            </small>
-          </button>
-          <button
-            disabled={later === undefined}
-            onClick={() => later !== undefined && goYear(later)}
-          >
-            Later context →
-            <small>{later === undefined ? 'End of atlas' : formatYear(later)}</small>
-          </button>
-        </div>
-        <div className="actions time-anchors" aria-label="Time shortcuts">
-          {[200, 1200, 1950].map((y) => (
-            <button key={y} aria-pressed={y === year} onClick={() => goYear(y)}>
-              {formatYear(y)}
-            </button>
-          ))}
-          <button disabled={year <= -3300} onClick={() => goYear(fromT(toT(year) - 1))}>
-            Previous year
-          </button>
-          <button disabled={year >= 2000} onClick={() => goYear(fromT(toT(year) + 1))}>
-            Next year
-          </button>
-        </div>
-        <p className="scope-note">
-          Earlier/later context steps through chapter anchors and dated phases already
-          described in the atlas. The slider chooses any year; nearby readings keep
-          their own dates.
-        </p>
-      </details>
+      </div>
     </section>
   );
 }
@@ -199,7 +212,9 @@ export function TimeSlice({
                   {cases.map((s) => (
                     <button key={s.id} onClick={() => openSubject(s)}>
                       {s.name}
-                      <small>Includes this year · {s.interval.label}</small>
+                      <small>
+                        {caseAtYearLabel(s.interval, year)} · {s.interval.label}
+                      </small>
                     </button>
                   ))}
                 </div>

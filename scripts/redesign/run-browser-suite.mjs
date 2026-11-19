@@ -24,11 +24,14 @@ const mime = {
   '.pdf': 'application/pdf',
 };
 const index = await fs.readFile(path.join(root, 'index.html'));
+const entryPath = index.toString().match(/<script\b[^>]*\bsrc="([^"]+\.js)"/)?.[1];
+if (!entryPath) throw Error('The built HTML has no JavaScript entry.');
+const entry = await fs.readFile(path.join(root, entryPath));
 const compiled = await fs.readFile(path.join(root, 'atlas/corpus.json'));
 const current = await fs.readFile('public/atlas/corpus.json');
 if (!compiled.equals(current))
   throw Error('dist content is stale; run npm run build before browser verification');
-for (const name of ['index.json', 'source-records.json']) {
+for (const name of ['index.json', 'source-records.json', 'print-revision.json']) {
   const built = await fs.readFile(path.join(root, 'atlas', name));
   const authored = await fs.readFile(path.join('public/atlas', name));
   if (!built.equals(authored))
@@ -36,6 +39,27 @@ for (const name of ['index.json', 'source-records.json']) {
       `${name} in dist is stale; run npm run build before browser verification`,
     );
 }
+async function printFingerprints() {
+  const files = {};
+  for (const directory of [
+    path.resolve('public/atlas/exports'),
+    path.join(root, 'atlas/exports'),
+  ]) {
+    const names = await fs.readdir(directory).catch((error) => {
+      if (error.code === 'ENOENT') return [];
+      throw error;
+    });
+    for (const name of names.sort()) {
+      if (name !== 'catalog.json' && !name.endsWith('.pdf')) continue;
+      const filename = path.join(directory, name);
+      files[filename] = createHash('sha256')
+        .update(await fs.readFile(filename))
+        .digest('hex');
+    }
+  }
+  return files;
+}
+const expectedPrint = await printFingerprints();
 const server = http.createServer(async (req, res) => {
   try {
     const name = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
@@ -70,6 +94,7 @@ const checks = process.argv.includes('--axe-only')
       ['atlas-frames-checks.mjs'],
       ['atlas-compare-checks.mjs'],
       ['atlas-dossier-context-checks.mjs'],
+      ['lesson-200-checks.mjs'],
       ['visual-exploration-checks.mjs'],
       ['citizenship-checks.mjs'],
       ['early-cities-checks.mjs'],
@@ -104,6 +129,8 @@ const checks = process.argv.includes('--axe-only')
       ['expansion-checks.mjs', 'northern'],
       ['expansion-checks.mjs', 'woodlands'],
       ['reading-repairs-checks.mjs'],
+      ['print-catalog-checks.mjs'],
+      ['atlas-improvement-checks.mjs'],
       ['export-print.mjs'],
       ['poster-checks.mjs'],
       ['performance.mjs'],
@@ -125,42 +152,59 @@ if (start < 0) {
   throw Error('Unknown --from check');
 }
 const selectedChecks = checks.slice(start);
+const failures = [];
 try {
   for (const [script, ...args] of selectedChecks) {
     process.stdout.write(
       `Checking ${script} ${args.join(' ')} against isolated preview ${url}\n`,
     );
-    await new Promise((resolve, reject) => {
-      const child = spawn(
-        process.execPath,
-        [path.join('scripts/redesign', script), ...args],
-        {
-          stdio: 'inherit',
-          env: { ...process.env, ATLAS_URL: url, ATLAS_REPORT_DIR: report },
-        },
-      );
-      child.on('error', reject);
-      child.on('exit', (code) =>
-        code === 0 ? resolve() : reject(Error(`${script} exited ${code}`)),
-      );
-    });
+    try {
+      await new Promise((resolve, reject) => {
+        const child = spawn(
+          process.execPath,
+          [path.join('scripts/redesign', script), ...args],
+          {
+            stdio: 'inherit',
+            env: { ...process.env, ATLAS_URL: url, ATLAS_REPORT_DIR: report },
+          },
+        );
+        child.on('error', reject);
+        child.on('exit', (code, signal) =>
+          code === 0 ? resolve() : reject(Error(`${script} exited ${signal ?? code}`)),
+        );
+      });
+    } catch (error) {
+      failures.push(error);
+    }
   }
-  await fs.writeFile(
-    path.join(report, 'suite.json'),
-    JSON.stringify(
-      {
-        result: 'pass',
-        indexSHA256: createHash('sha256').update(index).digest('hex'),
-        corpusSHA256: createHash('sha256').update(compiled).digest('hex'),
-        checks: selectedChecks,
-        partialRun: start > 0,
-        checkedAt: new Date().toISOString(),
-      },
-      null,
-      2,
-    ),
-  );
 } finally {
   server.closeAllConnections();
   await new Promise((resolve) => server.close(resolve));
 }
+const actualPrint = await printFingerprints();
+const changedPrint = [
+  ...new Set([...Object.keys(expectedPrint), ...Object.keys(actualPrint)]),
+].filter((name) => expectedPrint[name] !== actualPrint[name]);
+if (changedPrint.length)
+  failures.push(
+    Error('Browser QA changed released print files ' + changedPrint.join(', ')),
+  );
+if (failures.length) throw new AggregateError(failures, 'Browser verification failed.');
+await fs.writeFile(
+  path.join(report, 'suite.json'),
+  JSON.stringify(
+    {
+      result: 'pass',
+      indexSHA256: createHash('sha256').update(index).digest('hex'),
+      entryBundle: entryPath,
+      entryBundleSHA256: createHash('sha256').update(entry).digest('hex'),
+      corpusSHA256: createHash('sha256').update(compiled).digest('hex'),
+      protectedPrintFiles: Object.keys(expectedPrint).length,
+      checks: selectedChecks,
+      partialRun: start > 0,
+      checkedAt: new Date().toISOString(),
+    },
+    null,
+    2,
+  ),
+);

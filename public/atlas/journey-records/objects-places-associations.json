@@ -1,6 +1,6 @@
 {
   "journey": "objects-places-associations",
-  "revision": "326765c10ebaaa89fc8e06284ad24b3b743f1e7446ee948bdcc465f634668e5f",
+  "revision": "a89ef00911fb0d771d53bd100c7480342c851280f7cdae82e4d2b947f43a3fea",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,35 @@
     "prompt": "Which claim is best supported by the supplied Colima evidence?",
     "options": [
       {
-        "text": "The photographed model has a roof and platform; the catalogue proposes that it may have been an incense-burner lid.",
+        "text": "The building form and platform identify this accession as an offering from the excavated Huitzilapa tomb.",
+        "supported": false,
+        "feedback": "An excavated tomb provides a comparison. This model would need its own documented findspot to be identified with that tomb."
+      },
+      {
+        "text": "The repeated form of model buildings supports assigning them to workshops under one regional government.",
+        "supported": false,
+        "feedback": "Visual similarities can reflect several kinds of relationship. A claim about workshops and political authority needs independent records."
+      },
+      {
+        "text": "We can see a roof and platform. The museum proposes a possible use as an incense-burner lid.",
         "supported": true,
-        "feedback": "This distinguishes visible features from a qualified catalogue interpretation. Neither step supplies an exact tomb or an associated burner body."
-      },
-      {
-        "text": "Because another shaft tomb was excavated at Huitzilapa, this model came from that tomb.",
-        "supported": false,
-        "feedback": "A documented regional comparison does not transfer its findspot to a different object."
-      },
-      {
-        "text": "Similar model buildings demonstrate one government across western Mexico.",
-        "supported": false,
-        "feedback": "Shared forms can coexist with regional and political differences. A style is not a recovered constitution or boundary."
+        "feedback": "The photograph supports the observation. The catalogue supplies the proposed use. The museum keeps that interpretation open."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "See a roof. Test a use.",
+    "object": "met-317600",
+    "text": "The photograph shows a ceramic roof, opening and platform. The Met suggests a possible incense-burner lid. The consulted catalogue supplies no precise excavation findspot, associated burner body or residue result.",
+    "citations": [
+      { "source": "met-317600", "locator": "Description; existing photograph" }
+    ],
+    "notice": [
+      "Find the roof, opening and platform in the photograph.",
+      "Separate what is visible from the proposed lid interpretation."
+    ],
+    "claimPrompt": "Make one claim you can show or support with the capsule. Name a further discovery that could test the proposed use.",
+    "returnPrompt": "Return to another object or place and ask which part of its history is observed, recorded or still unknown.",
+    "feedback": "The roof is visible. Lid use is a qualified interpretation. An associated burner body or securely documented use context could help test it; an exact tomb and common regional government are not supplied."
   }
 }

@@ -10,11 +10,27 @@ The generator writes to `output/pdf/chronos-short-activities/`, checks US Letter
 
 The November 4 candidate has sixteen rendered/inspected pages. Extra-page layout defects were removed. The Nimrud source introduction was scoped to the selected excerpt; the Byzantium facilitator paragraph retains its separate ship-repair source. Those affected pages were re-rendered and checked. Browser checks verify the exact served bytes for every short PDF in Chromium, Firefox and WebKit.
 
-Remaining gates: physical printer review; reader comprehension/timing; independent historical review; and PDF accessibility/tagging review. The current ReportLab outputs are not presented as tagged accessible PDFs. The web activities remain the interactive reading alternative. The full catalog now contains 77 dossier readers, eight chapter bundles, 33 family sheets, eight short packets and four complete collections. Individual readers are below 5 MB, chapter bundles below 10 MB and family/short sheets below 2 MB. The optional complete chapter collection is approximately 16.66 MB; the complete family collection is approximately 10.74 MB. All 130 served PDFs have been checksum-verified. Browser-rendered PDFs use tagged output, but reading order/PDF accessibility acceptance remains open.
+The November 4 catalog contained 77 dossier readers, eight chapter bundles, 33 family sheets, eight short packets and four complete collections. The 130 served PDFs were checksum-verified. Individual readers used a 5 MB budget, chapter bundles used 10 MB, and family and short sheets used 2 MB. The later November 9 release verified 138 PDFs, including the additional regional companions.
+
+The current catalog checks its corpus revision before listing downloadable PDFs. Live print views are available when the archive is missing or the revision has changed. Browser renderings include PDF tags. Human review of the spoken reading order, physical copies, and reader comprehension remains open.
 
 ## Reproduce the wider catalog
 
-Generate print-only derivatives with `node scripts/completion/print-derivatives.mjs`; preserve the source images. Build the candidate and serve its exact directory on a loopback port. Run `ATLAS_URL=<origin> ATLAS_BUILD_ROOT=<candidate> node scripts/completion/export-catalog.mjs` inside the heavy-job launcher. The exporter uses managed Chromium, checks nonblank text/paper/page counts/size budgets, writes hashes and copies exact files plus catalog into the candidate. Use `--ids <comma-separated-export-IDs>` for reviewed affected outputs. Invalid IDs and catalog failures are checked before launching a browser.
+Build the candidate and serve its exact directory on a loopback port. Render into a new directory outside the site and source directories, using an existing verified export directory as the baseline for the eight short packets. To render only affected outputs, pass `--ids <comma-separated-export-IDs>`. Every remaining entry must be present in the baseline and match its recorded hash. The exporter checks page geometry, readable text, tagging and file sizes before writing the staged catalog. The 200 CE worksheet has two pages and a live print route.
+
+```sh
+ATLAS_URL=http://127.0.0.1:4174 ATLAS_BUILD_ROOT=dist \
+  /Users/kevinmeier/.local/bin/agent-heavy-run -- npm run print:catalog -- \
+  --from public/atlas/exports --out output/print-exports-new
+
+npm run print:pack -- --exports output/print-exports-new \
+  --archive output/chronos-print-revision.zip
+
+npm run build:release -- --archive output/chronos-print-revision.zip \
+  --out output/chronos-release/site
+```
+
+The archive records the exact corpus and catalog hashes and includes every PDF. The release build verifies the archive against the compiled corpus and installs it into a fresh site directory. `print-release-receipt.json` identifies the working source and JavaScript entry bundle. Browser QA generates its own renderings under the report directory and verifies that the released PDF and catalog hashes are identical afterward.
 
 `python3 scripts/completion/review-downloads.py` renders every page and checks text bounds. It accepts `--ids` and `--report-dir` to preserve a baseline receipt while reviewing changed exports. The initial 130-file receipt rendered 1,881 pages with no text outside page bounds. The later four-file editorial batch has its own receipt. Rendering is not visual acceptance: record inspected contact sheets and full-size pages explicitly. Poppler bbox extraction crashes on the eight ReportLab packets in this environment; their bounds use pdfplumber, while every page still renders through Poppler.
 

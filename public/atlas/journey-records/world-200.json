@@ -1,6 +1,6 @@
 {
   "journey": "world-200",
-  "revision": "cad50831c5e110d289972313f588e7ba044f10ea717562f09280164b0fd8307b",
+  "revision": "ede66254f0f9dba6a2e35b1a9534e757923038c470ac052aaba82c757f0af896",
   "stops": [
     {
       "index": 0,
@@ -40,20 +40,35 @@
     "prompt": "Which claim follows from comparing the Han tower and Colima model?",
     "options": [
       {
-        "text": "Everyone in Eastern Han China lived in a tower.",
-        "supported": false,
-        "feedback": "An elite burial model cannot represent every household. We would need settlement and household evidence."
-      },
-      {
-        "text": "The models help investigate buildings, social meanings and possible ritual uses.",
+        "text": "The forms invite comparison, and each catalogue gives a different account of a possible use.",
         "supported": true,
-        "feedback": "This is appropriately limited. The catalogues and curatorial account support these questions while preserving uncertainty."
+        "feedback": "The Han tower is classed as tomb pottery. The Met proposes that the Colima piece may have served as an incense-burner lid. Both interpretations depend on evidence beyond shape."
       },
       {
-        "text": "Their resemblance proves trade between China and Mexico.",
+        "text": "The similar forms and overlapping dates support placing both objects within one craft tradition.",
         "supported": false,
-        "feedback": "Similarity and overlapping dates establish neither contact nor a route. Evidence for an actual mechanism is missing."
+        "feedback": "Shape and broad dates are useful starting points. A shared craft tradition would need separate evidence such as dated traces of exchange or a shared production technique."
+      },
+      {
+        "text": "The museum records identify both models as gifts intended to supply buildings in the afterlife.",
+        "supported": false,
+        "feedback": "The Met discusses afterlife provision for Eastern Han tomb models. Its Colima entry suggests a possible function as an incense-burner lid."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "One model, a wider inquiry",
+    "object": "met-49519",
+    "text": "The museum dates this pottery tower to the first–early third century and identifies a burial context. It is a model of architecture, not a surviving occupied home. Its range does not date it precisely to 200 CE.",
+    "citations": [
+      { "source": "met-49519", "locator": "Description; Period, Date and Medium" }
+    ],
+    "notice": [
+      "Point to a feature that resembles a building.",
+      "Find the date range in the caption."
+    ],
+    "claimPrompt": "Describe a building feature. Explain why this model cannot show what every household’s home looked like.",
+    "returnPrompt": "Find another dated model before making a comparison.",
+    "feedback": "A burial model raises questions about buildings and representation. Another place needs its own evidence; similar dates or shapes do not establish contact."
   }
 }

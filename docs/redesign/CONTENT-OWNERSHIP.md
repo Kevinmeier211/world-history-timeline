@@ -8,6 +8,10 @@ The eight chapter files own dossiers, their media, chapter records, orientations
 
 For an existing record, locate `subjects/<id>`, `contexts/<id>`, `sources/<id>`, or another collection/ID in [the ownership report](CONTENT-OWNERSHIP.json). Its `file` field identifies the editable canonical file. Update the complete record there. For a new record, add it to its chosen canonical file, add its ID to the appropriate `manifest.order` array at the intended position, and add its collection/ID to `manifest.owners`. The loader rejects duplicate IDs, absent records, records without owners, conflicting owners and unsupported collections.
 
+Give each evidence passage a `voice` so its text keeps the right attribution when read on its own. Use `paraphrase` or `catalogue-paraphrase` for editorial summaries, `observation` for visible features, and `observation-and-paraphrase` for a passage that combines both. Use `quotation` for an excerpt checked word for word against the cited edition or transcript. Its citation should name the precise location.
+
+Write each journey closer with one supported claim, plausible alternatives of comparable length, and feedback that explains which evidence would support each claim. Check the distribution of correct choice positions and lengths across the bank. Journey family tasks are delivered with the deferred journey reading, and their source locators are available alongside the on-screen activity.
+
 Run `npm run content:build` after edits, then the applicable complete data/citation, unit and browser gates. Regenerate the ownership report with the command below. Its default behavior reports the current canonical revision and checks independent assembly. An intentional editorial change receives a new corpus hash and the required source review.
 
 ```sh

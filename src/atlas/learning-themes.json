@@ -198,7 +198,7 @@
   },
   {
     "id": "THEME08",
-    "name": "Science, medicine and technology",
+    "name": "Science and technology",
     "question": "How can an object or record show a technical practice and its limits?",
     "journeys": ["cities-evidence", "skills-records-protection", "war-signals"],
     "limit": "Technology is represented; medicine remains a major research gap.",

@@ -1,5 +1,4 @@
-import { formatYear } from '../lib/years';
-import { coverageGap, nearbyDateLabel } from './chronology';
+import { caseAtYearLabel, coverageGap } from './chronology';
 import { ComparePinButton, type ComparePinControls } from './ComparisonPins';
 import { explorationObject } from './exploration';
 import { ObjectImage } from './MediaFigure';
@@ -10,6 +9,7 @@ export function RegionalCards({
   year,
   rows,
   cards,
+  currentCases,
   selected,
   previewSubject,
   pins,
@@ -18,6 +18,7 @@ export function RegionalCards({
   year: number;
   rows: { region: Region; status: 'supported-frame' | 'frame-gap' }[];
   cards: Subject[];
+  currentCases: Subject[];
   selected?: string;
   previewSubject: (id: string) => void;
   pins?: ComparePinControls;
@@ -47,7 +48,9 @@ export function RegionalCards({
             );
           }
           const object = explorationObject(subject, corpus.media);
-          const nearby = nearbyDateLabel(subject.interval, year);
+          const alternatives = currentCases.filter(
+            (item) => item.region === region && item.id !== subject.id,
+          );
           return (
             <div className="meanwhile-card-cell" key={region} data-region={region}>
               <button
@@ -66,16 +69,23 @@ export function RegionalCards({
                   <span className="eyebrow">{region}</span>
                   <strong>{subject.name}</strong>
                   <span>{subject.question}</span>
-                  <small>
-                    {nearby
-                      ? `Nearby reading · ${nearby}`
-                      : `Case spans ${formatYear(year)}`}
-                  </small>
+                  <small>{caseAtYearLabel(subject.interval, year)}</small>
                   <small>Case: {subject.interval.label}</small>
                   {object && <small>Pictured: {object.date.label}</small>}
                 </span>
               </button>
               {pins && <ComparePinButton subject={subject} pins={pins} />}
+              {alternatives.length > 0 && (
+                <details className="regional-other-cases">
+                  <summary>More regional cases</summary>
+                  {alternatives.map((item) => (
+                    <button key={item.id} onClick={() => previewSubject(item.id)}>
+                      {item.name}
+                      <small>{item.interval.label}</small>
+                    </button>
+                  ))}
+                </details>
+              )}
             </div>
           );
         })}

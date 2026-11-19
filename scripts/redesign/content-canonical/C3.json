@@ -172,6 +172,7 @@
         "items": [
           {
             "label": "The catalogue proposes a use",
+            "voice": "catalogue-paraphrase",
             "text": "The Met describes a roofed structure on a platform and suggests that it may once have been an incense-burner lid.",
             "interpretation": "Roof and platform can be located in the photograph. The proposed lid function requires interpretation; the supplied views do not establish an associated burner body, residue, exact ritual or excavated tomb. Keep “may” in the explanation.",
             "citations": [
@@ -180,6 +181,7 @@
           },
           {
             "label": "An excavated association answers another question",
+            "voice": "paraphrase",
             "text": "The Huitzilapa excavators report an unlooted shaft tomb and first-century-CE radiocarbon clustering. The organic-study abstract describes materials around six interments in two chambers.",
             "interpretation": "This connects evidence with a documented place and burial context. It is stronger contextual evidence than assigning a precise findspot from a style label, but it does not place the selected Colima model there. Full dating tables and excavation figures were not consulted.",
             "citations": [
@@ -192,6 +194,7 @@
           },
           {
             "label": "Regional traditions contain variation",
+            "voice": "paraphrase",
             "text": "INAH describes different chamber forms and offerings; López Mestas interprets western Mexico through varied styles and autonomous villages or small chiefdoms.",
             "interpretation": "Repeated practices can connect communities without proving one state, one political border or identical household beliefs. The political account is attributed scholarship, while a particular object still needs its own history.",
             "citations": [
@@ -417,6 +420,7 @@
         "items": [
           {
             "label": "A workshop tested below the surface",
+            "voice": "paraphrase",
             "text": "The 2019 abstract reports that subsurface excavation confirmed obsidian production at Compound 17, after earlier workshop identifications from surface debris had been questioned.",
             "interpretation": "Excavation tests whether a concentration belongs to production in that location. One confirmed compound does not establish that every surface concentration is a workshop. Only this abstract was consulted, not the article’s complete technical analysis.",
             "citations": [
@@ -432,6 +436,7 @@
           },
           {
             "label": "Different indicators of food-related activity",
+            "voice": "paraphrase",
             "text": "The recent study compares food-related floor residues and tools in apartments and platform buildings; its pottery-form differences alone are not statistically significant.",
             "interpretation": "The proposed difference in activities depends on several kinds of evidence. A more decorated building is not automatically a temple, and chemical residues do not recover an exact meal. Function remains qualified for the areas and phases investigated.",
             "citations": [
@@ -443,6 +448,7 @@
           },
           {
             "label": "A carved face and a proposed attachment",
+            "voice": "observation-and-paraphrase",
             "text": "The photograph shows facial depressions and a side perforation. The catalogue adds weight, dimensions and the absence of viewing holes to its argument that the mask probably was not worn by living people.",
             "interpretation": "Visible recesses should not be mistaken for demonstrated through-holes. Attachment to a figure or bundle is a proposal, not a recovered original mounting. The object does not identify a ruler, its exact place of use or a Tlajinga household.",
             "citations": [
@@ -667,6 +673,7 @@
         "items": [
           {
             "label": "A miniature with a broad catalogue range",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies a 10.2 cm bronze miniature dated approximately 500 BCE–300 CE. Its discussion of the wider drum tradition offers several possible uses.",
             "interpretation": "The photograph and dimensions establish visible form and scale. They do not establish this object’s original sound, owner, exact findspot or burial use. A possible function for larger drums cannot automatically be transferred to this miniature.",
             "citations": [
@@ -678,6 +685,7 @@
           },
           {
             "label": "A cover in a presumed burial assemblage",
+            "voice": "paraphrase",
             "text": "The Phú Chánh excavator records a drum over a wooden jar in Pit 6. No bones survived in the pits interpreted as graves; other deposits supplied wooden equipment reidentified through comparison with weaving tools.",
             "interpretation": "The recorded association supports a local role for that drum, while “presumed” remains necessary for the burial interpretation. The wider materials support questions about craft, not a particular person’s gender, occupation or political title. They do not give the Met miniature the same use.",
             "citations": [
@@ -686,6 +694,7 @@
           },
           {
             "label": "Moulds and discard support making in a place",
+            "voice": "paraphrase",
             "text": "The Luy Lâu preliminary account describes inner and outer moulds with crucible, furnace-related and slag remains, associated with third–sixth-century-CE material.",
             "interpretation": "Production remains support manufacture more directly than distant resemblance alone. Their later reference dates extend beyond the case endpoint 300, and the 2016 account distinguishes stylistic from associated-layer dating. No mine source, exact labor system, universal recipe or workshop for the selected miniature is established.",
             "citations": [
@@ -973,6 +982,7 @@
         "items": [
           {
             "label": "A visible figure and an interpreted purpose",
+            "voice": "observation",
             "text": "The selected photograph visibly preserves a bird head, wings, patterned garments, a bucket and a horizontal band of writing.",
             "interpretation": "The Met places this figure within protective palace imagery. Its purpose follows from specialist interpretation and architectural context, not from a photograph alone. A learner can support a claim about deliberate visual detail, then identify which further claim requires the museum’s contextual explanation.",
             "citations": [
@@ -988,6 +998,7 @@
           },
           {
             "label": "People in the king’s building claim",
+            "voice": "paraphrase",
             "text": "The edited Standard Inscription states that the ruler rebuilt Kalhu and settled conquered people there.",
             "interpretation": "The claim makes forced relocation part of the king’s representation of a successful capital. It does not establish every relocated person’s task or status. The passage prevents a building account from treating resources and labor as if they arrived without political decisions or consequences for people.",
             "citations": [
@@ -999,6 +1010,7 @@
           },
           {
             "label": "Commands and outcomes are different evidence",
+            "voice": "paraphrase",
             "text": "SAA 19 006 assigns responsibility for captives and threatens officials against neglect; its reverse also directs care of sick captives.",
             "interpretation": "This is evidence of intended administration and compulsion, rather than proof that every instruction was fulfilled or that captivity was benign. Ask what a receipt, material distribution record or a captive’s account might add. Do not invent one of those missing sources.",
             "citations": [
@@ -1010,6 +1022,7 @@
           },
           {
             "label": "A plan gathers different dates",
+            "voice": "observation-and-paraphrase",
             "text": "The published plan identifies rooms and courtyards, but also includes later features from the palace’s long history. Its north arrow points near the upper edge and its printed scale runs 0–50 m.",
             "interpretation": "Room positions and architectural relationships can be discussed without making every drawn feature contemporary. The source plan must retain its date/scale explanation and cannot be treated as a recovered route through one untouched room.",
             "citations": [
@@ -1239,6 +1252,7 @@
         "items": [
           {
             "label": "Girnar II announces material provision",
+            "voice": "paraphrase",
             "text": "The translated edict describes useful planting, wells and trees along roads, as well as provision for people and cattle.",
             "interpretation": "Its verbs express the ruler’s account of action. They do not count functioning facilities or independently establish their reach.",
             "citations": [
@@ -1250,6 +1264,7 @@
           },
           {
             "label": "Dhauli Separate I addresses officials",
+            "voice": "paraphrase",
             "text": "The translated instruction addresses judicial officials at Tosali and warns against anger, hurry and fatigue in their work.",
             "interpretation": "This is a particular message to an administrative audience. It does not supply every subject’s view of justice or a measured change in outcomes.",
             "citations": [
@@ -1258,6 +1273,7 @@
           },
           {
             "label": "A regional set differs from another set",
+            "voice": "paraphrase",
             "text": "Dhauli and Jaugada carry two Separate Edicts in place of Major Rock Edicts XI–XIII.",
             "interpretation": "The Kalinga remorse passage of XIII should not be labelled as the text on the selected Dhauli rock. Language, version and location need separate checks.",
             "citations": [
@@ -1465,12 +1481,14 @@
         "items": [
           {
             "label": "The selected jar has its own attribution",
+            "voice": "catalogue-paraphrase",
             "text": "The Met dates 06.1021.77 to about 510–500 BCE and identifies women at a fountain house, with combat on the shoulder.",
             "interpretation": "Describe visible containers and handles. Clothing and a represented task do not by themselves identify the figures as free, enslaved or enfranchised.",
             "citations": [{ "source": "met-247244", "locator": "Date and Description" }]
           },
           {
             "label": "The constitutional account is later",
+            "voice": "paraphrase",
             "text": "Part 42 describes male enrollment scrutiny at eighteen; part 43 describes the Council and Assembly.",
             "interpretation": "Read it in its late-fourth-century context. Do not apply every procedure unchanged to the date of the Archaic vase.",
             "citations": [
@@ -1483,6 +1501,7 @@
           },
           {
             "label": "A social history tests an elite ideal",
+            "voice": "paraphrase",
             "text": "The Agora study sets male-authored prescriptions beside evidence of women’s water carrying, commerce and other activity.",
             "interpretation": "Public work challenges claims of complete seclusion. It does not show that women shared the Assembly’s franchise or that free and enslaved experience was interchangeable.",
             "citations": [
@@ -1699,6 +1718,7 @@
         "items": [
           {
             "label": "A king says that he provided workers",
+            "voice": "paraphrase",
             "text": "Hallmann discusses Kawa IV lines 21–22, in which Taharqo claims to have sent work crews, craftspeople and an overseer while he remained in Memphis. She also discusses Kawa III line 22, which lists male and female servants among temple gifts.",
             "interpretation": "The passages make organised work and claims over people part of royal presentation. They do not give a numerical workforce or establish that every worker shared one legal status, received payment or chose the work. The ancient wording is reached through Hallmann’s discussion following a published translation, not a fresh translation here.",
             "citations": [
@@ -1710,6 +1730,7 @@
           },
           {
             "label": "A mould match supports manufacture",
+            "voice": "paraphrase",
             "text": "The Sanam excavators report a clay mould from inside the temple matching an uninscribed green faience shabti fragment found in the workshop. Firing pits, basins and production debris supply the wider excavated context.",
             "interpretation": "Together these observations support making faience objects near the temple; the authors argue that institutions organised royal funerary production. A similar function does not make faience and granite the same material, identify the Met figure’s workshop or turn the broad ceramic chronology into one exact production year.",
             "citations": [
@@ -1721,6 +1742,7 @@
           },
           {
             "label": "A qualified label changes the comparison",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies accession 18.2.10 as a granite shabti of Taharqo, attributed to 690–664 BCE and probably associated with Nuri. The British Museum’s separate calcite example EA55483 has a recorded Nuri excavation and uses older spell wording.",
             "interpretation": "Findspot confidence, attributed date, material and textual model are separate evidence. An older text is not proof of an older or later physical object. The comparison establishes neither a later manufacture date nor a history of reuse for the selected figure.",
             "citations": [
@@ -1928,6 +1950,7 @@
         "items": [
           {
             "label": "Threads and red forms",
+            "voice": "observation-and-paraphrase",
             "text": "The existing photograph shows crossing threads, red forms and incomplete edges. The catalogue identifies material and painting.",
             "interpretation": "A visible colour supports description. Pigment chemistry, fibre identification and a production date need other evidence; no new analysis has been performed.",
             "citations": [
@@ -1939,6 +1962,7 @@
           },
           {
             "label": "An image read at more than one scale",
+            "voice": "paraphrase",
             "text": "The museum identifies inverted profile forms contributing to a larger fanged figure and proposes repetition beyond the fragment.",
             "interpretation": "These are attributed readings of surviving imagery. They do not authorize drawing a complete original cloth or assigning one certain use.",
             "citations": [
@@ -1950,6 +1974,7 @@
           },
           {
             "label": "A comparison is not a route",
+            "voice": "catalogue-paraphrase",
             "text": "Catalogue motif parallels link the inquiry to Chavín de Huántar; the southern-coastal origin is reported.",
             "interpretation": "A portable material and related imagery make movement a useful question. They do not establish this object’s journey or a state controlling every place where similar images occur.",
             "citations": [
@@ -2161,6 +2186,7 @@
         "items": [
           {
             "label": "A decree makes a claim",
+            "voice": "catalogue-paraphrase",
             "text": "The inscribed capacity measure announces a common standard after conquest and the assumption of an imperial title.",
             "interpretation": "This is evidence for a royal announcement attached to a device. A balance weight and a capacity measure are different objects, and neither measures universal compliance.",
             "citations": [
@@ -2170,6 +2196,7 @@
           },
           {
             "label": "Provenance belongs to each manuscript group",
+            "voice": "paraphrase",
             "text": "Liye documents were excavated; the Yuelu Academy manuscript collection used for some regulations is unprovenanced.",
             "interpretation": "Do not identify the regulation as an excavated Liye tablet or use the modern institution’s location as an ancient findspot.",
             "citations": [
@@ -2178,6 +2205,7 @@
           },
           {
             "label": "Variation has more than one possible explanation",
+            "voice": "paraphrase",
             "text": "Staack finds differences in material dimensions and arrangement alongside relatively stable required information.",
             "interpretation": "His proposed pragmatic explanations are not a verdict on every official or on administration throughout the empire.",
             "citations": [
@@ -3027,19 +3055,19 @@
         "prompt": "Which reading best respects the evidence?",
         "options": [
           {
-            "text": "A royal declaration tells us what a ruler announced; its effects need additional evidence.",
+            "text": "An announcement’s circulation is sufficient evidence that local officials carried it out as written.",
+            "supported": false,
+            "feedback": "Circulation shows that a message reached an audience. Evidence of practice could tie a particular instruction to what people did in one place."
+          },
+          {
+            "text": "Images with similar motifs allow a historian to trace the exact route taken by their makers.",
+            "supported": false,
+            "feedback": "A shared motif suggests a comparison. An itinerary would need locations tied to the makers by dates, texts or other independent evidence."
+          },
+          {
+            "text": "A declaration records what the ruler announced. Local records can help test who acted on it.",
             "supported": true,
-            "feedback": "Purpose and reception are different questions. A surviving statement is strong evidence of a message, not proof of universal compliance."
-          },
-          {
-            "text": "Similar images prove that every maker followed the same route.",
-            "supported": false,
-            "feedback": "Similarity alone supplies neither a traveler nor an itinerary. Provenance and dated contexts matter."
-          },
-          {
-            "text": "Political exclusion means people did no public work.",
-            "supported": false,
-            "feedback": "The Agora study distinguishes formal rights from the broader evidence of work and presence."
+            "feedback": "The announcement supports a reading of the ruler’s message. A local account, inscription or dated administrative record could help investigate reception."
           }
         ],
         "citations": [
@@ -3106,19 +3134,19 @@
         "prompt": "Which comparison respects both institutions and ordinary work?",
         "options": [
           {
-            "text": "Records and objects reveal different tasks and powers; announcements, local practice and political eligibility require separate evidence.",
+            "text": "A published rule is enough to reconstruct what local officials did and how it affected each community.",
+            "supported": false,
+            "feedback": "A rule states an intended practice. Look for local administrative material and dated testimony to understand its application."
+          },
+          {
+            "text": "Evidence that people worked in a public place identifies who could vote or hold office there.",
+            "supported": false,
+            "feedback": "Work and political eligibility are documented in different ways. A gathering place or water vessel cannot tell us an individual’s legal status."
+          },
+          {
+            "text": "A rule, a work record and evidence of public participation can describe different parts of institutional life.",
             "supported": true,
-            "feedback": "Yes. Identify the rule, the people doing the work and the evidence of implementation. A shared question does not erase differences in status or date."
-          },
-          {
-            "text": "Publishing a rule proves that every person experienced its promised result.",
-            "supported": false,
-            "feedback": "A decree or instruction preserves a claim. Local records, material use and people’s experience are needed to investigate its effects."
-          },
-          {
-            "text": "Anyone shown working in a public place must have held the same political rights.",
-            "supported": false,
-            "feedback": "Water provision, commerce and Assembly participation were different activities. The jar cannot identify each figure’s legal status or turn public work into universal franchise."
+            "feedback": "Each record supports a different claim. Follow the written instruction with evidence of local practice and assess eligibility through legal or civic records."
           }
         ],
         "citations": [

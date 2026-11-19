@@ -70,7 +70,7 @@ try {
     await expect(page.locator('.story-feature .story-image-credit')).toContainText(
       'The Metropolitan Museum of Art',
     );
-    await page.getByRole('button', { name: 'Read this story →', exact: true }).click();
+    await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
     await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
     await expect(page.locator('.dossier h1')).toBeFocused();
     assert.equal(new URL(page.url()).searchParams.get('object'), 'met-317600');
@@ -83,8 +83,10 @@ try {
     await page.keyboard.press('Escape');
     await expect(page.locator('.dossier .image-open')).toBeFocused();
     await page.getByRole('button', { name: '← Back to atlas', exact: true }).click();
-    await expect(page.locator('.story-directory > summary')).toContainText('77');
-    await page.getByRole('button', { name: 'Read this story →', exact: true }).click();
+    await expect(page.locator('.story-directory > summary')).toContainText(
+      String(corpus.subjects.length),
+    );
+    await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
     await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
     await page
       .getByRole('button', { name: 'Show in world context', exact: true })
@@ -181,7 +183,7 @@ try {
   );
   await page.goto(`${root}/?view=stories`);
   await expect(page.locator('.story-feature .image-error')).toBeVisible();
-  await page.getByRole('button', { name: 'Read this story →', exact: true }).click();
+  await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
   await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
   await expect(page.locator('.dossier h1')).toHaveText('Colima architectural models');
   results.push({

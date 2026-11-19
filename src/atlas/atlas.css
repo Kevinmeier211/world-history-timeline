@@ -628,6 +628,11 @@ h1[tabindex]:focus {
   font-size: 20px !important;
   margin: 0 0 4px;
 }
+.date-meaning {
+  color: var(--muted);
+  font-weight: 600;
+  margin: 0 0 4px;
+}
 .place-label {
   font-size: 14px !important;
   color: var(--muted);
@@ -933,11 +938,70 @@ h1[tabindex]:focus {
   background: var(--paper);
   padding: 20px;
 }
+.compare-roster {
+  margin-bottom: 14px;
+}
+.compare-roster h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.compare-roster p {
+  margin: 2px 0;
+  color: var(--muted);
+}
+.compare-background {
+  margin-block: 20px;
+  border-block: 1px solid var(--line);
+}
+.compare-background > summary {
+  min-height: 44px;
+  padding-block: 10px;
+}
+.compare-background .compare-pair {
+  padding-bottom: 18px;
+}
+.journey-family-task {
+  margin-block: 10px;
+}
+.journey-family-task > summary {
+  min-height: 44px;
+  padding-block: 8px;
+}
+.journey-family-task figure {
+  margin-inline: 0;
+}
+.journey-family-task img {
+  display: block;
+  max-height: 170px;
+  width: min(100%, 270px);
+  height: auto;
+  object-fit: contain;
+}
 .evidence-exercise {
   padding: 26px 0;
 }
 .evidence-exercise h2 {
   font-size: 25px;
+}
+.reasoning-response {
+  display: block;
+  width: min(100%, 48rem);
+  resize: vertical;
+}
+.evidence-exercise .actions {
+  margin: 14px 0;
+}
+.journey-family-task {
+  grid-column: 1 / -1;
+  max-width: 48rem;
+}
+.journey-family-task > figure {
+  margin: 0 0 12px;
+}
+.journey-family-task img {
+  max-width: min(100%, 14rem);
+  max-height: 11rem;
+  object-fit: contain;
 }
 .answer-options {
   display: grid;
@@ -1762,6 +1826,15 @@ html[data-theme='dark'] .time-track.selected {
   .comparison-dimension .compare-pair article {
     padding: 10px;
   }
+  .comparison-dimension {
+    padding-block: 14px;
+  }
+  .comparison-dimension .compare-pair {
+    grid-template-columns: 1fr;
+  }
+  .compare-roster h2 {
+    font-size: 16px;
+  }
   .compare-pair img {
     height: 155px;
   }
@@ -2371,11 +2444,18 @@ html[data-theme='dark'] .app-header nav button[aria-current='page'] {
   padding-left: 20px;
   margin: 28px 0;
 }
-.evidence-reading blockquote {
+.evidence-reading .evidence-passage {
   font-family: 'Source Serif 4', serif;
-  font-size: 22px;
+  font-size: 19px;
   margin: 16px 0;
   line-height: 1.5;
+}
+.evidence-reading .evidence-passage strong {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 0.9em;
+}
+.evidence-reading blockquote {
+  margin: 0;
 }
 .deeper-reading > details {
   border-bottom: 1px solid var(--line);

@@ -1,5 +1,5 @@
 import type { RefObject } from 'react';
-import { initialLocation, type Location } from './navigation';
+import { initialLocation, readLocation, type Location } from './navigation';
 import { asset } from './data';
 
 export function AtlasHeader({
@@ -38,8 +38,21 @@ export function AtlasHeader({
         {(['explore', 'journeys', 'notebook'] as const).map((d) => (
           <button
             key={d}
-            aria-current={location.destination === d ? 'page' : undefined}
-            onClick={() => navigate({ ...location, destination: d })}
+            aria-current={
+              location.destination === d ||
+              (d === 'explore' && location.destination === 'lesson-200')
+                ? 'page'
+                : undefined
+            }
+            onClick={() =>
+              navigate(
+                location.destination === 'lesson-200' && d === 'explore'
+                  ? location.returnTo
+                    ? readLocation(location.returnTo)
+                    : initialLocation
+                  : { ...location, destination: d },
+              )
+            }
           >
             {d[0]!.toUpperCase() + d.slice(1)}
           </button>
@@ -72,9 +85,9 @@ export function AtlasFooter({ packId }: { packId: string }) {
         <summary>Reading conventions, credits and exports</summary>
         <p>
           Chapter frames group questions, not universal stages of human development.
-          Timeline bars show the duration of each case within the displayed window; row
-          widths do not rank societies. Dates retain their documented precision. Dots
-          locate broad places; schematic lines identify only supported connections.
+          Solid bars show dated periods or the scope of a case. Dashed bounds show a
+          possible date for a single event. Separate marks show competing estimates. Map
+          dots locate places and schematic lines identify sourced connections.
         </p>
         <p>
           Content source consultation and self-review by Codex. No family testing or

@@ -1,6 +1,6 @@
 {
   "journey": "places-patrons-work",
-  "revision": "8e57bcf24d1931188b0479cce53399fcd688fdea82386e427f9db4654cc883da",
+  "revision": "386f1db63c20e5bc5c02b837342f14bf5c1de1c80ceded0a888e4660a5164e4e",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "Which explanation best fits the supplied Borobudur schematic?",
     "options": [
       {
-        "text": "It helps locate square and circular forms; a required ancient walking route needs further dated evidence.",
+        "text": "It locates square and circular forms. A required ancient walking route needs further dated evidence.",
         "supported": true,
-        "feedback": "Visible relationships support observation. A modern diagram without north or scale cannot by itself establish what every ancient visitor did."
+        "feedback": "A diagram displays spatial relationships. To investigate what visitors were expected to do, use dated accounts or other evidence of movement through the site."
       },
       {
-        "text": "Its colours show the monument’s original paint scheme.",
+        "text": "The squares and circles trace the normal walking route a visitor would have used when the monument opened.",
         "supported": false,
-        "feedback": "The creator’s modern colours have no supplied ancient-paint legend or analysis."
+        "feedback": "The diagram is modern and organizes form. A historically documented walking route would need dated evidence beyond the shape of the drawing."
       },
       {
-        "text": "A similar image elsewhere proves that the same patron organized both places.",
+        "text": "The colors on the schematic distinguish original surface treatments and indicate where visitors began walking.",
         "supported": false,
-        "feedback": "Resemblance invites comparison; a particular patron or institutional connection needs its own evidence."
+        "feedback": "The creator uses modern color for explanation. Ancient paint and entry sequences each need a source made for that question."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Shapes we can see; routes we need to test",
+    "object": "borobudur-schematic-plan",
+    "text": "This modern schematic shows stepped square forms, circular upper forms and stair-like projections on four sides. It has no north arrow, scale or colour legend. It does not by itself establish an ancient route or paint scheme.",
+    "citations": [
+      {
+        "source": "borobudur-plan-image",
+        "locator": "Inspected diagram and file record"
+      }
+    ],
+    "notice": [
+      "Point to one square form and one circular form.",
+      "Find a stair-like projection; keep its compass direction unknown."
+    ],
+    "claimPrompt": "Describe a visible relationship. Name another source you would need to explain how people actually moved through the monument.",
+    "returnPrompt": "Return with a new question about building, maintaining or supporting a place.",
+    "feedback": "Shapes and projections can be shown. A required ancient route, compass direction, scale and original paint colours need evidence beyond this unlabelled modern schematic."
   }
 }

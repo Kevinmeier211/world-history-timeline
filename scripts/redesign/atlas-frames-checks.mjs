@@ -1,5 +1,5 @@
 import process from 'node:process';
-import { URLSearchParams } from 'node:url';
+import { URL, URLSearchParams } from 'node:url';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
@@ -11,8 +11,21 @@ try {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
   try {
     const page = await context.newPage();
-    const visit = async (year, pack, view = 'timeline', scale = 'world') => {
-      const query = new URLSearchParams({ page: 'explore', view, scale, pack, year });
+    const visit = async (
+      year,
+      pack,
+      view = 'timeline',
+      scale = 'world',
+      region = 'all',
+    ) => {
+      const query = new URLSearchParams({
+        page: 'explore',
+        view,
+        scale,
+        pack,
+        year,
+        region,
+      });
       await page.goto(`${root}/?${query}`);
     };
 
@@ -22,7 +35,9 @@ try {
       'Not yet covered in this atlas.',
     );
     await expect(gap.locator('.living-bar')).toHaveCount(0);
-    await expect(gap.locator('.timeline-frame-band')).toHaveCount(0);
+    // A gap at the selected year can still show dated frames elsewhere on the
+    // full-history axis.
+    await expect(gap.locator('.timeline-frame-band').first()).toBeVisible();
 
     await visit('400 BCE', 'C3', 'world');
     const cards = page.locator('.meanwhile-cards');
@@ -36,12 +51,99 @@ try {
 
     await visit('1400 BCE', 'C2');
     await expect(page.locator('.living-track[data-subject="uluburun"]')).toContainText(
-      'begins 65 years later',
+      'estimated window 65 years later',
     );
     await visit('1400 BCE', 'C2', 'world');
     await expect(cards.locator('[data-subject="uluburun"]')).toContainText(
-      'begins 65 years later',
+      'estimated window 65 years later',
     );
+    for (const year of ['1335 BCE', '1320 BCE']) {
+      await visit(year, 'C2', 'world');
+      await expect(cards.locator('[data-subject="uluburun"]')).toContainText(
+        `${year} is a possible year for one event`,
+      );
+    }
+    await visit('1320 BCE', 'C2', 'timeline', 'era');
+    const wreck = page.locator('.living-track[data-subject="uluburun"]');
+    const estimate = wreck.locator('.living-event-window.spans-year');
+    await expect(estimate).toHaveCSS('border-top-style', 'dashed');
+    await expect(wreck).toHaveAccessibleName(/Estimated date for one event/);
+    await expect(wreck.locator('.living-bar')).toHaveCount(0);
+    await page.goto(`${root}/?print=reader&subject=uluburun`);
+    await expect(page.locator('.reader-print header')).toContainText(
+      'Estimated date for one event',
+    );
+
+    for (const [year, id] of [
+      ['1950 CE', 'ghana-independence'],
+      ['1994 CE', 'south-africa-rights'],
+    ]) {
+      await visit(year, 'C8', 'world', 'era', 'Africa');
+      const africa = cards.locator(':scope > [data-region="Africa"]');
+      await expect(africa.locator('.meanwhile-card')).toHaveAttribute(
+        'data-subject',
+        id,
+      );
+      await africa.getByText('More regional cases', { exact: true }).click();
+      await africa.getByRole('button', { name: /Kongo/ }).click();
+      await expect(africa.locator('.meanwhile-card')).toHaveAttribute(
+        'data-subject',
+        'kongo-translation',
+      );
+      await expect(africa.locator('.meanwhile-card')).toContainText('Open-ended case');
+      await expect(page.locator('.meanwhile-preview')).toContainText('Kongo');
+      await page.reload();
+      await expect(africa.locator('.meanwhile-card')).toHaveAttribute(
+        'data-subject',
+        'kongo-translation',
+      );
+    }
+
+    for (const [year, chapter, region, label, locator, section] of [
+      [
+        '1937 CE',
+        'C8',
+        'East Asia',
+        'Civilian refuge at Ginling College in Nanjing',
+        'Berlin',
+        'Ginling’s workers prepared rooms and disagreed about safety',
+      ],
+      [
+        '1600 CE',
+        'C7',
+        'Southeast Asia/Oceania',
+        'The Manila–Acapulco galleon trade',
+        'Acapulco',
+        'Moving goods required several kinds of work',
+      ],
+    ]) {
+      await visit(year, chapter, 'stories', 'era', region);
+      const directory = page.locator('.story-directory');
+      await directory.locator('summary').click();
+      const related = directory.getByRole('button', { name: new RegExp(label) });
+      await expect(related).toContainText(locator);
+      await expect(related).toContainText('Map · ');
+      await related.click();
+      assert.equal(new URL(page.url()).searchParams.get('section'), section);
+      await expect(
+        page.getByRole('heading', { name: section, exact: true }),
+      ).toBeFocused();
+      await expect(page.locator('.route-line')).toHaveCount(0);
+    }
+    await visit('2400 BCE', 'C1', 'timeline', 'era', 'Southeast Asia/Oceania');
+    const kuk = page.locator('.living-track[data-subject="kuk-wetland-cultivation"]');
+    await expect(kuk).toContainText('c. 2400–2030 BCE');
+    await kuk.click();
+    const kukPreview = page.locator('.living-preview');
+    await expect(kukPreview).toContainText('Kuk Swamp');
+    await kukPreview.getByRole('button', { name: /^Read this (case|story)/ }).click();
+    await expect(
+      page.getByRole('heading', { name: 'Kuk Swamp: making wet ground workable' }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole('heading', { name: 'A sample dates part of the work' }),
+    ).toBeVisible();
+    await expect(page.locator('.route-line')).toHaveCount(0);
 
     await visit('1600 CE', 'C7');
     await page.getByRole('button', { name: /Browse all/ }).click();
@@ -133,7 +235,9 @@ try {
     await visit('200 CE', 'C4');
     await expect(romanFrame).toBeVisible();
     await expect(europe.locator('.timeline-frame-lane:visible')).toHaveCount(1);
-    await expect(europe.locator('.timeline-frame-label:visible')).toHaveCount(0);
+    await expect(europe.locator('.timeline-frame-name:visible')).toContainText(
+      'Roman imperial rule',
+    );
   } finally {
     await context.close();
   }

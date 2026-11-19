@@ -666,6 +666,19 @@
 .download-catalog li {
   margin: 1.5rem 0;
 }
+.download-catalog li > p {
+  margin: 0.3rem 0;
+}
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.25rem;
+}
+.download-actions a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
 .reader-print {
   page: reader;
   max-width: 188mm;
@@ -877,5 +890,134 @@
   .reader-print li {
     widows: 3;
     orphans: 3;
+  }
+}
+
+.lesson-print {
+  --ink: var(--atlas-c-26382f);
+  --muted: var(--atlas-c-506052);
+  --line: var(--atlas-c-b5c3b5);
+  --accent: var(--atlas-c-355e49);
+  --object: var(--atlas-c-ecece3);
+  display: flex;
+  flex-direction: column;
+  padding: 10mm 13mm 9mm;
+  color-scheme: light;
+}
+.lesson-print header {
+  margin-bottom: 3mm;
+  padding-bottom: 3mm;
+}
+.lesson-print header > p {
+  margin: 0;
+}
+.lesson-print h1,
+.lesson-print #lesson-print-guide {
+  margin: 1.5mm 0 2mm;
+  font-size: 26pt;
+}
+.lesson-print p {
+  margin: 0 0 2mm;
+}
+.lesson-print-objects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5mm;
+  margin-bottom: 3mm;
+}
+.lesson-print-object {
+  margin: 0;
+}
+.lesson-print-object img {
+  display: block;
+  width: 100%;
+  height: 49mm;
+  object-fit: contain;
+  padding: 1mm;
+  background: var(--object);
+}
+.lesson-print-object figcaption {
+  margin-top: 2mm;
+}
+.lesson-print-object h2,
+.lesson-print-response h2 {
+  font-size: 13pt;
+  margin: 0 0 1mm;
+}
+.lesson-print-object p {
+  font-size: 10.5pt;
+  line-height: 1.3;
+  margin: 0 0 1.5mm;
+}
+.lesson-print .lesson-print-reference,
+.lesson-print-sources p {
+  color: var(--muted);
+  font-size: 9.5pt;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.lesson-print-transfer {
+  display: grid;
+  grid-template-columns: 28mm minmax(0, 1fr);
+  align-items: start;
+  gap: 4mm;
+  margin: 0;
+}
+.lesson-print-transfer img {
+  width: 100%;
+  max-height: 34mm;
+  object-fit: contain;
+  background: var(--object);
+}
+.lesson-print-response {
+  margin-bottom: 1.8mm;
+}
+.lesson-print-response p {
+  margin-bottom: 0;
+  line-height: 1.35;
+}
+.lesson-print-lines {
+  display: grid;
+}
+.lesson-print-lines > span {
+  height: 6.5mm;
+  border-bottom: 1px solid var(--line);
+}
+.lesson-print-rubric {
+  margin: 0 0 4mm;
+  padding-inline-start: 5mm;
+}
+.lesson-print-rubric li + li {
+  margin-top: 2mm;
+}
+.lesson-print-sources {
+  margin: 5mm 0 2mm;
+}
+.lesson-print-sources > div + div {
+  margin-top: 4mm;
+}
+.lesson-print-sources p {
+  margin-bottom: 1mm;
+}
+.lesson-print-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 2mm;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 9.5pt;
+}
+@media screen and (max-width: 850px) {
+  .lesson-print {
+    width: min(215.9mm, calc(100% - 24px));
+    min-height: 0;
+    padding: clamp(16px, 4vw, 37px);
+  }
+}
+@media screen and (max-width: 540px) {
+  .lesson-print-objects,
+  .lesson-print-transfer {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "069c1d4ddb1c95878cfef1977a955619bb5fc813",
+  "sourceCommit": "2a9ccad94d2c57e9d7a28ff97d62e83f6c208fe6",
   "sourceIdentityNote": "Commit alone does not identify uncommitted work; pair with a release source manifest.",
-  "corpusSHA256": "cacd0e7d9be7ef13909afe5f9bd511a0ce73b5cc9379648b6d59380fc81d167c",
+  "corpusSHA256": "b9982b64ae235a21c8f247d825b48b9d1a5e6635f3896319b9bc44e86ce308d1",
   "inventory": {
-    "subjects": 77,
-    "sources": 589,
+    "subjects": 78,
+    "sources": 590,
     "media": 105,
     "relations": 2,
     "packs": 8,
     "journeys": 33,
     "glossary": 82,
     "contexts": 78,
-    "comparisons": 76,
+    "comparisons": 77,
     "orientations": 56
   },
-  "expandedDossiers": 77,
+  "expandedDossiers": 78,
   "placeStudies": 38,
   "imagelessDossiers": [
     "banda-1621",
@@ -24,7 +24,8 @@
     "haitian-revolution",
     "tiriti",
     "world-war-two",
-    "sputnik"
+    "sputnik",
+    "kuk-wetland-cultivation"
   ],
   "validation": "See dated receipts for checks against an exact source/build; counts are not historical approval."
 }

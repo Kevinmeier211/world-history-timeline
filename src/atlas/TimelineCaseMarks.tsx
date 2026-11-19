@@ -42,6 +42,13 @@ export function TimelineCaseMarks({
     startsBefore ? { ...window, start: start! } : window,
   );
   if (!bar) return <OutsideWindow />;
+  if (kind === 'event-window')
+    return (
+      <span
+        className={`living-event-window${current}`}
+        style={{ left: `${bar.left}%`, width: `max(3px, ${bar.width}%)` }}
+      />
+    );
   const fade = ['approximate', 'range', 'disputed'].includes(precision);
   return (
     <span

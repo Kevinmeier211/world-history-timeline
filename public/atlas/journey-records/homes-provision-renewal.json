@@ -1,6 +1,6 @@
 {
   "journey": "homes-provision-renewal",
-  "revision": "995029ce3a6871e1d450d5932dcebe91340f2d5332430d55e25dd0b44694d032",
+  "revision": "c26d0e765c9ad986640a0b27f500a34a3882c17484e808c699555df10b3868c8",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "How could we investigate the recurring work that kept these places usable?",
     "options": [
       {
-        "text": "Match a practical task to its specific record, then test the interpretation with further evidence.",
+        "text": "Use the similarity of household tasks to reconstruct the same labor rules for all three places.",
+        "supported": false,
+        "feedback": "Shared tasks establish a basis for comparison. Labor obligations and authority depend on evidence specific to each setting."
+      },
+      {
+        "text": "Match each task to its own records and test claims about recurring work with evidence from more than one phase.",
         "supported": true,
-        "feedback": "A workplace, construction fill and a described house each support different questions. Their limits help choose a further source rather than erase the work they reveal."
+        "feedback": "The workplace, fill deposit and house each offer a different starting point. Evidence from multiple phases can help establish which tasks recurred."
       },
       {
-        "text": "Treat similar work as proof that one institution governed all three places.",
+        "text": "Read the reconstructed arrangements as one occupation phase and assign each feature’s function from its position.",
         "supported": false,
-        "feedback": "Recurring tasks can be compared across distinct settings. Similarity does not establish shared government, contact or identical labor arrangements."
-      },
-      {
-        "text": "Read a modern guide as the exact arrangement experienced by every ancient resident.",
-        "supported": false,
-        "feedback": "The guides are modern and schematic. House phases, later alterations and different records require their own dates and explanations."
+        "feedback": "The guides organize evidence spanning phases. Use separate dates and traces of use to investigate each feature."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A practical task in a changing room",
+    "object": "skara-household-guide",
+    "text": "HES describes House 1’s hearth, shelving and stone enclosures. Nineteenth-century rebuilding omitted recorded cells; a window is modern. This independently drawn guide uses selected feature relationships. It is not a measured plan or a complete ancient room.",
+    "citations": [
+      {
+        "source": "skara-significance-2024",
+        "locator": "Printed pp.67–69 / PDF 69–71: House 1"
+      }
+    ],
+    "notice": [
+      "Find the entrance and hearth.",
+      "Trace an imagined trip carrying fuel. An adult can read the labels aloud."
+    ],
+    "claimPrompt": "Explain one task the guide helps you imagine. What evidence would test how people actually used the room?",
+    "returnPrompt": "Compare one present feature with a record of its earlier arrangement.",
+    "feedback": "Features help explore a practical task. The guide does not identify an actual occupant, exact route, work role or unchanged ancient interior."
   }
 }

@@ -1,4 +1,5 @@
 import process from 'node:process';
+import path from 'node:path';
 /* global document, console */
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
@@ -6,13 +7,20 @@ const root = process.env.ATLAS_URL ?? 'http://127.0.0.1:4173';
 const out = process.env.ATLAS_REPORT_DIR
   ? `${process.env.ATLAS_REPORT_DIR}/print`
   : 'output/redesign/print';
-const buildRoot = process.env.ATLAS_BUILD_ROOT ?? 'dist';
+const report = path.resolve(out);
+for (const protectedDirectory of ['public', process.env.ATLAS_BUILD_ROOT ?? 'dist']) {
+  const directory = path.resolve(protectedDirectory);
+  if (report === directory || report.startsWith(directory + path.sep))
+    throw Error(
+      'Print QA reports belong outside the source and built site directories.',
+    );
+}
 const browser = await chromium.launch();
+let context;
 try {
-  const page = await browser.newPage();
-  await fs.mkdir('public/atlas/exports', { recursive: true });
+  context = await browser.newContext();
+  const page = await context.newPage();
   await fs.mkdir(out, { recursive: true });
-  await fs.mkdir(`${buildRoot}/atlas/exports`, { recursive: true });
   const results = [];
   for (const [name, query, paper] of [
     ['world-overview', 'overview', 'A3'],
@@ -57,22 +65,12 @@ try {
       );
     results.push({ name, paper, compositions: bounds });
     await page.pdf({
-      path: `public/atlas/exports/${name}.pdf`,
+      path: `${out}/${name}.pdf`,
       printBackground: true,
       preferCSSPageSize: true,
       tagged: true,
       outline: true,
     });
-    await fs.copyFile(`public/atlas/exports/${name}.pdf`, `${out}/${name}.pdf`);
-    await fs.copyFile(
-      `public/atlas/exports/${name}.pdf`,
-      `${buildRoot}/atlas/exports/${name}.pdf`,
-    );
-    const published = await fs.readFile(`public/atlas/exports/${name}.pdf`);
-    const built = await fs.readFile(`${buildRoot}/atlas/exports/${name}.pdf`);
-    const reported = await fs.readFile(`${out}/${name}.pdf`);
-    if (!published.equals(built) || !published.equals(reported))
-      throw Error(`${name}: public, dist and report PDF bytes differ`);
   }
   await fs.writeFile(
     `${out}/export-measurements.json`,
@@ -86,5 +84,9 @@ try {
     ),
   );
 } finally {
-  await browser.close();
+  try {
+    await context?.close();
+  } finally {
+    await browser.close();
+  }
 }

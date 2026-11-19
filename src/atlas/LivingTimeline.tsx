@@ -2,9 +2,10 @@ import { useState } from 'react';
 import { formatYear, toT } from '../lib/years';
 import type { ComparePinControls } from './ComparisonPins';
 import { explorationSelection, timeTicks } from './exploration';
-import { LivingTimelineChart } from './LivingTimelineChart';
+import { LivingTimelineChart, timelineRegionId } from './LivingTimelineChart';
 import type { RuntimePack as Pack, RuntimeCorpus, Subject } from './model';
 import type { Location } from './navigation';
+import { regionalCasePassages } from './regional-case-passages';
 import { StoryPreview } from './StoryPreview';
 import { TimeNavigator } from './TimeExplorer';
 
@@ -18,16 +19,25 @@ export function LivingTimeline({
   previewSubject,
   compareWorld,
   pins,
+  startLesson,
+  onTimePreview,
 }: {
   corpus: RuntimeCorpus;
   location: Location;
   pack: Pack;
-  openSubject: (subject: Subject, object?: string, year?: number) => void;
+  openSubject: (
+    subject: Subject,
+    object?: string,
+    year?: number,
+    options?: { section?: string },
+  ) => void;
   openPack: (pack: Pack) => void;
   goYear: (year: number) => void;
   previewSubject: (id: string) => void;
   compareWorld: (year: number, subject: string | null) => void;
   pins?: ComparePinControls;
+  startLesson?: () => void;
+  onTimePreview?: (year: number) => void;
 }) {
   const [year, setYear] = useState(location.year);
   const available = corpus.subjects.filter(
@@ -36,6 +46,11 @@ export function LivingTimeline({
       (location.region === 'all' || subject.region === location.region),
   );
   const selected = explorationSelection(corpus, available, year, location.preview);
+  const passages = regionalCasePassages(
+    corpus,
+    location.scale === 'world' ? null : pack.id,
+    location.region,
+  );
   const window =
     location.scale === 'world'
       ? { start: -3300, end: 2000 }
@@ -52,16 +67,17 @@ export function LivingTimeline({
             {location.scale === 'world' ? '3300 BCE–2000 CE' : pack.title}
           </p>
           <h1 data-context-title tabIndex={-1}>
-            The world, side by side.
+            Living timeline
           </h1>
-          <p>Move through time. Find a life behind the dates.</p>
         </div>
-        <button
-          className="comparison-invitation"
-          onClick={() => compareWorld(year, selected?.id ?? null)}
-        >
-          Compare this moment ↗
-        </button>
+        <div className="exploration-heading-actions">
+          <button
+            className="comparison-invitation"
+            onClick={() => compareWorld(year, selected?.id ?? null)}
+          >
+            Map this year ↗
+          </button>
+        </div>
       </header>
       <TimeNavigator
         key={`${location.year}:${location.scale}:${pack.id}:${location.region}`}
@@ -70,7 +86,10 @@ export function LivingTimeline({
         region={location.region}
         goYear={goYear}
         range={window}
-        onPreview={setYear}
+        onPreview={(nextYear) => {
+          setYear(nextYear);
+          onTimePreview?.(nextYear);
+        }}
       />
       <div className="living-workbench">
         {selected && (
@@ -82,6 +101,8 @@ export function LivingTimeline({
               year={year}
               openSubject={(subject, object) => openSubject(subject, object, year)}
               priority
+              startLesson={year === 200 ? startLesson : undefined}
+              locateRegion={timelineRegionId(selected.region)}
             />
           </aside>
         )}
@@ -97,6 +118,35 @@ export function LivingTimeline({
           pins={pins}
         />
       </div>
+      {passages.size > 0 && (
+        <section
+          className="regional-case-passages"
+          aria-label="Related regional readings"
+        >
+          <h2>Related regional readings</h2>
+          {[...passages.values()].map((passage) => {
+            const subject = corpus.subjects.find((s) => s.id === passage.subject);
+            return (
+              subject && (
+                <div key={subject.id}>
+                  <button
+                    onClick={() =>
+                      openSubject(subject, undefined, year, {
+                        section: passage.section,
+                      })
+                    }
+                  >
+                    Read {passage.label}
+                  </button>
+                  <p>
+                    {subject.name} · {subject.place}
+                  </p>
+                </div>
+              )
+            );
+          })}
+        </section>
+      )}
       <nav className="living-chapters" aria-label="Explore chapters">
         {corpus.packs.map((chapter) => (
           <button

@@ -9,6 +9,8 @@ import {
   locationQuery,
   readLocation,
   fullHistory,
+  goToTime,
+  caseLocation,
   type Location,
 } from './navigation';
 import { Timeline } from './Timeline';
@@ -16,16 +18,17 @@ import { StoryGallery } from './StoryGallery';
 import { WorldContextLoader } from './WorldContextLoader';
 import { includesYear } from './chronology';
 import { ComparePinTray } from './ComparisonPins';
+import { comparisonScope } from './comparisons';
 import { DossierContext } from './DossierContext';
 import { DossierLoader } from './DossierLoader';
 import { SearchLayer, type SearchHandle } from './Search';
 import { JourneyLibraryLoader } from './JourneyLibraryLoader';
 import { VisitEntry } from './VisitEntry';
-import { EvidenceExercise } from './Evidence';
+import { EvidenceExercise, JourneyFamilyTask } from './Evidence';
 import { useJourneyDetails, type JourneyReadingState } from './use-journey-details';
 import type { Note, NotebookSession } from './Notebook';
 import { NotebookLoader } from './NotebookLoader';
-import { captureNoteContext, mergeNotebooks } from './notebook-data';
+import { captureNoteContext, downloadNotebook, mergeNotebooks } from './notebook-data';
 import { useNotebook } from './use-notebook';
 import { useAtlasData } from './use-atlas-data';
 import { useAtlasNavigation, type ReadingTarget } from './use-atlas-navigation';
@@ -38,6 +41,24 @@ import {
 import './atlas.css';
 import './exploration.css';
 import legacyTargets from './legacy-targets.json';
+import { lesson200 } from './lesson-200';
+import { NotebookRecovery } from './NotebookRecovery';
+const Lesson200 = lazy(() =>
+  import('./Lesson200').then(
+    (module) => ({ default: module.Lesson200 }),
+    () => ({
+      default: ({ onClose }: { onClose: () => void }) => (
+        <section className="page-reading" role="alert">
+          <h1>The 200 CE lesson could not open</h1>
+          <div className="actions">
+            <button onClick={() => window.location.reload()}>Reload the lesson</button>
+            <button onClick={onClose}>Back to the atlas</button>
+          </div>
+        </section>
+      ),
+    }),
+  ),
+);
 const Compare = lazy(() =>
   import('./Compare').then(
     (module) => ({ default: module.Compare }),
@@ -116,9 +137,36 @@ export function Atlas() {
     focusReading,
     refineControls,
   } = useAtlasNavigation(!!corpus);
+  const momentScope = [
+    location.destination,
+    location.view,
+    location.scale,
+    location.pack,
+    location.region,
+    location.year,
+    location.subject,
+  ].join(':');
+  const draftMoment = useRef<{ scope: string; year: number } | null>(null);
+  useEffect(
+    () => () => {
+      if (draftMoment.current?.scope === momentScope) draftMoment.current = null;
+    },
+    [momentScope],
+  );
+  function rememberPreview(year: number) {
+    draftMoment.current = { scope: momentScope, year };
+  }
+  function visibleYear() {
+    return draftMoment.current?.scope === momentScope
+      ? draftMoment.current.year
+      : location.year;
+  }
   const [pinnedSubjects, setPinnedSubjects] = useState<string[]>([]);
+  const firstPin = corpus?.subjects.find((subject) => subject.id === pinnedSubjects[0]);
   const pins = {
     ids: pinnedSubjects,
+    describePartner: (subject: Subject) =>
+      corpus && firstPin ? comparisonScope(corpus, firstPin, subject) : undefined,
     toggle: (id: string) =>
       setPinnedSubjects((current) =>
         current.includes(id)
@@ -183,7 +231,10 @@ export function Atlas() {
     setDraftPersisted(questionSaved && editSaved);
   }, [saveDraft, notebookSession.draft]);
   useEffect(() => {
-    if (location.destination !== 'explore' || (!location.subject && !location.journey))
+    if (
+      location.destination !== 'lesson-200' &&
+      (location.destination !== 'explore' || (!location.subject && !location.journey))
+    )
       return;
     try {
       localStorage.setItem('chronos.resume', locationQuery(location));
@@ -203,52 +254,35 @@ export function Atlas() {
     navigate({ ...location, ...next });
     if (focus !== undefined) requestReadingTarget(focus);
   };
-  function openSubject(s: Subject, objectId?: string, atYear = location.year) {
+  function openSubject(
+    s: Subject,
+    objectId?: string,
+    atYear = visibleYear(),
+    options?: { section?: string },
+  ) {
     const preferred = s.packs.includes(location.pack)
       ? location.pack
       : (s.packs[0] ?? 'C4');
-    const p = corpus?.packs.find((p) => p.id === preferred);
-    const numeric = s.interval.start ?? p?.anchor ?? 200;
-    const y =
-      p &&
-      toT(atYear) >= toT(s.interval.start ?? p.start) &&
-      toT(atYear) <= toT(s.interval.end ?? p.end)
-        ? atYear
-        : numeric;
-    patch({
-      legacy: null,
-      destination: 'explore',
-      scale: 'local',
-      subject: s.id,
-      preview: s.id,
-      object: objectId && s.objectIds.includes(objectId) ? objectId : null,
-      returnTo:
-        !location.journey && !location.subject
-          ? locationQuery({ ...location, year: atYear, preview: s.id })
-          : location.returnTo,
-      evidence: false,
-      compare: null,
-      pack: preferred,
-      year: y,
-    });
+    const chapter = corpus?.packs.find((p) => p.id === preferred);
+    navigate(
+      caseLocation(location, s, chapter, {
+        object: objectId,
+        year: atYear,
+        section: options?.section,
+      }),
+    );
   }
   function openPack(p: Pack) {
-    patch({
-      legacy: null,
-      destination: 'explore',
+    navigate({
+      ...goToTime(location, p.anchor, p.id),
       scale: 'era',
-      pack: p.id,
-      year: p.anchor,
-      region: location.region,
-      subject: null,
-      preview: null,
-      object: null,
-      compare: null,
-      evidence: false,
-      journey: null,
-      returnTo: null,
     });
     window.scrollTo({ top: 0 });
+  }
+  function chapterAt(year: number) {
+    return corpus?.packs.find(
+      (chapter) => toT(chapter.start) <= toT(year) && toT(chapter.end) >= toT(year),
+    );
   }
   function goYear(year: number) {
     if (!corpus) return;
@@ -259,50 +293,39 @@ export function Atlas() {
       search.current?.close();
       return;
     }
-    const p = corpus.packs.find(
-      (p) => toT(p.start) <= toT(year) && toT(p.end) >= toT(year),
-    );
+    const p = chapterAt(year);
     if (!p) {
       setMessage('That date is outside the currently compiled chapters.');
       return;
     }
-    patch({
-      year,
-      pack: p.id,
-      scale: 'era',
-      subject: null,
-      preview: null,
-      object: null,
-      evidence: false,
-      compare: null,
-      journey: null,
-      returnTo: null,
-      destination: 'explore',
-    });
+    navigate(goToTime(location, year, p.id));
   }
   function switchExploration(
-    view: 'timeline' | 'world',
-    year: number,
-    preview: string | null,
+    view: Location['view'],
+    year = visibleYear(),
+    preview = location.preview,
   ) {
-    const chapter = corpus?.packs.find(
-      (item) => toT(item.start) <= toT(year) && toT(item.end) >= toT(year),
-    );
-    patch({
+    if (location.view === view && !location.subject && year === location.year) return;
+    const chapter = chapterAt(year);
+    navigate({
+      ...goToTime(location, year, chapter?.id ?? location.pack),
       view,
-      year,
       preview,
-      pack: chapter?.id ?? location.pack,
-      subject: null,
-      object: null,
-      compare: null,
-      evidence: false,
-      journey: null,
-      returnTo: null,
-      scale: location.scale === 'world' ? 'world' : 'era',
     });
   }
-  function save(title: string, question: string, kind: Note['kind']) {
+  function startLesson() {
+    const year = visibleYear();
+    const origin =
+      location.destination === 'explore' && !location.subject && year !== location.year
+        ? { ...location, year, pack: chapterAt(year)?.id ?? location.pack }
+        : location;
+    navigate({
+      ...initialLocation,
+      destination: 'lesson-200',
+      returnTo: locationQuery(origin),
+    });
+  }
+  function save(title: string, question: string, kind: Note['kind'], answer = '') {
     if (saveDraft) {
       setMessage('Finish or cancel your open question first.');
       return;
@@ -311,7 +334,7 @@ export function Atlas() {
       title,
       question,
       kind,
-      answer: '',
+      answer,
       collection: 'Household',
       location: { ...location },
     });
@@ -340,6 +363,13 @@ export function Atlas() {
   }
   const step = journey ? Math.min(location.step, journey.stops.length - 1) : 0;
   const stop = journey?.stops[step];
+  const familyTask = resolvedJourney?.familyEvidence;
+  const familyStop = familyTask?.object
+    ? Math.max(
+        0,
+        journey?.stops.findIndex((item) => item.object === familyTask.object) ?? 0,
+      )
+    : 0;
   function goStop(index: number) {
     if (!journey || !corpus) return;
     const i = Math.min(journey.stops.length - 1, Math.max(0, index));
@@ -349,6 +379,7 @@ export function Atlas() {
       journey: journey.id,
       step: i,
       subject: s.subject,
+      section: undefined,
       object: s.object ?? null,
       year: s.year,
       scale: 'local',
@@ -368,6 +399,7 @@ export function Atlas() {
       journey: id,
       step: 0,
       subject: s.subject,
+      section: undefined,
       object: s.object ?? null,
       year: s.year,
       pack: target.packs[0]!,
@@ -377,7 +409,12 @@ export function Atlas() {
       compare: null,
       evidence: false,
       destination: 'explore',
-      returnTo: locationQuery({ ...location, journey: null, returnTo: null }),
+      returnTo: locationQuery({
+        ...location,
+        section: undefined,
+        journey: null,
+        returnTo: null,
+      }),
     });
   }
   function exitJourney() {
@@ -391,6 +428,8 @@ export function Atlas() {
   const selected = corpus?.subjects.find((s) => s.id === location.subject);
   let pageTitle = 'Chronos Atlas';
   if (error) pageTitle = 'Content unavailable · Chronos Atlas';
+  else if (location.destination === 'lesson-200')
+    pageTitle = `${lesson200.title} · Chronos Atlas`;
   else if (location.destination === 'notebook') pageTitle = 'Notebook · Chronos Atlas';
   else if (location.destination === 'journeys')
     pageTitle = 'Investigations · Chronos Atlas';
@@ -440,6 +479,8 @@ export function Atlas() {
       previewSubject={(id) => patch({ preview: id }, 'preview')}
       pins={pins}
       inDossier={!!location.subject}
+      allHistory={location.scale === 'world'}
+      onTimePreview={location.subject ? undefined : rememberPreview}
       showTimeline={(year, preview) => switchExploration('timeline', year, preview)}
     />
   );
@@ -448,7 +489,13 @@ export function Atlas() {
       <main className="page-reading">
         <h1>Atlas content could not load</h1>
         <p>{error}</p>
-        <button onClick={() => window.location.reload()}>Reload</button>
+        <div className="actions">
+          <button onClick={() => window.location.reload()}>Reload</button>
+          {book.notes.length > 0 && (
+            <button onClick={() => downloadNotebook(book)}>Export notebook</button>
+          )}
+        </div>
+        <NotebookRecovery book={book} recovered={recoverBook} />
       </main>
     );
   return (
@@ -480,86 +527,78 @@ export function Atlas() {
                   data-presentation={location.view}
                   data-scale={location.scale}
                 >
-                  <button
-                    className={
-                      location.scale === 'world' && location.view === 'timeline'
-                        ? 'active'
-                        : ''
-                    }
-                    onClick={() => navigate(fullHistory(location))}
-                  >
-                    Full history
-                  </button>
-                  <details className="explore-refine" ref={refineControls}>
-                    <summary>
-                      Refine view
-                      {location.region !== 'all' ? ` · ${location.region}` : ''}
-                    </summary>
-                    <div className="scope-controls">
-                      <select
-                        aria-label="Chapter"
-                        value={location.scale === 'world' ? 'overview' : pack.id}
-                        onChange={(e) =>
-                          openPack(corpus.packs.find((p) => p.id === e.target.value)!)
-                        }
-                      >
-                        <option value="overview" disabled>
-                          Choose a chapter
-                        </option>
-                        {corpus.packs.map((p) => (
-                          <option key={p.id} value={p.id}>
-                            {p.title}
-                          </option>
-                        ))}
-                      </select>
-                      <select
-                        aria-label="Region"
-                        value={location.region}
-                        onChange={(e) =>
-                          patch({
-                            region: e.target.value,
-                            subject: null,
-                            preview: null,
-                            object: null,
-                            compare: null,
-                            scale: location.scale === 'world' ? 'world' : 'era',
-                          })
-                        }
-                      >
-                        <option value="all">All regions</option>
-                        {regions.map((r) => (
-                          <option key={r}>{r}</option>
-                        ))}
-                      </select>
-                    </div>
-                  </details>
                   <div className="view-switch" aria-label="Explore presentation">
                     <button
-                      aria-pressed={location.view === 'timeline'}
-                      onClick={() => patch({ view: 'timeline' })}
+                      aria-pressed={!location.subject && location.view === 'timeline'}
+                      onClick={() => switchExploration('timeline')}
                     >
                       Living timeline
                     </button>
                     <button
-                      aria-pressed={location.view === 'world'}
-                      onClick={() =>
-                        patch(
-                          {
-                            view: 'world',
-                            scale: location.scale === 'world' ? 'era' : location.scale,
-                          },
-                          location.subject ? 'context' : undefined,
-                        )
-                      }
+                      aria-pressed={!location.subject && location.view === 'world'}
+                      onClick={() => switchExploration('world')}
                     >
                       Meanwhile elsewhere
                     </button>
                     <button
-                      aria-pressed={location.view === 'stories'}
-                      onClick={() => patch({ view: 'stories' })}
+                      aria-pressed={!location.subject && location.view === 'stories'}
+                      onClick={() => switchExploration('stories')}
                     >
                       Stories &amp; objects
                     </button>
+                  </div>
+                  <div className="explore-scope">
+                    <button
+                      className={
+                        location.scale === 'world' && location.view === 'timeline'
+                          ? 'active'
+                          : ''
+                      }
+                      onClick={() =>
+                        navigate(fullHistory({ ...location, year: visibleYear() }))
+                      }
+                    >
+                      Full history
+                    </button>
+                    <details className="explore-refine" ref={refineControls}>
+                      <summary>
+                        Refine view
+                        {location.region !== 'all' ? ` · ${location.region}` : ''}
+                      </summary>
+                      <div className="scope-controls">
+                        <select
+                          aria-label="Chapter"
+                          value={location.scale === 'world' ? 'overview' : pack.id}
+                          onChange={(e) =>
+                            openPack(corpus.packs.find((p) => p.id === e.target.value)!)
+                          }
+                        >
+                          <option value="overview" disabled>
+                            Choose a chapter
+                          </option>
+                          {corpus.packs.map((p) => (
+                            <option key={p.id} value={p.id}>
+                              {p.title}
+                            </option>
+                          ))}
+                        </select>
+                        <select
+                          aria-label="Region"
+                          value={location.region}
+                          onChange={(e) =>
+                            patch({
+                              ...goToTime(location, visibleYear(), location.pack),
+                              region: e.target.value,
+                            })
+                          }
+                        >
+                          <option value="all">All regions</option>
+                          {regions.map((r) => (
+                            <option key={r}>{r}</option>
+                          ))}
+                        </select>
+                      </div>
+                    </details>
                   </div>
                   {location.subject && (
                     <form
@@ -627,6 +666,18 @@ export function Atlas() {
                           retry={retryJourneyReading}
                         />
                       )}
+                      {familyTask &&
+                        step === familyStop &&
+                        location.subject === stop.subject && (
+                          <JourneyFamilyTask
+                            evidence={familyTask}
+                            corpus={corpus}
+                            initiallyOpen={location.journeyFilters?.track === 'family'}
+                            onSave={() =>
+                              save(journey.title, familyTask.claimPrompt, 'question')
+                            }
+                          />
+                        )}
                     </div>
                     <div className="actions">
                       <button disabled={step === 0} onClick={() => goStop(step - 1)}>
@@ -714,7 +765,16 @@ export function Atlas() {
                       left={location.subject}
                       right={location.compare}
                       setRight={(id) => patch({ compare: id })}
-                      close={() => patch({ compare: null })}
+                      closeLabel={
+                        location.pinnedComparison && location.returnTo
+                          ? '← Return to exploration'
+                          : undefined
+                      }
+                      close={() =>
+                        location.pinnedComparison && location.returnTo
+                          ? navigate(readLocation(location.returnTo))
+                          : patch({ compare: null })
+                      }
                       save={() =>
                         save(
                           `${selected?.name} / ${corpus.subjects.find((s) => s.id === location.compare)?.name}`,
@@ -781,11 +841,13 @@ export function Atlas() {
                             compareWorld={(year, preview) =>
                               switchExploration('world', year, preview)
                             }
+                            startLesson={startLesson}
+                            onTimePreview={rememberPreview}
                           />
                         )}
                         {!location.journey && (
                           <VisitEntry
-                            moment={() => patch({ view: 'world' })}
+                            moment={() => switchExploration('world')}
                             investigate={() => startJourney(pack.journey)}
                             navigate={navigate}
                           />
@@ -838,6 +900,14 @@ export function Atlas() {
                             key={journey.id}
                             question={resolvedJourney.evidence}
                             sources={corpus.sources}
+                            onSave={(answer) =>
+                              save(
+                                journey.title,
+                                resolvedJourney.evidence.prompt,
+                                'question',
+                                answer,
+                              )
+                            }
                           />
                         )}
                         <p className="question">{journey.returnPrompt}</p>
@@ -864,21 +934,59 @@ export function Atlas() {
                       const [left, right] = pinnedSubjects;
                       if (!left || !right) return;
                       setPinnedSubjects([]);
+                      const year = visibleYear();
                       patch({
                         legacy: null,
                         scale: 'local',
+                        year,
                         subject: left,
                         preview: left,
                         compare: right,
+                        pinnedComparison: true,
                         object: null,
+                        section: undefined,
                         evidence: false,
                         journey: null,
-                        returnTo: locationQuery(location),
+                        step: 0,
+                        returnTo: locationQuery({ ...location, year }),
                       });
                     }}
                   />
                 )}
               </>
+            )}
+            {location.destination === 'lesson-200' && (
+              <Suspense
+                fallback={
+                  <section
+                    className="page-reading"
+                    data-reading-ready="false"
+                    aria-busy="true"
+                  >
+                    <h1>Opening the 200 CE lesson…</h1>
+                  </section>
+                }
+              >
+                <Lesson200
+                  key={location.lessonRevisit ? 'revisit' : 'first-reading'}
+                  corpus={corpus}
+                  revisit={location.lessonRevisit}
+                  onClose={() =>
+                    navigate(
+                      location.returnTo
+                        ? readLocation(location.returnTo)
+                        : initialLocation,
+                    )
+                  }
+                  onSave={(answer) =>
+                    save(lesson200.title, lesson200.claimPrompt, 'comparison', answer)
+                  }
+                  openNotebook={() =>
+                    navigate({ ...initialLocation, destination: 'notebook' })
+                  }
+                  onReady={focusReading}
+                />
+              </Suspense>
             )}
             {location.destination === 'journeys' && (
               <JourneyLibraryLoader
@@ -890,6 +998,7 @@ export function Atlas() {
                 }}
                 onReady={focusReading}
                 start={startJourney}
+                startLesson={startLesson}
                 navigate={navigate}
                 openActivity={(id) => {
                   const subject = corpus.subjects.find((s) => s.id === id);
@@ -965,6 +1074,7 @@ export function Atlas() {
       <dialog
         ref={saveDialog}
         className="save-dialog"
+        aria-labelledby="keep-question-title"
         onCancel={closeSave}
         onClose={() => {
           if (!saveDialog.current?.open) closeSave();
@@ -1006,7 +1116,7 @@ export function Atlas() {
             }
           }}
         >
-          <h2>Keep a question</h2>
+          <h2 id="keep-question-title">Keep a question</h2>
           <p>{saveDraft?.title}</p>
           <p role="status">
             {draftPersisted

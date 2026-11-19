@@ -1,6 +1,6 @@
 {
   "journey": "eastern-woodlands",
-  "revision": "73ba80ce8c8a0f2e02a9ee3f30d2e49d581edfd663398517c73999f7fcf97211",
+  "revision": "b770270ed186e8fd12ceda4f5800b6ecfb3e8ba2b62f1b439e100525cafa6f4b",
   "stops": [
     {
       "index": 0,
@@ -32,20 +32,36 @@
     "prompt": "Which explanation respects both the records and the people whose histories they concern?",
     "options": [
       {
-        "text": "Treaties and newspapers record particular commitments and arguments; investigating their effects requires further evidence.",
+        "text": "The reconstructed Earthlodge and its date identify what people agreed there during a particular council.",
+        "supported": false,
+        "feedback": "Plans and dating can help explain the building and its phases. Particular discussions require accounts connected to that meeting."
+      },
+      {
+        "text": "The wild-rice photograph and its caption can establish the harvest calendar used across the Eastern Woodlands.",
+        "supported": false,
+        "feedback": "The catalogue qualifies the image’s location and date. Ojibwe accounts explain particular harvesting and finishing practices, which need their own setting."
+      },
+      {
+        "text": "Treaties and newspapers record commitments and arguments. Their effects need evidence of local practice.",
         "supported": true,
-        "feedback": "Canandaigua’s clauses state promises. The Cherokee constitution records both national assertions and exclusions. Neither text proves equal rights, complete consent or successful enforcement for everyone."
-      },
-      {
-        "text": "A reconstructed building and an exact-looking date let us recover every ancient decision with certainty.",
-        "supported": false,
-        "feedback": "Ocmulgee distinguishes surviving clay from reconstructed walls and roof. The newer study revises the older date and leaves questions open. A dating model does not recover the words spoken in a council."
-      },
-      {
-        "text": "A photograph of rice canoes tells us the full work of every Eastern Woodlands community.",
-        "supported": false,
-        "feedback": "The archive qualifies person and place. Ojibwe accounts explain several harvesting and finishing operations, but one image cannot represent every community, century or food system."
+        "feedback": "Canandaigua preserves treaty clauses. The Cherokee constitution records assertions and exclusions. Follow each document with evidence about how people encountered its provisions."
       }
     ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Distinguish the signing date, ratification date and evidence needed to test a promise.",
+    "returnPrompt": "Find a later record that could test one promise.",
+    "feedback": "Treaty clauses state commitments; later evidence is needed to test performance. Ratification alone establishes neither complete consent nor successful enforcement.",
+    "title": "A written commitment needs an outcome inquiry",
+    "object": "canandaigua-ratification",
+    "text": "Canandaigua’s clauses state peace and land commitments. The treaty was signed in November 1794; this U.S. ratification instrument is dated January 1795. Recording and ratifying promises did not by themselves establish how every later official acted.",
+    "citations": [
+      {
+        "source": "canandaigua-archive",
+        "locator": "NAID 12013172: contents and recto"
+      },
+      { "source": "canandaigua-onondaga", "locator": "Articles I–III and VII" }
+    ],
+    "notice": ["Name what each date records.", "What would help test one promise?"]
   }
 }

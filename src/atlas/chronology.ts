@@ -1,5 +1,5 @@
-import { toT } from '../lib/years';
-import { intervalKind } from './interval-kind';
+import { formatYear, toT } from '../lib/years';
+import { dateMeaningLabel, intervalKind } from './interval-kind';
 import type { RuntimeCorpus, HistoricalInterval, Subject } from './model';
 
 export const nearbyYearLimit = 150;
@@ -32,15 +32,41 @@ export function nearbyDateLabel(interval: HistoricalInterval, year: number) {
   const years = Math.abs(offset);
   if (years > nearbyYearLimit) return null;
   const distance = `${years} ${years === 1 ? 'year' : 'years'} ${offset < 0 ? 'earlier' : 'later'}`;
-  if (intervalKind(interval) === 'rival-dates') return `nearest estimate ${distance}`;
+  const kind = intervalKind(interval);
+  if (kind === 'rival-dates') return `nearest estimate ${distance}`;
+  if (kind === 'event-window') return `estimated window ${distance}`;
   return `${offset < 0 ? 'ended' : 'begins'} ${distance}`;
 }
+
+export function caseAtYearLabel(interval: HistoricalInterval, year: number) {
+  const nearby = nearbyDateLabel(interval, year);
+  if (nearby) return `Nearby reading · ${nearby}`;
+  if (!includesYear(interval, year)) return dateMeaningLabel(interval) ?? 'Other date';
+  switch (intervalKind(interval)) {
+    case 'event-window':
+      return `${formatYear(year)} is a possible year for one event`;
+    case 'rival-dates':
+      return `${formatYear(year)} matches one proposed estimate`;
+    case 'open-ended':
+      return 'Open-ended case · the evidence keeps its own dates';
+    default:
+      return `Case spans ${formatYear(year)}`;
+  }
+}
+
 export function nearestSubject(subjects: Subject[], year: number, maxDistance: number) {
   let nearest: Subject | undefined;
   let shortest = Infinity;
   for (const subject of subjects) {
     const distance = distanceFromInterval(subject.interval, year);
-    if (distance <= maxDistance && distance < shortest) {
+    // Prefer a bounded case when both cover the same moment. Remaining ties keep
+    // the authored order supplied by the caller.
+    const moreSpecific =
+      nearest &&
+      distance === shortest &&
+      intervalKind(nearest.interval) === 'open-ended' &&
+      intervalKind(subject.interval) !== 'open-ended';
+    if (distance <= maxDistance && (distance < shortest || moreSpecific)) {
       nearest = subject;
       shortest = distance;
     }

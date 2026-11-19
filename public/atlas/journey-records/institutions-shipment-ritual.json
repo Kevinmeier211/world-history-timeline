@@ -1,6 +1,6 @@
 {
   "journey": "institutions-shipment-ritual",
-  "revision": "8a7058aba180db331da8d91bd960c2605a0b85afd64c0f4637ca7a3f775a53e3",
+  "revision": "091ebd18f98b49bc69b9d7698d6376515a2c6ba7a15b5a8bd13daa8d8e81a986",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "Which claim respects the different records?",
     "options": [
       {
-        "text": "The wreck, proxy and ritual objects support different arguments; each needs contextual evidence to identify particular people, decisions or routes.",
+        "text": "The wreck and climate evidence together identify the disaster that ended both Hittite and Shang rule.",
+        "supported": false,
+        "feedback": "The wreck predates the severe drought interval, and the conventional Shang endpoint is later. Establishing a causal relationship requires more than aligning dates."
+      },
+      {
+        "text": "A wreck’s cargo, a climate proxy and a museum attribution answer different kinds of question.",
         "supported": true,
-        "feedback": "Yes. A recovered association, moisture proxy and museum attribution are different kinds of knowledge. Match the inference to the source and preserve its limits."
+        "feedback": "The excavated cargo, measured climate proxy and attributed ritual object have distinct evidentiary roles. Particular routes, decisions and identities need additional links."
       },
       {
-        "text": "The measured drought proves the Uluburun ship sank and Shang society ended in the same worldwide event.",
+        "text": "The catalogue’s possible Anyang attribution has the same status as the excavated position of the wreck.",
         "supported": false,
-        "feedback": "The wreck is earlier, Shang’s conventional endpoint is later, and the drought source cannot establish direct causation even for the Hittite transformation."
-      },
-      {
-        "text": "A possible Anyang attribution and a suggested tin source can both be treated as documented excavation findspots.",
-        "supported": false,
-        "feedback": "The documented wreck location is different from an inferred material origin or a qualified museum place attribution. Keep those labels separate."
+        "feedback": "The museum preserves uncertainty over Anyang. The excavated wreck has a recorded recovery site. Keep attribution and recovery location distinct."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Visible features, qualified attribution",
+    "object": "met-44781",
+    "text": "This bronze gong has a spout, handle and worked animal forms. The museum dates it to the thirteenth–eleventh century BCE and gives Henan Province, possibly Anyang. The catalogue does not establish an excavated tomb or named owner.",
+    "citations": [
+      {
+        "source": "met-44781",
+        "locator": "Description and Artwork Details; qualified place attribution"
+      }
+    ],
+    "notice": [
+      "Find the spout and handle.",
+      "Describe an animal form before interpreting its meaning."
+    ],
+    "claimPrompt": "Use the spout and handle to explain a possible action. What remains uncertain about its owner or findspot?",
+    "returnPrompt": "Name a record that could establish a secure find context.",
+    "feedback": "Visible features support a discussion of pouring. Cultural attribution and a qualified place are different from documented excavation or identification of an owner."
   }
 }

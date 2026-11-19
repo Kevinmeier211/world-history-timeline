@@ -3,7 +3,14 @@ import { formatYear } from '../lib/years';
 import { locationQuery, readBrowserLocation, type Location } from './navigation';
 
 export type ReadingTarget =
-  'title' | 'evidence' | 'context' | 'object' | 'journey' | 'preview' | 'activity';
+  | 'title'
+  | 'evidence'
+  | 'context'
+  | 'object'
+  | 'journey'
+  | 'preview'
+  | 'activity'
+  | 'passage';
 
 const selectors: Record<ReadingTarget, string> = {
   title: '[data-reading-title]',
@@ -13,9 +20,17 @@ const selectors: Record<ReadingTarget, string> = {
   journey: '[data-journey-title]',
   preview: '.story-preview h2',
   activity: '.family-start > summary',
+  passage: '[data-reading-passage]',
 };
 const browserLocation = () =>
   readBrowserLocation(window.location.search, window.location.hash);
+
+function readingTargetFor(location: Location): ReadingTarget {
+  if (location.destination !== 'explore' || location.compare) return 'title';
+  if (location.evidence) return 'evidence';
+  if (location.section) return 'passage';
+  return location.journey ? 'journey' : 'title';
+}
 
 interface ReadingPosition {
   x: number;
@@ -53,6 +68,7 @@ export function useAtlasNavigation(ready: boolean) {
   const [location, setLocation] = useState(browserLocation);
   const [yearText, setYearText] = useState(() => formatYear(browserLocation().year));
   const locationKey = useRef(locationQuery(location));
+  const locationHash = useRef(window.location.hash);
   const positions = useRef(new Map<string, ReadingPosition>());
   const routes = useRef(new Map<string, ReadingPosition>());
   const entryKey = useRef<string | null>(null);
@@ -62,13 +78,7 @@ export function useAtlasNavigation(ready: boolean) {
   const frame = useRef<number | null>(null);
   const refineControls = useRef<HTMLDetailsElement>(null);
   const readingTarget = useRef<ReadingTarget | null>(
-    location.journey
-      ? 'journey'
-      : location.subject
-        ? location.evidence
-          ? 'evidence'
-          : 'title'
-        : null,
+    location.journey || location.subject ? readingTargetFor(location) : null,
   );
 
   const cancelPendingFocus = useCallback(() => {
@@ -187,19 +197,26 @@ export function useAtlasNavigation(ready: boolean) {
     const pop = () => {
       const restored = browserLocation();
       const key = locationQuery(restored);
-      // Same-route anchors retain their native focus and scroll behavior.
       const entry = ensureEntry();
+      const hash = window.location.hash;
+      const anchorChanged = hash !== locationHash.current;
+      locationHash.current = hash;
+      // Native fragments can create their own history entry on the same route.
+      if (key === locationKey.current && anchorChanged) {
+        entryKey.current = entry;
+        pointerOrigin.current = null;
+        cancelPendingFocus();
+        readingTarget.current = null;
+        restoration.current = null;
+        return;
+      }
       if (key === locationKey.current && entry === entryKey.current) return;
       entryKey.current = entry;
       pointerOrigin.current = null;
       cancelPendingFocus();
       locationKey.current = key;
       restoration.current = positions.current.get(entry) ?? null;
-      readingTarget.current = restored.evidence
-        ? 'evidence'
-        : restored.journey
-          ? 'journey'
-          : 'title';
+      readingTarget.current = readingTargetFor(restored);
       setLocation(restored);
       setYearText(formatYear(restored.year));
     };
@@ -275,8 +292,12 @@ export function useAtlasNavigation(ready: boolean) {
               ? 'object'
               : next.view !== previous.view && next.view === 'world'
                 ? 'context'
-                : 'title'
-          : 'title';
+                : next.section
+                  ? 'passage'
+                  : 'title'
+          : next.destination === 'explore' && next.section && !next.compare
+            ? 'passage'
+            : 'title';
       if (replace || query === locationKey.current)
         window.history.replaceState(window.history.state, '', query);
       else {
@@ -285,6 +306,7 @@ export function useAtlasNavigation(ready: boolean) {
         entryKey.current = id;
       }
       locationKey.current = query;
+      locationHash.current = window.location.hash;
       setLocation({ ...next });
       setYearText(formatYear(next.year));
     },
@@ -292,8 +314,10 @@ export function useAtlasNavigation(ready: boolean) {
   );
 
   useEffect(() => {
-    if (window.location.hash && location.legacy)
+    if (window.location.hash && location.legacy) {
       window.history.replaceState(window.history.state, '', locationQuery(location));
+      locationHash.current = window.location.hash;
+    }
   }, [location]);
 
   const requestReadingTarget = useCallback(

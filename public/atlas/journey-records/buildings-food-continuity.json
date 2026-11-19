@@ -1,6 +1,6 @@
 {
   "journey": "buildings-food-continuity",
-  "revision": "0d4ed5236fc6e50128ff0d57e8b37cbcc2f6ad8f637f6c15d0bd6dd48d053fe0",
+  "revision": "3813c9b3ced84ee2fb51c83eb1642e1e3acf955ef9e8ff5ecec652460e0adc64",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "Which explanation uses the supplied Pueblo Bonito plan carefully?",
     "options": [
       {
-        "text": "Its drawn room groupings can be compared with archaeological descriptions of building and habitation; the later sheet does not identify every ancient occupant.",
+        "text": "Use the plan’s publication date to assign most of the depicted rooms to the same building episode.",
+        "supported": false,
+        "feedback": "The date belongs to the record of the ruins. The rooms have construction and use histories that need dating evidence from the site itself."
+      },
+      {
+        "text": "Compare the 1850 room groupings with archaeology to investigate building and habitation in earlier phases.",
         "supported": true,
-        "feedback": "The 1850 plan records visible ruins through a particular observer. Separate archaeological evidence can help explain work and use without treating the sheet as a complete occupied phase."
+        "feedback": "The 1850 plan records visible ruins at a later date. Excavation and architectural study can help relate its drawn features to distinct construction and habitation phases."
       },
       {
-        "text": "Every room shown was built and occupied at the same time in 1850.",
+        "text": "Treat circular features on this plan and another site as evidence of a single governing institution.",
         "supported": false,
-        "feedback": "Publication in 1850 dates the record. The plan does not establish one simultaneous ancient construction or occupation event."
-      },
-      {
-        "text": "A similar circular feature elsewhere proves that the same governing institution organized both sites.",
-        "supported": false,
-        "feedback": "A resemblance invites a question. A particular institutional connection needs separately dated and associated evidence."
+        "feedback": "The repeated shape supports comparison. An institutional link would need contextual evidence that securely connects the two sites and their use of those features."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A later drawing, a question about work",
+    "object": "chaco-plan-1850",
+    "text": "This plan was published in 1850 as a record of ruins at Pueblo Bonito. Rows of room marks surround an open space, with broken areas on one side. Its small labels are the recorder’s words. It does not show every room occupied at one ancient moment.",
+    "citations": [
+      {
+        "source": "chaco-plan-1850",
+        "locator": "Inspected source plan and file record"
+      }
+    ],
+    "notice": [
+      "Find an open space and a row of room marks.",
+      "Point to an area the drawing shows as broken or ruined."
+    ],
+    "claimPrompt": "Describe a visible relationship. What other evidence would help explain building, storing food or living in these spaces?",
+    "returnPrompt": "Return with a new question about how people built, provisioned or maintained a place.",
+    "feedback": "The drawing supports observations about its room marks, open space and recorded ruins. Explaining particular workers, food stores, room uses and ancient dates requires additional evidence."
   }
 }

@@ -1,6 +1,6 @@
 {
   "journey": "machines-work",
-  "revision": "b3991bd361dc3828413c0013b8452464de745b2a04a747b73dc4720d71aac534",
+  "revision": "2380612eb06b29009bd61689d565f832d6b16ba1e2acfba871a0ca276415f96f",
   "stops": [
     {
       "index": 0,
@@ -18,15 +18,38 @@
     "prompt": "What can the Hine image and caption establish most directly?",
     "options": [
       {
-        "text": "A particular photographed setting and Hine’s recorded account of an overseer’s response.",
-        "supported": true,
-        "feedback": "The photograph and caption have different evidentiary roles. Hours, age and prevalence need further records."
+        "text": "The machines in the photograph give enough information to reconstruct this worker’s daily hours.",
+        "supported": false,
+        "feedback": "Photographed machinery establishes the setting. A shift record, inspection report or testimony would be needed to establish hours."
       },
       {
-        "text": "Every child in every factory worked exactly the same hours.",
+        "text": "The photograph records a particular setting, and the caption reports the overseer’s response.",
+        "supported": true,
+        "feedback": "The image shows a young figure and machinery. Hine’s caption gives his account of the conversation. Work hours, age and prevalence each need further evidence."
+      },
+      {
+        "text": "Hine’s caption establishes an employment history for the child depicted beside the machinery.",
         "supported": false,
-        "feedback": "One image cannot establish a universal quantity or experience."
+        "feedback": "The caption preserves a reported exchange. To reconstruct an employment history, seek records dated to the child’s time in that workplace."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A photograph and a caption",
+    "object": "loc-hine",
+    "text": "Lewis Hine made this photograph on 3 December 1908. His caption supplies information and reports an overseer’s denial. The image and written report have different evidentiary roles; age, hours and pay cannot all be read from the photograph.",
+    "citations": [
+      {
+        "source": "hine",
+        "locator": "Photograph LC-DIG-nclc-01451; caption card, Hine 358"
+      }
+    ],
+    "notice": [
+      "Describe the person’s position beside the machinery.",
+      "Name something the caption adds."
+    ],
+    "claimPrompt": "Separate one visible observation from one question about age, hours or pay that needs another record.",
+    "returnPrompt": "Name a record that could help answer your question.",
+    "feedback": "The photograph records a scene; Hine’s caption reports more. Neither one scene nor its caption measures conditions for every worker."
   }
 }

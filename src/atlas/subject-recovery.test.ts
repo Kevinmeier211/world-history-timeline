@@ -7,6 +7,7 @@ import {
   renderHook,
   screen,
   waitFor,
+  within,
 } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { Dossier, useSubject } from './Dossier';
@@ -149,7 +150,7 @@ it('retries only the failed comparison side and holds focus on the comparison ti
       ? Promise.resolve(subject(id, true))
       : Promise.reject(new Error('Failed to fetch')),
   );
-  render(
+  const { container } = render(
     createElement(Compare, {
       corpus,
       left: 'alpha',
@@ -162,10 +163,14 @@ it('retries only the failed comparison side and holds focus on the comparison ti
   const button = await screen.findByRole('button', {
     name: 'Retry beta subject reading',
   });
+  const roster = within(container.querySelector<HTMLElement>('.compare-roster')!);
+  expect(roster.getByRole('heading', { name: 'alpha subject' })).toBeVisible();
+  expect(roster.getByRole('heading', { name: 'beta subject' })).toBeVisible();
+  fireEvent.click(screen.getByText('Case background, places and objects'));
   expect(screen.getByText('alpha available summary')).toBeVisible();
   expect(screen.getByText('beta available summary')).toBeVisible();
   expect(
-    screen.queryByText(/current dossiers do not support the same comparison dimension/),
+    screen.queryByText(/This pair supports a comparison of dates and places/),
   ).toBeNull();
   vi.mocked(loadSubject).mockReturnValueOnce(pending.promise);
   fireEvent.click(button);
@@ -179,6 +184,9 @@ it('retries only the failed comparison side and holds focus on the comparison ti
   ]);
   await act(async () => pending.resolve(subject('beta', true)));
   expect(screen.queryByRole('alert')).toBeNull();
+  expect(
+    screen.getByText(/This pair supports a comparison of dates and places/),
+  ).toBeVisible();
   expect(
     screen.getByRole('heading', { name: 'Compare without ranking' }),
   ).toHaveFocus();

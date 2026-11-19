@@ -132,18 +132,21 @@
         "items": [
           {
             "label": "Visible in this photograph",
+            "voice": "observation",
             "text": "A front-facing figure, patterned clothing and a supported vessel can be inspected.",
             "interpretation": "The view supplies evidence of carved form, not every side or an individual maker’s identity.",
             "citations": [{ "source": "met-309900", "locator": "Supplied image" }]
           },
           {
             "label": "A qualified museum attribution",
+            "voice": "catalogue-paraphrase",
             "text": "The catalogue associates the work with the court of Benin (?) and a conventionally named master.",
             "interpretation": "Keep the question mark and conventional name; neither is a signed workshop record.",
             "citations": [{ "source": "met-309900", "locator": "Artist and culture" }]
           },
           {
             "label": "A later historical context",
+            "voice": "paraphrase",
             "text": "The 1897 invasion changed Benin and displaced court objects.",
             "interpretation": "That event alone cannot establish the route of this particular export ivory.",
             "citations": [
@@ -377,6 +380,7 @@
         "items": [
           {
             "label": "An excavated fragment has a context to investigate",
+            "voice": "paraphrase",
             "text": "The Point Reyes account associates porcelain finds with a 1595 wreck and Coast Miwok village contexts, while keeping a separate Drake-deposit suggestion tentative.",
             "interpretation": "Context can support a particular connection without recovering every use, owner or cargo item. A proposed ceremonial or practical interpretation is not automatically a demonstrated function for each fragment. The selected Mexican jar is much later.",
             "citations": [
@@ -392,6 +396,7 @@
           },
           {
             "label": "A reported wage is not proof of payment or consent",
+            "voice": "paraphrase",
             "text": "Pineda identifies skilled tasks and pay schedules but also reports arrears and people leaving. Fajardo describes burdens on royal workers and their communities.",
             "interpretation": "The complaints expose relationships behind shipbuilding. Their authors serve colonial government, not a neutral survey of workers. Fajardo’s distinction for smaller private regional ships cannot be transferred to every oceanic vessel or taken as proof of enforcement.",
             "citations": [
@@ -403,6 +408,7 @@
           },
           {
             "label": "A later Mexican jar is not a recovered shipment",
+            "voice": "observation-and-paraphrase",
             "text": "The supplied photograph shows patterned panels and floral forms. The Met identifies Mexican tin-glazed earthenware, ca. 1680–1700, accession 11.87.36.",
             "interpretation": "Surface arrangement is observable; date, material and geography use catalogue research. Neither establishes its buyer, original contents or voyage. The date alone prevents putting it aboard the San Agustín in 1595.",
             "citations": [
@@ -604,6 +610,7 @@
         "items": [
           {
             "label": "The painting arranges shelter; the catalogue identifies the story",
+            "voice": "observation-and-paraphrase",
             "text": "A raised arm, the overhead mountain, gathered people and cattle can be observed in the supplied image. The Met identifies Krishna sheltering the villagers of Braj from Indra’s rain.",
             "interpretation": "Visible arrangement supports a claim about how an image tells a story. Identifying that sacred narrative uses the catalogue. Neither supplies an event year, eyewitness testimony, the painter’s name or a census of people living near a Mughal court.",
             "citations": [
@@ -615,6 +622,7 @@
           },
           {
             "label": "Working labels can reveal a division of skill",
+            "voice": "paraphrase",
             "text": "Rice’s abstract identifies marginal ascriptions that distinguish designer and colourist capacities. The V&A explains corresponding design/colour roles in another Akbarnama manuscript.",
             "interpretation": "These sources support an account of divided and collaborative work. They do not authorize attaching that other manuscript’s named hands to this folio. Rice’s full PDF was inaccessible, so the network charts and dataset were not inspected or reconstructed.",
             "citations": [
@@ -630,6 +638,7 @@
           },
           {
             "label": "A prefatory argument connects inquiry with rule",
+            "voice": "paraphrase",
             "text": "Pye’s selected introduction discusses Abu al-Fazl’s 1587 preface as framing the translation through religious truth and Akbar’s sovereign authority.",
             "interpretation": "That is an attributed interpretation of an elite text’s purpose. It helps explain language politics and patronage, rather than establishing universal tolerance, every reader’s response or present-day approval of a ruler. The original Persian preface was not independently translated here.",
             "citations": [
@@ -877,6 +886,7 @@
         "items": [
           {
             "label": "An order exposes a policy, not every experience",
+            "voice": "paraphrase",
             "text": "The archive transcribes the council’s 24 April 1621 advice to remove named communities and presents Coen’s 6 May report about forcing opponents out through hunger.",
             "interpretation": "The record supports a conclusion about official intentions and the means proposed. It does not prove that every instruction occurred exactly as written or provide the households’ own testimony. The archive identifies that imbalance in its collection.",
             "citations": [
@@ -888,6 +898,7 @@
           },
           {
             "label": "A claim of control does not erase continuing communities",
+            "voice": "paraphrase",
             "text": "The PALA account contrasts colonial claims of near-total destruction with later records of Bandanese people maintaining communities, trade and political contacts outside the islands.",
             "interpretation": "Following later evidence changes a story that would end in 1621. It establishes continuing activity without tracing each family’s migration, settling one population total or reconstructing a universal route.",
             "citations": [
@@ -896,6 +907,7 @@
           },
           {
             "label": "A dated public statement is a modern source in its own right",
+            "voice": "paraphrase",
             "text": "The 8 May 2021 authors identify themselves as descendants of Wandan living in Banda Ely-Elat and address a protest to Hoorn about the public commemoration of Coen.",
             "interpretation": "This is evidence of these signatories’ self-identification, grievances and intended audience. Their voice need not stand for every Bandanese person, and their historical estimates are not adopted as a verified census. Reading a public statement does not confer permission to copy restricted traditions or claim community approval.",
             "citations": [
@@ -1083,6 +1095,7 @@
         "items": [
           {
             "label": "A leader’s letter is an argument to a recipient",
+            "voice": "paraphrase",
             "text": "The 1797 Vincent letter seeks advocacy with the French Directory, contests racist allegations and affirms attachment to France.",
             "interpretation": "It supplies a particular political position at that date. It is not the later Directory letter, a universal statement of formerly enslaved people’s views or evidence that independence was every insurgent’s fixed objective in 1791.",
             "citations": [
@@ -1094,6 +1107,7 @@
           },
           {
             "label": "An abolition clause coexists with work regulation",
+            "voice": "paraphrase",
             "text": "Article 3 of the 1801 constitution prohibits slavery; articles 14–16 protect continuing cultivation and empower regulation of cultivators’ movement.",
             "interpretation": "The combination reveals a governing project and a tension within freedom. It does not establish consent, actual payments or identical enforcement on every estate.",
             "citations": [
@@ -1102,6 +1116,7 @@
           },
           {
             "label": "The act’s recorded agreement has a defined group",
+            "voice": "paraphrase",
             "text": "The modern French transcription identifies assembled generals as swearing the 1804 independence oath. Scholarship separately describes the official printed packet.",
             "interpretation": "Recorded unanimity in that assembly does not establish a population-wide vote. The printed version, manuscript copies, modern transcription and lost manuscript stage must not be treated as one physical object.",
             "citations": [
@@ -1341,6 +1356,7 @@
         "items": [
           {
             "label": "Separate tasks within an official image",
+            "voice": "catalogue-paraphrase",
             "text": "The Met distinguishes drawing the standard tughra from illuminating selected imperial documents.",
             "interpretation": "An image can represent one ruler through several people’s work. This does not identify every draughtsman or illuminator, or show that all recipients understood the writing.",
             "citations": [
@@ -1352,6 +1368,7 @@
           },
           {
             "label": "A name belongs to its recorded object",
+            "voice": "catalogue-paraphrase",
             "text": "The British Museum identifies Musli and AH 956/1549 through its account of a separate lamp’s inscription; the selected dish’s record names no maker.",
             "interpretation": "The lamp makes one decorator visible. Similar place, period or ornament does not transfer his signature to an unsigned vessel or prove that he performed every manufacturing task.",
             "citations": [
@@ -1364,6 +1381,7 @@
           },
           {
             "label": "Production can leave unfinished things",
+            "voice": "paraphrase",
             "text": "Excavation authors describe firing equipment, defective pieces and semi-finished tiles, while the material study examines samples and uses modern replication.",
             "interpretation": "These records make production questions testable. They do not locate this dish in a particular kiln, recover every working condition or turn a modern experiment into a complete ancient instruction.",
             "citations": [
@@ -1562,6 +1580,7 @@
         "items": [
           {
             "label": "An attractive surface is not a workshop address",
+            "voice": "observation-and-paraphrase",
             "text": "The photograph shows repeated curving forms, a central field and borders. The catalogue identifies silk pile, metal-wrapped thread and an Iranian type once wrongly called Polonaise.",
             "interpretation": "Visible arrangement can be checked in the image. Material, attribution and collecting history require the catalogue. Several centres are named for the type; this does not establish an Isfahan address, Armenian maker, named buyer or exact export route for accession 50.190.5.",
             "citations": [
@@ -1573,6 +1592,7 @@
           },
           {
             "label": "A translated disagreement reveals coordination",
+            "voice": "paraphrase",
             "text": "Tajiryan presents a 1700 exchange between Herapet di Martin and Amirbēk di Vardan concerning turquoise prices and obtaining supplies.",
             "interpretation": "The particular exchange makes negotiation and information visible. It is a gem-trading example, not a carpet shipment or an account of every Julfan firm. The selected paper and translation were consulted; the original Armenian archive was not independently collated.",
             "citations": [
@@ -1584,6 +1604,7 @@
           },
           {
             "label": "A later letter offers a particular household perspective",
+            "voice": "paraphrase",
             "text": "The UCLA account supplies translated passages from Anna Khatoon’s family letter, including greetings, a request for her husband’s safe return and the date rendered as 9 August 1747.",
             "interpretation": "Its later date matters: this is outside the atlas case, not eyewitness evidence for 1604. One letter cannot stand for every woman, household or displaced person. No independent translation, calendar conversion or explanation of the enclosed hair’s purpose was established here.",
             "citations": [
@@ -1816,6 +1837,7 @@
         "items": [
           {
             "label": "The selected folio and its catalogue",
+            "voice": "observation-and-paraphrase",
             "text": "The catalogue distinguishes an older poem, likely copying in Herat and later painting probably in Bukhara. The visible page brings writing, figures and patterned surfaces into one composition.",
             "interpretation": "An image can support observations about represented goods and artistic choices. Its architecture is not a measured Bukharan house or madrasa, and its reception is not evidence of every household’s experience.",
             "citations": [
@@ -1827,6 +1849,7 @@
           },
           {
             "label": "Restoration is a dated activity",
+            "voice": "paraphrase",
             "text": "The architectural account gives 1417 for the Ulugh Beg madrasa’s construction and 1585 for restoration, alongside a description of its courtyard, cells, classroom and mosque.",
             "interpretation": "A building can combine older design with later care. The restoration date does not date every surviving component or prove an unchanged curriculum. This is evidence of an institution continuing through work on material fabric.",
             "citations": [
@@ -1838,6 +1861,7 @@
           },
           {
             "label": "Resources supported people as well as structures",
+            "voice": "paraphrase",
             "text": "McChesney’s endowment analysis connects property income with institutional functions and employees, while also identifying the family’s interests in preserving its position.",
             "interpretation": "Funding helps explain how a foundation could continue after its construction. The selected analysis does not establish equal benefit or reveal every obligation; it should be compared with household and worker testimony when such evidence becomes available.",
             "citations": [
@@ -2029,6 +2053,7 @@
         "items": [
           {
             "label": "A mirror and fitted storage support a practical question",
+            "voice": "observation-and-paraphrase",
             "text": "The photographs show outer birds and flowers, a mirror and an empty fitted drawer. The catalogue connects the compartments with a dressing set.",
             "interpretation": "An observation about shapes can be checked in the supplied images. Intended use needs the catalogue. The photographed empty drawer does not recover its original tools, owner or daily routine. The catalogue-described inner-lid gathering is not visible in these three views.",
             "citations": [
@@ -2040,6 +2065,7 @@
           },
           {
             "label": "A material name does not supply an exact recipe",
+            "voice": "paraphrase",
             "text": "The Met identifies painted and lacquered papier-maché and pasteboard. Columbia’s later bookbinding example explains a general relationship between support, varnish and limited protection.",
             "interpretation": "The catalogue supports the material identification; the comparison explains a possible function of surface protection. It does not establish this case’s exact layers, ingredients, pigments, condition or division of workshop labor.",
             "citations": [
@@ -2052,6 +2078,7 @@
           },
           {
             "label": "A favorable court memory has a particular speaker",
+            "voice": "paraphrase",
             "text": "Perry attributes a pleasant recollection of Karim Khan’s court to Donboli, a former hostage and guest who later wrote in a Qajar setting.",
             "interpretation": "The recollection can be evidence for how one observer remembered the court. It cannot establish that every worker prospered. The independent 1779 death and 1789 object dates also prevent assigning the later case to Karim Khan without separate provenance.",
             "citations": [
@@ -2280,6 +2307,7 @@
         "items": [
           {
             "label": "Shape the cedar",
+            "voice": "paraphrase",
             "text": "The Tribe’s public account describes hollowing a red-cedar log. This stage removes material, but the desired final width was not obtained simply by carving away every part of the sides.",
             "interpretation": "Material removal is one part of making. The source’s account of construction should not be assigned automatically to every object or household.",
             "citations": [
@@ -2291,6 +2319,7 @@
           },
           {
             "label": "Use heat to change the shape",
+            "voice": "paraphrase",
             "text": "Water and heated rocks supplied steam; the softened sides could be flared while retaining straight-grain strength. This explains a material decision in the account, not a measured procedure recovered from the later photograph.",
             "interpretation": "The reason for using heat concerns wood structure. No exact temperature, tool kit, timing or measured geometry is supplied here.",
             "citations": [
@@ -2302,6 +2331,7 @@
           },
           {
             "label": "Protect a part that wears",
+            "voice": "paraphrase",
             "text": "The account identifies hardwood gunwales laced to canoe sides found at Ozette. These protective strips took wear from paddling and could be replaced. Maintenance belongs alongside initial making.",
             "interpretation": "This passage specifically connects a replaceable protective part with Ozette finds. It does not identify the later photograph’s boat as an excavated specimen.",
             "citations": [
@@ -2485,6 +2515,7 @@
         "items": [
           {
             "label": "A visible cliff is not the entire archaeological landscape",
+            "voice": "observation-and-paraphrase",
             "text": "The modern photograph shows rock, grassland and a path. UNESCO separately identifies drive lanes, layered deposits and processing camps.",
             "interpretation": "The photograph can orient a viewer. It cannot by itself identify an ancient drive lane, expose buried layers or establish who used the site at every date.",
             "citations": [
@@ -2494,6 +2525,7 @@
           },
           {
             "label": "Processing has its own sequence and resources",
+            "voice": "paraphrase",
             "text": "The collaborative camp account distinguishes quick processing and drying from the time-consuming preparation of hides, and relates the camp to water and fuel.",
             "interpretation": "This explains practical dependencies missing from a cliff-only story. It is a public teaching account rather than a labor census, exact recipe or individual witness to a dated event.",
             "citations": [
@@ -2509,6 +2541,7 @@
           },
           {
             "label": "An experiment keeps its modern conditions",
+            "voice": "paraphrase",
             "text": "Brink’s selected account concerns bone/grease experiments involving Hazel Big Smoke, cattle bones and modern tools.",
             "interpretation": "The method can test practical interpretations. Replacing its materials or omitting the modern conditions would overstate what it establishes about every historical hunt.",
             "citations": [{ "source": "hsi-brink", "locator": "Printed pp.195–198" }]
@@ -2702,6 +2735,7 @@
         "items": [
           {
             "label": "A teaching tool is not an accessioned ancient implement",
+            "voice": "paraphrase",
             "text": "The NPS guide identifies a shoulder-blade hoe and digging stick, and describes women’s work producing crops for use and trade.",
             "interpretation": "Read materials and form with the account of work. The illustration does not supply a particular maker, exact production date, findspot or an unchanged division of labor for every household.",
             "citations": [
@@ -2713,6 +2747,7 @@
           },
           {
             "label": "A named woman describes permission and adaptable practice",
+            "voice": "paraphrase",
             "text": "Maxi´diwiac’s later recollections describe neighbors’ garden boundaries, permission and flexible periods of resting fields.",
             "interpretation": "These are particular remembered arrangements, mediated through translation and editing. They should not become a timeless land law or direct evidence for every Big Hidatsa garden before 1845.",
             "citations": [
@@ -2724,6 +2759,7 @@
           },
           {
             "label": "Relocation changes the setting without ending the people",
+            "voice": "paraphrase",
             "text": "Big Hidatsa’s selected occupation ends in 1845. MHA separately describes Like-a-Fishhook and the later Garrison Dam relocations.",
             "interpretation": "An occupation endpoint, a dam-construction milestone and household relocation are different changes. Keeping their dates separate prevents a vanished-people story and preserves the work of continuity.",
             "citations": [
@@ -2921,6 +2957,7 @@
         "items": [
           {
             "label": "Two groups of possible calendar placements",
+            "voice": "observation-and-paraphrase",
             "text": "Figure 2 shows short-lived plant-sample models with separated groups near 1500 and 1600. Panel (a) uses an internal sequence. Panel (b) treats the samples as one phase.",
             "interpretation": "The figure compares alternative placements. It does not count residents, show continuous occupation across the gap or present the paper’s later constrained result.",
             "citations": [
@@ -2932,6 +2969,7 @@
           },
           {
             "label": "A preferred range retains its qualification",
+            "voice": "paraphrase",
             "text": "The paper prefers a later placement using further constraints. Its abstract and end Discussion attach different probability descriptions to 1595–1626.",
             "interpretation": "The existing case preserves the range and the disagreement without claiming exact founding/abandonment years or one settled confidence percentage. The raw models were not rerun for this atlas.",
             "citations": [
@@ -2943,6 +2981,7 @@
           },
           {
             "label": "A public account explains social relationships",
+            "voice": "paraphrase",
             "text": "The Nation’s public family section connects historic longhouses with families, clans and knowledge transmission.",
             "interpretation": "This is an attributed present account with its own purpose. Neither its public availability nor a licence on a research figure supplies community approval of this atlas or authority over every cultural meaning.",
             "citations": [
@@ -3148,6 +3187,7 @@
         "items": [
           {
             "label": "Two actions within one archival object",
+            "voice": "paraphrase",
             "text": "IDA identifies the 1794 treaty and21 January 1795 ratification in the same archival file. The supplied recto contains treaty text, names/seals and lower ratification.",
             "interpretation": "The visible form and metadata support a sequence of documentary actions. They do not prove implementation or merge negotiation, signing and ratification into one date.",
             "citations": [
@@ -3159,6 +3199,7 @@
           },
           {
             "label": "A prescribed allowance and an attributed continuing practice",
+            "voice": "paraphrase",
             "text": "Article VI prescribes purchases and support for skilled workers. The Oneida Indian Nation reports annual cloth and describes its meaning to the Nation.",
             "interpretation": "A text specifies a commitment; a particular Nation’s account reports a continuing practice. The latter is not an independent every-year audit, proof of all land commitments or evidence of one uniform experience across the Confederacy.",
             "citations": [
@@ -3174,6 +3215,7 @@
           },
           {
             "label": "A participant describes a specific return",
+            "voice": "paraphrase",
             "text": "Chief Irving Powless Jr.’s account dated 21 October 1989 describes an agreement in Albany, preparation at Onondaga and the arrival of returned belts.",
             "interpretation": "This offers named, situated testimony about custody work. It neither supplies the unconsulted transfer agreement nor authorizes recreating ceremonies or interpreting every belt without its keepers.",
             "citations": [
@@ -3777,7 +3819,14 @@
         "Southeast Asia/Oceania": {
           "status": "researched",
           "reason": "Banda and Manila represent different roles in ocean networks. Oceania is not covered by a dossier in this pack.",
-          "subjects": ["banda-1621", "manila-network"]
+          "subjects": ["banda-1621", "manila-network"],
+          "passages": [
+            {
+              "subject": "manila-network",
+              "section": "Moving goods required several kinds of work",
+              "label": "The Manila–Acapulco galleon trade"
+            }
+          ]
         }
       },
       "investigations": [
@@ -3882,19 +3931,19 @@
         "prompt": "Which account best respects both the silk evidence and the history of New Julfa?",
         "options": [
           {
-            "text": "Luxury production involved several forms of work, and New Julfa’s later commercial importance does not make the 1604 deportation voluntary.",
+            "text": "The later success of merchants in New Julfa shows that their community negotiated the move in advance.",
+            "supported": false,
+            "feedback": "Later commercial prominence tells us about conditions after settlement. The 1604 record directly documents forced relocation."
+          },
+          {
+            "text": "The carpet’s older Polonaise label is the strongest evidence that its workshop was in Poland.",
+            "supported": false,
+            "feedback": "The collection record traces that older attribution and discusses Iranian production centers. The specific workshop for this piece remains unresolved."
+          },
+          {
+            "text": "Different skills made luxury silk possible, and records separately document New Julfa’s forced relocation.",
             "supported": true,
-            "feedback": "The workshop account identifies multiple producers and skills. Ghougassian separately documents forced relocation, later settlement and unequal privileges."
-          },
-          {
-            "text": "A beautiful carpet proves everyone involved was prosperous and free to move.",
-            "supported": false,
-            "feedback": "An object’s quality does not establish its makers’ freedom or the conditions of every worker. The documented deportation directly challenges that inference."
-          },
-          {
-            "text": "The name Polonaise proves the carpet was woven in Poland.",
-            "supported": false,
-            "feedback": "The catalogue explains the older misattribution and identifies Iranian production centers, while leaving this individual carpet’s precise workshop unresolved."
+            "feedback": "The workshop account identifies multiple kinds of work. Records of deportation and settlement establish the terms under which the community moved."
           }
         ],
         "citations": [
@@ -3967,19 +4016,19 @@
         "prompt": "What can the supplied Bukhara manuscript photograph and its catalogue establish?",
         "options": [
           {
-            "text": "The arrangement is visible; the catalogue distinguishes likely copying and painting stages, with qualified places and dates.",
+            "text": "We can see the arrangement. The catalogue proposes distinct copying and painting dates and places.",
             "supported": true,
-            "feedback": "Looking and catalogue research supply different evidence. The literary scene does not become a record of every household or worker."
+            "feedback": "Visible elements answer an observation question. The catalogue separately explains qualified stages of book production."
           },
           {
-            "text": "The reception shows exactly how every household lived and obtained water.",
+            "text": "The illustrated reception supplies enough evidence to reconstruct how water reached households in the city.",
             "supported": false,
-            "feedback": "A selected literary scene cannot establish universal living conditions. Water supply and access require other records."
+            "feedback": "This manuscript page presents a selected literary scene. Water access and household practice can be studied with independent records."
           },
           {
-            "text": "A manuscript painted in Bukhara proves the three selected objects travelled together.",
+            "text": "Painting this manuscript in Bukhara identifies the shared point of exchange for all three selected objects.",
             "supported": false,
-            "feedback": "A catalogue attribution does not supply a documented shipment or contact among these objects."
+            "feedback": "An individual work’s attribution establishes a plausible setting. A common exchange needs shipment or provenance evidence connecting the specific pieces."
           }
         ],
         "citations": [
@@ -4037,19 +4086,19 @@
         "prompt": "Which conclusion is supported by these particular sources?",
         "options": [
           {
-            "text": "The records have distinct dates and purposes; none identifies this Mexican jar with the 1726 consignment or connects the two cases by one route.",
+            "text": "The overlap between the jar’s date and the trading period places it in the 1726 shipment in the register.",
+            "supported": false,
+            "feedback": "The register identifies a shipment. Tying the accession to that cargo would take an object-specific association."
+          },
+          {
+            "text": "Read the jar’s catalogue, the shipping register and the Banda records as distinct sources with their own dates.",
             "supported": true,
-            "feedback": "The catalogue identifies the jar, the register documents a particular consignment and Banda’s records expose colonial purposes. A documented association is needed before assigning an object or person to a particular movement."
+            "feedback": "The catalogue identifies the object. The register documents a particular consignment. The Banda records help investigate a different place and set of actions."
           },
           {
-            "text": "Because the jar’s date falls within the longer Pacific-trade period, the selected register establishes its voyage.",
+            "text": "The company report supplies the account of how Bandanese families experienced and responded to the campaign.",
             "supported": false,
-            "feedback": "Chronological overlap does not identify an accession in a register. This jar’s catalogue and the selected entry do not supply that association."
-          },
-          {
-            "text": "The 1621 company records supply the experience of every Bandanese household and show that Bandanese history ended with the campaign.",
-            "supported": false,
-            "feedback": "The official perspective leaves other voices harder to recover. Later records and attributed living claims establish continuing histories without becoming a complete account of every household."
+            "feedback": "Company records reveal its perspective. To understand those subjected to its actions, seek evidence that brings in those people’s experiences."
           }
         ],
         "citations": [

@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "npm run content:build && tsc -b && vite build",
+    "build:release": "python3 scripts/redesign/print-release.py build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty false --noEmit",
     "lint": "eslint . && prettier --check .",
@@ -37,6 +38,9 @@
     "check:atlas": "npm run typecheck && npm run lint && npm run design:lint && npm run palette:check && npm run validate:atlas -- --complete && npm run test:atlas",
     "test:reading": "node scripts/redesign/reading-checks.mjs",
     "print:atlas": "node scripts/redesign/export-print.mjs",
+    "print:catalog": "node --import tsx scripts/completion/export-catalog.mjs",
+    "print:pack": "python3 scripts/redesign/print-release.py pack",
+    "print:verify": "python3 scripts/redesign/print-release.py verify",
     "preview:portable": "python3 scripts/redesign/precompress.py && python3 scripts/redesign/serve.py --root dist",
     "test:expansion": "node scripts/redesign/expansion-checks.mjs",
     "test:northern": "node scripts/redesign/expansion-checks.mjs northern",

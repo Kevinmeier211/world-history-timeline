@@ -10,6 +10,7 @@ import { loadRegionalSnapshots } from './data';
 import { regions } from './model';
 import { formatYear } from '../lib/years';
 import {
+  caseAtYearLabel,
   distanceFromInterval,
   includesYear,
   nearbyDateLabel,
@@ -40,6 +41,8 @@ export function WorldContext({
   showTimeline,
   pins,
   inDossier,
+  allHistory,
+  onTimePreview,
 }: {
   corpus: RuntimeCorpus;
   year: number;
@@ -53,6 +56,8 @@ export function WorldContext({
   showTimeline: (year: number, subject: string | null) => void;
   pins?: ComparePinControls;
   inDossier?: boolean;
+  allHistory?: boolean;
+  onTimePreview?: (year: number) => void;
 }) {
   const [viewYear, setViewYear] = useState(year);
   const [snapshotReadings, setSnapshotReadings] = useState<
@@ -124,9 +129,14 @@ export function WorldContext({
             Compare regional starting points. Shared dates do not establish contact.
           </p>
         </div>
-        <button onClick={() => showTimeline(viewYear, preview?.id ?? null)}>
-          ← Living timeline
-        </button>
+        <div className="exploration-heading-actions">
+          <button onClick={() => showTimeline(viewYear, preview?.id ?? null)}>
+            ← Living timeline
+          </button>
+          <a className="world-map-jump" href="#world-map">
+            Jump to map ↓
+          </a>
+        </div>
       </header>
       <TimeNavigator
         key={`${year}:${region}`}
@@ -134,9 +144,43 @@ export function WorldContext({
         year={year}
         region={region}
         goYear={goYear}
-        range={pack.displayWindow ?? { start: pack.start, end: pack.end }}
-        onPreview={setViewYear}
+        range={
+          allHistory
+            ? undefined
+            : (pack.displayWindow ?? { start: pack.start, end: pack.end })
+        }
+        onPreview={(nextYear) => {
+          setViewYear(nextYear);
+          onTimePreview?.(nextYear);
+        }}
       />
+      <div className="meanwhile-workbench" id="world-map" tabIndex={-1}>
+        <AtlasMap
+          key={`${viewYear}:${region}`}
+          subjects={points}
+          selected={preview?.id ?? null}
+          year={viewYear}
+          onSelect={(subject) => previewSubject(subject.id)}
+          onOpen={(subject) => openSubject(subject, undefined, viewYear)}
+          compact
+          relation={visibleRelation}
+          nearbyIds={points
+            .filter((s) => !snapshot.current.some((item) => item.id === s.id))
+            .map((s) => s.id)}
+        />
+        {preview && (
+          <aside className="meanwhile-preview" aria-label="Selected regional story">
+            <StoryPreview
+              key={preview.id}
+              corpus={corpus}
+              subject={preview}
+              year={viewYear}
+              openSubject={(subject, object) => openSubject(subject, object, viewYear)}
+              priority
+            />
+          </aside>
+        )}
+      </div>
       <section
         className="snapshot-orientation"
         aria-label="Historical context by region"
@@ -240,33 +284,6 @@ export function WorldContext({
             })}
         </div>
       </section>
-      <div className="meanwhile-workbench">
-        <AtlasMap
-          key={`${viewYear}:${region}`}
-          subjects={points}
-          selected={preview?.id ?? null}
-          year={viewYear}
-          onSelect={(subject) => previewSubject(subject.id)}
-          onOpen={openSubject}
-          compact
-          relation={visibleRelation}
-          nearbyIds={points
-            .filter((s) => !snapshot.current.some((item) => item.id === s.id))
-            .map((s) => s.id)}
-        />
-        {preview && (
-          <aside className="meanwhile-preview" aria-label="Selected regional story">
-            <StoryPreview
-              key={preview.id}
-              corpus={corpus}
-              subject={preview}
-              year={viewYear}
-              openSubject={(subject, object) => openSubject(subject, object, viewYear)}
-              priority
-            />
-          </aside>
-        )}
-      </div>
       {visibleRelation && (
         <section className="scope-note" aria-label="Evidence for the mapped connection">
           <h2>What supports this connection?</h2>
@@ -284,6 +301,7 @@ export function WorldContext({
         year={viewYear}
         rows={regionalFrames}
         cards={cards}
+        currentCases={snapshot.current}
         selected={preview?.id}
         previewSubject={previewSubject}
         pins={pins}
@@ -322,7 +340,7 @@ export function WorldContext({
                   <button key={s.id} onClick={() => openSubject(s)}>
                     <strong>{s.name}</strong>
                     <small>
-                      Includes {formatYear(viewYear)} · {s.interval.label}
+                      {caseAtYearLabel(s.interval, viewYear)} · {s.interval.label}
                     </small>
                     <span>{s.summary}</span>
                   </button>

@@ -1,6 +1,6 @@
 {
   "journey": "households-books-city-work",
-  "revision": "6981c0cc931bd5bb09ba52a2c86a03217f2db11960b3b7abedb2f2ba4b4cd322",
+  "revision": "e486621c75917d359f73ebcbcdd71d71c0ed7e43aef066303775ed75c9d9cbce",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "What can the supplied Bukhara manuscript photograph and its catalogue establish?",
     "options": [
       {
-        "text": "The arrangement is visible; the catalogue distinguishes likely copying and painting stages, with qualified places and dates.",
+        "text": "We can see the arrangement. The catalogue proposes distinct copying and painting dates and places.",
         "supported": true,
-        "feedback": "Looking and catalogue research supply different evidence. The literary scene does not become a record of every household or worker."
+        "feedback": "Visible elements answer an observation question. The catalogue separately explains qualified stages of book production."
       },
       {
-        "text": "The reception shows exactly how every household lived and obtained water.",
+        "text": "The illustrated reception supplies enough evidence to reconstruct how water reached households in the city.",
         "supported": false,
-        "feedback": "A selected literary scene cannot establish universal living conditions. Water supply and access require other records."
+        "feedback": "This manuscript page presents a selected literary scene. Water access and household practice can be studied with independent records."
       },
       {
-        "text": "A manuscript painted in Bukhara proves the three selected objects travelled together.",
+        "text": "Painting this manuscript in Bukhara identifies the shared point of exchange for all three selected objects.",
         "supported": false,
-        "feedback": "A catalogue attribution does not supply a documented shipment or contact among these objects."
+        "feedback": "An individual work’s attribution establishes a plausible setting. A common exchange needs shipment or provenance evidence connecting the specific pieces."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A book made in stages",
+    "object": "met-452671",
+    "text": "This photograph shows a painted manuscript page with seated and standing figures among patterned surfaces. The Met distinguishes likely copying in Herat from later illustration, probably in Bukhara. The older poem, copying and painting have separate dates. The literary scene does not represent every household.",
+    "citations": [
+      {
+        "source": "met-452671",
+        "locator": "Description; qualified production stages and supplied photograph"
+      }
+    ],
+    "notice": [
+      "Find two different patterned surfaces.",
+      "Point to a painted object that would require skilled work; keep its unseen maker unknown."
+    ],
+    "claimPrompt": "Describe a visible pattern. Which source identifies the likely copying and painting places?",
+    "returnPrompt": "Return with a question about a task or household the picture cannot explain.",
+    "feedback": "The arrangement is visible. The making stages and qualified places come from catalogue research. This literary scene does not identify every maker or household."
   }
 }

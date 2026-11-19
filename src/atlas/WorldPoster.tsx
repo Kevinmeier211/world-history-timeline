@@ -35,7 +35,7 @@ export function WorldPoster({ c, footer }: { c: Corpus; footer: ReactNode }) {
         <span>
           <i className="poster-marker-key" /> Short interval or single year
         </span>
-        <span>c. = approximate; full date qualifications are in the companion.</span>
+        <span>c. = approximate. Read the companion for each date’s limits.</span>
       </div>
       <div className="poster-axis">
         <strong>Region / time</strong>
@@ -125,10 +125,10 @@ export function WorldPoster({ c, footer }: { c: Corpus; footer: ReactNode }) {
         <section>
           <h2>Selection has limits</h2>
           <p>
-            These 25 anchors are not a complete list of societies. A case can cover an
-            object or event; a reference frame supplies a wider, defined context.
-            Overlap proves no contact. Regional rows locate examples, not political
-            borders or routes. Read the companion before making a historical claim.
+            These 25 anchors illustrate selected histories. A reference frame supplies
+            wider context. An estimated date gives a range for one event, and rival
+            dates record separate proposals. Undated cases have no mark. Look for
+            separate evidence of contact when dates overlap.
           </p>
         </section>
       </div>

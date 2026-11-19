@@ -9,6 +9,8 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator, printImagePath } from './print-image-path.mjs';
+import { reviewedMedia } from './reviewed-media-baseline.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -273,8 +275,8 @@ for (const previous of retained.media) {
   const media = c.media.find((media) => media.id === previous.id);
   assert.deepEqual(
     media,
-    previous,
-    'Original complete media record unchanged: ' + previous.id,
+    reviewedMedia(previous),
+    'Reviewed complete media record: ' + previous.id,
   );
   assert.ok(!media.annotations);
 }
@@ -532,9 +534,7 @@ try {
       await expect(inquiry.locator('[data-journey-title]')).toHaveText(
         journey.stops[i].title,
       );
-      await expect(
-        i ? inquiry.locator('[data-journey-title]') : page.locator('.dossier h1'),
-      ).toBeFocused();
+      await expect(inquiry.locator('[data-journey-title]')).toBeFocused();
       await expect(inquiry).toContainText(journey.stops[i].narrative);
       await ready(
         page,
@@ -582,7 +582,7 @@ try {
     for (const media of c.media.filter((m) => subject.objectIds.includes(m.id))) {
       const figure = page
         .locator('.reader-image')
-        .filter({ has: page.locator(`img[src$="${media.image}"]`) });
+        .filter({ has: printImageLocator(page, media.image) });
       await expect(figure).toContainText(media.date.label);
       await expect(figure).toContainText(media.caption);
       await expect(figure).toContainText(media.credit);
@@ -672,7 +672,7 @@ try {
     'New and existing C7 family sheets retain Letter bounds.',
   );
   const lead = c.media.find((m) => m.id === 'met-42549');
-  await expect(sheet.locator('img')).toHaveAttribute('src', lead.image);
+  await expect(sheet.locator('img')).toHaveAttribute('src', printImagePath(lead.image));
   await expect(sheet).toContainText(journey.familyEvidence.title);
   for (const key of ['text', 'claimPrompt', 'returnPrompt', 'feedback'])
     await expect(sheet).toContainText(journey.familyEvidence[key]);

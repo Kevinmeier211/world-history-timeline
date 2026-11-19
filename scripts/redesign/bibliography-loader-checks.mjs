@@ -82,7 +82,7 @@ async function healthy(width) {
   await expect(page.locator('.bibliography-status')).toHaveCount(0);
   const subjectId = await page.locator('.story-feature').getAttribute('data-subject');
   const source = citedSource(subjectId);
-  await page.getByRole('button', { name: 'Read this story →' }).click();
+  await page.getByRole('button', { name: 'Read this case →' }).click();
   await expect(page.locator('.dossier[data-reading-ready=true] h1')).toBeVisible();
   const notes = page.locator('.dossier .citations').first();
   await notes.locator('summary').click();
@@ -198,7 +198,7 @@ async function fault(width, name, body, options = {}) {
     await expect(page.locator('.story-gallery [data-context-title]')).toBeFocused();
   const subjectId = await page.locator('.story-feature').getAttribute('data-subject');
   const source = citedSource(subjectId);
-  await page.getByRole('button', { name: 'Read this story →' }).click();
+  await page.getByRole('button', { name: 'Read this case →' }).click();
   const notes = page.locator('.dossier .citations').first();
   await notes.locator('summary').click();
   await expect(notes.locator(`a[href="${source.url}"]`)).toContainText(source.title);

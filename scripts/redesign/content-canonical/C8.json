@@ -177,6 +177,7 @@
         "items": [
           {
             "label": "A statutory obligation describes what should happen",
+            "voice": "paraphrase",
             "text": "The Act empowers inspection and the keeping of employment and school-attendance records. Its named processes, exceptions and phased provisions define its scope.",
             "interpretation": "This supports a claim about the institutional design of protection. It does not establish that a workplace complied or a document was accurate. The body/margin hours discrepancy is preserved in deeper reading, rather than hidden inside a universal summary.",
             "citations": [
@@ -188,6 +189,7 @@
           },
           {
             "label": "Checking a book is not the same as reporting its result",
+            "voice": "paraphrase",
             "text": "The inspector says he questioned the boys, heard consistent accounts, looked at a time book and intended punishment.",
             "interpretation": "The extract makes his method and judgment visible. It does not state what the book contained, prove every age-specific breach or report a completed penalty. More evidence is needed to connect investigation with outcome.",
             "citations": [
@@ -199,6 +201,7 @@
           },
           {
             "label": "One complaint and one reported benefit have different limits",
+            "voice": "paraphrase",
             "text": "In the Commons debate, Hindley quotes Howell reporting instances where limiting work and ending night work benefited children.",
             "interpretation": "That is evidence quoted within a political argument, not a complete national measurement. It prevents equating the particular Taylor, Ibbotson complaint with zero improvement everywhere, while leaving the extent and durability of change open.",
             "citations": [
@@ -396,6 +399,7 @@
         "items": [
           {
             "label": "Visible machinery; a reported conversation",
+            "voice": "observation-and-paraphrase",
             "text": "The supplied photograph shows a young figure beside spinning machinery. Its caption reports the overseer saying, “She just happened in,” after the picture was taken.",
             "interpretation": "The machinery and relative scale can be examined directly. The denial depends on the caption’s account of a conversation. Neither provides a verified birth date, wage, full working day or the child’s own testimony. The caption’s argument should not become an invented biography.",
             "citations": [
@@ -407,6 +411,7 @@
           },
           {
             "label": "A second caption gives a group description",
+            "voice": "paraphrase",
             "text": "LOC item 2018674903 describes spinners and doffers at Mollahan Mills, dates the caption 3 December 1908 and names Sara R. Hine as witness.",
             "interpretation": "This supplies a related, separately identified record; it does not establish that the selected child appears in another view. A title naming occupations is evidence of how the group was described. Its assertion about other small workers does not verify their ages or establish a workforce count. Only indexed caption text was accessible in this consultation.",
             "citations": [
@@ -418,6 +423,7 @@
           },
           {
             "label": "A legal standard and an observed sample answer different questions",
+            "voice": "paraphrase",
             "text": "The 1916 act authorized inspection and age certificates. The Bureau’s 1921 report records underage employment and missing federal certificates as separate findings in its spring 1918 South Carolina inspection sample.",
             "interpretation": "The law establishes a prescribed rule; the report describes particular administrative findings. Their difference makes enforcement assessable. Neither retrospectively proves the selected child’s age or that one photograph caused legislation. The report was read in HTML transcription; its linked PDF was unavailable.",
             "citations": [
@@ -602,6 +608,7 @@
         "items": [
           {
             "label": "Technical skill is part of production",
+            "voice": "paraphrase",
             "text": "Sashinami’s exposed introduction describes women learning to sort cocoons, join filaments and reel at machine speed, then teaching other women.",
             "interpretation": "Machinery and human practice worked together. The passage does not count every trainee, recover each woman’s consent or establish every factory’s conditions.",
             "citations": [
@@ -613,6 +620,7 @@
           },
           {
             "label": "A memory can explain a comparison",
+            "voice": "paraphrase",
             "text": "The NDL dates Wada’s Tomioka employment to 1873–74 and her memory-writing from 1907. The 1994 chapter uses her later account when comparing materials at Rokkōsha.",
             "interpretation": "Experience, remembering, editing and translation have different dates. The original Japanese memoir was not freshly read, and Rokkōsha’s equipment is not silently transferred to Tomioka.",
             "citations": [
@@ -625,6 +633,7 @@
           },
           {
             "label": "A law needs an implementation history",
+            "voice": "paraphrase",
             "text": "The National Archives gives 1911 promulgation and September 1916 implementation. The labor chapter discusses exceptions and a later recollection of long working days at Okaya.",
             "interpretation": "The legal dates establish different steps. The recollection supplies a particular remembered experience through a later publication, rather than proving uniform compliance or violation at every mill.",
             "citations": [
@@ -855,6 +864,7 @@
         "items": [
           {
             "label": "Two originals and a later translation",
+            "voice": "paraphrase",
             "text": "The Māori transcription’s article 1 includes “te Kawanatanga katoa”; article 2 includes “te tino rangatiratanga”. The original English article 1 speaks of sovereignty. Kawharu’s separately labelled translation uses government for the first term.",
             "interpretation": "Compare the powers being discussed and the guarantees being retained. A translation is an interpretation with an author; it is not a newly discovered original English promise. Māori terms in running explanation use modern macrons; the short quoted transcription retains the source’s spelling.",
             "citations": [
@@ -866,6 +876,7 @@
           },
           {
             "label": "A number beside a name",
+            "voice": "paraphrase",
             "text": "NZHistory explains that the 1877 facsimiles number signatories for reference. Those numbers need not match signing order, and some identities and affiliations depend on later research.",
             "interpretation": "A mark, catalogue number and later biographical identification are different evidence. Avoid turning an uncertain name or a blank region on a signing map into proof of agreement or refusal.",
             "citations": [
@@ -877,6 +888,7 @@
           },
           {
             "label": "A proclamation and a bounded inquiry",
+            "voice": "paraphrase",
             "text": "The 21 May proclamation announces Crown sovereignty. The Tribunal’s 2014 release reaches a different conclusion about what the February northern signatories had agreed to transfer.",
             "interpretation": "The first records a claim made by the Crown; the second is a later inquiry into the agreement’s meaning in a specified region and month. Neither is a tally of every community’s consent, and neither alone shows how authority was enforced.",
             "citations": [
@@ -1086,6 +1098,7 @@
         "items": [
           {
             "label": "Telegram heading · 23 September 1947",
+            "voice": "quotation",
             "text": "“Communal disturbances.”",
             "interpretation": "This administrative heading groups events by a category. The numbered entries then report attacks on non-Muslim and Muslim refugees. Ask what the heading emphasizes and what explanation it leaves out.",
             "citations": [
@@ -1097,6 +1110,7 @@
           },
           {
             "label": "Remembering home · later oral testimony",
+            "voice": "quotation",
             "text": "“Mr. Ansari must be missing his home, which became our home.”",
             "interpretation": "The speaker recognizes that the house her family gained was also a home another family lost. Her memory makes an ethical and personal connection across the border.",
             "citations": [
@@ -1108,6 +1122,7 @@
           },
           {
             "label": "A later migration · museum summary, paraphrased",
+            "voice": "paraphrase",
             "text": "Ila Banerjee’s family left in 1950, after initially remaining in East Bengal.",
             "interpretation": "One chronology can challenge an overly tidy endpoint. It cannot establish the timing or reasons for every family’s departure.",
             "citations": [
@@ -1407,18 +1422,21 @@
         "items": [
           {
             "label": "Equality and dignity — paraphrase",
+            "voice": "paraphrase",
             "text": "Everyone is equal before the law and has inherent dignity that must be respected and protected.",
             "interpretation": "The subject is everyone. A historical inquiry can ask how institutions were required to change, then separately investigate their conduct.",
             "citations": [{ "source": "sa-rights", "locator": "Sections 9–10" }]
           },
           {
             "label": "Political participation — paraphrase",
+            "voice": "paraphrase",
             "text": "Citizens have political rights; every adult citizen has the right to vote in elections for a legislative body and to stand for public office.",
             "interpretation": "This provision specifies citizenship and adulthood for voting. Do not silently replace its wording with a claim that every resident had every political right.",
             "citations": [{ "source": "sa-rights", "locator": "Section 19" }]
           },
           {
             "label": "Social rights — compare the wording",
+            "voice": "paraphrase",
             "text": "The text treats access to housing and health care, and the right to basic education, in separately worded provisions.",
             "interpretation": "Sections 26 and 27 expressly qualify state measures by resources and progressive realization. Section 29(1)(a) does not use that same formula. Reading the differences is part of understanding the promise.",
             "citations": [
@@ -1646,6 +1664,7 @@
         "items": [
           {
             "label": "A public decision has an opposing argument",
+            "voice": "paraphrase",
             "text": "Grey’s 3 August 1914 statement and MacDonald’s response put different positions before the Commons.",
             "interpretation": "The disagreement is evidence against treating participation as an automatic or unanimous outcome. The speakers do not stand for every government, colonized population or voter.",
             "citations": [
@@ -1654,6 +1673,7 @@
           },
           {
             "label": "A poster asks rather than records",
+            "voice": "paraphrase",
             "text": "The 1917 USposter addresses women and calls for service.",
             "interpretation": "Identify persuasion and intended audience. Actual work, consent, refusal, rights or outcomes require other records; do not project the poster into another region.",
             "citations": [
@@ -1665,6 +1685,7 @@
           },
           {
             "label": "A censored letter is not the whole correspondence",
+            "voice": "paraphrase",
             "text": "In the translated extract dated 19 February 1916, Natha Singh, a clerk at Rouen, writes to Hari Ram Singh in Simla about visiting London on leave, seeing public buildings, and finding food and lodging expensive.",
             "interpretation": "A colonial censor selected the passage, and a modern project transcribed the English report extract. This is not the complete original letter, and it is not every soldier’s leave. Tirka Ram’s 28 February complaint, the 18 March censor response and Gugan Singh’s April letters are further selected rows, not one viewpoint.",
             "citations": [
@@ -1676,6 +1697,7 @@
           },
           {
             "label": "A plan and a request leave completion open",
+            "voice": "paraphrase",
             "text": "The 10 April 1916 Birtley conference proposes travel, food, identity papers and name lists for soldiers withdrawn from the army, men described as réformés, and civilians. The 11 April interview supersedes the Class 1 transport plan. On 31 January 1919 Debauche asks Prowse for an enclosure around the cemetery.",
             "interpretation": "Planning records do not prove a named person finished the journey. A requested wall is not a completed wall. The surviving family papers privilege management.",
             "citations": [
@@ -1688,6 +1710,7 @@
           },
           {
             "label": "An official report is not a carrier’s diary",
+            "voice": "paraphrase",
             "text": "Watkins’ 1919 report says the army requested labour, civil authorities chose recruitment areas and quotas, and compulsory powers dated from 1915. It also describes disputes about maize flour, purchasing and rations. Its own span is 4 August 1914 to 15 September 1919.",
             "interpretation": "The 2021 transcription is a later copy. Watkins had run the organization, so the report defends an official system. South Nyeri in 1917 and 1918 famine pressure in the Kikuyu reserve are connected pressures, not one cause. Ngũgĩ, born after the war, preserves alternative family stories about his father avoiding the draft. That 2010 memoir, read on a 2011 webpage, is not a wartime diary.",
             "citations": [
@@ -1764,7 +1787,7 @@
         "start": 1933,
         "end": 1945,
         "label": "Persecution 1933–1945; wider war contexts 1937/1939–1945",
-        "note": "Holocaust frame differs from war chronology: Japanese expansion inChina precedes European war in 1939. Not a single universal start for all regions.",
+        "note": "The Holocaust frame has its own dates. Japanese expansion in China began before the war in Europe in 1939.",
         "precision": "approximate"
       },
       "packs": ["C8"],
@@ -1908,6 +1931,7 @@
         "items": [
           {
             "label": "Preparing space at Ginling",
+            "voice": "paraphrase",
             "text": "Vautrin’s 6 December 1937 diary describes Mr Chen and Mr Li moving furniture and preparing buildings. Her 15 December entry describes a day at the gate admitting refugees.",
             "interpretation": "The diary establishes particular work in progress. It does not measure the campus, count every refugee or prove that the place was safe.",
             "citations": [
@@ -1919,6 +1943,7 @@
           },
           {
             "label": "Tsen Shui-fang’s judgment",
+            "voice": "paraphrase",
             "text": "The translated excerpt for 21 December 1937 records Tsen’s distrust of promised protection.",
             "interpretation": "Name the speaker, the occupation circumstance and the later English version. Do not merge her judgment with Vautrin’s. The Chinese original was not read.",
             "citations": [
@@ -1930,6 +1955,7 @@
           },
           {
             "label": "Shared rounds after the new year",
+            "voice": "paraphrase",
             "text": "Vautrin’s 4 January 1938 letter describes sharing campus rounds with Mary.",
             "interpretation": "The work continued across days and depended on several people. Effort is not proof that protection succeeded.",
             "citations": [
@@ -1941,6 +1967,7 @@
           },
           {
             "label": "A provisions card is not a meal",
+            "voice": "paraphrase",
             "text": "The published caption identifies a household purchasing card and lists goods it excludes, including rice, sugar and salt.",
             "interpretation": "The caption describes an entitlement. It does not establish what was bought. The card image was not inspected.",
             "citations": [
@@ -1952,6 +1979,7 @@
           },
           {
             "label": "One passbook and one memory",
+            "voice": "paraphrase",
             "text": "The archives describe 1944 and 1945 deposits in Lee Hiok Khuang’s passbook. Lee Tian Soo’s published excerpt recalls keeping chickens. The interview was recorded on 14 May 1983.",
             "interpretation": "A transaction and a later recollection have different purposes. Neither is a wartime diary or a survey of Singapore households. The original interview was not read.",
             "citations": [
@@ -1964,6 +1992,7 @@
           },
           {
             "label": "Lichtensztajn’s request",
+            "voice": "paraphrase",
             "text": "On 31 July 1942 Izrael Lichtensztajn asked that his wife, Gela Seksztajn, and their daughter be remembered.",
             "interpretation": "The request is this writer’s act. The consulted English is Olga Drenda’s 2019 translation. It does not speak for every Jewish experience, and it is not permission to invent the testimony that was not read.",
             "citations": [
@@ -2136,6 +2165,7 @@
         "items": [
           {
             "label": "A proposal has an intended future",
+            "voice": "paraphrase",
             "text": "Korolev’s 5 January request names April–June launches and coordination/tracking tasks. The actual launch date is 4 October.",
             "interpretation": "The mismatch lets us distinguish an intended schedule from a completed event. The request supplies organizational aims, not proof that every proposed arrangement worked as written.",
             "citations": [
@@ -2148,6 +2178,7 @@
           },
           {
             "label": "An announcement also claims significance",
+            "voice": "paraphrase",
             "text": "The Russian catalogue identifies a TASS announcement in Pravda on 5 October. GARF’s 2017 notice quotes its claim of a contribution to world science and culture.",
             "interpretation": "The catalogue dates a publication and the notice supplies attributed rhetoric. Neither proves equal worldwide benefit or replaces inspection of the complete 1957 newspaper page.",
             "citations": [
@@ -2163,6 +2194,7 @@
           },
           {
             "label": "The debate contains more than one question",
+            "voice": "paraphrase",
             "text": "Commons questions concern national priorities and observation. The reply separates scientific tracking from the carrier rocket’s potential strategic effect.",
             "interpretation": "These are named institutional positions in a dated exchange, not a poll of British people or evidence that every visible object was the satellite itself.",
             "citations": [
@@ -2363,6 +2395,7 @@
         "items": [
           {
             "label": "The complete printed plate",
+            "voice": "observation-and-paraphrase",
             "text": "Plate I names Ikpakhuak and Higilak in dancing costume. The preserved page shows contrasting bands, two different hood shapes and hanging details.",
             "interpretation": "The visible garment features can be described without identifying every material, maker or symbolic meaning. The 1922 publication date does not settle the exposure date, and dancing costume is not every person’s daily outfit.",
             "citations": [
@@ -2374,6 +2407,7 @@
           },
           {
             "label": "Preparation and seasonal properties",
+            "voice": "paraphrase",
             "text": "The community-published guide describes preparing skins before sewing and connects late-summer hides with the lighter clothing wanted for dancing.",
             "interpretation": "This explains why preparation and timing matter to a maker. It does not establish the harvest season of each skin in the old photograph or supply a complete pattern for reproducing a ceremonial outfit.",
             "citations": [
@@ -2382,6 +2416,7 @@
           },
           {
             "label": "Making an exhibit is also knowledge work",
+            "voice": "paraphrase",
             "text": "PI/KHS describes Elders-led workshops in 2017–19 researching period materials, preparing hides, making patterns, sewing parkas and documenting language.",
             "interpretation": "The resulting garments are modern researched reconstructions. They can show a process of learning without being mislabeled as originals made in the 1880s, 1930s or 1950s.",
             "citations": [
@@ -2576,6 +2611,7 @@
         "items": [
           {
             "label": "A particular speaker explains the pressure",
+            "voice": "paraphrase",
             "text": "U’mista’s Impact page names Vera Newman and Chief Bill Cranmer beside statements about fear, family imprisonment and surrender under pressure.",
             "interpretation": "Attribute their accounts and identify their retrospective setting. They explain consequences that a date of legislation cannot show; they are not a census of every family’s experience.",
             "citations": [
@@ -2587,6 +2623,7 @@
           },
           {
             "label": "A printed attribution is evidence of published credit",
+            "voice": "paraphrase",
             "text": "The title page names Hunt’s data and Boas’s authorship; the old report period and 1921 publication are distinct.",
             "interpretation": "This page establishes what the publication credits. It does not show the 1921 potlatch, recover every contributor or confer exclusive authority over community knowledge.",
             "citations": [
@@ -2598,6 +2635,7 @@
           },
           {
             "label": "A return caption locates a particular family history",
+            "voice": "paraphrase",
             "text": "U’mista identifies Florence and Sean Matilpi with a returned headdress in 1980 and separately records the 2003 return associated with Sam Scow.",
             "interpretation": "Keep each identified relationship, represented date and source role distinct. These captions are not a complete collection inventory, permission to reproduce every image or proof all restitution was finished.",
             "citations": [
@@ -2823,6 +2861,7 @@
         "items": [
           {
             "label": "The image identifies a particular issue",
+            "voice": "observation-and-paraphrase",
             "text": "The masthead visibly dates this title portion to 10 April 1828. A different first-issue transcription is dated 21 February 1828 and prints the July 1827 constitution.",
             "interpretation": "A source image, publication event and constitutional adoption have separate dates. Seeing two writing systems does not establish equal content, universal literacy or complete readability of tiny text.",
             "citations": [
@@ -2838,6 +2877,7 @@
           },
           {
             "label": "A letter and a reprint make different claims",
+            "voice": "paraphrase",
             "text": "Boudinot’s September letter reports staffing and Council provision. The October text is introduced as a Boston newspaper’s comment urging publication to continue.",
             "interpretation": "The first is an attributed self-report; the second is a mediated comment. Neither is a complete staffing ledger, the full resignation correspondence or proof every reader agreed.",
             "citations": [
@@ -2853,6 +2893,7 @@
           },
           {
             "label": "Liberty in a preamble is not equal participation",
+            "voice": "paraphrase",
             "text": "The constitution’s office and voting clauses restricted participation. The public Freedmen history includes enslaved people in removal and rebuilding.",
             "interpretation": "These sources challenge a claim that a national public voice represented everyone on equal terms. Historical discriminatory categories are described critically; no contemporary legal determination is offered.",
             "citations": [
@@ -3070,6 +3111,7 @@
         "items": [
           {
             "label": "Visible canoes do not name a lake or worker",
+            "voice": "observation-and-paraphrase",
             "text": "The image shows a person, canoes and grasses. The catalogue supplies the bracketed [1913] date and probable Ontario location.",
             "interpretation": "The date and location are qualified archive statements, not values measured from the picture. The image does not establish an exact lake, personal identity, harvested quantity or complete day’s work.",
             "citations": [
@@ -3081,6 +3123,7 @@
           },
           {
             "label": "Finishing adds work beyond the frame",
+            "voice": "paraphrase",
             "text": "The student-based brochure describes harvesting followed by drying, parching, hulling and winnowing. GLIFWC distinguishes these operations and notes some mechanization.",
             "interpretation": "These later attributed accounts explain a sequence without becoming a transcript of the 1913 person’s actions. A tool or process cannot be assigned to that person merely because it appears in the later explanation.",
             "citations": [
@@ -3093,6 +3136,7 @@
           },
           {
             "label": "A clause identifies a political setting",
+            "voice": "paraphrase",
             "text": "The 1837 treaty names gathering wild rice within the ceded territory. GLIFWC dates its own creation to 1984 and explains the work of supporting member tribes.",
             "interpretation": "These records concern specified U.S. treaty relationships and a later institution. They neither originated the practice nor establish the rights of an unidentified person probably photographed in Ontario. The clause is not proof of complete later implementation.",
             "citations": [
@@ -3314,6 +3358,7 @@
         "items": [
           {
             "label": "Declaration — paraphrase",
+            "voice": "catalogue-paraphrase",
             "text": "The Indonesian people declare their independence.",
             "interpretation": "This asserts collective authority. It does not measure how much territory the new government controlled that day.",
             "citations": [
@@ -3325,6 +3370,7 @@
           },
           {
             "label": "Transfer of power — paraphrase",
+            "voice": "catalogue-paraphrase",
             "text": "Matters concerning the transfer of power are to be arranged carefully and promptly.",
             "interpretation": "The document itself points forward to work still to be done. Later agreements can be studied without turning the proclamation into a mere prediction.",
             "citations": [
@@ -3575,6 +3621,7 @@
         "items": [
           {
             "label": "Which powers changed hands? — paraphrase",
+            "voice": "paraphrase",
             "text": "Nkrumah describes internal self-government while defense and foreign affairs still belonged to the governor; he says he will take those portfolios at independence.",
             "interpretation": "The speaker identifies a concrete institutional change. Holding elected office before 1957 was not the same as controlling all state powers.",
             "citations": [
@@ -3583,6 +3630,7 @@
           },
           {
             "label": "What should independence do? — paraphrase",
+            "voice": "paraphrase",
             "text": "He argues for development of national resources and support for African peoples seeking freedom and social progress.",
             "interpretation": "This tells us what the prime minister publicly advocated. Whether policies achieved those aims needs evidence from later budgets, services, political institutions and people’s lives.",
             "citations": [
@@ -4122,7 +4170,14 @@
         "East Asia": {
           "status": "researched",
           "reason": "Tomioka’s adapted industrial system, and Japanese/Chinese wartime chronology in the global-war case.",
-          "subjects": ["tomioka", "world-war-two"]
+          "subjects": ["tomioka", "world-war-two"],
+          "passages": [
+            {
+              "subject": "world-war-two",
+              "section": "Ginling’s workers prepared rooms and disagreed about safety",
+              "label": "Civilian refuge at Ginling College in Nanjing"
+            }
+          ]
         },
         "Southeast Asia/Oceania": {
           "status": "researched",
@@ -4228,14 +4283,19 @@
         "prompt": "Which statement respects the distinction between promise and outcome?",
         "options": [
           {
-            "text": "A constitutional right states a commitment; evidence of implementation must be investigated separately.",
-            "supported": true,
-            "feedback": "The legal text is strong evidence of the obligation. It does not itself measure whether everyone can exercise the right."
+            "text": "The constitutional date marks when the listed rights became accessible in each community.",
+            "supported": false,
+            "feedback": "A date in the constitutional record dates a legal milestone. Local evidence can test differences in access and timing."
           },
           {
-            "text": "A signature proves identical understanding and universal consent.",
+            "text": "The signatures on the treaty provide a common reading of its terms across the signing meetings.",
             "supported": false,
-            "feedback": "The treaty record includes differing texts, refusals and uneven opportunities to sign."
+            "feedback": "The account distinguishes different texts, multiple meetings and different decisions about signing. Interpretations require direct evidence from the relevant participants."
+          },
+          {
+            "text": "The constitution states a legal commitment. Records of practice help assess its effects.",
+            "supported": true,
+            "feedback": "The Bill of Rights is evidence of an obligation. Implementation, access and remedies depend on how people and institutions applied the law."
           }
         ],
         "citations": [
@@ -4290,14 +4350,19 @@
         "prompt": "Why does this atlas keep more than one starting date for the Second World War context?",
         "options": [
           {
-            "text": "War in Asia and war in Europe had different chronologies, while the Holocaust has its own 1933–1945 frame.",
+            "text": "War in Asia and Europe followed different timelines, and Holocaust history has its own chronology.",
             "supported": true,
-            "feedback": "USHMM distinguishes these connected histories. One regional starting date cannot stand for all of them."
+            "feedback": "The USHMM accounts distinguish Japanese expansion, Germany’s invasion of Poland and the chronology of persecution and mass murder."
           },
           {
-            "text": "All regions entered the same conflict simultaneously in 1939.",
+            "text": "The 1939 invasion of Poland provides the best starting point for both Asia’s war and Europe’s war.",
             "supported": false,
-            "feedback": "The source describes Japanese conquest in 1931/1937 before Germany’s1939 invasion of Poland."
+            "feedback": "The European date is crucial to the war in Europe. Japan’s conquest in Asia had already begun before the invasion of Poland."
+          },
+          {
+            "text": "The Holocaust’s 1933 starting point also dates the start of fighting in Asia and Europe.",
+            "supported": false,
+            "feedback": "1933 begins the USHMM’s Holocaust chronology. The outbreak and escalation of fighting in Asia and Europe have distinct dates and evidence."
           }
         ],
         "citations": [
@@ -4370,19 +4435,19 @@
         "prompt": "Which conclusion best uses the evidence encountered on this journey?",
         "options": [
           {
-            "text": "A national independence date establishes when everyone gained equal rights and secure livelihoods.",
+            "text": "An independence announcement identifies when governing powers changed hands and rights became enforceable.",
             "supported": false,
-            "feedback": "The documents identify political changes. They do not measure every person’s rights, safety or livelihood."
+            "feedback": "An announcement dates a declaration. The Indonesian records, for example, separately date the declaration and later transfer of sovereignty."
           },
           {
-            "text": "Different milestones change different powers; later outcomes need evidence beyond the announcement or image.",
+            "text": "The border timetable and constitution show when affected families secured the livelihoods they had before.",
+            "supported": false,
+            "feedback": "These records show official dates and provisions. A claim about a family’s livelihood depends on testimony or records of conditions after the change."
+          },
+          {
+            "text": "Announcements, transfers and constitutions document distinct changes. Their effects need separate evidence.",
             "supported": true,
-            "feedback": "The proclamation, stamp, border timetable and constitution let you identify specific changes and ask a separate question about their effects."
-          },
-          {
-            "text": "Because these transitions involved institutions, ordinary people played no part in them.",
-            "supported": false,
-            "feedback": "The Ghana account describes organizing networks, and the South African sources discuss public participation. Institutional history also involves people’s work."
+            "feedback": "Date and name each change, such as a declaration, transfer of authority or constitutional commitment. Use later records to investigate outcomes."
           }
         ],
         "citations": [
@@ -4448,19 +4513,19 @@
         "prompt": "Which conclusion distinguishes the supplied records carefully?",
         "options": [
           {
-            "text": "A source may explain a skill or report an investigation without proving effective protection for everyone.",
+            "text": "The orderly work in the Tomioka print establishes the daily hours and choices of the workers it depicts.",
+            "supported": false,
+            "feedback": "The artist shows a working arrangement. Hours, limits on movement and other employment conditions require records tied to those claims."
+          },
+          {
+            "text": "The Hine photograph and the date of a later report show that the photograph caused the legal change.",
+            "supported": false,
+            "feedback": "These objects have distinct dates. Causation would require evidence about who saw the image and how it shaped the decisions under study."
+          },
+          {
+            "text": "A training record can document skills and an inspection can document action. Protection needs evidence of outcomes.",
             "supported": true,
-            "feedback": "The records have defined purposes and scopes. Evidence of training or an investigative action is not automatically a complete account of working conditions or outcomes."
-          },
-          {
-            "text": "Orderly rows in the Tomioka print prove that every worker could rest or leave whenever she wished.",
-            "supported": false,
-            "feedback": "A published artistic arrangement does not establish every worker’s hours or freedom. Those questions require appropriate records and attributed accounts."
-          },
-          {
-            "text": "The Hine photograph alone proves that it caused a later law and that every factory complied.",
-            "supported": false,
-            "feedback": "The photograph, caption, law and administration report have separate dates and evidentiary roles. A single image cannot supply that causal or universal outcome claim."
+            "feedback": "Teaching sources, photographs, inspection records and later reports have distinct scopes. Claims about protection need evidence of circumstances and enforcement."
           }
         ],
         "citations": [

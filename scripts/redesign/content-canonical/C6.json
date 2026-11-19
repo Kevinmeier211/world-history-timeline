@@ -154,6 +154,7 @@
         "items": [
           {
             "label": "An inspectable composition",
+            "voice": "paraphrase",
             "text": "Small figures occupy the arms, upper part and base of a brass cross.",
             "interpretation": "Their arrangement is visible; their ritual significance requires an attributed interpretation and context.",
             "citations": [
@@ -163,6 +164,7 @@
           },
           {
             "label": "A proposed inspection rule",
+            "voice": "paraphrase",
             "text": "The October 1526 letter asks that officials investigate free or captive status before export.",
             "interpretation": "A proposed safeguard is not proof of enforcement, universal protection or a captive person’s account.",
             "citations": [
@@ -171,6 +173,7 @@
           },
           {
             "label": "Several separate dates",
+            "voice": "paraphrase",
             "text": "1491 baptism, 1526 letters, a broad crucifix range and a 1624 catechism are distinct.",
             "interpretation": "Shared religious history does not make the objects and documents witnesses to the same event.",
             "citations": [
@@ -368,6 +371,7 @@
         "items": [
           {
             "label": "A narrator reports detention",
+            "voice": "paraphrase",
             "text": "The account describes holding the Malindi ruler’s servant while seeking a pilot.",
             "interpretation": "Assistance in the same narrative does not establish that every encounter was voluntary.",
             "citations": [
@@ -376,6 +380,7 @@
           },
           {
             "label": "A later surviving copy",
+            "voice": "paraphrase",
             "text": "The custodian dates the extant manuscript copy to 1500–1550.",
             "interpretation": "Voyage date, manuscript-copy date and the 1898 English edition are separate.",
             "citations": [
@@ -387,6 +392,7 @@
           },
           {
             "label": "Named places, incomplete track",
+            "voice": "paraphrase",
             "text": "Malindi and Calicut locate selected encounters; Lisbon locates departure.",
             "interpretation": "Approximate city points do not supply bearings, anchorages or an exact sailing line.",
             "citations": [
@@ -634,6 +640,7 @@
         "items": [
           {
             "label": "The surface can be observed; its technique needs identification",
+            "voice": "observation-and-paraphrase",
             "text": "The photograph shows fish, plants and borders on a rounded jar. The catalogue identifies underglaze cobalt and overglaze enamels, and cites records for similar jars in 1542.",
             "interpretation": "A visible pattern and technical attribution support different claims. The related order does not identify this jar’s batch, maker, customer or voyage; comparative colour evidence is not a newly performed assay of this object.",
             "citations": [
@@ -645,6 +652,7 @@
           },
           {
             "label": "An official’s analogy is a purposeful account of work",
+            "voice": "paraphrase",
             "text": "Pierson presents Shao Bao’s description of preparation through Stephen Little’s translation. The official turns ceramic making into an analogy for moral development.",
             "interpretation": "This mediated viewpoint makes work discussable without becoming the speech of every worker, a chemical recipe or a measured schedule. The original Chinese edition and full translation source were not independently consulted.",
             "citations": [
@@ -656,6 +664,7 @@
           },
           {
             "label": "Fragments and collected objects reveal selection and change",
+            "voice": "paraphrase",
             "text": "The Palace Museum compares excavated kiln material with collection objects and describes changes across three later-Ming reigns.",
             "interpretation": "A mixed archaeological and collection record helps investigate production. It does not measure all output or prove one uniform decline. The reported 1608 imperial stoppage must stay distinct from continuing private work.",
             "citations": [
@@ -852,6 +861,7 @@
         "items": [
           {
             "label": "Crown and gold",
+            "voice": "observation",
             "text": "The supplied detail gives the seated ruler a crown, staff and gold-colored round object.",
             "interpretation": "These are visible devices of royal representation, not measurements of personal wealth.",
             "citations": [
@@ -861,6 +871,7 @@
           },
           {
             "label": "Pots and food",
+            "voice": "paraphrase",
             "text": "Berzock discusses unglazed vessels used in household and regional provisioning.",
             "interpretation": "Common material helps recover ordinary work. No particular potter or royal order is identified by the atlas.",
             "citations": [
@@ -869,6 +880,7 @@
           },
           {
             "label": "A performed past",
+            "voice": "paraphrase",
             "text": "The museum account describes jeliw and continuing Sunjata performances.",
             "interpretation": "A living tradition has its own contexts and purposes; this dossier does not claim to have heard or translated a particular performance.",
             "citations": [{ "source": "sahel", "locator": "Epics" }]
@@ -1041,6 +1053,7 @@
         "items": [
           {
             "label": "Object photograph and catalogue",
+            "voice": "observation-and-paraphrase",
             "text": "The photographs show a bent body and patterned back. The catalogue identifies terracotta and a thirteenth-century date, while offering possible readings of the posture.",
             "interpretation": "A visible detail can support a precise description without proving an emotion, diagnosis or use. The catalogue narrative’s Jenne-jeno attribution is not a recorded excavation locus for this specimen.",
             "citations": [
@@ -1052,6 +1065,7 @@
           },
           {
             "label": "Furnaces need a sequence",
+            "voice": "paraphrase",
             "text": "The excavation report discusses furnace concentrations at several mound sites. Its dating results indicate that these activity areas were not simultaneous.",
             "interpretation": "Spatial separation alone cannot establish a single contemporary system of specialist districts. Chronology changes the organization that can reasonably be inferred.",
             "citations": [
@@ -1063,6 +1077,7 @@
           },
           {
             "label": "An archaeologist’s account of collaboration",
+            "voice": "paraphrase",
             "text": "Keïta’s 2020 interview links knowledge of land and heritage care with the participation of local communities; he asks researchers to compare oral sources critically with material evidence.",
             "interpretation": "This is a named, translated and edited modern perspective. It does not supply universal community approval, a medieval constitution or the missing biography of Met accession 1981.218.",
             "citations": [
@@ -1241,12 +1256,14 @@
         "items": [
           {
             "label": "A constructed textile",
+            "voice": "catalogue-paraphrase",
             "text": "The catalogue describes separate woven pieces, seams and added pattern work.",
             "interpretation": "These features support discussion of skill, not identification of a worker’s consent or labor category.",
             "citations": [{ "source": "met-313152", "locator": "Description" }]
           },
           {
             "label": "Turning service into supplies",
+            "voice": "paraphrase",
             "text": "Museum accounts describe rotating work and stores used for several kinds of goods.",
             "interpretation": "Provisioning and obligation belong together, but equal returns cannot be assumed.",
             "citations": [
@@ -1256,6 +1273,7 @@
           },
           {
             "label": "Food beyond the local environment",
+            "voice": "paraphrase",
             "text": "The Yanawilka authors identify non-local foods through starch analysis.",
             "interpretation": "They leave direct exchange and state-controlled movement as alternatives. The tunic has no demonstrated connection to this site.",
             "citations": [
@@ -1476,6 +1494,7 @@
         "items": [
           {
             "label": "A rat-gnawed seed is a dated material, not a voyage log",
+            "voice": "paraphrase",
             "text": "The 2008 study compares dated rat bones and seed cases and infers introduced-rat arrival around 1280.",
             "interpretation": "The human-arrival inference depends on the relationship between transported rats, deposits and measured ages. The trace does not identify a crew, exact landing, canoe or course; later studies can revise the model.",
             "citations": [
@@ -1487,6 +1506,7 @@
           },
           {
             "label": "A range belongs to a specified model",
+            "voice": "paraphrase",
             "text": "The 2022 analysis separates North and South Island settlement windows and normally reports 68% highest-probability-density intervals.",
             "interpretation": "The intervals are probabilistic estimates from selected material and assumptions. They are neither exact event dates nor a measured travel time between islands. The complete 1250–1300 case remains unchanged.",
             "citations": [
@@ -1498,6 +1518,7 @@
           },
           {
             "label": "A named account makes teaching visible",
+            "voice": "paraphrase",
             "text": "Tuaupiki describes researching narratives in te reo Māori, working with Thatcher and sharing knowledge through community meetings.",
             "interpretation": "This published account supports a particular explanation of practice and transmission. It is not a complete oral corpus, universal community position or permission to reproduce cultural knowledge, and it does not imply approval of this atlas.",
             "citations": [
@@ -1706,6 +1727,7 @@
         "items": [
           {
             "label": "A photograph records its own moment",
+            "voice": "observation-and-paraphrase",
             "text": "The supplied print is dated 1907 and shows a surviving mound in a planted landscape. Archaeological accounts separately describe homes, public buildings and craft activity.",
             "interpretation": "The visible rows belong to this later view; they do not identify medieval crops, houses or population. Missing structures in a photograph are not proof that a people disappeared.",
             "citations": [
@@ -1721,6 +1743,7 @@
           },
           {
             "label": "Material examination tests a sequence",
+            "voice": "paraphrase",
             "text": "The copper researchers combine examination of unfinished pieces with modern replication to support repeated working and heating.",
             "interpretation": "A process can be supported without recovering an exact schedule, worker identity or completed product. Old backdirt and a workshop-context attribution are not the same as finding an object on a dated household floor.",
             "citations": [
@@ -1732,6 +1755,7 @@
           },
           {
             "label": "An explanation needs its predicted evidence",
+            "voice": "paraphrase",
             "text": "Rankin and colleagues report a stable buried surface where a proposed wood-overuse mechanism predicted erosion and flooding.",
             "interpretation": "That contrast tests a local explanation. It does not prove every landscape was unaffected or resolve the separate Horseshoe Lake population debate. State which place and process the evidence can address.",
             "citations": [
@@ -1999,6 +2023,7 @@
         "items": [
           {
             "label": "The floor and the shelter have different histories",
+            "voice": "paraphrase",
             "text": "NPS identifies the clay floor as surviving material and the walls and ceiling as a late-1930s reconstruction. Its feature record includes arranged seats, a hearth and a raised bird-shaped platform.",
             "interpretation": "The interior photograph supplies a visible clay-and-timber comparison; the source drawing adds feature relationships. Neither supplies an unchanged ancient roof, a roll call or a recovered discussion. The exterior is a modern protective building.",
             "citations": [
@@ -2008,6 +2033,7 @@
           },
           {
             "label": "The new date concerns a selected sample",
+            "voice": "paraphrase",
             "text": "The study places cutting of selected roof wood after about 1160 and retains a possible earlier building. It explains the old 1015 label as a median from earlier radiocarbon work.",
             "interpretation": "A material date constrains a construction explanation without fixing its exact beginning or end. Other samples and assumptions matter; the original disputed case must not become a span drawn between unlike dates.",
             "citations": [
@@ -2019,6 +2045,7 @@
           },
           {
             "label": "Current participants explain the value of collaboration",
+            "voice": "paraphrase",
             "text": "Harper attributes to Butler a model of research in which participants benefit and Muscogee knowledge matters; Hunt describes reframing narratives that previously excluded Native voices.",
             "interpretation": "These are named contemporary perspectives reported by Mvskoke Media. Attribute them rather than turning them into an ancient belief, a universal position or approval of this atlas. No article photograph or protected knowledge is reproduced.",
             "citations": [

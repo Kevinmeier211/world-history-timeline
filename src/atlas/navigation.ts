@@ -1,6 +1,8 @@
 import { regions } from './model';
+import type { RuntimePack, Subject } from './model';
 import legacyTargets from './legacy-targets.json';
-import { parseYearQuery } from '../lib/years';
+import { parseYearQuery, toT } from '../lib/years';
+import { includesYear } from './chronology';
 import {
   defaultJourneyFilters,
   normalizeJourneyFilters,
@@ -9,7 +11,10 @@ import {
 export interface Location {
   journeyFilters?: JourneyFilters;
   legacy: string | null;
-  destination: 'explore' | 'journeys' | 'notebook';
+  destination: 'explore' | 'journeys' | 'notebook' | 'lesson-200';
+  lessonRevisit?: true;
+  section?: string;
+  pinnedComparison?: true;
   view: 'stories' | 'timeline' | 'world';
   scale: 'world' | 'era' | 'local';
   pack: string;
@@ -43,6 +48,12 @@ export const initialLocation: Location = {
 };
 export function readLocation(search: string): Location {
   const q = new URLSearchParams(search);
+  const page = q.get('page');
+  const destination =
+    page === 'notebook' || page === 'journeys' || page === 'lesson-200'
+      ? page
+      : 'explore';
+  const section = q.get('section')?.trim();
   const rawYear = q.get('year') ?? '200';
   const year =
     parseYearQuery(rawYear) ??
@@ -64,12 +75,12 @@ export function readLocation(search: string): Location {
     ...initialLocation,
     ...(hasJourneyFilters ? { journeyFilters } : {}),
     legacy: q.get('legacy'),
-    destination:
-      q.get('page') === 'notebook'
-        ? 'notebook'
-        : q.get('page') === 'journeys'
-          ? 'journeys'
-          : 'explore',
+    destination,
+    ...(destination === 'lesson-200' && q.get('revisit') === '1'
+      ? { lessonRevisit: true as const }
+      : {}),
+    ...(section && section.length <= 250 ? { section } : {}),
+    ...(q.get('pinned') === '1' ? { pinnedComparison: true as const } : {}),
     view:
       q.get('view') === 'world'
         ? 'world'
@@ -83,7 +94,7 @@ export function readLocation(search: string): Location {
           ? 'era'
           : 'world',
     pack: /^C[1-8]$/.test(q.get('pack') ?? '') ? q.get('pack')! : 'C4',
-    year,
+    year: destination === 'lesson-200' ? initialLocation.year : year,
     region: regions.some((r) => r === q.get('region')) ? q.get('region')! : 'all',
     subject: q.get('subject') ?? q.get('selected'),
     preview: q.get('preview'),
@@ -125,6 +136,9 @@ export function locationQuery(l: Location): string {
   for (const k of ['subject', 'preview', 'object', 'compare', 'journey'] as const)
     if (l[k]) q.set(k, l[k]);
   if (l.evidence) q.set('evidence', '1');
+  if (l.destination === 'lesson-200' && l.lessonRevisit) q.set('revisit', '1');
+  if (l.section) q.set('section', l.section);
+  if (l.compare && l.pinnedComparison) q.set('pinned', '1');
   if (l.journey) q.set('step', String(l.step));
   if (l.returnTo) q.set('return', l.returnTo);
   return `?${q}`;
@@ -132,16 +146,65 @@ export function locationQuery(l: Location): string {
 export function goToTime(l: Location, year: number, pack: string): Location {
   return {
     ...l,
+    destination: 'explore',
+    legacy: null,
     year,
     pack,
-    scale: 'era',
+    scale: l.scale === 'world' ? 'world' : 'era',
     subject: null,
+    section: undefined,
     preview: null,
     object: null,
     compare: null,
+    pinnedComparison: undefined,
     evidence: false,
     journey: null,
+    step: 0,
     returnTo: null,
+  };
+}
+
+export function caseLocation(
+  origin: Location,
+  subject: Subject,
+  pack: RuntimePack | undefined,
+  {
+    object,
+    year = origin.year,
+    section,
+  }: { object?: string; year?: number; section?: string } = {},
+): Location {
+  const inAtlas = origin.destination === 'explore';
+  const withinUnassignedBounds =
+    subject.interval.start === null &&
+    subject.interval.end === null &&
+    pack &&
+    toT(year) >= toT(pack.start) &&
+    toT(year) <= toT(pack.end);
+  const readingYear =
+    includesYear(subject.interval, year) || withinUnassignedBounds
+      ? year
+      : (subject.interval.start ?? subject.interval.end ?? pack?.anchor ?? year);
+  return {
+    ...origin,
+    destination: 'explore',
+    legacy: null,
+    scale: 'local',
+    pack: pack?.id ?? subject.packs[0] ?? origin.pack,
+    year: readingYear,
+    subject: subject.id,
+    preview: subject.id,
+    object: object && subject.objectIds.includes(object) ? object : null,
+    section,
+    evidence: false,
+    compare: null,
+    pinnedComparison: undefined,
+    journey: inAtlas ? origin.journey : null,
+    step: inAtlas && origin.journey ? origin.step : 0,
+    returnTo:
+      inAtlas && (origin.journey || origin.subject)
+        ? origin.returnTo
+        : locationQuery(inAtlas ? { ...origin, year, preview: subject.id } : origin),
   };
 }
 

@@ -4,16 +4,62 @@ import fs from 'node:fs/promises';
 import process from 'node:process';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
+import path from 'node:path';
+import { parseArgs } from 'node:util';
+import { URL } from 'node:url';
+import { Buffer } from 'node:buffer';
+import { lesson200 } from '../../src/atlas/lesson-200.ts';
 const origin = process.env.ATLAS_URL;
 const build = process.env.ATLAS_BUILD_ROOT;
 if (!origin || !build)
   throw Error('Set ATLAS_URL and ATLAS_BUILD_ROOT to the frozen candidate.');
+const { values } = parseArgs({
+  options: {
+    from: { type: 'string' },
+    out: { type: 'string' },
+    ids: { type: 'string' },
+  },
+});
+if (!values.out || !values.from)
+  throw Error(
+    'Supply --out for a new staged export directory and --from for the reviewed baseline.',
+  );
+const folder = path.resolve(values.out);
+const baseline = path.resolve(values.from);
+for (const protectedDirectory of [path.resolve('public'), path.resolve(build)]) {
+  const relative = path.relative(protectedDirectory, folder);
+  if (
+    !relative ||
+    (!path.isAbsolute(relative) && !relative.startsWith('..' + path.sep))
+  )
+    throw Error(
+      'Staged PDF exports must be outside the source and built site directories.',
+    );
+}
 const corpusBytes = await fs.readFile(`${build}/atlas/corpus.json`);
 const corpus = JSON.parse(corpusBytes);
 const revision = createHash('sha256').update(corpusBytes).digest('hex');
-const folder = 'output/pdf/chronos-downloads';
-await fs.mkdir(folder, { recursive: true });
+const html = await fs.readFile(path.join(build, 'index.html'));
+const entryPath = html.toString().match(/<script\b[^>]*\bsrc="([^"]+\.js)"/)?.[1];
+if (!entryPath) throw Error('The built HTML has no JavaScript entry.');
+for (const [file, expected] of [
+  ['index.html', html],
+  ['atlas/corpus.json', corpusBytes],
+  [entryPath, await fs.readFile(path.join(build, entryPath))],
+]) {
+  const response = await globalThis.fetch(new URL(file, origin));
+  if (!response.ok || !Buffer.from(await response.arrayBuffer()).equals(expected))
+    throw Error('The print server differs from the staged build at ' + file);
+}
 const jobs = [
+  {
+    id: 'lesson-200',
+    title: lesson200.title,
+    chapter: 'C4',
+    kind: 'Short activity',
+    query: 'lesson-200',
+    limit: 2_000_000,
+  },
   ...[...new Set(corpus.orientations?.map((r) => r.chapter) ?? [])].map((chapter) => ({
     id: `regional-${chapter}`,
     title: `Regional settings: ${corpus.packs.find((p) => p.id === chapter).title}`,
@@ -76,21 +122,44 @@ const jobs = [
     limit: null,
   })),
 ];
-const idsIndex = process.argv.indexOf('--ids');
-const selectedIds =
-  idsIndex < 0 ? null : new Set(process.argv[idsIndex + 1].split(','));
+const selectedIds = values.ids ? new Set(values.ids.split(',')) : null;
 const selectedJobs = selectedIds ? jobs.filter((job) => selectedIds.has(job.id)) : jobs;
 if (selectedIds && selectedJobs.length !== selectedIds.size) {
-  throw Error('Unknown export id');
+  throw Error('Unknown print export ID.');
 }
-const files = selectedIds
-  ? JSON.parse(await fs.readFile(`${folder}/catalog.json`, 'utf8')).files.filter(
-      (row) => !selectedIds.has(row.id) && row.kind !== 'Short activity',
-    )
-  : [];
+const baselineRows = new Map(
+  JSON.parse(await fs.readFile(path.join(baseline, 'catalog.json'), 'utf8')).files.map(
+    (row) => [row.id, row],
+  ),
+);
+const reusedIds = [
+  ...(selectedIds
+    ? jobs.filter((job) => !selectedIds.has(job.id)).map((job) => job.id)
+    : []),
+  ...corpus.packs.map((pack) => `short-${pack.id}`),
+];
+const missing = reusedIds.filter((id) => !baselineRows.has(id));
+if (missing.length) throw Error(`Baseline is missing ${missing.join(', ')}.`);
+await fs.mkdir(path.dirname(folder), { recursive: true });
+await fs.mkdir(folder);
+const files = [];
+for (const id of reusedIds) {
+  const row = baselineRows.get(id);
+  const name = `${id}.pdf`;
+  const bytes = await fs.readFile(path.join(baseline, name));
+  if (
+    createHash('sha256').update(bytes).digest('hex') !== row.sha256 ||
+    bytes.length !== row.bytes
+  )
+    throw Error(`Baseline PDF differs from its inventory for ${name}.`);
+  await fs.writeFile(path.join(folder, name), bytes);
+  files.push(row);
+}
 const browser = await chromium.launch();
+let context;
 try {
-  const page = await browser.newPage();
+  context = await browser.newContext();
+  const page = await context.newPage();
   for (const job of selectedJobs) {
     await page.goto(`${origin}/?print=${job.query}`);
     await page
@@ -124,7 +193,7 @@ try {
         'python3',
         [
           '-c',
-          'from pypdf import PdfReader;import json,sys;r=PdfReader(sys.argv[1]);print(json.dumps({"pages":len(r.pages),"textLengths":[len(p.extract_text() or "") for p in r.pages],"tagged":bool(r.trailer["/Root"].get("/StructTreeRoot"))}))',
+          'from pypdf import PdfReader;import json,sys;r=PdfReader(sys.argv[1]);print(json.dumps({"pages":len(r.pages),"textLengths":[len(p.extract_text() or "") for p in r.pages],"sizes":[[round(float(p.mediabox.width)),round(float(p.mediabox.height))] for p in r.pages],"tagged":bool(r.trailer["/Root"].get("/StructTreeRoot"))}))',
           filename,
         ],
         { encoding: 'utf8' },
@@ -132,6 +201,15 @@ try {
     );
     if (!validation.pages || validation.textLengths.some((n) => n < 20))
       throw Error(`Blank or unreadable page in ${job.id}`);
+    const expectedSize = paper.startsWith('A3') ? [1191, 842] : [612, 792];
+    if (
+      !validation.tagged ||
+      validation.sizes.some(
+        ([width, height]) => width !== expectedSize[0] || height !== expectedSize[1],
+      ) ||
+      (job.id === 'lesson-200' && validation.pages !== 2)
+    )
+      throw Error(`Unexpected paper geometry, tagging or page count in ${job.id}.`);
     const bytes = await fs.readFile(filename);
     if (job.kind === 'Investigation reader') {
       const subject = corpus.subjects.find((item) => 'reader-' + item.id === job.id);
@@ -158,7 +236,7 @@ try {
       pages: validation.pages,
       bytes: bytes.length,
       paper,
-      revision: `4 November 2026 · ${revision.slice(0, 12)}`,
+      revision: `${new Date().toISOString().slice(0, 10)} · ${revision.slice(0, 12)}`,
       sha256: createHash('sha256').update(bytes).digest('hex'),
       tagged: validation.tagged,
       budget: job.limit,
@@ -167,49 +245,26 @@ try {
       physicalPrint: 'pending',
     };
     files.push(row);
-    await fs.copyFile(filename, `public${row.path}`);
-    await fs.copyFile(filename, `${build}${row.path}`);
     process.stdout.write(
       `${job.id}: ${row.pages} pages, ${row.bytes} bytes${row.withinBudget ? '' : ' OVER BUDGET'}\n`,
     );
   }
-  const short = JSON.parse(
-    await fs.readFile('src/atlas/short-print-index.json', 'utf8'),
-  );
-  for (const row of short) {
-    const bytes = await fs.readFile(`public${row.path}`);
-    if (createHash('sha256').update(bytes).digest('hex') !== row.sha256)
-      throw Error(`Short PDF changed: ${row.chapter}`);
-    await fs.copyFile(`public${row.path}`, `${build}${row.path}`);
-    files.push({
-      ...row,
-      id: `short-${row.chapter}`,
-      title: `Short starting activity: ${corpus.subjects.find((s) => s.id === row.subject).name}`,
-      kind: 'Short activity',
-      paper: 'US Letter portrait',
-      revision: '4 November 2026',
-      budget: 2_000_000,
-      withinBudget: row.bytes <= 2_000_000,
-      renderReview: '16 pages visually reviewed',
-      physicalPrint: 'pending',
-    });
-  }
+  files.sort((left, right) => left.id.localeCompare(right.id, 'en'));
   const manifest =
     JSON.stringify(
       { status: 'local_review_candidate', corpusSHA256: revision, files },
       null,
       2,
     ) + '\n';
-  for (const path of [
-    `${folder}/catalog.json`,
-    'public/atlas/exports/catalog.json',
-    `${build}/atlas/exports/catalog.json`,
-  ])
-    await fs.writeFile(path, manifest);
   if (files.some((f) => !f.withinBudget))
     throw Error(
       'One or more downloads exceed their unchanged budget. See catalog.json.',
     );
+  await fs.writeFile(path.join(folder, 'catalog.json'), manifest);
 } finally {
-  await browser.close();
+  try {
+    await context?.close();
+  } finally {
+    await browser.close();
+  }
 }

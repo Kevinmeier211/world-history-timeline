@@ -1,6 +1,6 @@
 {
   "journey": "independence-citizenship",
-  "revision": "459fe871c1606a6e7684f89c155de338632cdd6f6895e0cfbaefacd84e47c738",
+  "revision": "91f900c6bcfde61cb506445e10fe2519817b0197c25121ef87ff2d6a26218b09",
   "stops": [
     {
       "index": 0,
@@ -24,20 +24,42 @@
     "prompt": "Which conclusion best uses the evidence encountered on this journey?",
     "options": [
       {
-        "text": "A national independence date establishes when everyone gained equal rights and secure livelihoods.",
+        "text": "An independence announcement identifies when governing powers changed hands and rights became enforceable.",
         "supported": false,
-        "feedback": "The documents identify political changes. They do not measure every person’s rights, safety or livelihood."
+        "feedback": "An announcement dates a declaration. The Indonesian records, for example, separately date the declaration and later transfer of sovereignty."
       },
       {
-        "text": "Different milestones change different powers; later outcomes need evidence beyond the announcement or image.",
+        "text": "The border timetable and constitution show when affected families secured the livelihoods they had before.",
+        "supported": false,
+        "feedback": "These records show official dates and provisions. A claim about a family’s livelihood depends on testimony or records of conditions after the change."
+      },
+      {
+        "text": "Announcements, transfers and constitutions document distinct changes. Their effects need separate evidence.",
         "supported": true,
-        "feedback": "The proclamation, stamp, border timetable and constitution let you identify specific changes and ask a separate question about their effects."
-      },
-      {
-        "text": "Because these transitions involved institutions, ordinary people played no part in them.",
-        "supported": false,
-        "feedback": "The Ghana account describes organizing networks, and the South African sources discuss public participation. Institutional history also involves people’s work."
+        "feedback": "Date and name each change, such as a declaration, transfer of authority or constitutional commitment. Use later records to investigate outcomes."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A declaration and a separate outcome",
+    "object": "indonesia-proclamation",
+    "text": "The proclamation announces independence and addresses a transfer of power. This typed facsimile differs from the handwritten archival draft. The declaration alone does not show who controlled every place afterward.",
+    "citations": [
+      {
+        "source": "indonesia-proclamation-archive",
+        "locator": "Printed p. 7: proclamation draft and context"
+      },
+      {
+        "source": "indonesia-proclamation-image",
+        "locator": "Typed facsimile and description"
+      }
+    ],
+    "notice": [
+      "Find the signatures and dated line.",
+      "Use this summary when the small scan is hard to read."
+    ],
+    "claimPrompt": "Explain what is declared. Name a later source needed before claiming control of every place.",
+    "returnPrompt": "Compare a declaration with evidence about its implementation.",
+    "feedback": "A declaration records an announcement; later evidence tests control and people’s experiences. Independence and equal rights need distinct dated inquiries."
   }
 }

@@ -8,6 +8,7 @@ import fs from 'node:fs/promises';
 import process from 'node:process';
 import console from 'node:console';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator, printImagePath } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -592,7 +593,7 @@ try {
     if (id === 'chavin-textile') {
       const figure = page
         .locator('.reader-image')
-        .filter({ has: page.locator('img[src$="/315784-0.webp"]') });
+        .filter({ has: printImageLocator(page, '/atlas/media/315784-0.webp') });
       const annotations = media('met-315784').annotations;
       const geometry = await assertPins(figure, annotations, (10 * 96) / 72 - 0.001);
       const notes = page.locator('.reader-print > .annotation-notes');
@@ -642,9 +643,9 @@ try {
       readerPrintScales[guide] = points;
     }
     if (id === 'teotihuacan') {
-      const map = page
-        .locator('.reader-image')
-        .filter({ has: page.locator('img[src$="/teotihuacan-tlajinga-map.webp"]') });
+      const map = page.locator('.reader-image').filter({
+        has: printImageLocator(page, '/atlas/media/teotihuacan-tlajinga-map.webp'),
+      });
       await expect(map).toContainText(/composite/i);
       await expect(map.locator(`a[href="${ccNc}"]`)).toHaveCount(1);
     }
@@ -694,7 +695,10 @@ try {
     [],
     'All real family compositions retain existing Letter bounds',
   );
-  await expect(family.locator('img')).toHaveAttribute('src', /315784-0\.webp$/);
+  await expect(family.locator('img')).toHaveAttribute(
+    'src',
+    printImagePath('/atlas/media/315784-0.webp'),
+  );
   const annotations = media('met-315784').annotations;
   const familyGeometry = await assertPins(family, annotations, (10 * 96) / 72 - 0.001);
   const legend = family.locator('.annotation-notes--compact');

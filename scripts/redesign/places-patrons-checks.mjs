@@ -8,6 +8,7 @@ import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { assertReaderMap } from './assert-reader-map.mjs';
+import { printImageLocator, printImagePath } from './print-image-path.mjs';
 
 const root = process.env.ATLAS_URL;
 const report = process.env.ATLAS_REPORT_DIR;
@@ -167,7 +168,7 @@ async function genericPrintAnnotations(page, composition, requiredIds = []) {
     const media = c.media.find((m) => m.id === id);
     const figures = page
       .locator('.print-object')
-      .filter({ has: page.locator(`img[src$="${media.image}"]`) });
+      .filter({ has: printImageLocator(page, media.image) });
     for (let i = 0; i < (await figures.count()); i++) {
       const figure = figures.nth(i);
       const geometry = verifyPins(
@@ -395,9 +396,7 @@ try {
       await expect(inquiry.locator('[data-journey-title]')).toHaveText(
         journey.stops[i].title,
       );
-      await expect(
-        i ? inquiry.locator('[data-journey-title]') : page.locator('.dossier h1'),
-      ).toBeFocused();
+      await expect(inquiry.locator('[data-journey-title]')).toBeFocused();
       await expect(inquiry).toContainText(journey.stops[i].narrative);
       await ready(
         page,
@@ -428,7 +427,7 @@ try {
     for (const media of c.media.filter((m) => subject.objectIds.includes(m.id))) {
       const figure = page
         .locator('.reader-image')
-        .filter({ has: page.locator(`img[src$="${media.image}"]`) });
+        .filter({ has: printImageLocator(page, media.image) });
       await expect(figure).toContainText(media.date.label);
       await expect(figure).toContainText(media.caption);
       if (media.annotations) {
@@ -492,7 +491,7 @@ try {
     'New and earlier C5 family pages retain Letter bounds.',
   );
   const plan = c.media.find((m) => m.id === 'borobudur-schematic-plan');
-  await expect(sheet.locator('img')).toHaveAttribute('src', plan.image);
+  await expect(sheet.locator('img')).toHaveAttribute('src', printImagePath(plan.image));
   await expect(sheet).toContainText(journey.familyEvidence.text);
   await expect(sheet).toContainText(journey.familyEvidence.claimPrompt);
   await expect(sheet).toContainText(journey.familyEvidence.returnPrompt);

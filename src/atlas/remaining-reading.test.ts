@@ -8,9 +8,9 @@ const subject = (id: string) => c.subjects.find((row) => row.id === id)!;
 const words = (text: string) => text.trim().split(/\s+/).filter(Boolean).length;
 
 describe('Remaining reading expansion', () => {
-  it('keeps 77 dossiers and the previous image count', () => {
+  it('adds one sourced Kuk dossier and keeps the previous image count', () => {
     expect(validateCorpus(c)).toEqual([]);
-    expect(c.subjects).toHaveLength(77);
+    expect(c.subjects).toHaveLength(78);
     expect(c.media).toHaveLength(105);
   });
 

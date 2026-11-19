@@ -1,6 +1,6 @@
 {
   "journey": "northern-knowledge",
-  "revision": "a19637f0f9e30fe5ea3549ff2cf3b046055d3f0dafa94e036a39162dfc6c7941",
+  "revision": "f9f11612959260f2b1cc17502db5052a7fd9a4710e17552f02273f028752f85f",
   "stops": [
     {
       "index": 0,
@@ -32,20 +32,36 @@
     "prompt": "Which comparison best respects both the material evidence and the community accounts?",
     "options": [
       {
-        "text": "Hidatsa gardens and Makah cedar work sustained different communities; material traces and community accounts answer complementary questions.",
+        "text": "Hidatsa gardening and Makah cedar work can be compared through their own materials and community accounts.",
         "supported": true,
-        "feedback": "The community-authored subsistence guide documents Hidatsa garden/storage work. Makah sources explain cedar techniques and custody. These specific histories support comparison without proving identical institutions or direct contact."
+        "feedback": "The Hidatsa guide documents gardening and food storage. Makah accounts describe cedar working and canoe construction. Each source explains practices in its own setting."
       },
       {
-        "text": "A photograph of one Arctic outfit or one bison jump can describe how all northern peoples lived.",
+        "text": "Similar seasonal planning makes evidence from one community sufficient to reconstruct the other’s working year.",
         "supported": false,
-        "feedback": "The photograph names particular people in dancing costume. Plains evidence includes village agriculture as well as communal hunting. Neither image supplies a universal regional identity."
+        "feedback": "Materials and seasonal obligations differ. A working calendar needs evidence specific to the community and practice being studied."
       },
       {
-        "text": "Once a village moved or potlatching was banned, the people and their knowledge ceased to exist.",
+        "text": "The written accounts can be used to date the construction of all surviving cedar work and storage features.",
         "supported": false,
-        "feedback": "The MHA history traces relocation and continuity. U’mista documents potlatching during prohibition and community efforts to recover belongings. Administrative dates are not the lifespan of a people."
+        "feedback": "The accounts explain named techniques and practices. Dating an individual feature or object requires records or material evidence linked to that example."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Name one task from each community. What can the photograph alone leave unknown?",
+    "returnPrompt": "Seek a community-authored source about one chosen task.",
+    "feedback": "Makah cedar work and Hidatsa gardens concern distinct communities. A later photograph cannot alone establish all their practices or prove contact.",
+    "title": "Keep community accounts distinct",
+    "object": "makah-loc-1910",
+    "text": "A community-authored Hidatsa guide describes women’s gardening and storage. Makah accounts explain cedar work and canoe construction. This later photograph cannot show all those tasks or make the communities one people.",
+    "citations": [
+      { "source": "knife-subsistence", "locator": "Women’s Influence; Food Storage" },
+      { "source": "makah-canoes", "locator": "Makah Canoe Construction" }
+    ],
+    "notice": [
+      "Name the different communities in the source summary.",
+      "Which tasks need evidence beyond this photograph?"
     ]
   }
 }

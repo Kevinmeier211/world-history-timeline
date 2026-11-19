@@ -88,9 +88,7 @@ try {
     await page.locator('.living-track[data-subject="roman-world"]').click();
     await expect(page.locator('.living-preview h2')).toBeFocused();
     assert.equal(new URL(page.url()).searchParams.get('subject'), null);
-    await page
-      .getByRole('button', { name: 'Compare this moment ↗', exact: true })
-      .click();
+    await page.getByRole('button', { name: 'Map this year ↗', exact: true }).click();
     await expect(page.locator('.meanwhile-view')).toBeVisible();
     await expect(page.locator('.story-preview')).toHaveAttribute(
       'data-preview-subject',
@@ -339,9 +337,7 @@ try {
       await page.screenshot({ path: `${out}/partition-dark-map-390.png` });
       await visit();
       await axe('dark-living');
-      await page
-        .getByRole('button', { name: 'Compare this moment ↗', exact: true })
-        .click();
+      await page.getByRole('button', { name: 'Map this year ↗', exact: true }).click();
       await axe('dark-meanwhile');
     }
     assert.deepEqual(errors, []);

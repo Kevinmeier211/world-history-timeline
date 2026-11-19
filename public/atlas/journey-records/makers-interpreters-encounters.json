@@ -1,6 +1,6 @@
 {
   "journey": "makers-interpreters-encounters",
-  "revision": "d39433ead4ffe76746b4a17471b890e3d30ba07dddc1f4332b573946a209f8eb",
+  "revision": "91a966742bd024d0aad7acbd67aad0413e5add35407b652f330d0fba08c0bb2e",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,35 @@
     "prompt": "Which work does this guide identify beyond sailing?",
     "options": [
       {
-        "text": "Pilotage and interpretation helped an arrival become possible.",
+        "text": "A pilot helped the voyage reach its destination, and interpreters supported a later encounter.",
         "supported": true,
-        "feedback": "The guide identifies supplies and a pilot at Malindi, then interpreters and a court audience at Calicut. Useful assistance does not prove that everyone could choose freely."
+        "feedback": "The account describes a pilot at Malindi and interpreters at Calicut. Support in each place had roles and conditions worth investigating separately."
       },
       {
-        "text": "Everyone involved could choose freely.",
+        "text": "The account traces the same pilot from the supply stop through every negotiation at court.",
         "supported": false,
-        "feedback": "The guide explicitly leaves free choice unproven. The journal also records detention."
+        "feedback": "The narrative identifies pilotage and interpretation at different stages. A claim that one person performed both roles requires evidence naming them in each place."
       },
       {
-        "text": "The arrow records the exact ship track.",
+        "text": "The ship’s crew arranged interpretation on its own before the voyage made contact at either stop.",
         "supported": false,
-        "feedback": "The arrow follows the narrative sequence. It is not a reconstructed sailing course."
+        "feedback": "The episodes at Malindi and Calicut include assistance associated with those places. The account supports distinct local roles."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Read the tasks in a narrative",
+    "object": "voyage-mediation-diagram",
+    "text": "The guide follows the journal’s account: supplies and a pilot at Malindi, then interpreters and a court audience at Calicut. The account also describes detention. A narrative sequence is not an exact sailing route; assistance alone does not establish free choice.",
+    "citations": [
+      {
+        "source": "gama-journal-1898",
+        "locator": "Selected English edition, printed pp. 39–57"
+      }
+    ],
+    "notice": ["Name a task beyond sailing.", "Find the place assigned to that task."],
+    "claimPrompt": "Explain why the assistance described here does not establish everyone’s freedom to choose.",
+    "returnPrompt": "Name evidence that could help establish one worker’s choices.",
+    "feedback": "The account identifies useful work and also describes detention. Assistance and coercion need attention together; one narrator does not supply every participant’s experience."
   }
 }

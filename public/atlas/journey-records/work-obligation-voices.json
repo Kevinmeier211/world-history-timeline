@@ -1,6 +1,6 @@
 {
   "journey": "work-obligation-voices",
-  "revision": "93b1ddfb846b71e29ae99c739ecf5a48234a14b8b71588363c68d4d07497dd0d",
+  "revision": "62b50d1e549989fc0b88dcc6d0d64a746ee8c097c5aa332a11fdd2c5eab37f0a",
   "stops": [
     {
       "index": 0,
@@ -20,20 +20,38 @@
     "prompt": "Which evidence would best test whether the proposed Song loan helped a particular household?",
     "options": [
       {
-        "text": "The official memorial says the policy would benefit people.",
+        "text": "An official description of the loan terms and expected benefits during the policy’s first year.",
         "supported": false,
-        "feedback": "That explains the authors’ justification, not the household’s actual experience."
+        "feedback": "The proposal explains what its advocates intended. Household outcomes require a record that ties those terms to an actual loan or experience."
       },
       {
-        "text": "Dated local borrowing and repayment records, read alongside that household’s circumstances.",
+        "text": "District lending totals and a region-wide list of crops grown during the years the loans were made.",
+        "supported": false,
+        "feedback": "Totals and crop reports give context about scale and conditions. A claim about a particular borrower needs evidence tied to that household."
+      },
+      {
+        "text": "Dated borrowing and repayment records read alongside evidence of that household’s circumstances.",
         "supported": true,
-        "feedback": "These could test timing, terms, harvest conditions and collection against the promise. Surviving records still need interpretation."
-      },
-      {
-        "text": "The Mali map depicts a ruler holding gold.",
-        "supported": false,
-        "feedback": "A foreign royal image cannot establish the outcome of a particular Song loan."
+        "feedback": "Taken together, these could test the timing and terms of the loan and its effect on one household. Interpretation still needs context."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "Read a proposal before claiming a result",
+    "object": "song-loan-diagram",
+    "text": "The modern guide follows the 1069 crop-loan proposal: resources before harvest and repayment later. A policy argument describes an intended arrangement. The arrows do not measure a particular household’s harvest, debt or freedom to participate.",
+    "citations": [
+      {
+        "source": "song-crop-loans",
+        "locator": "Longer selection: provision and repayment"
+      }
+    ],
+    "notice": [
+      "Find when resources arrive and repayment follows.",
+      "Keep the proposal separate from a measured result."
+    ],
+    "claimPrompt": "Name a household record that could test whether this timing and repayment helped.",
+    "returnPrompt": "Explain what your chosen record could reveal and still leave unknown.",
+    "feedback": "Loan terms, collection records and household accounts could test a proposal against experience. They still need dates, context and interpretation."
   }
 }

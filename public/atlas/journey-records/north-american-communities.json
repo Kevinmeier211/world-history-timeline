@@ -1,6 +1,6 @@
 {
   "journey": "north-american-communities",
-  "revision": "84b7cf8c1b0a5f2598cd6090746a9617cd9b8f54851b06bc2c4da39722e8e3a3",
+  "revision": "e329c1275e4158922705c195d79e8295c4fada1de48118f1ed5193b48ab20b3e",
   "stops": [
     {
       "index": 0,
@@ -24,20 +24,38 @@
     "prompt": "Which statement stays within the Chaco cacao study’s evidence?",
     "options": [
       {
-        "text": "Residues in selected Pueblo Bonito vessel fragments support cacao use and ingredient movement, while access and exact routes remain uncertain.",
+        "text": "Three positive fragments tell us how often most Pueblo Bonito residents drank cacao.",
+        "supported": false,
+        "feedback": "The result comes from a small set of selected fragments. Investigating consumption frequencies or access needs other evidence and a wider sample."
+      },
+      {
+        "text": "Cacao traces in sampled Pueblo Bonito vessel fragments support use there, with trade routes still open.",
         "supported": true,
-        "feedback": "The study selected five samples and detected theobromine in three probable cylinder-jar fragments. Its evidence does not map every intermediary or describe every household."
+        "feedback": "The team selected five samples and found theobromine in three probable cylinder-jar fragments. The study supports cacao use and ingredient movement at the sampled context."
       },
       {
-        "text": "The result proves that all Chaco residents drank cacao daily and that we know the precise road it followed.",
+        "text": "The traces locate the cacao’s growing area and identify the path that brought it to Pueblo Bonito.",
         "supported": false,
-        "feedback": "A small vessel-fragment sample cannot establish universal daily consumption or an exact itinerary."
-      },
-      {
-        "text": "Because a city or ceremonial center changed, all related Indigenous peoples must have disappeared.",
-        "supported": false,
-        "feedback": "A building phase, a regional population interpretation and a people’s continuing history are distinct. Pueblo community statements and the Cahokia debate help keep them separate."
+        "feedback": "Residues indicate an ingredient. A proposed growing area and trade route would need evidence about origins, intermediaries and dated movements."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Name one study finding and explain why it cannot show what every household drank.",
+    "returnPrompt": "What additional samples or records could help investigate who had access to cacao?",
+    "feedback": "Selected fragments support cacao use and ingredient movement. They do not establish universal access, an exact route or the purpose of every room.",
+    "title": "A building photograph and a separate study",
+    "object": "chaco-corner-door",
+    "text": "A 2009 study tested fragments representing five Pueblo Bonito vessels. Three probable cylinder-jar samples yielded theobromine, interpreted as cacao evidence. This is a selected sample. The architecture photograph is not a picture of the tested fragments or the chemical analysis.",
+    "citations": [
+      {
+        "source": "chaco-cacao",
+        "locator": "Sample selection and results, pp. 2110–2112"
+      }
+    ],
+    "notice": [
+      "Separate what the photograph shows from what the study measured.",
+      "Could these samples establish what every household drank?"
     ]
   }
 }

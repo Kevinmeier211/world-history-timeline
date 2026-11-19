@@ -160,11 +160,13 @@ export function MediaFigure({
   details,
   source,
   sources = [],
+  observationOnly = false,
 }: {
   object: MediaSummary;
   details: FigureDetails;
   source?: Source;
   sources?: Source[];
+  observationOnly?: boolean;
 }) {
   const [inspect, setInspect] = useState(false);
   const [zoom, setZoom] = useState(1);
@@ -302,7 +304,7 @@ export function MediaFigure({
     >
       <AnnotatedImage
         object={object}
-        annotations={record?.annotations}
+        annotations={observationOnly ? undefined : record?.annotations}
         status={details.status}
       >
         <button
@@ -339,43 +341,45 @@ export function MediaFigure({
           Retry image
         </button>
       )}
-      <figcaption>
-        <strong>{object.title}</strong>
-        <span>
-          {object.date.label}
-          {record && <> · {record.material}</>}
-        </span>
-        <MediaStatus details={details} retryTarget={imageTrigger} />
-        {record && <p>{record.caption}</p>}
-        <ImageCredit object={object} source={source} />
-        {record?.annotations && (
-          <AnnotationNotes annotations={record.annotations} sources={sources} />
-        )}
-        {record && (
-          <details>
-            <summary>Object record and credit</summary>
-            <dl>
-              <dt>Maker</dt>
-              <dd>{record.creator}</dd>
-              <dt>Place</dt>
-              <dd>{record.place}</dd>
-              <dt>Accession</dt>
-              <dd>{object.accession}</dd>
-              <dt>Image</dt>
-              <dd>
-                {object.depiction}; {object.rights}
-              </dd>
-              {record.representedDate && (
-                <>
-                  <dt>Represented date</dt>
-                  <dd>{record.representedDate}</dd>
-                </>
-              )}
-            </dl>
-            {record.datingNote && <p>{record.datingNote}</p>}
-          </details>
-        )}
-      </figcaption>
+      {!observationOnly && (
+        <figcaption>
+          <strong>{object.title}</strong>
+          <span>
+            {object.date.label}
+            {record && <> · {record.material}</>}
+          </span>
+          <MediaStatus details={details} retryTarget={imageTrigger} />
+          {record && <p>{record.caption}</p>}
+          <ImageCredit object={object} source={source} />
+          {record?.annotations && (
+            <AnnotationNotes annotations={record.annotations} sources={sources} />
+          )}
+          {record && (
+            <details>
+              <summary>Object record and credit</summary>
+              <dl>
+                <dt>Maker</dt>
+                <dd>{record.creator}</dd>
+                <dt>Place</dt>
+                <dd>{record.place}</dd>
+                <dt>Accession</dt>
+                <dd>{object.accession}</dd>
+                <dt>Image</dt>
+                <dd>
+                  {object.depiction}; {object.rights}
+                </dd>
+                {record.representedDate && (
+                  <>
+                    <dt>Represented date</dt>
+                    <dd>{record.representedDate}</dd>
+                  </>
+                )}
+              </dl>
+              {record.datingNote && <p>{record.datingNote}</p>}
+            </details>
+          )}
+        </figcaption>
+      )}
       <dialog
         ref={dialog}
         className="inspection"
@@ -449,7 +453,7 @@ export function MediaFigure({
           >
             <AnnotatedImage
               object={{ ...object, width: dimensions.width, height: dimensions.height }}
-              annotations={record?.annotations}
+              annotations={observationOnly ? undefined : record?.annotations}
               status={details.status}
               mode="inspection"
               zoom={zoom}
@@ -490,12 +494,16 @@ export function MediaFigure({
             </AnnotatedImage>
           </div>
         </div>
-        <p>{object.date.label}</p>
-        <MediaStatus details={details} retryTarget={closeTrigger} />
-        {record && <p>{record.caption}</p>}
-        <ImageCredit object={object} source={source} inspection />
-        {view === 0 && record?.annotations && (
-          <AnnotationNotes annotations={record.annotations} sources={sources} />
+        {!observationOnly && (
+          <>
+            <p>{object.date.label}</p>
+            <MediaStatus details={details} retryTarget={closeTrigger} />
+            {record && <p>{record.caption}</p>}
+            <ImageCredit object={object} source={source} inspection />
+            {view === 0 && record?.annotations && (
+              <AnnotationNotes annotations={record.annotations} sources={sources} />
+            )}
+          </>
         )}
       </dialog>
     </figure>

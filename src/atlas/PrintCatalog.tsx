@@ -1,56 +1,50 @@
 import { useEffect, useState } from 'react';
-import { asset } from './data';
-type ExportRow = {
-  id: string;
-  title: string;
-  kind: string;
-  chapter: string;
-  path: string;
-  pages: number;
-  bytes: number;
-  paper: string;
-  revision: string;
-};
+import { asset, loadCorpus } from './data';
+import {
+  livePrintHref,
+  livePrintItems,
+  loadPrintFiles,
+  type PrintFile,
+} from './print-catalog-data';
+import type { RuntimeCorpus } from './model';
+
 export function PrintCatalog() {
-  const [files, setFiles] = useState<ExportRow[]>([]);
-  const [state, setState] = useState('Loading available downloads…');
+  const [files, setFiles] = useState<PrintFile[] | null>(null);
+  const [index, setIndex] = useState<RuntimeCorpus>();
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState('all');
   useEffect(() => {
     let active = true;
-    fetch(asset('/atlas/exports/catalog.json'))
-      .then((r) => {
-        if (!r.ok) throw Error('unavailable');
-        return r.json();
-      })
-      .then((data: { files: ExportRow[] }) => {
-        if (active) {
-          setFiles(data.files);
-          setState('');
-        }
-      })
-      .catch(() => {
-        if (active)
-          setState(
-            'Downloads are unavailable in this build. You can still print an individual investigation from its reading page.',
-          );
-      });
+    void loadPrintFiles().then(async (loaded) => {
+      if (!active) return;
+      setFiles(loaded);
+      if (!loaded.length) {
+        const fallback = await loadCorpus().catch(() => undefined);
+        if (active) setIndex(fallback);
+      }
+    });
     return () => {
       active = false;
     };
   }, []);
-  const visible = files.filter(
-    (f) =>
-      (kind === 'all' || f.kind === kind) &&
-      `${f.title} ${f.chapter}`.toLowerCase().includes(query.toLowerCase()),
+  const installed = new Map(files?.map((file) => [file.id, file]));
+  const items = files?.length ? files : livePrintItems(index);
+  const term = query.trim().toLowerCase();
+  const visible = items.filter(
+    (item) =>
+      (kind === 'all' || item.kind === kind) &&
+      `${item.title} ${item.chapter}`.toLowerCase().includes(term),
   );
   return (
     <section className="download-catalog">
-      <h1>Choose a reader or activity sheet</h1>
+      <h1>Readers and activity sheets</h1>
       <p>
-        Start with one investigation or chapter. These local review PDFs include source
-        notes; independent historical and physical-print review remain open.
+        Find an individual case, a chapter guide, or an activity. Open a print view to
+        print it or save a PDF.
       </p>
+      {files !== null && !files.length && (
+        <p>Printable views are available in this build.</p>
+      )}
       <label>
         Find a download
         <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} />
@@ -62,26 +56,51 @@ export function PrintCatalog() {
         onChange={(e) => setKind(e.target.value)}
       >
         <option value="all">All formats</option>
-        {[...new Set(files.map((f) => f.kind))].map((k) => (
-          <option key={k}>{k}</option>
+        {[...new Set(items.map((item) => item.kind))].map((itemKind) => (
+          <option key={itemKind}>{itemKind}</option>
         ))}
       </select>
       <p role="status">
-        {state ||
-          `${visible.length} ${visible.length === 1 ? 'download matches' : 'downloads match'}.`}
+        {files === null
+          ? 'Loading print inventory…'
+          : `${visible.length} ${visible.length === 1 ? 'item matches' : 'items match'}.`}
       </p>
       <ul>
-        {visible.map((f) => (
-          <li key={f.id}>
-            <a href={asset(f.path)} download>
-              {f.title}
-            </a>
-            <p>
-              {f.chapter} · {f.kind} · {f.pages} pages ·{' '}
-              {(f.bytes / 1_000_000).toFixed(2)} MB · {f.paper} · {f.revision}
-            </p>
-          </li>
-        ))}
+        {visible.map((item) => {
+          const file = installed.get(item.id);
+          const href = livePrintHref(item.id);
+          return (
+            <li key={item.id}>
+              <strong>{item.title}</strong>
+              <p>
+                {item.chapter} · {item.kind}
+                {file && (
+                  <>
+                    {' '}
+                    · {file.pages} pages · {(file.bytes / 1_000_000).toFixed(2)} MB ·{' '}
+                    {file.paper} · {file.revision}
+                  </>
+                )}
+              </p>
+              <div className="download-actions">
+                {file && (
+                  <a
+                    href={asset(file.path)}
+                    download
+                    aria-label={`Download PDF: ${item.title}`}
+                  >
+                    Download PDF
+                  </a>
+                )}
+                {href && (
+                  <a href={href} aria-label={`Open print view: ${item.title}`}>
+                    Open print view
+                  </a>
+                )}
+              </div>
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

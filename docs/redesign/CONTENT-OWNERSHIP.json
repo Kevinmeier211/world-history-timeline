@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-05T19:24:50.816Z",
+  "generated": "2026-11-19T22:57:44.092Z",
   "scope": "Canonical authoring locations. Historical field writers are preserved in the frozen migration history.",
-  "corpusSHA256": "e1a55385b2e242dbb9dcf865d94a0527fa4ed14396a2df0908d427bb5866cddd",
-  "baselinePath": "output/navigation-accessibility-2026-11-05/content-ownership/baseline/corpus.json",
-  "identicalCorpusBytes": true,
+  "corpusSHA256": "b9982b64ae235a21c8f247d825b48b9d1a5e6635f3896319b9bc44e86ce308d1",
+  "baselinePath": null,
+  "identicalCorpusBytes": null,
   "freshIndependentAssembly": true,
   "mutationIsolation": true,
   "manifest": "scripts/redesign/content-canonical/manifest.json",
@@ -25,7 +25,8 @@
         "liangzhu",
         "caral",
         "skara-brae",
-        "kerma-potters"
+        "kerma-potters",
+        "kuk-wetland-cultivation"
       ],
       "visibleSubjectIds": [
         "uruk-accounts",
@@ -34,7 +35,8 @@
         "liangzhu",
         "caral",
         "skara-brae",
-        "kerma-potters"
+        "kerma-potters",
+        "kuk-wetland-cultivation"
       ]
     },
     {
@@ -569,6 +571,10 @@
     "subjects/ghana-independence": {
       "file": "scripts/redesign/content-canonical/C8.json",
       "record": "ghana-independence"
+    },
+    "subjects/kuk-wetland-cultivation": {
+      "file": "scripts/redesign/content-canonical/C1.json",
+      "record": "kuk-wetland-cultivation"
     },
     "sources/han": {
       "file": "scripts/redesign/content-canonical/sources.json",
@@ -2706,6 +2712,10 @@
       "file": "scripts/redesign/content-canonical/sources.json",
       "record": "completion-kuk-ditches"
     },
+    "sources/kuk-world-heritage": {
+      "file": "scripts/redesign/content-canonical/sources.json",
+      "record": "kuk-world-heritage"
+    },
     "sources/orientation-an-son": {
       "file": "scripts/redesign/content-canonical/sources.json",
       "record": "orientation-an-son"
@@ -4297,6 +4307,10 @@
     "comparisons/old-kingdom--skara-brae": {
       "file": "scripts/redesign/content-canonical/C1.json",
       "record": "old-kingdom--skara-brae"
+    },
+    "comparisons/dholavira--kuk-wetland-cultivation": {
+      "file": "scripts/redesign/content-canonical/C1.json",
+      "record": "dholavira--kuk-wetland-cultivation"
     },
     "comparisons/uluburun--shang-ritual": {
       "file": "scripts/redesign/content-canonical/C2.json",

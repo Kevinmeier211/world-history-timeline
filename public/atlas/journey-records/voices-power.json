@@ -1,6 +1,6 @@
 {
   "journey": "voices-power",
-  "revision": "ca234e8f360e0d1af753119b080281ef9d313422765402a0ba1ffa5aeaf43439",
+  "revision": "4789afee1c1ec05c4ff81dcfabbf80bc4f6fb52f4ecd09a6692627fc82a0c843",
   "stops": [
     {
       "index": 0,
@@ -36,20 +36,39 @@
     "prompt": "Which reading best respects the evidence?",
     "options": [
       {
-        "text": "A royal declaration tells us what a ruler announced; its effects need additional evidence.",
+        "text": "An announcement’s circulation is sufficient evidence that local officials carried it out as written.",
+        "supported": false,
+        "feedback": "Circulation shows that a message reached an audience. Evidence of practice could tie a particular instruction to what people did in one place."
+      },
+      {
+        "text": "Images with similar motifs allow a historian to trace the exact route taken by their makers.",
+        "supported": false,
+        "feedback": "A shared motif suggests a comparison. An itinerary would need locations tied to the makers by dates, texts or other independent evidence."
+      },
+      {
+        "text": "A declaration records what the ruler announced. Local records can help test who acted on it.",
         "supported": true,
-        "feedback": "Purpose and reception are different questions. A surviving statement is strong evidence of a message, not proof of universal compliance."
-      },
-      {
-        "text": "Similar images prove that every maker followed the same route.",
-        "supported": false,
-        "feedback": "Similarity alone supplies neither a traveler nor an itinerary. Provenance and dated contexts matter."
-      },
-      {
-        "text": "Political exclusion means people did no public work.",
-        "supported": false,
-        "feedback": "The Agora study distinguishes formal rights from the broader evidence of work and presence."
+        "feedback": "The announcement supports a reading of the ruler’s message. A local account, inscription or dated administrative record could help investigate reception."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A palace object in a museum",
+    "object": "met-322614",
+    "text": "The museum identifies a protective figure from Ashurnasirpal II’s palace at Nimrud, about 883–859 BCE. Its present museum setting differs from its original room. The surviving carving does not record every person’s response to it.",
+    "citations": [
+      { "source": "met-322614", "locator": "Description and Artwork Details" },
+      {
+        "source": "assyrian-court",
+        "locator": "Palace arrangement and gallery reconstruction"
+      }
+    ],
+    "notice": [
+      "Describe a feature of the figure.",
+      "What does the caption add about its setting?"
+    ],
+    "claimPrompt": "Name the original setting. What further evidence would help establish how a person encountered this figure there?",
+    "returnPrompt": "Name a question about its makers or viewers that needs another source.",
+    "feedback": "Material, scale and setting can shape a message. The surviving relief does not reveal every maker’s circumstances or prove how all viewers understood it."
   }
 }

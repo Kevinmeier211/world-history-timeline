@@ -47,7 +47,12 @@ export function StoryGallery({
   corpus: RuntimeCorpus;
   location: Location;
   pack: Pack;
-  openSubject: (subject: Subject, object?: string) => void;
+  openSubject: (
+    subject: Subject,
+    object?: string,
+    year?: number,
+    options?: { section?: string },
+  ) => void;
   openPack: (pack: Pack) => void;
 }) {
   const allHistory = location.scale === 'world';
@@ -102,7 +107,7 @@ export function StoryGallery({
               className="story-read-button"
               onClick={() => openSubject(first.subject, first.object!.id)}
             >
-              Read this story →
+              Read this case →
             </button>
           </div>
         </article>
@@ -111,7 +116,7 @@ export function StoryGallery({
         <section className="story-shelf" aria-labelledby="story-shelf-title">
           <div className="story-shelf-intro">
             <h2 id="story-shelf-title">Where will you look next?</h2>
-            <p>Different places and dates. Each opens its own investigation.</p>
+            <p>Different places and dates. Open a case to read its sources.</p>
           </div>
           <div className="story-card-grid">
             {rest.map(({ subject, object }) => (
@@ -160,22 +165,37 @@ export function StoryGallery({
         </section>
       )}
       <details className="story-directory">
-        <summary>Browse all {entries.length} investigations in this selection</summary>
+        <summary>Browse all {entries.length} cases in this selection</summary>
         <div>
-          {entries.map(({ subject }) => (
-            <button key={subject.id} onClick={() => openSubject(subject)}>
+          {entries.map(({ subject, passage }) => (
+            <button
+              key={subject.id}
+              onClick={() =>
+                openSubject(
+                  subject,
+                  undefined,
+                  undefined,
+                  passage ? { section: passage.section } : undefined,
+                )
+              }
+            >
               <strong>{subject.name}</strong>
               <span>
                 {subject.interval.label} · {subject.region}
               </span>
+              {passage && (
+                <>
+                  <span>Related reading · {passage.label}</span>
+                  <span>{subject.place}</span>
+                  <span>Map · {subject.geographicPrecision}</span>
+                </>
+              )}
             </button>
           ))}
         </div>
       </details>
       {!entries.length && (
-        <p>
-          No investigations match this chapter and region. Choose another selection.
-        </p>
+        <p>No cases match this chapter and region. Choose another selection.</p>
       )}
     </section>
   );

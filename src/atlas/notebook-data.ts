@@ -1,7 +1,8 @@
 import type { RuntimeCorpus, Subject, Citation } from './model';
 import type { Location } from './navigation';
-import { loadSubject } from './data';
+import { loadSourceRecords, loadSubject } from './data';
 import { formatYear } from '../lib/years';
+import { lesson200 } from './lesson-200';
 export type NoteSource = {
   id: string;
   locator: string;
@@ -178,6 +179,15 @@ export function writeNotebook(book: Notebook) {
   parseNotebook(raw);
   localStorage.setItem(key, raw);
 }
+export function downloadNotebook(book: Notebook) {
+  const blob = new Blob([JSON.stringify(book, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'chronos-household-notebook.json';
+  link.click();
+  URL.revokeObjectURL(url);
+}
 export function editNote(
   note: Note,
   details: Pick<Note, 'title' | 'question' | 'collection'>,
@@ -266,6 +276,26 @@ export async function captureNoteContext(
   corpus: RuntimeCorpus,
   location: Location,
 ): Promise<NoteContext> {
+  if (location.destination === 'lesson-200') {
+    const refs = [lesson200.watchtower.citation, lesson200.temple.citation];
+    const sources = refs.every((ref) =>
+      corpus.sources.some((source) => source.id === ref.source && source.url),
+    )
+      ? corpus.sources
+      : await loadSourceRecords(corpus.sources.map((source) => source.id)).catch(
+          () => corpus.sources,
+        );
+    return {
+      label: lesson200.title,
+      subject: lesson200.watchtower.subjectId,
+      compare: lesson200.temple.subjectId,
+      object: lesson200.watchtower.objectId,
+      year: lesson200.year,
+      journey: null,
+      step: 0,
+      sources: noteSources(sources, refs),
+    };
+  }
   const ids = [location.subject, location.compare].filter((id): id is string => !!id);
   const subjects = await Promise.all(
     ids.map(async (id) => {
@@ -299,18 +329,6 @@ export async function captureNoteContext(
   if (object) refs.push({ source: object.source, locator: object.accession });
   const journey = corpus.journeys.find((j) => j.id === location.journey);
   if (journey) refs.push(...journey.evidence.citations);
-  const sources: NoteSource[] = [...new Set(refs.map((r) => r.source))].map((id) => {
-    const s = corpus.sources.find((s) => s.id === id);
-    const reference = {
-      id,
-      locator: [
-        ...new Set(refs.filter((r) => r.source === id).map((r) => r.locator)),
-      ].join('; '),
-    };
-    return s && [s.title, s.url, s.accessed].every(text) && safeUrl(s.url)
-      ? { ...reference, title: s.title, url: s.url, consulted: s.accessed }
-      : reference;
-  });
   return {
     label: [
       subjects
@@ -328,6 +346,31 @@ export async function captureNoteContext(
     year: location.year,
     journey: location.journey,
     step: location.step,
-    sources,
+    sources: noteSources(corpus.sources, refs),
   };
+}
+
+function noteSources(
+  sources: RuntimeCorpus['sources'],
+  refs: readonly Citation[],
+): NoteSource[] {
+  return [...new Set(refs.map((ref) => ref.source))].map((id) => {
+    const source = sources.find((entry) => entry.id === id);
+    const reference = {
+      id,
+      locator: [
+        ...new Set(refs.filter((ref) => ref.source === id).map((ref) => ref.locator)),
+      ].join('; '),
+    };
+    return source &&
+      [source.title, source.url, source.accessed].every(text) &&
+      safeUrl(source.url)
+      ? {
+          ...reference,
+          title: source.title,
+          url: source.url,
+          consulted: source.accessed,
+        }
+      : reference;
+  });
 }

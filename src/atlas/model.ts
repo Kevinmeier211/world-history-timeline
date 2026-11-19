@@ -29,6 +29,8 @@ export interface HistoricalInterval {
   start: number | null;
   end: number | null;
   ongoing?: boolean;
+  /** An estimated window for one occurrence, such as the date of a wreck. */
+  meaning?: 'event-window';
   precision: 'exact' | 'approximate' | 'range' | 'unknown' | 'disputed';
   label: string;
   note: string;
@@ -48,6 +50,22 @@ export interface Section {
   text: string;
   citations: Citation[];
 }
+export const evidenceVoices = [
+  'paraphrase',
+  'catalogue-paraphrase',
+  'observation',
+  'observation-and-paraphrase',
+  'quotation',
+] as const;
+export type EvidenceVoice = (typeof evidenceVoices)[number];
+export interface EvidencePassage {
+  label: string;
+  text: string;
+  interpretation: string;
+  citations: Citation[];
+  /** Older authoring fixtures omit the voice. Canonical passages specify it. */
+  voice?: EvidenceVoice;
+}
 export interface Subject {
   contextIds?: string[];
   deeperReading?: Section[];
@@ -60,12 +78,7 @@ export interface Subject {
   evidenceReading?: {
     title: string;
     introduction: string;
-    items: {
-      label: string;
-      text: string;
-      interpretation: string;
-      citations: Citation[];
-    }[];
+    items: EvidencePassage[];
   };
   placeStudy?: PlaceStudy;
   review?: {
@@ -255,6 +268,12 @@ export interface JourneyDetails {
   stops: { index: number; narrative: string }[];
   conclusion: string;
   evidence: Pick<EvidenceQuestion, 'prompt' | 'options'>;
+  familyEvidence?: Journey['familyEvidence'];
+}
+export interface RegionalCasePassage {
+  subject: string;
+  section: string;
+  label: string;
 }
 export interface Pack {
   featuredSubjects?: string[];
@@ -277,6 +296,7 @@ export interface Pack {
       status: 'researched' | 'limited' | 'not covered';
       reason: string;
       subjects: string[];
+      passages?: RegionalCasePassage[];
     }
   >;
 }

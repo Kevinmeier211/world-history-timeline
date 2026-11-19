@@ -1,4 +1,5 @@
 import type { MediaSummary, RuntimeCorpus, Subject } from './model';
+import { regionalCasePassages } from './regional-case-passages';
 
 // Editorial starting points, not a ranking or a claim of historical contact.
 const startingPoints = [
@@ -21,17 +22,19 @@ export function storySelection(
   pack: string | null,
   region: string,
 ) {
+  const related = regionalCasePassages(corpus, pack, region);
   const subjects = corpus.subjects.filter(
     (subject) =>
       (!pack || subject.packs.includes(pack)) &&
-      (region === 'all' || subject.region === region),
+      (region === 'all' || subject.region === region || related.has(subject.id)),
   );
   const entries = subjects.map((subject) => ({
     subject,
     object: storyObject(subject, corpus.media),
+    passage: related.get(subject.id),
   }));
   const featured = pack
-    ? entries.filter((entry) => entry.object)
+    ? entries.filter((entry) => entry.object && !entry.passage)
     : startingPoints.flatMap((id) => {
         const entry = entries.find((entry) => entry.subject.id === id && entry.object);
         return entry ? [entry] : [];
@@ -39,6 +42,8 @@ export function storySelection(
   // A region without a curated starting point still offers its own actual records.
   return {
     entries,
-    featured: featured.length ? featured : entries.filter((entry) => entry.object),
+    featured: featured.length
+      ? featured
+      : entries.filter((entry) => entry.object && !entry.passage),
   };
 }

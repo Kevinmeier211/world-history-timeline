@@ -6,26 +6,29 @@ import type { Corpus } from './model';
 import { validateCorpus } from './validate';
 import { familyMedia } from './family-media';
 import { chapterComparisonDimensions, chapterSourceRows } from './chapter-sources';
-import reviewedLabels from './reviewed-interval-labels.json';
+import reviewedUpdates from './reviewed-interval-updates.json';
 import baseline from './cities-baseline.json';
 import contract from './cities-contract.json';
 
-const intervalLabels: Readonly<Record<string, string>> = reviewedLabels;
+const intervalUpdates: Readonly<Record<string, object>> = reviewedUpdates;
 const c: Corpus = JSON.parse(readFileSync('public/atlas/corpus.json', 'utf8'));
 const subject = (id: string) => c.subjects.find((row) => row.id === id)!;
 const media = (id: string) => c.media.find((row) => row.id === id)!;
 const source = (id: string) => c.sources.find((row) => row.id === id)!;
 const context = (id: string) => c.contexts!.find((row) => row.id === id)!;
 describe('Households, books and city work: preservation and evidence boundaries', () => {
-  it('requires a real finalized baseline contract and preserves original intervals with the reviewed label spacing corrections', () => {
+  it('requires a real finalized baseline contract and preserves original intervals with the reviewed display updates', () => {
     expect(baseline.baseCommit).toMatch(/^[0-9a-f]{40}$/);
     expect(contract.finalized).toBe(true);
     expect(validateCorpus(c)).toEqual([]);
-    expect(c.subjects.map((s) => s.id)).toEqual(baseline.intervals.map((s) => s.id));
+    expect(c.subjects.map((s) => s.id)).toEqual([
+      ...baseline.intervals.map((s) => s.id),
+      'kuk-wetland-cultivation',
+    ]);
     for (const old of baseline.intervals) {
       const expected = {
         ...old.interval,
-        label: intervalLabels[old.id] ?? old.interval.label,
+        ...intervalUpdates[old.id],
       };
       expect(subject(old.id).interval).toEqual(expected);
     }

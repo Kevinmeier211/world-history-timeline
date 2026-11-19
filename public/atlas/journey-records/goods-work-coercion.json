@@ -1,6 +1,6 @@
 {
   "journey": "goods-work-coercion",
-  "revision": "b80c3ff298df27497442b8240314ce8e5417327874e945dd461e6418e04fd147",
+  "revision": "ca466faa50db922434ac111e17647bd5a1e1b0badcdab390b9ca3a0f2e059820",
   "stops": [
     {
       "index": 0,
@@ -16,20 +16,41 @@
     "prompt": "Which conclusion is supported by these particular sources?",
     "options": [
       {
-        "text": "The records have distinct dates and purposes; none identifies this Mexican jar with the 1726 consignment or connects the two cases by one route.",
+        "text": "The overlap between the jar’s date and the trading period places it in the 1726 shipment in the register.",
+        "supported": false,
+        "feedback": "The register identifies a shipment. Tying the accession to that cargo would take an object-specific association."
+      },
+      {
+        "text": "Read the jar’s catalogue, the shipping register and the Banda records as distinct sources with their own dates.",
         "supported": true,
-        "feedback": "The catalogue identifies the jar, the register documents a particular consignment and Banda’s records expose colonial purposes. A documented association is needed before assigning an object or person to a particular movement."
+        "feedback": "The catalogue identifies the object. The register documents a particular consignment. The Banda records help investigate a different place and set of actions."
       },
       {
-        "text": "Because the jar’s date falls within the longer Pacific-trade period, the selected register establishes its voyage.",
+        "text": "The company report supplies the account of how Bandanese families experienced and responded to the campaign.",
         "supported": false,
-        "feedback": "Chronological overlap does not identify an accession in a register. This jar’s catalogue and the selected entry do not supply that association."
-      },
-      {
-        "text": "The 1621 company records supply the experience of every Bandanese household and show that Bandanese history ended with the campaign.",
-        "supported": false,
-        "feedback": "The official perspective leaves other voices harder to recover. Later records and attributed living claims establish continuing histories without becoming a complete account of every household."
+        "feedback": "Company records reveal its perspective. To understand those subjected to its actions, seek evidence that brings in those people’s experiences."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "A jar and a shipping record",
+    "object": "met-9198",
+    "text": "The Met identifies this Mexican jar as tin-glazed earthenware, ca. 1680–1700. A study of the Santo Cristo’s 1726 register lists Julián Ignacio’s lacquered furnishings, ceramics described as Japanese, clothing and books. It does not identify this jar in that entry or establish successful delivery. These are editorial paraphrases.",
+    "citations": [
+      {
+        "source": "met-9198",
+        "locator": "Date, Geography and Medium; supplied photograph"
+      },
+      {
+        "source": "manila-santo-cristo-2022",
+        "locator": "PDF 4 note 5; PDF 14: registered goods"
+      }
+    ],
+    "notice": [
+      "Find a floral form and a repeated blue border, then read the two dates."
+    ],
+    "claimPrompt": "Describe one pattern. What further record would identify this jar with a particular shipment?",
+    "returnPrompt": "Return with one question about an unknown maker or movement.",
+    "feedback": "Looking supports a description of decoration. The catalogue identifies the jar; the register describes other goods. A voyage needs a documented association."
   }
 }

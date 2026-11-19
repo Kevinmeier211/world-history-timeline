@@ -9,10 +9,10 @@ import {
   type JourneyFilters,
 } from './journey-filters';
 import { readResume } from './visit-state';
-import { locationQuery, readLocation, type Location } from './navigation';
+import { caseLocation, locationQuery, readLocation, type Location } from './navigation';
 import chapterLearning from './chapter-learning.json';
 import learningThemes from './learning-themes.json';
-import printIndex from './short-print-index.json';
+import { PrintDownloadLink } from './PrintDownloadLink';
 
 export function JourneyLibrary({
   corpus,
@@ -21,6 +21,7 @@ export function JourneyLibrary({
   start,
   navigate,
   openActivity,
+  startLesson,
 }: {
   corpus: RuntimeCorpus;
   location: Location;
@@ -28,6 +29,7 @@ export function JourneyLibrary({
   start: (id: string) => void;
   navigate: (location: Location) => void;
   openActivity: (id: string) => void;
+  startLesson?: () => void;
 }) {
   const filters = location.journeyFilters ?? defaultJourneyFilters;
   const { query, chapter, region, duration, theme, track } = filters;
@@ -54,12 +56,17 @@ export function JourneyLibrary({
   return (
     <section className="journeys-page">
       <div className="chapter-intro">
-        <p className="eyebrow">Investigations across the atlas</p>
+        <p className="eyebrow">Guided journeys across the atlas</p>
         <h1 tabIndex={-1}>Follow a good question.</h1>
         <p className="lead">
           Travel through objects and places, test an explanation, and return with a
           question of your own. Each journey can be taken one stop at a time.
         </p>
+        {startLesson && (
+          <button className="active" onClick={startLesson}>
+            Start the 200 CE lesson
+          </button>
+        )}
       </div>
       <details className="short-activity-choices" open>
         <summary>Start with a short activity · eight chapters</summary>
@@ -71,9 +78,7 @@ export function JourneyLibrary({
           {activities.map((row) => (
             <article key={row.chapter}>
               <div>
-                <p className="eyebrow">
-                  {row.chapter} · {row.responseForm}
-                </p>
+                <p className="eyebrow">About 5–10 minutes · {row.responseForm}</p>
                 <h2>{corpus.subjects.find((s) => s.id === row.subject)?.name}</h2>
                 <p>{row.shortOutcome}</p>
                 <button onClick={() => openActivity(row.subject)}>
@@ -82,16 +87,15 @@ export function JourneyLibrary({
                 <button onClick={() => start(row.journey)}>
                   Follow the chapter route
                 </button>
-                {printIndex
-                  .filter((file) => file.chapter === row.chapter)
-                  .map((file) => (
-                    <p key={file.chapter}>
-                      <a href={asset(file.path)} download>
-                        Activity PDF · {file.pages} pages ·{' '}
-                        {Math.ceil(file.bytes / 1024)} KB
-                      </a>
-                    </p>
-                  ))}
+                <p>
+                  <PrintDownloadLink
+                    id={`short-${row.chapter}`}
+                    printHref={`?print=reader&subject=${row.subject}`}
+                    fallbackLabel="Print this case and its activity"
+                  >
+                    Download activity PDF
+                  </PrintDownloadLink>
+                </p>
               </div>
             </article>
           ))}
@@ -211,15 +215,10 @@ export function JourneyLibrary({
             {selectedTheme.stops.map((stop) => {
               const subject = corpus.subjects.find((s) => s.id === stop.subject);
               if (!subject) return null;
-              const target: Location = {
-                ...location,
-                destination: 'explore',
-                subject: subject.id,
-                pack: subject.packs[0] ?? location.pack,
-                year: subject.interval.start ?? location.year,
-                scale: 'local',
-                returnTo: locationQuery(location),
-              };
+              const pack = corpus.packs.find((entry) => entry.id === subject.packs[0]);
+              const target = caseLocation(location, subject, pack, {
+                section: stop.section,
+              });
               return (
                 <li key={stop.subject}>
                   <a
@@ -292,9 +291,13 @@ export function JourneyLibrary({
                   (j.hasFamilyActivity ||
                     ('familyEvidence' in j && !!j.familyEvidence)) && (
                     <p>
-                      <a href={asset(`/atlas/exports/family-${j.id}.pdf`)} download>
+                      <PrintDownloadLink
+                        id={`family-${j.id}`}
+                        printHref={`?print=family&journey=${j.id}`}
+                        fallbackLabel="Open printable family activity"
+                      >
                         Family source activity PDF
-                      </a>
+                      </PrintDownloadLink>
                     </p>
                   )}
                 {savedStop && (

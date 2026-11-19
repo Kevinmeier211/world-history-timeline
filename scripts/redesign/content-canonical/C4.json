@@ -182,12 +182,14 @@
         "items": [
           {
             "label": "The tower: Eastern Han",
+            "voice": "catalogue-paraphrase",
             "text": "A pottery building was placed in a burial setting.",
             "interpretation": "Religious provision and household status are useful questions. It is not a government document or a scale survey of a real estate.",
             "citations": [{ "source": "met-49519", "locator": "Description" }]
           },
           {
             "label": "The memorial: 178 BCE",
+            "voice": "paraphrase",
             "text": "Chao Cuo proposes rewards for supplying grain.",
             "interpretation": "An official is recommending an intervention. Ask who could benefit, rather than treating the recommendation as proof that the outcome occurred everywhere.",
             "citations": [
@@ -196,6 +198,7 @@
           },
           {
             "label": "The debate: 81 BCE",
+            "voice": "paraphrase",
             "text": "Critics emphasize moral government and farming; the official defending monopolies emphasizes the cost of frontier security.",
             "interpretation": "The disagreement exposes a tradeoff. Neither speaker should be mistaken for the voice of the entire population.",
             "citations": [{ "source": "han-salt", "locator": "Translated debate" }]
@@ -387,12 +390,14 @@
         "items": [
           {
             "label": "Object",
+            "voice": "catalogue-paraphrase",
             "text": "A small engraved image identifies Julia Domna.",
             "interpretation": "It can support an inquiry into representation and skilled production. Its presence in a modern collection does not measure its original audience.",
             "citations": [{ "source": "met-251870", "locator": "Description" }]
           },
           {
             "label": "Inscription",
+            "voice": "catalogue-paraphrase",
             "text": "The museum reads Eutyches’ name and status from writing on his portrait; some wording is disputed.",
             "interpretation": "Distinguish visible marks, a translation and a reconstructed biography. They carry different degrees of certainty.",
             "citations": [
@@ -401,6 +406,7 @@
           },
           {
             "label": "Political history",
+            "voice": "paraphrase",
             "text": "The army and ruling family both mattered to Severan authority.",
             "interpretation": "This contextual explanation comes from historical scholarship. It is not something the gem proves on its own.",
             "citations": [{ "source": "rome-severans", "locator": "Political history" }]
@@ -571,6 +577,7 @@
         "items": [
           {
             "label": "The selected memorial names kin",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies Zabdibol, his son Mokimu, daughters Tadmur and Alayyat, and a line of paternal ancestors.",
             "interpretation": "The supplied reading supports named relationships. It does not identify this family’s occupation or a route taken by its members.",
             "citations": [
@@ -582,6 +589,7 @@
           },
           {
             "label": "A civic decree addresses charges",
+            "voice": "paraphrase",
             "text": "The 137 tariff sets revised and earlier fiscal provisions in a public civic context.",
             "interpretation": "A municipal regulation is different evidence from the honorific inscriptions associated with caravans. The Greek text also has gaps and editorial supplements.",
             "citations": [
@@ -593,6 +601,7 @@
           },
           {
             "label": "A different child holds a tablet",
+            "voice": "paraphrase",
             "text": "The Hamburg essay discusses two children on Berlin 27/65 and offers a qualified interpretation of a writing tablet.",
             "interpretation": "Those children and their proposed education do not become the biography of the Met relief’s figures. An image of a tablet is not a city-wide literacy survey.",
             "citations": [
@@ -814,6 +823,7 @@
         "items": [
           {
             "label": "The coin has its own catalogue identity",
+            "voice": "catalogue-paraphrase",
             "text": "Met 99.35.3024 is dated around 130 CE. Berlin 18202384 is a different coin with a broader proposed ruler chronology.",
             "interpretation": "The Berlin specimen’s weight, deity description or provenance should not be transferred to the Met object. Catalogue attribution is not a documented circulation trail.",
             "citations": [
@@ -826,6 +836,7 @@
           },
           {
             "label": "Year one is remembered in a later record",
+            "voice": "paraphrase",
             "text": "Rabatak recounts first-year events; its possible year-six reference leads the editor to place the surviving inscription no earlier than around 132/133.",
             "interpretation": "The statement concerns an interpretation and a lower bound, not an exact carving year. Uncertain words remain marked in the source translation.",
             "citations": [
@@ -834,6 +845,7 @@
           },
           {
             "label": "A well connects officials, builders and writing",
+            "voice": "paraphrase",
             "text": "Surkh Kotal credits water works under Nukunzuk; version M also names Burzmihr and Mihraman.",
             "interpretation": "This supports a specific maintenance story. It does not make all work the official’s own manual labor or resolve every technical term.",
             "citations": [
@@ -1041,12 +1053,14 @@
         "items": [
           {
             "label": "A port account has a particular audience",
+            "voice": "paraphrase",
             "text": "The Periplus discussion describes Adulis in a merchant-oriented account, including goods for different buyers and links inland.",
             "interpretation": "It is a first-century witness, not a description of every later phase. Zoskales’s relationship to Aksum remains uncertain.",
             "citations": [{ "source": "aksum-world", "locator": "Excerpt pp. 5–7" }]
           },
           {
             "label": "Production leaves material traces",
+            "voice": "paraphrase",
             "text": "The excavators report metal slag and glass wasters in Area A alongside domestic material.",
             "interpretation": "This supports local work at Beta Samati and challenges treating every glass item as an import. It does not identify the origin of every glass object in the kingdom.",
             "citations": [
@@ -1058,6 +1072,7 @@
           },
           {
             "label": "Five coins have different histories",
+            "voice": "paraphrase",
             "text": "From left to right the source identifies Armah, Armah, an anonymous ruler, pre-Christian Ezana and MHDYS. Coin types are considered with pottery and radiocarbon dates.",
             "interpretation": "These coins are not one issue of 200 CE. The authors discuss late upper deposits and alternative Armah dating; the picture is not a self-sufficient layer date.",
             "citations": [
@@ -1283,6 +1298,7 @@
         "items": [
           {
             "label": "A catalogue preserves uncertainty",
+            "voice": "catalogue-paraphrase",
             "text": "The Met describes feline-like features on the snake bottle and proposes a mythological creature, while leaving the meaning of snake imagery unclear. Its seated-figure catalogue suggests a headdress associated with rank or profession.",
             "interpretation": "These readings distinguish visible features from proposed meanings. Neither object alone identifies a ruler, a particular performance, its original household or its place of manufacture. Keep both catalogue ranges and the absent excavated findspots visible when comparing them.",
             "citations": [
@@ -1298,6 +1314,7 @@
           },
           {
             "label": "Making leaves a different collection of traces",
+            "voice": "paraphrase",
             "text": "Bernier reports molds, tools, unfired or failed objects and firing evidence at Huacas de Moche. The fineware workshop was partially excavated; the utilitarian production area was recognized from surface remains.",
             "interpretation": "The combination supports on-site manufacture more strongly than a finished vessel alone. Excavated and surface contexts carry different limits. This evidence neither assigns the museum bottles to these workshops nor establishes every potter’s status or payment.",
             "citations": [
@@ -1309,6 +1326,7 @@
           },
           {
             "label": "Valley coordination is a model to examine",
+            "voice": "paraphrase",
             "text": "Castillo and colleagues argue that Jequetepeque contained varied local polities, with larger coordination recurring around regional rituals and irrigation administration rather than one permanent valley-wide government.",
             "interpretation": "The argument explains a mechanism for cooperation while allowing political change and local differences. It is not a contemporary administrative register or a surveyed boundary. Household and workshop evidence from Huacas de Moche should not silently become evidence for every northern community.",
             "citations": [
@@ -1504,6 +1522,7 @@
         "items": [
           {
             "label": "A catalogue connects form with probable use",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies elephant ivory, a surviving central triptych panel and probable private devotional use, with production probably in Constantinople.",
             "interpretation": "The supplied photograph lets us examine openwork and relief. Material, date and probable use come from the catalogue. Missing wings and a likely setting do not establish a named household, patron or workshop; the photograph’s modern creation date is unknown.",
             "citations": [
@@ -1515,6 +1534,7 @@
           },
           {
             "label": "Excavated repairs make maintenance visible",
+            "voice": "paraphrase",
             "text": "The YK14 report describes fitted and joined planks, caulking and repeated repairs, including reused pieces. Its construction estimate differs from pottery-layer dating.",
             "interpretation": "Material associations can explain work and successive changes. Wood age, original construction, repair and deposition must be distinguished. No recovered cargo connects the wreck to the selected ivory, and the selected report does not identify individual workers or wages.",
             "citations": [
@@ -1526,6 +1546,7 @@
           },
           {
             "label": "An identification is tested by comparison",
+            "voice": "paraphrase",
             "text": "Frazer considers Hades and Adam as alternative readings of the reclining figure and uses an abbreviated inscription, other images and hymns to support Hades.",
             "interpretation": "The conclusion is an attributed comparative argument. It is more than naming a figure from its position, while remaining different from a new direct translation, universal agreement or proof of a particular performance.",
             "citations": [
@@ -1741,6 +1762,7 @@
         "items": [
           {
             "label": "The North Fork Works plan and winter photograph record different sites",
+            "voice": "observation-and-paraphrase",
             "text": "The 1848 North Fork Works plan records Hopewell Mound Group. The 2013 winter photograph shows restored Mound City. NPS describes documentary research and surviving bases behind the visible Mound City restorations.",
             "interpretation": "Compare what kinds of evidence the images supply, rather than overlaying them as matching views. A historical plan, a modern restoration and a photograph each have their own dates. Neither records every ancient construction episode or ceremony.",
             "citations": [
@@ -1760,6 +1782,7 @@
           },
           {
             "label": "One trench supplies a relative order and a reported date",
+            "voice": "paraphrase",
             "text": "The NPS project account, updated 20 July 2020, reports investigations carried out in 2001–02. Trenches crossing Hopeton’s square enclosure revealed topsoil removal followed by added soil layers. It associates a burned-log result in one trench with initial construction of one wall around 300 CE.",
             "interpretation": "Stratigraphy supports an order of operations. The reported wood date constrains one investigation; its rounded estimate is not a calibrated probability interval supplied here. It cannot make all walls simultaneous. Nor does a material sequence identify the organization that recruited every worker.",
             "citations": [
@@ -1771,6 +1794,7 @@
           },
           {
             "label": "Myaamia authors address responsibility and recognition",
+            "voice": "paraphrase",
             "text": "Chief Douglas Lankford’s 2023 report encourages respectful visits to the earthworks within Myaamia homelands. Logan York’s article in the same issue describes ancestral achievement and his participation in World Heritage recognition.",
             "interpretation": "These are attributed contemporary perspectives published by the Miami Tribe of Oklahoma. They support an account of living relationships with these places; they are not transcripts of ancient beliefs, archaeological proof of one direct lineage or statements for all Native peoples.",
             "citations": [
@@ -2062,6 +2086,7 @@
         "items": [
           {
             "label": "A shaped and engraved component",
+            "voice": "observation-and-paraphrase",
             "text": "The photographs show curved arms and surface lines. The Met identifies walrus ivory and interprets the object as a harpoon counterweight or stabilizer, with possible animal features.",
             "interpretation": "Description and functional interpretation can support an account of skill without recovering a whole hunt, certain meaning for every form, or a named owner. Display supports visible in the photograph are not ancient tool parts.",
             "citations": [
@@ -2073,6 +2098,7 @@
           },
           {
             "label": "Two dates with different subjects",
+            "voice": "paraphrase",
             "text": "The catalogue dates this carving 300–500 CE. Mason and Rasic propose a regional Old Bering Sea florescence of 650–1250 after marine-carbon corrections.",
             "interpretation": "The regional proposal should prompt a question about chronology, not an automatic replacement of the individual catalogue date. No new assay for accession 2019.456.17 was established in this consultation.",
             "citations": [
@@ -2082,6 +2108,7 @@
           },
           {
             "label": "Learning and materials in a living community account",
+            "voice": "paraphrase",
             "text": "Kawerak’s report describes participants learning with relatives and mentors and exchanging materials. Its methods place the interviews and focus groups in 2019.",
             "interpretation": "These are attributed modern experiences, not an ancient biography, a universal community statement or approval to reproduce every design. Anonymous speakers remain anonymous.",
             "citations": [
@@ -2914,19 +2941,19 @@
         "prompt": "What further evidence would best support a claim that this named Palmyrene family financed a particular caravan?",
         "options": [
           {
-            "text": "Their memorial and the caravan records belong to the same city.",
-            "supported": false,
-            "feedback": "A shared city supplies context. It does not identify the family’s occupation or participation in a particular journey."
-          },
-          {
-            "text": "A dated record identifying these family members and their financial role in that caravan.",
+            "text": "A dated record linking named family members with the financing of that particular caravan.",
             "supported": true,
-            "feedback": "The claim names particular people and an activity. It needs evidence linking those people with that activity, read with its date and purpose. The pictured family inscription alone supplies no caravan role."
+            "feedback": "The claim names particular people and work. A record connecting those people, the investment and a journey addresses each part."
           },
           {
-            "text": "Their clothing and banquet look expensive.",
+            "text": "A dated description of caravan finance in that city and a monument naming the family.",
             "supported": false,
-            "feedback": "A chosen display of resources does not establish how the family earned or invested them. Clothing and a banquet cannot identify a caravan investment."
+            "feedback": "These two records help reconstruct a setting. Evidence of the family’s role would still need to link its names to that particular caravan."
+          },
+          {
+            "text": "A description of the family’s clothing alongside an inventory of goods traded on the route.",
+            "supported": false,
+            "feedback": "The clothing can show a chosen display. Goods carried on a route can show what was available, while a record of investment would need a link to the family."
           }
         ],
         "citations": [

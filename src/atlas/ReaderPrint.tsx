@@ -4,6 +4,8 @@ import { formatYear } from '../lib/years';
 import { PlaceMap } from './PlaceMap';
 import { Fragment } from 'react';
 import { AnnotatedImage, AnnotationNotes } from './AnnotatedImage';
+import { EvidencePassage } from './EvidencePassage';
+import { dateMeaningLabel } from './interval-kind';
 
 export function ReaderPrint({
   corpus,
@@ -20,6 +22,7 @@ export function ReaderPrint({
         <p>Open a dossier and select “Print this investigation.”</p>
       </article>
     );
+  const dateMeaning = dateMeaningLabel(s.interval);
   const contexts = (corpus.contexts ?? []).filter((c) => s.contextIds?.includes(c.id));
   const media = s.objectIds
     .map((id) => corpus.media.find((m) => m.id === id))
@@ -123,6 +126,11 @@ export function ReaderPrint({
         <p>
           {s.interval.label} · {s.place}
         </p>
+        {dateMeaning && (
+          <p>
+            {dateMeaning}. {s.interval.note}
+          </p>
+        )}
         <h2>{s.question}</h2>
         <p>{s.summary}</p>
       </header>
@@ -208,7 +216,7 @@ export function ReaderPrint({
           {s.evidenceReading.items.map((item) => (
             <div className="reader-block" key={item.label}>
               <h3>{item.label}</h3>
-              <blockquote>{item.text}</blockquote>
+              <EvidencePassage item={item} sources={corpus.sources} />
               <p>{item.interpretation}</p>
               {refs(item.citations)}
             </div>

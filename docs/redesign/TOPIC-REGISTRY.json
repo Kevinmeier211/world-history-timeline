@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Finite editorial triage of the current 77 dossiers. Planning judgments, not renewed source verification or approval. Current case IDs and dates must survive subsequent reference work.",
+  "scope": "Editorial triage of the current atlas. The registry records source consultation, coverage limits and open review. Preserve current case IDs and documented date bounds when adding references.",
   "dossiers": [
     {
       "id": "eastern-han",
@@ -2209,7 +2209,8 @@
         "end": -1305,
         "label": "c. 1320 BCE ±15 years",
         "note": "Dating reported by the excavators’ project page; not an exact sailing or sinking year.",
-        "precision": "range"
+        "precision": "range",
+        "meaning": "event-window"
       },
       "geographicPrecision": "Wreck-region locator in southwestern Anatolia; no exact ship track is reconstructed.",
       "contexts": [
@@ -4138,7 +4139,7 @@
         "start": 960,
         "end": 1279,
         "label": "Song dynastic frame, 960–1279 CE",
-        "note": "Northern Song 960–1127; Southern Song1127–1279. Simultaneous Liao and Jin states are distinct, not erased by this frame.",
+        "note": "The Northern Song lasted from 960 to 1127 and the Southern Song from 1127 to 1279. The Liao and Jin states have their own chronologies.",
         "precision": "approximate"
       },
       "geographicPrecision": "Kaifeng locator for the northern phase; the bowl’s Jian ware attribution is a different place of production.",
@@ -5261,7 +5262,7 @@
         "start": 1933,
         "end": 1945,
         "label": "Persecution 1933–1945; wider war contexts 1937/1939–1945",
-        "note": "Holocaust frame differs from war chronology: Japanese expansion inChina precedes European war in 1939. Not a single universal start for all regions.",
+        "note": "The Holocaust frame has its own dates. Japanese expansion in China began before the war in Europe in 1939.",
         "precision": "approximate"
       },
       "geographicPrecision": "Nazi state-capital anchor; persecution and war extended far beyond it. No locator implies all victims lived here.",
@@ -5308,9 +5309,9 @@
         },
         {
           "id": "nanjing-tsen-excerpts",
-          "url": "https://test.facinghistory.org/resource-library/nanjing-safety-zone",
-          "accessed": "2026-10-29",
-          "scope": "Actual public search-returned curated text read: dated 17 December and 21 December diary excerpts and footnote 2 identifying Hu Hualing and Zhang Lianhong, The Undaunted Women of Nanking (2010), pp 35–79. Library catalogue identifies them as editors/annotators/translators. These are mediated English excerpts, not an inspected Chinese diary or full 2010 volume. The canonical www.facinghistory.org resource URL returned 403; no login/paywall/captcha workaround attempted. The public test-domain indexed excerpt has not been treated as a stable independently preserved full edition."
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010947753",
+          "accessed": "2026-11-19",
+          "scope": "Facing History & Ourselves’s curated English excerpts for 17 and 21 December 1937 were consulted on 29 October 2026. Its footnote 2 points to The Undaunted Women of Nanking, pp. 35–79, edited and translated by Hua-ling Hu and Zhang Lian-hong. The link identifies the 2010 print edition in the National Diet Library catalogue. The catalogue and publisher records establish the edition and its translators. The Chinese diary and full printed text remain uncollated."
         },
         {
           "id": "nanjing-vautrin-letter-1938",
@@ -7703,6 +7704,71 @@
           "The parliamentary scan was visually consulted at the cited pages; no complete transcription or exhaustive debate review is claimed.",
           "Named market organizers, opposition voices, local economic evidence and the British Togoland/Ewe history need further research.",
           "The Library of Congress study dates to 1995; its evaluative language is not adopted wholesale. No claim that Ghana was the first independent African state is made."
+        ]
+      }
+    },
+    {
+      "id": "kuk-wetland-cultivation",
+      "name": "Kuk Swamp: making wet ground workable",
+      "packs": ["C1"],
+      "region": "Southeast Asia/Oceania",
+      "currentRole": "case + reference",
+      "action": "review",
+      "referenceDestination": "Kuk’s early Phase 3 drainage, c. 2400–2030 BCE",
+      "nextEditorialTask": "Review the date model, drainage interpretation and teaching comparison with highland New Guinea archaeological and community reviewers. Seek a reusable excavation visual if the existing source link and text activity need more support.",
+      "question": "How can buried channels show that people planned to drain wet ground?",
+      "caseInterval": {
+        "start": -2400,
+        "end": -2030,
+        "precision": "range",
+        "label": "c. 2400–2030 BCE · early Phase 3 ditch evidence",
+        "note": "Rounded calendar orientation from 4350–3980 calibrated years before 1950. The early subphase is defined by dated fill and stratigraphy. Later drainage episodes and earlier forms of cultivation have their own chronology."
+      },
+      "geographicPrecision": "Rounded World Heritage site locator for Kuk Swamp. The excavators’ plans locate the individual trenches and ditches.",
+      "contexts": [
+        {
+          "id": "kuk-wetland-context",
+          "title": "Kuk: drainage and cultivation in New Guinea",
+          "interval": {
+            "start": -2400,
+            "end": -450,
+            "precision": "range",
+            "label": "c. 2400–450 BCE · selected Phase 3 evidence",
+            "note": "Rounded orientation for the Phase 3 sequence, not proof of cultivation in every field in every intervening year. The published early range is 4350–3980 calibrated years before 1950 (about 2400–2030 BCE); the late range is 2700–2400 (about 750–450 BCE). This is a highland New Guinea setting, not a history of all Southeast Asia or Oceania."
+          }
+        }
+      ],
+      "mainWords": 222,
+      "deeperWords": 96,
+      "images": [],
+      "sourceScopes": [
+        {
+          "id": "completion-kuk-ditches",
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch13.xhtml?page=22&referer=",
+          "accessed": "2026-11-04",
+          "scope": "Consulted the Phase 3 account, regional discussion and Tables 13.1–13.2. Supports wetland drainage, differences in dating precision and the distinction from later Lapita chronology. No published photograph, map or cultural knowledge is reproduced; no contemporary community endorsement is implied."
+        },
+        {
+          "id": "completion-kuk-sequence",
+          "url": "https://press-files.anu.edu.au/downloads/press/n2540/html/ch01.xhtml",
+          "accessed": "2026-11-04",
+          "scope": "Consulted chapter text, the explicit AD 1950 calibration convention, and Table 1.2. Original laboratory measurements were not reanalysed. Early and late Phase 3 ranges are distinct; calendar conversions are rounded orientation values, not exact event dates."
+        },
+        {
+          "id": "kuk-world-heritage",
+          "url": "https://whc.unesco.org/en/list/887/",
+          "accessed": "2026-11-19",
+          "scope": "Consulted the location coordinates and the short synthesis of agricultural evidence. The atlas uses the coordinates rounded to two decimal places and the excavators’ separate Phase 3 chronology. No maps or images copied."
+        }
+      ],
+      "learningPaths": ["cities-evidence"],
+      "review": {
+        "consultedOn": "2026-11-19",
+        "reviewer": "Codex source consultation and self-review",
+        "scope": "Consulted the ANU introductory chronology and Phase 3 excavation account, and checked the rounded property locator against the UNESCO entry.",
+        "limitations": [
+          "The case uses the published synthesis and selected excavation descriptions. Community, independent archaeological and reader reviews remain open.",
+          "The early interval is an orientation to sampled evidence. Later phases and earlier mounded cultivation are separate."
         ]
       }
     }

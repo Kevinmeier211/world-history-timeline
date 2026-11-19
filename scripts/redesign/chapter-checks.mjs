@@ -38,7 +38,13 @@ try {
         await page.getByRole('button', { name: 'Next stop' }).click();
     }
     const supported = j.evidence.options.find((o) => o.supported);
+    await page
+      .getByLabel('Your reasoning')
+      .fill(
+        'Observing one detail helps me frame a question about what the source can support.',
+      );
     await page.getByRole('button', { name: supported.text, exact: true }).click();
+    await page.getByRole('button', { name: 'Check my choice', exact: true }).click();
     assert.match(await page.locator('.feedback').textContent(), /defensible claim/);
     const axe = await new AxeBuilder({ page }).analyze();
     results.push({

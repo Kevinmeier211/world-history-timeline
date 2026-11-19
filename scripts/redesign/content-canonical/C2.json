@@ -159,6 +159,7 @@
         "items": [
           {
             "label": "Where the timbers were recovered",
+            "voice": "paraphrase",
             "text": "The analyzed juniper timbers came from archaeological contexts at Gordion, west of Hattusha; growth rings preserve an earlier environmental record.",
             "interpretation": "The place and date of timber recovery, the years in which the trees grew and the city whose history is being discussed are different units. Gordion is not silently relabelled Hattusha.",
             "citations": [
@@ -170,6 +171,7 @@
           },
           {
             "label": "What the date can support",
+            "voice": "paraphrase",
             "text": "The paper identifies unusually severe dryness around 1198–1196 BCE, with ±3-year dating uncertainty, and explicitly says it cannot establish direct causation.",
             "interpretation": "The dates sharpen a proposed historical connection without proving one event caused every political change. The figure here contains no invented annual rainfall values.",
             "citations": [
@@ -181,6 +183,7 @@
           },
           {
             "label": "What a whole-site plan conceals",
+            "voice": "paraphrase",
             "text": "The archaeological synthesis describes continuous changes in occupied areas and calls the overall plan a modern reconstruction.",
             "interpretation": "Treat a plan as evidence to date and interpret. Do not turn every visible foundation into simultaneous late-13th-century occupation.",
             "citations": [
@@ -232,7 +235,8 @@
         "end": -1305,
         "label": "c. 1320 BCE ±15 years",
         "note": "Dating reported by the excavators’ project page; not an exact sailing or sinking year.",
-        "precision": "range"
+        "precision": "range",
+        "meaning": "event-window"
       },
       "packs": ["C2"],
       "question": "What traveled together on one ship?",
@@ -359,12 +363,14 @@
         "items": [
           {
             "label": "A campaign report is an interim record",
+            "voice": "paraphrase",
             "text": "The 1990 report describes excavated material and interpretation during an unfinished excavation, including objects displaced downslope.",
             "interpretation": "Its observations help explain recovery. Interim cargo totals and provisional identifications should not be relabelled as the final excavation inventory.",
             "citations": [{ "source": "uluburun-1990", "locator": "Printed pp. 8–11" }]
           },
           {
             "label": "Source assignments are contested",
+            "voice": "paraphrase",
             "text": "Powell and colleagues proposed specific tin-source regions in 2022; Berger and colleagues challenged key assignments in 2023.",
             "interpretation": "A laboratory dataset and the historical geography argued from it are different levels of claim. A disputed source allocation is not a confirmed shipping route.",
             "citations": [
@@ -374,6 +380,7 @@
           },
           {
             "label": "A newer paper does not make all wrecks identical",
+            "voice": "paraphrase",
             "text": "The 2025 study discusses variable lead contamination and possible remelting in Uluburun ingots while making source arguments for other wrecks.",
             "interpretation": "Read the Uluburun-specific qualification on p. 718. Do not transfer another assemblage’s stronger attribution to this ship.",
             "citations": [
@@ -551,6 +558,7 @@
         "items": [
           {
             "label": "The bone’s record is broad",
+            "voice": "catalogue-paraphrase",
             "text": "The Met identifies inscribed bone within the Shang period, without a narrower displayed date or a translation in the consulted record.",
             "interpretation": "The late-capital timeline does not turn this fragment into a securely provenanced Yin Xu excavation find.",
             "citations": [
@@ -559,6 +567,7 @@
           },
           {
             "label": "A lesson example belongs to its own source",
+            "voice": "paraphrase",
             "text": "The Smithsonian lesson distinguishes charge, crack interpretation and reported outcome, with rain and hunting examples.",
             "interpretation": "Those examples explain a practice. They are not the writing on this Met bone; the diagram supplies no invented ancient signs.",
             "citations": [
@@ -567,6 +576,7 @@
           },
           {
             "label": "Possibly Anyang is not an excavation label",
+            "voice": "catalogue-paraphrase",
             "text": "The gong record gives Henan Province, possibly Anyang, a 13th–11th-century BCE date and bronze as its material.",
             "interpretation": "Read the spout and handle as visible features. Do not infer a named owner, workshop or excavated tomb from a broad cultural attribution.",
             "citations": [
@@ -772,6 +782,7 @@
         "items": [
           {
             "label": "A consequential dating correction",
+            "voice": "paraphrase",
             "text": "An early population estimate treated low surface mounds as Olmec dwellings. Later work dated the mounds to the much later Late or Terminal Classic period and rejected that estimate.",
             "interpretation": "The correction changes the population the mounds can describe. Counting them more precisely cannot repair a sample assigned to the wrong period.",
             "citations": [
@@ -780,6 +791,7 @@
           },
           {
             "label": "A sampled floor and a further assumption",
+            "voice": "paraphrase",
             "text": "Excavated floor characteristics helped identify buried surfaces in auger samples. Analysts grouped evidence by phase and location, then used further assumptions to estimate inhabitants.",
             "interpretation": "Keep a recorded layer, an inferred building and an occupancy estimate distinct. Combining all floors from different periods would not directly count one phase’s simultaneous residents.",
             "citations": [
@@ -791,6 +803,7 @@
           },
           {
             "label": "A visible ornament and a proposed meaning",
+            "voice": "observation-and-paraphrase",
             "text": "The selected figure has conspicuous ear ornaments and modeled bodily features. Its catalogue discusses possible social meanings by comparison with other evidence.",
             "interpretation": "Visible details support observation. They do not supply this object’s excavated household, a named office or one universal ritual use for all figurines.",
             "citations": [
@@ -1063,6 +1076,7 @@
         "items": [
           {
             "label": "Observed temper and interpreted transfer",
+            "voice": "paraphrase",
             "text": "The Rove abstract identifies mostly local temper and a few sherds containing nonlocal volcanic material. Its authors interpret the latter as transfer of pottery.",
             "interpretation": "Keep the interpretation attributed. Material identification alone neither names a carrier nor rules out movement of raw ingredients; a decorative resemblance is a different observation.",
             "citations": [
@@ -1074,6 +1088,7 @@
           },
           {
             "label": "A coral tool in a deposit",
+            "voice": "paraphrase",
             "text": "The Nukuleka study used uranium–thorium measurements on coral files, screened alteration and distinguished primary occupation deposits from redeposited mound fill.",
             "interpretation": "An associated tool and its deposition help position settlement. This is not an exact departure date, the age of every sherd or a record of one sailing course.",
             "citations": [
@@ -1085,6 +1100,7 @@
           },
           {
             "label": "Protein sources rather than every meal",
+            "voice": "paraphrase",
             "text": "The Teouma study analyzed forty-nine adults against food baselines and declined exact dietary percentages.",
             "interpretation": "The result investigates dietary protein in this community. It is not a complete menu, an individual recipe or an identical provisioning system for every island.",
             "citations": [
@@ -1370,6 +1386,7 @@
         "items": [
           {
             "label": "A photograph and a functional test",
+            "voice": "observation-and-paraphrase",
             "text": "The old Figure 10 labels six baked-clay shapes. Gibson separately summarizes modern cooking experiments.",
             "interpretation": "The image supports observing grooves and outlines. Function requires context and testing; the image does not preserve an exact recipe, individual date or named cook.",
             "citations": [
@@ -1378,6 +1395,7 @@
           },
           {
             "label": "A modern surface with a longer history",
+            "voice": "observation",
             "text": "Ervin’s LiDAR figure labels mounds A, B, C, E and F, six ridges and the plaza. It models ground height, with a north arrow and scale; Mound D is not labeled.",
             "interpretation": "Colour represents elevation, not ancient building materials. Modern surface geometry cannot assign every feature to one date. The booklet’s later Mound D and road damage show why separate historical evidence matters.",
             "citations": [
@@ -1393,6 +1411,7 @@
           },
           {
             "label": "Earlier material does not prove outward diffusion",
+            "voice": "paraphrase",
             "text": "The 2023 study models an earlier related sequence at Jaketown and questions treating every similar assemblage as simultaneous with the type-site.",
             "interpretation": "Local dating changes the proposed historical explanation. Earlier layers, later mound fill and a named regional category remain different evidence; the model is not a recovered journey or a complete account of governance.",
             "citations": [
@@ -1983,19 +2002,19 @@
         "prompt": "Which claim respects the different records?",
         "options": [
           {
-            "text": "The wreck, proxy and ritual objects support different arguments; each needs contextual evidence to identify particular people, decisions or routes.",
+            "text": "The wreck and climate evidence together identify the disaster that ended both Hittite and Shang rule.",
+            "supported": false,
+            "feedback": "The wreck predates the severe drought interval, and the conventional Shang endpoint is later. Establishing a causal relationship requires more than aligning dates."
+          },
+          {
+            "text": "A wreck’s cargo, a climate proxy and a museum attribution answer different kinds of question.",
             "supported": true,
-            "feedback": "Yes. A recovered association, moisture proxy and museum attribution are different kinds of knowledge. Match the inference to the source and preserve its limits."
+            "feedback": "The excavated cargo, measured climate proxy and attributed ritual object have distinct evidentiary roles. Particular routes, decisions and identities need additional links."
           },
           {
-            "text": "The measured drought proves the Uluburun ship sank and Shang society ended in the same worldwide event.",
+            "text": "The catalogue’s possible Anyang attribution has the same status as the excavated position of the wreck.",
             "supported": false,
-            "feedback": "The wreck is earlier, Shang’s conventional endpoint is later, and the drought source cannot establish direct causation even for the Hittite transformation."
-          },
-          {
-            "text": "A possible Anyang attribution and a suggested tin source can both be treated as documented excavation findspots.",
-            "supported": false,
-            "feedback": "The documented wreck location is different from an inferred material origin or a qualified museum place attribution. Keep those labels separate."
+            "feedback": "The museum preserves uncertainty over Anyang. The excavated wreck has a recorded recovery site. Keep attribution and recovery location distinct."
           }
         ],
         "citations": [
@@ -2077,24 +2096,24 @@
         ],
         "options": [
           {
-            "text": "Date a coral tool from the same island.",
+            "text": "Date the coral tool more closely and compare its context with others from the same settlement.",
             "supported": false,
-            "feedback": "A well-contextualized dated tool can improve settlement chronology. It does not directly identify the ceramic’s material source or distinguish a carried vessel from local production."
+            "feedback": "This can refine settlement chronology. To test transfer of the pottery, compare its ingredients with sources that could have supplied them."
           },
           {
-            "text": "Compare the sherd’s minerals with local and nonlocal source samples, alongside its dated context.",
+            "text": "Compare the sherd’s minerals with clay and temper sources, keeping its dated deposit in view.",
             "supported": true,
-            "feedback": "Material comparison directly tests provenance. Nonlocal fabric can strengthen a transfer interpretation, while movement of raw ingredients remains an alternative to consider; no individual carrier or exact itinerary follows automatically."
+            "feedback": "Material comparison tests provenance. Nonlocal ingredients can strengthen a transfer interpretation. Movement of raw materials remains worth considering alongside transfer of a finished vessel."
           },
           {
-            "text": "Compare burial protein-isotope values with food baselines.",
+            "text": "Compare the burial isotope results with food baselines and the placement of the sherd in the deposit.",
             "supported": false,
-            "feedback": "That is useful for a different question about dietary protein. It does not directly test where the pottery’s clay or temper originated."
+            "feedback": "This comparison can investigate diet and context. The clay and temper data most directly test where this pottery’s ingredients came from."
           },
           {
-            "text": "Match decorative bands on a modern plaster cast.",
+            "text": "Compare the form and decoration of this sherd with other examples in the region’s catalogue.",
             "supported": false,
-            "feedback": "A cast can help compare represented surface detail. Its plaster is not the ancient vessel’s fabric, so it cannot supply that vessel’s clay composition or prove ceramic transfer."
+            "feedback": "Forms and decorative choices help us ask about shared styles. Material composition and deposition are more direct tests of transfer."
           }
         ]
       },
@@ -2651,7 +2670,7 @@
         "note": "Rounded orientation for the Phase 3 sequence, not proof of cultivation in every field in every intervening year. The published early range is 4350–3980 calibrated years before 1950 (about 2400–2030 BCE); the late range is 2700–2400 (about 750–450 BCE). This is a highland New Guinea setting, not a history of all Southeast Asia or Oceania."
       },
       "summary": "At Kuk in the upper Wahgi Valley, buried ditch networks show people altering wet ground for cultivation. Archaeologists distinguish early and later drainage episodes and compare Kuk with other highland sites. Draining soil could make land usable, but the surviving cuts do not name the workers, settle their land rights or reveal every crop. This agricultural history should be read alongside, rather than absorbed into, the later island settlements associated with Lapita pottery.",
-      "subjectIds": ["lapita"],
+      "subjectIds": ["kuk-wetland-cultivation", "lapita"],
       "citations": [
         {
           "source": "completion-kuk-sequence",

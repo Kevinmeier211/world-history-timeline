@@ -1,6 +1,6 @@
 {
   "journey": "images-spaces-work",
-  "revision": "1c7935d61b05e381b960abd60d15b83bc01705d367e337f015b3f456e191ff0c",
+  "revision": "74c3147f678aacda22c116b911808e4e53da49e80fb43b7032f09c16a75c64e2",
   "stops": [
     {
       "index": 0,
@@ -20,25 +20,43 @@
     "prompt": "What would most directly strengthen a claim that a particular vessel was made in a particular workshop?",
     "options": [
       {
-        "text": "A similar motif appears on a distant textile.",
+        "text": "A close match between the vessel’s decorative motifs and designs found across the same region.",
         "supported": false,
-        "feedback": "Shared imagery invites comparison, but does not locate this vessel’s manufacture."
+        "feedback": "Shared motifs identify a tradition or comparison set. Further evidence is needed to locate an individual object’s production."
       },
       {
-        "text": "The vessel and workshop share the same broad cultural label.",
-        "supported": false,
-        "feedback": "A regional label can span different places, phases and production arrangements."
-      },
-      {
-        "text": "A documented archaeological context and production analysis that match the particular vessel.",
+        "text": "A documented context linking the vessel to that workshop, supported by evidence of how it was made.",
         "supported": true,
-        "feedback": "Object-specific contextual and production evidence could test that attribution. Neither selected Met vessel currently has that demonstrated workshop link in this inquiry."
+        "feedback": "This links the specific vessel to production. Find context and material evidence that can test the association rather than a resemblance alone."
       },
       {
-        "text": "A modern line joins the panels in our teaching guide.",
+        "text": "A museum date and cultural attribution that both place the vessel in the workshop’s wider period.",
         "supported": false,
-        "feedback": "The line organizes a comparison. It is not excavated evidence or a historical route."
+        "feedback": "The overlap gives a time and region to investigate. Dating and attribution at that scale leave several possible production places."
+      },
+      {
+        "text": "A map of the vessel’s later collection history and the workshop’s documented local distribution.",
+        "supported": false,
+        "feedback": "Those records describe circulation and collection. Evidence connecting the excavated workshop to the vessel’s manufacture is needed for this claim."
       }
     ]
+  },
+  "familyEvidence": {
+    "title": "What can you show in this photograph?",
+    "object": "met-315784",
+    "text": "The photograph shows a fragment of painted cloth. Crossing threads, red forms and incomplete edges are visible. The museum identifies cotton and painting, interprets related figures, and says the cloth is reported to come from Peru’s southern coast. The modern numbered notes point to surviving details; they leave missing cloth blank.",
+    "citations": [
+      {
+        "source": "met-315784",
+        "locator": "Description paragraphs 1–5; Artwork Details; existing photograph"
+      }
+    ],
+    "notice": [
+      "Find the pale fabric and a red painted form.",
+      "Point to an incomplete edge; leave the missing part blank."
+    ],
+    "claimPrompt": "Name one thing you can show in the photograph and one thing you would need another source to establish.",
+    "returnPrompt": "Return with a new question about making, using or moving the cloth. Say which source might help.",
+    "feedback": "Visible threads, forms and edges support observations. A maker’s name, the original complete design, chemical ingredients and a travel route require additional evidence; the catalogue supplies qualified interpretations rather than those missing records."
   }
 }

@@ -84,19 +84,19 @@
         "prompt": "What can the Hittite drought study support?",
         "options": [
           {
-            "text": "A severe environmental stress occurred near the political transformation; direct causation remains unproved.",
+            "text": "The tree rings are enough to identify drought as the main cause of the Hittite political transformation.",
+            "supported": false,
+            "feedback": "Tree rings reconstruct environmental conditions. A claim about the main cause also needs evidence about how communities and institutions acted during those years."
+          },
+          {
+            "text": "Severe drought was close in date to the Hittite transformation, making it a stress worth investigating.",
             "supported": true,
-            "feedback": "The authors explicitly preserve that distinction. Other political, social and regional evidence still matters."
+            "feedback": "The tree-ring record supports a period of unusual dryness. The authors distinguish that timing from a finding of direct political causation."
           },
           {
-            "text": "Exactly the same disaster ended every society in the world in 1200 BCE.",
+            "text": "The timbers provide a date for the last occupation of each excavated district of the Hittite capital.",
             "supported": false,
-            "feedback": "The evidence is regional, and other societies had different chronologies. A shared date on an atlas creates no shared cause."
-          },
-          {
-            "text": "Every place at Hattusha was occupied and destroyed simultaneously.",
-            "supported": false,
-            "feedback": "The archaeological abstract emphasizes changing areas of occupation and warns against treating the combined plan as one moment."
+            "feedback": "The timbers were recovered at Gordion and preserve environmental information. The occupation history of Hattusha depends on archaeological records from the capital."
           }
         ],
         "citations": [
@@ -201,19 +201,19 @@
         "prompt": "Which claim follows from comparing the Han tower and Colima model?",
         "options": [
           {
-            "text": "Everyone in Eastern Han China lived in a tower.",
-            "supported": false,
-            "feedback": "An elite burial model cannot represent every household. We would need settlement and household evidence."
-          },
-          {
-            "text": "The models help investigate buildings, social meanings and possible ritual uses.",
+            "text": "The forms invite comparison, and each catalogue gives a different account of a possible use.",
             "supported": true,
-            "feedback": "This is appropriately limited. The catalogues and curatorial account support these questions while preserving uncertainty."
+            "feedback": "The Han tower is classed as tomb pottery. The Met proposes that the Colima piece may have served as an incense-burner lid. Both interpretations depend on evidence beyond shape."
           },
           {
-            "text": "Their resemblance proves trade between China and Mexico.",
+            "text": "The similar forms and overlapping dates support placing both objects within one craft tradition.",
             "supported": false,
-            "feedback": "Similarity and overlapping dates establish neither contact nor a route. Evidence for an actual mechanism is missing."
+            "feedback": "Shape and broad dates are useful starting points. A shared craft tradition would need separate evidence such as dated traces of exchange or a shared production technique."
+          },
+          {
+            "text": "The museum records identify both models as gifts intended to supply buildings in the afterlife.",
+            "supported": false,
+            "feedback": "The Met discusses afterlife provision for Eastern Han tomb models. Its Colima entry suggests a possible function as an incense-burner lid."
           }
         ],
         "citations": [
@@ -306,14 +306,19 @@
         "prompt": "Why should Nalanda’s early remains and institutional dates be separated?",
         "options": [
           {
-            "text": "A site can contain earlier activity than the particular institution being investigated.",
-            "supported": true,
-            "feedback": "The detailed synthesis distinguishes the fifth–thirteenth-century institution from earlier remains."
+            "text": "The earliest objects mark the institution’s founding because they were recovered at its later site.",
+            "supported": false,
+            "feedback": "The location shows spatial association. To identify a founding phase, look for evidence connecting those early objects to the institution’s activities."
           },
           {
-            "text": "Any ancient object proves a modern-style university operated from the earliest date.",
+            "text": "Activity at a site can predate the institution whose growth and organization we are studying.",
+            "supported": true,
+            "feedback": "Separate the earlier remains at the site from the dates of the institution discussed in the synthesis."
+          },
+          {
+            "text": "The institution’s later chronology provides the best date for the earliest remains in the area.",
             "supported": false,
-            "feedback": "The kind of institution and the meaning of the earliest archaeological remains need separate evidence."
+            "feedback": "Earlier remains have their own contexts. Their dates should be established independently of the institution’s later history."
           }
         ],
         "citations": [
@@ -395,19 +400,19 @@
         "prompt": "Which connection is described at the right level of certainty?",
         "options": [
           {
-            "text": "The tunic’s technical features support regional comparison, while its exact individual route remains unknown.",
+            "text": "The tunic’s materials and techniques support regional comparison, with its exact itinerary still open.",
             "supported": true,
-            "feedback": "The catalogue makes a technical and regional argument. It does not provide a complete object itinerary."
+            "feedback": "The catalogue discusses technical and regional links. It supplies the strongest evidence for comparison, while the path of this individual object remains uncertain."
           },
           {
-            "text": "One long date range proves an object was made both before and after a conquest.",
+            "text": "The tunic’s broad date range lets us trace its movement across a particular conquest.",
             "supported": false,
-            "feedback": "A date range expresses uncertainty about when it was made, not repeated production of the same object."
+            "feedback": "A manufacturing date range expresses uncertainty about timing. A dated account or associated finds would help test whether the object moved during a conquest."
           },
           {
-            "text": "A navigation tradition requires a surviving written map to count as knowledge.",
+            "text": "The tunic’s technique identifies the same workshop that made other regional pieces in the catalogue.",
             "supported": false,
-            "feedback": "Taonui describes memorized and practiced ways of reading stars, swells and landmarks."
+            "feedback": "Technical similarity can link objects to a broad tradition. To identify one workshop, look for production traces or a record specifically tied to the pieces."
           }
         ],
         "citations": [
@@ -502,19 +507,19 @@
         "prompt": "What is a defensible use of Coen’s 1621 letter?",
         "options": [
           {
-            "text": "Treat it as a neutral account of every Bandanese person’s experience.",
-            "supported": false,
-            "feedback": "The author was a company official writing to superiors. His purposes and omissions matter."
-          },
-          {
-            "text": "Use it to investigate company policy and resistance, while seeking other perspectives.",
+            "text": "Read the letter for company decisions and reported resistance, then seek Bandanese accounts.",
             "supported": true,
-            "feedback": "The letter supports a limited analysis of decisions and reported resistance; it cannot replace the experiences of those attacked."
+            "feedback": "Coen’s position and audience define what the letter can disclose. Other accounts can add perspectives on how decisions were experienced and resisted."
           },
           {
-            "text": "Assume that profitable exchange benefited everyone equally.",
+            "text": "Use the company reports to reconstruct how Bandanese households decided where to move.",
             "supported": false,
-            "feedback": "The documented killing, enslavement and displacement directly challenge that assumption."
+            "feedback": "The letter reports company actions and resistance from an official perspective. Decisions in particular households require other evidence."
+          },
+          {
+            "text": "Use the letter’s account of resistance to determine which families consented to the new trade terms.",
+            "supported": false,
+            "feedback": "The letter records an official’s account of events. Consent and family decisions would need attributed testimony or other records from the people concerned."
           }
         ],
         "citations": [
@@ -583,14 +588,19 @@
         "prompt": "What can the Hine image and caption establish most directly?",
         "options": [
           {
-            "text": "A particular photographed setting and Hine’s recorded account of an overseer’s response.",
-            "supported": true,
-            "feedback": "The photograph and caption have different evidentiary roles. Hours, age and prevalence need further records."
+            "text": "The machines in the photograph give enough information to reconstruct this worker’s daily hours.",
+            "supported": false,
+            "feedback": "Photographed machinery establishes the setting. A shift record, inspection report or testimony would be needed to establish hours."
           },
           {
-            "text": "Every child in every factory worked exactly the same hours.",
+            "text": "The photograph records a particular setting, and the caption reports the overseer’s response.",
+            "supported": true,
+            "feedback": "The image shows a young figure and machinery. Hine’s caption gives his account of the conversation. Work hours, age and prevalence each need further evidence."
+          },
+          {
+            "text": "Hine’s caption establishes an employment history for the child depicted beside the machinery.",
             "supported": false,
-            "feedback": "One image cannot establish a universal quantity or experience."
+            "feedback": "The caption preserves a reported exchange. To reconstruct an employment history, seek records dated to the child’s time in that workplace."
           }
         ],
         "citations": [
@@ -662,19 +672,19 @@
         "prompt": "Which statement stays within the Chaco cacao study’s evidence?",
         "options": [
           {
-            "text": "Residues in selected Pueblo Bonito vessel fragments support cacao use and ingredient movement, while access and exact routes remain uncertain.",
+            "text": "Three positive fragments tell us how often most Pueblo Bonito residents drank cacao.",
+            "supported": false,
+            "feedback": "The result comes from a small set of selected fragments. Investigating consumption frequencies or access needs other evidence and a wider sample."
+          },
+          {
+            "text": "Cacao traces in sampled Pueblo Bonito vessel fragments support use there, with trade routes still open.",
             "supported": true,
-            "feedback": "The study selected five samples and detected theobromine in three probable cylinder-jar fragments. Its evidence does not map every intermediary or describe every household."
+            "feedback": "The team selected five samples and found theobromine in three probable cylinder-jar fragments. The study supports cacao use and ingredient movement at the sampled context."
           },
           {
-            "text": "The result proves that all Chaco residents drank cacao daily and that we know the precise road it followed.",
+            "text": "The traces locate the cacao’s growing area and identify the path that brought it to Pueblo Bonito.",
             "supported": false,
-            "feedback": "A small vessel-fragment sample cannot establish universal daily consumption or an exact itinerary."
-          },
-          {
-            "text": "Because a city or ceremonial center changed, all related Indigenous peoples must have disappeared.",
-            "supported": false,
-            "feedback": "A building phase, a regional population interpretation and a people’s continuing history are distinct. Pueblo community statements and the Cahokia debate help keep them separate."
+            "feedback": "Residues indicate an ingredient. A proposed growing area and trade route would need evidence about origins, intermediaries and dated movements."
           }
         ],
         "citations": [
@@ -770,19 +780,19 @@
         "prompt": "Which comparison best respects both the material evidence and the community accounts?",
         "options": [
           {
-            "text": "Hidatsa gardens and Makah cedar work sustained different communities; material traces and community accounts answer complementary questions.",
+            "text": "Hidatsa gardening and Makah cedar work can be compared through their own materials and community accounts.",
             "supported": true,
-            "feedback": "The community-authored subsistence guide documents Hidatsa garden/storage work. Makah sources explain cedar techniques and custody. These specific histories support comparison without proving identical institutions or direct contact."
+            "feedback": "The Hidatsa guide documents gardening and food storage. Makah accounts describe cedar working and canoe construction. Each source explains practices in its own setting."
           },
           {
-            "text": "A photograph of one Arctic outfit or one bison jump can describe how all northern peoples lived.",
+            "text": "Similar seasonal planning makes evidence from one community sufficient to reconstruct the other’s working year.",
             "supported": false,
-            "feedback": "The photograph names particular people in dancing costume. Plains evidence includes village agriculture as well as communal hunting. Neither image supplies a universal regional identity."
+            "feedback": "Materials and seasonal obligations differ. A working calendar needs evidence specific to the community and practice being studied."
           },
           {
-            "text": "Once a village moved or potlatching was banned, the people and their knowledge ceased to exist.",
+            "text": "The written accounts can be used to date the construction of all surviving cedar work and storage features.",
             "supported": false,
-            "feedback": "The MHA history traces relocation and continuity. U’mista documents potlatching during prohibition and community efforts to recover belongings. Administrative dates are not the lifespan of a people."
+            "feedback": "The accounts explain named techniques and practices. Dating an individual feature or object requires records or material evidence linked to that example."
           }
         ],
         "citations": [
@@ -882,19 +892,19 @@
         "prompt": "Which explanation respects both the records and the people whose histories they concern?",
         "options": [
           {
-            "text": "Treaties and newspapers record particular commitments and arguments; investigating their effects requires further evidence.",
+            "text": "The reconstructed Earthlodge and its date identify what people agreed there during a particular council.",
+            "supported": false,
+            "feedback": "Plans and dating can help explain the building and its phases. Particular discussions require accounts connected to that meeting."
+          },
+          {
+            "text": "The wild-rice photograph and its caption can establish the harvest calendar used across the Eastern Woodlands.",
+            "supported": false,
+            "feedback": "The catalogue qualifies the image’s location and date. Ojibwe accounts explain particular harvesting and finishing practices, which need their own setting."
+          },
+          {
+            "text": "Treaties and newspapers record commitments and arguments. Their effects need evidence of local practice.",
             "supported": true,
-            "feedback": "Canandaigua’s clauses state promises. The Cherokee constitution records both national assertions and exclusions. Neither text proves equal rights, complete consent or successful enforcement for everyone."
-          },
-          {
-            "text": "A reconstructed building and an exact-looking date let us recover every ancient decision with certainty.",
-            "supported": false,
-            "feedback": "Ocmulgee distinguishes surviving clay from reconstructed walls and roof. The newer study revises the older date and leaves questions open. A dating model does not recover the words spoken in a council."
-          },
-          {
-            "text": "A photograph of rice canoes tells us the full work of every Eastern Woodlands community.",
-            "supported": false,
-            "feedback": "The archive qualifies person and place. Ojibwe accounts explain several harvesting and finishing operations, but one image cannot represent every community, century or food system."
+            "feedback": "Canandaigua preserves treaty clauses. The Cherokee constitution records assertions and exclusions. Follow each document with evidence about how people encountered its provisions."
           }
         ],
         "citations": [
@@ -975,19 +985,19 @@
         "prompt": "Which evidence would best test whether the proposed Song loan helped a particular household?",
         "options": [
           {
-            "text": "The official memorial says the policy would benefit people.",
+            "text": "An official description of the loan terms and expected benefits during the policy’s first year.",
             "supported": false,
-            "feedback": "That explains the authors’ justification, not the household’s actual experience."
+            "feedback": "The proposal explains what its advocates intended. Household outcomes require a record that ties those terms to an actual loan or experience."
           },
           {
-            "text": "Dated local borrowing and repayment records, read alongside that household’s circumstances.",
+            "text": "District lending totals and a region-wide list of crops grown during the years the loans were made.",
+            "supported": false,
+            "feedback": "Totals and crop reports give context about scale and conditions. A claim about a particular borrower needs evidence tied to that household."
+          },
+          {
+            "text": "Dated borrowing and repayment records read alongside evidence of that household’s circumstances.",
             "supported": true,
-            "feedback": "These could test timing, terms, harvest conditions and collection against the promise. Surviving records still need interpretation."
-          },
-          {
-            "text": "The Mali map depicts a ruler holding gold.",
-            "supported": false,
-            "feedback": "A foreign royal image cannot establish the outcome of a particular Song loan."
+            "feedback": "Taken together, these could test the timing and terms of the loan and its effect on one household. Interpretation still needs context."
           }
         ],
         "citations": [
@@ -1059,19 +1069,19 @@
         "prompt": "Which work does this guide identify beyond sailing?",
         "options": [
           {
-            "text": "Pilotage and interpretation helped an arrival become possible.",
+            "text": "A pilot helped the voyage reach its destination, and interpreters supported a later encounter.",
             "supported": true,
-            "feedback": "The guide identifies supplies and a pilot at Malindi, then interpreters and a court audience at Calicut. Useful assistance does not prove that everyone could choose freely."
+            "feedback": "The account describes a pilot at Malindi and interpreters at Calicut. Support in each place had roles and conditions worth investigating separately."
           },
           {
-            "text": "Everyone involved could choose freely.",
+            "text": "The account traces the same pilot from the supply stop through every negotiation at court.",
             "supported": false,
-            "feedback": "The guide explicitly leaves free choice unproven. The journal also records detention."
+            "feedback": "The narrative identifies pilotage and interpretation at different stages. A claim that one person performed both roles requires evidence naming them in each place."
           },
           {
-            "text": "The arrow records the exact ship track.",
+            "text": "The ship’s crew arranged interpretation on its own before the voyage made contact at either stop.",
             "supported": false,
-            "feedback": "The arrow follows the narrative sequence. It is not a reconstructed sailing course."
+            "feedback": "The episodes at Malindi and Calicut include assistance associated with those places. The account supports distinct local roles."
           }
         ],
         "citations": [
@@ -1135,24 +1145,24 @@
         "prompt": "How could you investigate whether an official provision order was carried out?",
         "options": [
           {
-            "text": "Count protective figures on an earlier palace wall as proof that every captive received food.",
-            "feedback": "Protective imagery explains a represented environment; it is not a record of provisions received.",
-            "supported": false
+            "text": "Use earlier protective imagery to infer how officials distributed and supervised provisions.",
+            "supported": false,
+            "feedback": "The relief records an image and its represented setting. Provisioning calls for administrative or practical records linked to that work."
           },
           {
-            "text": "Date every palace letter to the reign shown by the oldest relief.",
-            "feedback": "A long-used building preserves records from different reigns. The later letter retains its own editorial date.",
-            "supported": false
+            "text": "Compare the terms of another order to reconstruct the deliveries made to the named recipients.",
+            "supported": false,
+            "feedback": "Another order can establish whether instructions recurred. A delivery record or testimony would give more direct evidence of fulfilment."
           },
           {
-            "text": "Compare the dated order with independent delivery or recipient evidence, if available.",
-            "feedback": "The order establishes what was instructed. Further dated evidence could investigate fulfilment while retaining gaps and the voices represented by each record.",
-            "supported": true
+            "text": "Use storeroom capacity and the layout of the building to estimate the rations each person received.",
+            "supported": false,
+            "feedback": "A plan and capacity estimate explain how space could be used. To infer actual rations, connect them to records of an allocation."
           },
           {
-            "text": "Treat the number of storerooms as the quantity delivered to each person.",
-            "feedback": "A plan can explain space and access. It cannot by itself supply an individual delivery record.",
-            "supported": false
+            "text": "Compare the dated order with independent records of delivery or accounts from recipients.",
+            "supported": true,
+            "feedback": "The order tells us what someone instructed. Evidence linked to delivery or recipients could help test whether those instructions were carried out."
           }
         ],
         "citations": [
@@ -1222,24 +1232,24 @@
         "prompt": "What would most directly strengthen a claim that a particular vessel was made in a particular workshop?",
         "options": [
           {
-            "text": "A similar motif appears on a distant textile.",
+            "text": "A close match between the vessel’s decorative motifs and designs found across the same region.",
             "supported": false,
-            "feedback": "Shared imagery invites comparison, but does not locate this vessel’s manufacture."
+            "feedback": "Shared motifs identify a tradition or comparison set. Further evidence is needed to locate an individual object’s production."
           },
           {
-            "text": "The vessel and workshop share the same broad cultural label.",
-            "supported": false,
-            "feedback": "A regional label can span different places, phases and production arrangements."
-          },
-          {
-            "text": "A documented archaeological context and production analysis that match the particular vessel.",
+            "text": "A documented context linking the vessel to that workshop, supported by evidence of how it was made.",
             "supported": true,
-            "feedback": "Object-specific contextual and production evidence could test that attribution. Neither selected Met vessel currently has that demonstrated workshop link in this inquiry."
+            "feedback": "This links the specific vessel to production. Find context and material evidence that can test the association rather than a resemblance alone."
           },
           {
-            "text": "A modern line joins the panels in our teaching guide.",
+            "text": "A museum date and cultural attribution that both place the vessel in the workshop’s wider period.",
             "supported": false,
-            "feedback": "The line organizes a comparison. It is not excavated evidence or a historical route."
+            "feedback": "The overlap gives a time and region to investigate. Dating and attribution at that scale leave several possible production places."
+          },
+          {
+            "text": "A map of the vessel’s later collection history and the workshop’s documented local distribution.",
+            "supported": false,
+            "feedback": "Those records describe circulation and collection. Evidence connecting the excavated workshop to the vessel’s manufacture is needed for this claim."
           }
         ],
         "citations": [
@@ -1309,19 +1319,19 @@
         "prompt": "Which claim is best supported by the supplied Colima evidence?",
         "options": [
           {
-            "text": "The photographed model has a roof and platform; the catalogue proposes that it may have been an incense-burner lid.",
+            "text": "The building form and platform identify this accession as an offering from the excavated Huitzilapa tomb.",
+            "supported": false,
+            "feedback": "An excavated tomb provides a comparison. This model would need its own documented findspot to be identified with that tomb."
+          },
+          {
+            "text": "The repeated form of model buildings supports assigning them to workshops under one regional government.",
+            "supported": false,
+            "feedback": "Visual similarities can reflect several kinds of relationship. A claim about workshops and political authority needs independent records."
+          },
+          {
+            "text": "We can see a roof and platform. The museum proposes a possible use as an incense-burner lid.",
             "supported": true,
-            "feedback": "This distinguishes visible features from a qualified catalogue interpretation. Neither step supplies an exact tomb or an associated burner body."
-          },
-          {
-            "text": "Because another shaft tomb was excavated at Huitzilapa, this model came from that tomb.",
-            "supported": false,
-            "feedback": "A documented regional comparison does not transfer its findspot to a different object."
-          },
-          {
-            "text": "Similar model buildings demonstrate one government across western Mexico.",
-            "supported": false,
-            "feedback": "Shared forms can coexist with regional and political differences. A style is not a recovered constitution or boundary."
+            "feedback": "The photograph supports the observation. The catalogue supplies the proposed use. The museum keeps that interpretation open."
           }
         ],
         "citations": [
@@ -1395,19 +1405,19 @@
         "prompt": "Which explanation best fits the supplied Borobudur schematic?",
         "options": [
           {
-            "text": "It helps locate square and circular forms; a required ancient walking route needs further dated evidence.",
+            "text": "It locates square and circular forms. A required ancient walking route needs further dated evidence.",
             "supported": true,
-            "feedback": "Visible relationships support observation. A modern diagram without north or scale cannot by itself establish what every ancient visitor did."
+            "feedback": "A diagram displays spatial relationships. To investigate what visitors were expected to do, use dated accounts or other evidence of movement through the site."
           },
           {
-            "text": "Its colours show the monument’s original paint scheme.",
+            "text": "The squares and circles trace the normal walking route a visitor would have used when the monument opened.",
             "supported": false,
-            "feedback": "The creator’s modern colours have no supplied ancient-paint legend or analysis."
+            "feedback": "The diagram is modern and organizes form. A historically documented walking route would need dated evidence beyond the shape of the drawing."
           },
           {
-            "text": "A similar image elsewhere proves that the same patron organized both places.",
+            "text": "The colors on the schematic distinguish original surface treatments and indicate where visitors began walking.",
             "supported": false,
-            "feedback": "Resemblance invites comparison; a particular patron or institutional connection needs its own evidence."
+            "feedback": "The creator uses modern color for explanation. Ancient paint and entry sequences each need a source made for that question."
           }
         ],
         "citations": [
@@ -1477,19 +1487,19 @@
         "prompt": "Which explanation uses the supplied Pueblo Bonito plan carefully?",
         "options": [
           {
-            "text": "Its drawn room groupings can be compared with archaeological descriptions of building and habitation; the later sheet does not identify every ancient occupant.",
+            "text": "Use the plan’s publication date to assign most of the depicted rooms to the same building episode.",
+            "supported": false,
+            "feedback": "The date belongs to the record of the ruins. The rooms have construction and use histories that need dating evidence from the site itself."
+          },
+          {
+            "text": "Compare the 1850 room groupings with archaeology to investigate building and habitation in earlier phases.",
             "supported": true,
-            "feedback": "The 1850 plan records visible ruins through a particular observer. Separate archaeological evidence can help explain work and use without treating the sheet as a complete occupied phase."
+            "feedback": "The 1850 plan records visible ruins at a later date. Excavation and architectural study can help relate its drawn features to distinct construction and habitation phases."
           },
           {
-            "text": "Every room shown was built and occupied at the same time in 1850.",
+            "text": "Treat circular features on this plan and another site as evidence of a single governing institution.",
             "supported": false,
-            "feedback": "Publication in 1850 dates the record. The plan does not establish one simultaneous ancient construction or occupation event."
-          },
-          {
-            "text": "A similar circular feature elsewhere proves that the same governing institution organized both sites.",
-            "supported": false,
-            "feedback": "A resemblance invites a question. A particular institutional connection needs separately dated and associated evidence."
+            "feedback": "The repeated shape supports comparison. An institutional link would need contextual evidence that securely connects the two sites and their use of those features."
           }
         ],
         "citations": [
@@ -1559,19 +1569,19 @@
         "prompt": "Which explanation best fits the supplied photograph of the Ming jar and its source account?",
         "options": [
           {
-            "text": "The arrangement is visible; its material identification and connection to wider production require the catalogue and other records.",
+            "text": "The pattern and documented 1542 order together identify this individual accession as part of that batch.",
+            "supported": false,
+            "feedback": "The 1542 record concerns similar jars. A claim tying this accession to that order requires a documented association."
+          },
+          {
+            "text": "The shared decoration in these objects supports assigning them to one workshop under the same patron.",
+            "supported": false,
+            "feedback": "Decorative comparison can raise a question about workshop practice. Identifying one patron or workshop needs a source tied to the individual objects."
+          },
+          {
+            "text": "The image shows the design. Catalogue and production records help explain material and manufacture.",
             "supported": true,
-            "feedback": "Looking and technical identification answer different questions. A broader account of orders and markets does not name this jar’s individual maker or buyer."
-          },
-          {
-            "text": "The record of similar jars in 1542 proves this accession came from that exact batch.",
-            "supported": false,
-            "feedback": "The supplied record concerns similar work. Identifying a particular batch needs an additional documented association."
-          },
-          {
-            "text": "Repeated decorative forms prove that one patron and workshop organized all three cases.",
-            "supported": false,
-            "feedback": "Resemblance supports comparison. A shared patron or workshop requires its own evidence, with particular dates and people."
+            "feedback": "Photographs support observation of visible features. Identifying techniques and relating objects to wider production call for further records."
           }
         ],
         "citations": [

@@ -57,24 +57,19 @@ try {
   });
   await page.locator('#year-input').fill('1200 BCE');
   await page.locator('.year-form button').click();
-  await page.locator('.date-more > summary').click();
   assert.equal(
     await page.getByLabel('Go to year', { exact: true }).inputValue(),
     '1200 BCE',
   );
   assert.equal(new URL(page.url()).searchParams.get('year'), '1200 BCE');
+  const dateAlert = page.locator('.time-navigator').getByRole('alert');
   await page.getByLabel('Go to year', { exact: true }).fill('0');
   await page.locator('.date-jump button').click();
-  assert.match(
-    await page.locator('.date-more [role="alert"]').textContent(),
-    /no year zero/,
-  );
+  await dateAlert.waitFor({ state: 'visible' });
+  assert.match(await dateAlert.textContent(), /no year zero/);
   await page.getByLabel('Go to year', { exact: true }).fill('3000 CE');
   await page.locator('.date-jump button').click();
-  assert.match(
-    await page.locator('.date-more [role="alert"]').textContent(),
-    /3300 BCE to 2000 CE/,
-  );
+  assert.match(await dateAlert.textContent(), /3300 BCE to 2000 CE/);
   findings.push({
     scenario: 3,
     result: 'BCE context restored; zero rejected; out-of-program explanation present',
@@ -188,9 +183,17 @@ try {
     }
     const wrong = j.evidence.options.find((o) => !o.supported);
     await page.getByRole('button', { name: wrong.text, exact: true }).click();
+    const check = page.getByRole('button', { name: 'Check my choice', exact: true });
+    assert.equal(await check.isDisabled(), true);
+    assert.equal(await page.locator('.evidence-exercise .feedback').count(), 0);
+    await page
+      .getByLabel('Your reasoning')
+      .fill('One source can support a limited historical claim.');
+    await check.click();
     assert.match(await page.locator('.feedback').textContent(), /Look again/);
     const right = j.evidence.options.find((o) => o.supported);
     await page.getByRole('button', { name: right.text, exact: true }).click();
+    await check.click();
     assert.match(await page.locator('.feedback').textContent(), /defensible claim/);
     findings.push({
       journey: j.id,

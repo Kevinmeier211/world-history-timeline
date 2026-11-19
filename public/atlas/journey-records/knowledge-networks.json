@@ -1,6 +1,6 @@
 {
   "journey": "knowledge-networks",
-  "revision": "e8e41dc5ca854df3b325a29cc400365461889f7dc192af1f09ca2cd0aaada310",
+  "revision": "b4a71c4b247213874af0e6128fa0ac256f2d05b119e3d0cd25ae2c78742f8406",
   "stops": [
     {
       "index": 0,
@@ -32,20 +32,35 @@
     "prompt": "Which connection is described at the right level of certainty?",
     "options": [
       {
-        "text": "The tunic’s technical features support regional comparison, while its exact individual route remains unknown.",
+        "text": "The tunic’s materials and techniques support regional comparison, with its exact itinerary still open.",
         "supported": true,
-        "feedback": "The catalogue makes a technical and regional argument. It does not provide a complete object itinerary."
+        "feedback": "The catalogue discusses technical and regional links. It supplies the strongest evidence for comparison, while the path of this individual object remains uncertain."
       },
       {
-        "text": "One long date range proves an object was made both before and after a conquest.",
+        "text": "The tunic’s broad date range lets us trace its movement across a particular conquest.",
         "supported": false,
-        "feedback": "A date range expresses uncertainty about when it was made, not repeated production of the same object."
+        "feedback": "A manufacturing date range expresses uncertainty about timing. A dated account or associated finds would help test whether the object moved during a conquest."
       },
       {
-        "text": "A navigation tradition requires a surviving written map to count as knowledge.",
+        "text": "The tunic’s technique identifies the same workshop that made other regional pieces in the catalogue.",
         "supported": false,
-        "feedback": "Taonui describes memorized and practiced ways of reading stars, swells and landmarks."
+        "feedback": "Technical similarity can link objects to a broad tradition. To identify one workshop, look for production traces or a record specifically tied to the pieces."
       }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Describe a visible pattern. Explain why regional comparisons do not establish this garment’s individual route.",
+    "returnPrompt": "Name one record that could help establish the tunic’s individual journey.",
+    "feedback": "Technical comparison supports connections among traditions. An individual route still needs provenance or other dated records.",
+    "title": "Compare features without inventing a route",
+    "object": "met-313152",
+    "text": "The museum compares this tunic’s materials, construction and patterns with highland and coastal traditions. Its broad 1450–1550 date and regional comparisons do not name a weaver or reconstruct this garment’s individual journey.",
+    "citations": [
+      { "source": "met-313152", "locator": "Description and artwork details" }
+    ],
+    "notice": [
+      "Point to a pattern you can see.",
+      "What would you need to establish this particular garment’s route?"
     ]
   }
 }

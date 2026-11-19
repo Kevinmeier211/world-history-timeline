@@ -5063,13 +5063,13 @@
     },
     {
       "id": "nanjing-tsen-excerpts",
-      "title": "Tsen Shui-fang’s December 1937 diary: published translated excerpts",
-      "institution": "Facing History & Ourselves; excerpts from Southern Illinois University Press edition",
-      "url": "https://test.facinghistory.org/resource-library/nanjing-safety-zone",
+      "title": "Tsen Shui-fang’s December 1937 diary · English edition catalogue",
+      "institution": "Southern Illinois University Press edition, catalogued by the National Diet Library",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000010947753",
       "type": "primary",
-      "accessed": "2026-10-29",
-      "scope": "Actual public search-returned curated text read: dated 17 December and 21 December diary excerpts and footnote 2 identifying Hu Hualing and Zhang Lianhong, The Undaunted Women of Nanking (2010), pp 35–79. Library catalogue identifies them as editors/annotators/translators. These are mediated English excerpts, not an inspected Chinese diary or full 2010 volume. The canonical www.facinghistory.org resource URL returned 403; no login/paywall/captcha workaround attempted. The public test-domain indexed excerpt has not been treated as a stable independently preserved full edition.",
-      "published": "2018-11-30",
+      "accessed": "2026-11-19",
+      "scope": "Facing History & Ourselves’s curated English excerpts for 17 and 21 December 1937 were consulted on 29 October 2026. Its footnote 2 points to The Undaunted Women of Nanking, pp. 35–79, edited and translated by Hua-ling Hu and Zhang Lian-hong. The link identifies the 2010 print edition in the National Diet Library catalogue. The catalogue and publisher records establish the edition and its translators. The Chinese diary and full printed text remain uncollated.",
+      "published": "2010",
       "author": "Tsen Shui-fang; Hua-ling Hu and Zhang Lian-hong, editors/translators; curated by Facing History & Ourselves"
     },
     {
@@ -5259,6 +5259,15 @@
       "type": "archaeology",
       "accessed": "2026-11-04",
       "scope": "Consulted the Phase 3 account, regional discussion and Tables 13.1–13.2. Supports wetland drainage, differences in dating precision and the distinction from later Lapita chronology. No published photograph, map or cultural knowledge is reproduced; no contemporary community endorsement is implied."
+    },
+    {
+      "id": "kuk-world-heritage",
+      "title": "Kuk Early Agricultural Site",
+      "institution": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/887/",
+      "type": "archive",
+      "accessed": "2026-11-19",
+      "scope": "Consulted the location coordinates and the short synthesis of agricultural evidence. The atlas uses the coordinates rounded to two decimal places and the excavators’ separate Phase 3 chronology. No maps or images copied."
     },
     {
       "id": "orientation-an-son",

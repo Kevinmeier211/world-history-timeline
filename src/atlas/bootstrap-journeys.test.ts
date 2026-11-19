@@ -7,7 +7,6 @@ import { mergeJourneyDetails, parseJourneyDetails } from './journey-details';
 const corpus = JSON.parse(readFileSync('public/atlas/corpus.json', 'utf8')) as Corpus;
 const webJourney = (journey: Journey) => {
   const {
-    familyEvidence: _family,
     leadObject: _lead,
     printBreakAfter: _breaks,
     printSourcesPerPage: _sources,
@@ -90,6 +89,9 @@ describe('pure journey bootstrap projection', () => {
       (journey) => {
         journey.title += ' Updated title.';
       },
+      (journey) => {
+        journey.familyEvidence!.text += ' Updated family reading.';
+      },
     ];
     for (const mutate of mutations) {
       const changed = structuredClone(corpus);
@@ -110,7 +112,6 @@ describe('pure journey bootstrap projection', () => {
     journey.leadObject = 'another-print-lead';
     journey.printBreakAfter = [1];
     journey.printSourcesPerPage = 1;
-    if (journey.familyEvidence) journey.familyEvidence.text += ' Print-only addition.';
     expect(buildJourneyBootstrap(changed)).toEqual(buildJourneyBootstrap(corpus));
   });
 

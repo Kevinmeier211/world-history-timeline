@@ -1,8 +1,10 @@
+import { useId } from 'react';
 import type { Subject } from './model';
 
 export interface ComparePinControls {
   ids: string[];
   toggle: (id: string) => void;
+  describePartner?: (subject: Subject) => string | undefined;
 }
 
 export function ComparePinButton({
@@ -13,16 +15,23 @@ export function ComparePinButton({
   pins: ComparePinControls;
 }) {
   const pinned = pins.ids.includes(subject.id);
+  const hintId = useId();
+  const hint =
+    pins.ids.length === 1 && !pinned ? pins.describePartner?.(subject) : undefined;
   return (
-    <button
-      className="case-pin"
-      aria-label={`Pin to compare: ${subject.name}`}
-      aria-pressed={pinned}
-      disabled={pins.ids.length === 2 && !pinned}
-      onClick={() => pins.toggle(subject.id)}
-    >
-      Pin to compare
-    </button>
+    <div className="case-pin-controls">
+      <button
+        className="case-pin"
+        aria-label={`Pin to compare: ${subject.name}`}
+        aria-describedby={hint ? hintId : undefined}
+        aria-pressed={pinned}
+        disabled={pins.ids.length === 2 && !pinned}
+        onClick={() => pins.toggle(subject.id)}
+      >
+        Pin to compare
+      </button>
+      {hint && <small id={hintId}>{hint}</small>}
+    </div>
   );
 }
 

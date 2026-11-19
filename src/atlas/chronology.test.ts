@@ -1,7 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { distanceFromInterval, includesYear, worldAtTime } from './chronology';
-import { regionalStartingPoints } from './exploration';
+import {
+  caseAtYearLabel,
+  distanceFromInterval,
+  includesYear,
+  worldAtTime,
+} from './chronology';
+import { explorationSelection, regionalStartingPoints } from './exploration';
+import { intervalKind } from './interval-kind';
 import type { RuntimeCorpus } from './model';
 
 const index: RuntimeCorpus = JSON.parse(
@@ -10,6 +16,36 @@ const index: RuntimeCorpus = JSON.parse(
 const subject = (id: string) => index.subjects.find((item) => item.id === id)!;
 
 describe('case interval semantics', () => {
+  it('prioritizes a dated regional case and keeps a chosen open-ended reading', () => {
+    for (const [year, id] of [
+      [1950, 'ghana-independence'],
+      [1994, 'south-africa-rights'],
+    ] as const) {
+      const africa = worldAtTime(index, year, 'Africa');
+      const kongo = subject('kongo-translation');
+      expect(africa.current).toContain(kongo);
+      expect(regionalStartingPoints(africa.current, year)).toEqual([subject(id)]);
+      expect(explorationSelection(index, africa.current, year, null)?.id).toBe(id);
+      expect(explorationSelection(index, africa.current, year, kongo.id)).toBe(kongo);
+      expect(kongo.interval.end).toBeNull();
+      expect(caseAtYearLabel(kongo.interval, year)).toContain('Open-ended case');
+    }
+  });
+
+  it('labels a wreck estimate differently from a sustained period', () => {
+    const { interval } = subject('uluburun');
+    expect(intervalKind(interval)).toBe('event-window');
+    for (const year of [-1335, -1320, -1305]) {
+      expect(includesYear(interval, year)).toBe(true);
+      expect(caseAtYearLabel(interval, year)).toContain('possible year for one event');
+    }
+    expect(caseAtYearLabel(interval, -1400)).toContain(
+      'estimated window 65 years later',
+    );
+    const han = subject('eastern-han').interval;
+    expect(intervalKind(han)).toBe('span');
+    expect(caseAtYearLabel(han, 200)).toBe('Case spans 200 CE');
+  });
   it('includes years from Kongo’s documented start with no assigned end', () => {
     const { interval } = subject('kongo-translation');
     expect(includesYear(interval, 1490)).toBe(false);

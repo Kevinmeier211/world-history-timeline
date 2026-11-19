@@ -144,6 +144,7 @@
         "items": [
           {
             "label": "What the catalogue identifies",
+            "voice": "catalogue-paraphrase",
             "text": "Incised pictographs occur beside circular numerical impressions; grain deliveries and distributions are the proposed subject.",
             "interpretation": "Shape is directly observable. Assigning categories and actions requires specialist interpretation; the catalogue’s missing-verbs warning rules out a confident complete sentence.",
             "citations": [
@@ -155,6 +156,7 @@
           },
           {
             "label": "What a later house cannot supply",
+            "voice": "paraphrase",
             "text": "The excavation overview discusses domestic quarters from the late third/early second and first millennia BCE.",
             "interpretation": "This is useful household evidence for those periods. It is not a dated house associated with the c. 3100–2900 BCE tablet, and the selected tablet’s Uruk findspot is itself only probable.",
             "citations": [
@@ -356,6 +358,7 @@
         "items": [
           {
             "label": "An administrative entry — paraphrase",
+            "voice": "paraphrase",
             "text": "The selected Merer entry records a crew loading stone, sailing and spending the night at named places. Another entry records a food mission.",
             "interpretation": "A daily work record reveals tasks and scheduling. Restoration brackets still matter; it is not a construction manual or a measure of every worker’s choices.",
             "citations": [
@@ -367,6 +370,7 @@
           },
           {
             "label": "Recovered remains and a modern experiment",
+            "voice": "paraphrase",
             "text": "AERA recovered vats, molds, hearths and ash at Giza. A 1993 experiment tested possible baking arrangements.",
             "interpretation": "Keep an excavated object, a proposed use and a modern experiment distinct. The team’s admitted recipe and mold differences prevent claiming one recovered exact meal.",
             "citations": [
@@ -378,6 +382,7 @@
           },
           {
             "label": "A changing chapel wall",
+            "voice": "catalogue-paraphrase",
             "text": "The catalogue identifies offering niches, a displaced stela and traces of an erased scene.",
             "interpretation": "The wall’s history includes changes and modern arrangement. Visible activities belong to commemoration, rather than a census of occupied households.",
             "citations": [
@@ -617,6 +622,7 @@
         "items": [
           {
             "label": "A labelled plan is a composite record",
+            "voice": "paraphrase",
             "text": "The ASI key lists the castle well and drain, reservoirs, and a bead workshop attributed to Stage VI.",
             "interpretation": "Use the labels to identify components. Their appearance on one modern sheet does not establish contemporaneity, flow rates or a single construction event.",
             "citations": [
@@ -628,6 +634,7 @@
           },
           {
             "label": "Reflections need interpretation",
+            "voice": "paraphrase",
             "text": "The radar team proposes water structures east of the East Reservoir and says excavation is needed for confirmation.",
             "interpretation": "The diagram marks the study area as proposed evidence. No hypothetical reservoir is drawn with the same solid outline as the excavated components.",
             "citations": [
@@ -639,6 +646,7 @@
           },
           {
             "label": "Chronologies have different endpoints",
+            "voice": "paraphrase",
             "text": "UNESCO uses c. 3000–1500 BCE for occupation; the radar paper’s introduction gives c. 3000–1700 BCE.",
             "interpretation": "The original dossier range remains intact. The difference is recorded rather than silently reconciled into an exact abandonment year.",
             "citations": [
@@ -817,6 +825,7 @@
         "items": [
           {
             "label": "A dated material is not the whole city",
+            "voice": "paraphrase",
             "text": "The paper dates short-lived plants and charcoal associated with dams; it reports different clusters for high and low dams.",
             "interpretation": "The source uses calibrated years BP, with 1950 as present. Approximate BCE equivalents are orientation aids, not new exact dates for each structure or for every phase of the city.",
             "citations": [
@@ -828,6 +837,7 @@
           },
           {
             "label": "Read the corrected capacity",
+            "voice": "paraphrase",
             "text": "The correction replaces the high/low reservoir estimates with about 14.98/50.72 million cubic metres.",
             "interpretation": "The two figures describe reconstructed storage capacities. They must not be repeated as excavated grain volumes, population counts or annual water use.",
             "citations": [
@@ -836,6 +846,7 @@
           },
           {
             "label": "A cong is not a decoded belief system",
+            "voice": "paraphrase",
             "text": "The museum identifies nephrite, a squared tube and carved faces, but describes the object’s meaning as uncertain.",
             "interpretation": "The city’s burials offer evidence for differentiation. They do not establish this particular object’s burial context or a certain translation of its motifs.",
             "citations": [
@@ -1044,6 +1055,7 @@
         "items": [
           {
             "label": "A reported construction sequence",
+            "voice": "paraphrase",
             "text": "The project describes room subdivision, covering and renewal.",
             "interpretation": "This supports a changing building history, without identifying every builder or a complete system of labor recruitment.",
             "citations": [
@@ -1055,6 +1067,7 @@
           },
           {
             "label": "A modern functional guide",
+            "voice": "paraphrase",
             "text": "The guide separates an earlier space, construction fill and later building.",
             "interpretation": "It explains a relationship from the account. Its shapes and spacing do not reproduce a surveyed ancient room or a source figure.",
             "citations": [
@@ -1070,6 +1083,7 @@
           },
           {
             "label": "A selected sample from two sites",
+            "voice": "paraphrase",
             "text": "The dental-calculus study analyzed twenty teeth from nine Áspero individuals and one Caral individual.",
             "interpretation": "Keep site, date and sample size visible. Starch counts supply neither percentages of all Caral meals nor proof of maize-beer fermentation.",
             "citations": [
@@ -1325,6 +1339,7 @@
         "items": [
           {
             "label": "Earlier crops, later visible houses",
+            "voice": "paraphrase",
             "text": "The sampled cereals came from underlying Phase 0, before the main surviving houses. HES models the beginning of earlier occupation within 3360–3160 cal BCE: an uncertain boundary, not that phase’s duration. Some early evidence precedes this atlas’s 3300 BCE display edge.",
             "interpretation": "A small early crop sample supports a cultivation inquiry. It does not supply every later household’s menu or extend this atlas into a new prehistoric dossier.",
             "citations": [
@@ -1340,6 +1355,7 @@
           },
           {
             "label": "A tool name can contain a hypothesis",
+            "voice": "catalogue-paraphrase",
             "text": "The notched sandstone object X.HA.668 has a proposed identification as a hand-held rake; the catalogue leaves its function uncertain.",
             "interpretation": "Use the proposal to ask about wear, context and comparable objects. Resemblance does not establish one confirmed use, and no tool image is supplied here.",
             "citations": [
@@ -1351,6 +1367,7 @@
           },
           {
             "label": "A room’s modern history matters",
+            "voice": "paraphrase",
             "text": "HES documents nineteenth-century rebuilding of House 1, omitted cells and a modern window. Some furnishings may have been rearranged.",
             "interpretation": "The feature guide identifies relationships from the text. It is not a measured plan, a tracing of the protected figures or a complete reconstruction of an untouched ancient interior.",
             "citations": [
@@ -1611,6 +1628,7 @@
         "items": [
           {
             "label": "The photographed surface",
+            "voice": "observation-and-paraphrase",
             "text": "The photograph shows a dark upper area, red lower body and irregular transition band. The catalogue supplies a manufacturing explanation.",
             "interpretation": "Visible color is an observation; a firing method needs further evidence. The catalogue’s tentative coating explanation must remain tentative.",
             "citations": [
@@ -1622,6 +1640,7 @@
           },
           {
             "label": "A documented grave and a possible trader",
+            "voice": "catalogue-paraphrase",
             "text": "Abydos tomb 525 is the recorded findspot. A trader from Kerma living in Egypt is the museum’s proposal for some comparable grave owners.",
             "interpretation": "An object’s location does not automatically identify the buried person. Additional contextual and biographical evidence would have to test the proposal.",
             "citations": [
@@ -1630,6 +1649,7 @@
           },
           {
             "label": "Institutions reconstructed through excavation",
+            "voice": "paraphrase",
             "text": "The mission identifies temples, houses, administrative buildings and craft installations in the capital.",
             "interpretation": "Their spatial relationship informs an institutional account. It does not supply a payroll, production quota or proof of identical worker status.",
             "citations": [
@@ -1705,6 +1725,204 @@
         ],
         "features": []
       }
+    },
+    {
+      "id": "kuk-wetland-cultivation",
+      "name": "Kuk Swamp: making wet ground workable",
+      "aliases": [
+        "Kuk Early Agricultural Site",
+        "New Guinea highlands",
+        "Wahgi Valley",
+        "ditch networks"
+      ],
+      "kind": "place",
+      "region": "Southeast Asia/Oceania",
+      "place": "Upper Wahgi Valley, Western Highlands, Papua New Guinea",
+      "coordinates": [144.33, -5.78],
+      "geographicPrecision": "Rounded World Heritage site locator for Kuk Swamp. The excavators’ plans locate the individual trenches and ditches.",
+      "interval": {
+        "start": -2400,
+        "end": -2030,
+        "precision": "range",
+        "label": "c. 2400–2030 BCE · early Phase 3 ditch evidence",
+        "note": "Rounded calendar orientation from 4350–3980 calibrated years before 1950. The early subphase is defined by dated fill and stratigraphy. Later drainage episodes and earlier forms of cultivation have their own chronology."
+      },
+      "packs": ["C1"],
+      "question": "How can buried channels show that people planned to drain wet ground?",
+      "summary": "At Kuk Swamp, field teams traced buried ditches in trenches and drain walls. In one early network, smaller cuts meet larger ditches that feed into a major outlet. The connections help explain how people made the wetland margin workable. The dates come from sampled deposits and give an approximate horizon for the evidence.",
+      "sections": [
+        {
+          "title": "Following water through a network",
+          "text": "At the southern wetland margin the excavators reconstructed several early arrangements. In the 353 complex, plot-dividing ditches join tributaries, and those tributaries join a larger conduit. The authors interpret the pieces as a drainage hierarchy. The 585 complex includes a likely enclosure with a different layout. The variety is part of the evidence for practical decisions about terrain and water.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Early ditch networks around 4400–4000 years ago; Figure 13.2a–b, complexes 353 and 585"
+            }
+          ]
+        },
+        {
+          "title": "A sample dates part of the work",
+          "text": "The published table assigns early Phase 3 to 4350–3980 calibrated years before 1950, rounded here to about 2400–2030 BCE. The range draws on fill from a ditch and a sequence of buried layers. A fill is material that collected in a cut. Its age constrains the sequence, while the digging, maintenance and use of each plot remain less precisely dated.",
+          "citations": [
+            {
+              "source": "completion-kuk-sequence",
+              "locator": "Table 1.2, early Phase 3; calibration convention"
+            },
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Early networks: dating fill in ditch 353; Table 13.2 note 3"
+            }
+          ]
+        },
+        {
+          "title": "What the cuts can tell us about work",
+          "text": "Larger channels received discharge and helped move water off the wetland margin. Shallow traces between ditches survived poorly, leaving gaps in direct evidence for the plantings in individual plots. The site lies in the upper Wahgi Valley. The map dot locates the World Heritage property at a broad scale.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Earliest ditch networks; Palaeochannels summary and drainage interpretation"
+            },
+            {
+              "source": "kuk-world-heritage",
+              "locator": "Location coordinates and brief synthesis"
+            }
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "id": "kuk-linked-drainage",
+          "text": "In the 353 complex, plot-dividing ditches, tributaries and a larger conduit form a connected layout that the excavators interpret as planned drainage.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Early ditch networks and Figure 13.2a; three levels in the 353 complex"
+            }
+          ],
+          "status": "published",
+          "checkedBy": "Codex source consultation and self-review; not independent historian approval",
+          "checkedOn": "2026-11-19",
+          "uncertainty": "Only portions of the wetland are exposed in excavation trenches and drain walls. The ages and associations of some other channels remain uncertain."
+        },
+        {
+          "id": "kuk-early-ditch-window",
+          "text": "The archaeological synthesis reports an early Phase 3 interval of 4350–3980 calibrated years before 1950.",
+          "citations": [
+            {
+              "source": "completion-kuk-sequence",
+              "locator": "Table 1.2, early Phase 3"
+            },
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Table 13.2 note 3, conservative dating of ditch 353 fill"
+            }
+          ],
+          "status": "published",
+          "checkedBy": "Codex source consultation and self-review; not independent historian approval",
+          "checkedOn": "2026-11-19",
+          "uncertainty": "The calendar conversion is approximate. The range describes the evidence used to date the early network."
+        }
+      ],
+      "objectIds": [],
+      "contextIds": ["kuk-wetland-context"],
+      "terms": [],
+      "dimensions": {
+        "coordination": {
+          "text": "Small cuts leading into larger conduits show how several kinds of digging could work together to drain cultivable ground.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Early ditch networks; 353 complex and Figure 13.2a"
+            }
+          ]
+        },
+        "evidence": {
+          "text": "Excavated cuts show the connected layout. Sampled fill and stratigraphy help place selected networks in time.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Figures 13.2–13.3 and Table 13.2 note 3"
+            }
+          ]
+        }
+      },
+      "evidenceReading": {
+        "title": "Read a ditch as physical evidence",
+        "introduction": "These passages summarize the excavators’ records. Follow the original plans and dating discussion to inspect how they built the interpretation.",
+        "items": [
+          {
+            "label": "A small ditch can feed a larger one",
+            "voice": "paraphrase",
+            "text": "In the 353 complex, two smaller cuts divide plots and join tributaries. These tributaries meet the main conduit near right angles.",
+            "interpretation": "The connected layout makes planned drainage plausible. The plan records selected exposed traces and their reconstructed connections.",
+            "citations": [
+              {
+                "source": "completion-kuk-ditches",
+                "locator": "Figure 13.2a and Early ditch networks, 353 complex"
+              }
+            ]
+          },
+          {
+            "label": "Soil and dates document a sequence",
+            "voice": "paraphrase",
+            "text": "The authors identify an early three-part fill sequence and use a sample from ditch 353 to help date the network.",
+            "interpretation": "The sample helps place an episode in time. Other locations and later subphases need their own evidence.",
+            "citations": [
+              {
+                "source": "completion-kuk-ditches",
+                "locator": "Figures 13.3a, 13.8 and Table 13.2 note 3"
+              }
+            ]
+          }
+        ]
+      },
+      "deeperReading": [
+        {
+          "title": "Why ditches and crops leave different traces",
+          "text": "Sediment later buried the ditch networks, and excavators recognized their cuts in trenches and drain walls. The shallower surfaces between those cuts were more exposed to reworking. The survival of drainage works therefore gives stronger evidence for water management than for every plant or task in the drained plots.",
+          "citations": [
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Earliest ditch networks; preservation of cultivation features"
+            }
+          ]
+        },
+        {
+          "title": "Read early and later excavation evidence separately",
+          "text": "Golson’s table distinguishes mounded cultivation in Phase 2, early and late ditch networks in Phase 3, and grid-like field systems in the later phases. Each grouping has a different dating and preservation basis. A dated plot helps ask what happened nearby, with different confidence at each site.",
+          "citations": [
+            {
+              "source": "completion-kuk-sequence",
+              "locator": "Table 1.2, descriptions and age columns for Phases 2–6"
+            },
+            {
+              "source": "completion-kuk-ditches",
+              "locator": "Regional discussion: spatial and dating variation"
+            }
+          ]
+        }
+      ],
+      "familyActivity": {
+        "title": "Follow the water",
+        "duration": "5 minutes together",
+        "steps": [
+          "On paper, sketch two small ditches meeting a larger one. Mark where water could go.",
+          "Read how the excavators identified the 353 complex. Write one feature supporting planned drainage and one question requiring another record."
+        ],
+        "explanation": "Joining smaller and larger cuts provides a plausible route for water. The excavated arrangement supports drainage, while the age, crops and work on each individual plot require further evidence."
+      },
+      "returnPrompt": "Compare a Kuk drainage cut with a Dholavira reservoir. What was water meant to do at each place, and how do the excavators know?",
+      "review": {
+        "consultedOn": "2026-11-19",
+        "reviewer": "Codex source consultation and self-review",
+        "scope": "Consulted the ANU introductory chronology and Phase 3 excavation account, and checked the rounded property locator against the UNESCO entry.",
+        "limitations": [
+          "The case uses the published synthesis and selected excavation descriptions. Community, independent archaeological and reader reviews remain open.",
+          "The early interval is an orientation to sampled evidence. Later phases and earlier mounded cultivation are separate."
+        ]
+      },
+      "status": "published"
     }
   ],
   "media": [
@@ -2184,9 +2402,9 @@
           "subjects": ["liangzhu"]
         },
         "Southeast Asia/Oceania": {
-          "status": "not covered",
-          "reason": "A sourced Kuk reference supplies a highland New Guinea agricultural setting from about 2400 BCE. Earlier C1 dates and mainland Southeast Asian settings still need research. The later Lapita dossier is a comparison, not contemporary C1 settlement evidence.",
-          "subjects": []
+          "status": "limited",
+          "reason": "A dedicated Kuk case covers early Phase 3 drainage in highland New Guinea. The regional reading adds an independent mainland chronology at An Sơn. Earlier C1 dates and other communities remain sparsely covered. Lapita provides a later comparison.",
+          "subjects": ["kuk-wetland-cultivation"]
         }
       },
       "investigations": [
@@ -2222,7 +2440,7 @@
       "title": "What makes a community visible?",
       "question": "Can we recover work, belief and authority from things?",
       "duration": "25–40 minutes",
-      "introduction": "Compare a grain account, a tomb wall, reservoirs, jade, public courts and a stone household. These are different windows into early communities, not steps in a universal ladder.",
+      "introduction": "Compare a grain account, a tomb wall, reservoirs, jade, public courts, a stone household and buried ditches. Each preserves a different part of early community life.",
       "stops": [
         {
           "subject": "uruk-accounts",
@@ -2265,6 +2483,13 @@
           "year": -2800,
           "title": "Bring households into the atlas",
           "narrative": "Consider hearths, beds and a tool of uncertain use. Explain which evidence supports a conclusion and what may be missing."
+        },
+        {
+          "subject": "kuk-wetland-cultivation",
+          "year": -2400,
+          "title": "Trace a route for water",
+          "narrative": "Follow a small ditch into a larger one. Compare what each excavation reveals about moving or holding water. The selected year sits at the rounded edge of the sampled early ditch horizon.",
+          "compare": "dholavira"
         }
       ],
       "conclusion": "Early communities become visible through many kinds of evidence. Records, monuments and surviving houses illuminate different people and activities. A serious atlas can compare them without ranking their worth or pretending they share one political lineage.",
@@ -2272,19 +2497,19 @@
         "prompt": "Which statement makes the strongest supported distinction?",
         "options": [
           {
-            "text": "Every ancient sign can be translated if we imagine what its maker wanted.",
-            "supported": false,
-            "feedback": "Imagination is not a translation method. The Indus signs remain incompletely read, while even the grain tablet’s interpretation has limits."
-          },
-          {
-            "text": "A building, a tablet and a burial object can support different questions about a society.",
+            "text": "A building, tablet and burial object preserve different kinds of evidence about work.",
             "supported": true,
-            "feedback": "Their materials, contexts and purposes preserve different information. Compare the questions each can answer."
+            "feedback": "The building plan can show how space was organized, the tablet records an account and the burial object offers evidence of choices about what to include with the dead."
           },
           {
-            "text": "Monumental buildings prove that everyone in a community had equal power.",
+            "text": "The tablet and burial object can identify the workers who organized the building project.",
             "supported": false,
-            "feedback": "Coordinated work does not establish equality. Differentiated spaces and burials may instead prompt questions about hierarchy."
+            "feedback": "The sources come from different settings. To identify the organizers, look for a dated construction account connected with the building."
+          },
+          {
+            "text": "The building plan and burial object can establish how grain was recorded and distributed.",
+            "supported": false,
+            "feedback": "These objects can frame a question about grain. To identify accounting rules or actual distributions, examine dated records of those transactions."
           }
         ],
         "citations": [
@@ -2348,19 +2573,19 @@
         "prompt": "Which explanation best fits the supplied evidence?",
         "options": [
           {
-            "text": "The records and works show different kinds of coordination, while household obligations and access need further evidence.",
+            "text": "Grain accounts and excavated waterworks suggest different ways of coordinating work. Local access needs more evidence.",
             "supported": true,
-            "feedback": "Yes. Match the grain account, excavated reservoirs and water/production landscape to the claims each supports. None supplies a full household census or recruitment record."
+            "feedback": "The grain account and excavated features answer different questions. Identifying who could use the resources requires evidence at the household or neighborhood level."
           },
           {
-            "text": "All the Dholavira features in the radar interpretation can be treated as excavated reservoirs.",
+            "text": "The radar interpretation provides the same ground-level evidence as the excavated Dholavira reservoirs.",
             "supported": false,
-            "feedback": "The proposed structures require excavation. The diagram’s dashed research area must not become a confirmed ancient plan."
+            "feedback": "The radar team identified potential buried structures and called for archaeological confirmation. The excavated reservoirs were observed directly."
           },
           {
-            "text": "The shared need to organize work proves that writing and cities spread from Uruk to the other two sites.",
+            "text": "Shared techniques of organizing water and labor trace the transmission of writing from Uruk to the other sites.",
             "supported": false,
-            "feedback": "Functional comparison is not transmission evidence. This route adds no historical contact or causal relationship."
+            "feedback": "Similar problems give us a basis for comparison. A claim of movement between the sites needs dated and independently linked evidence."
           }
         ],
         "citations": [
@@ -2444,19 +2669,19 @@
         ],
         "options": [
           {
-            "text": "Match a practical task to its specific record, then test the interpretation with further evidence.",
+            "text": "Use the similarity of household tasks to reconstruct the same labor rules for all three places.",
+            "supported": false,
+            "feedback": "Shared tasks establish a basis for comparison. Labor obligations and authority depend on evidence specific to each setting."
+          },
+          {
+            "text": "Match each task to its own records and test claims about recurring work with evidence from more than one phase.",
             "supported": true,
-            "feedback": "A workplace, construction fill and a described house each support different questions. Their limits help choose a further source rather than erase the work they reveal."
+            "feedback": "The workplace, fill deposit and house each offer a different starting point. Evidence from multiple phases can help establish which tasks recurred."
           },
           {
-            "text": "Treat similar work as proof that one institution governed all three places.",
+            "text": "Read the reconstructed arrangements as one occupation phase and assign each feature’s function from its position.",
             "supported": false,
-            "feedback": "Recurring tasks can be compared across distinct settings. Similarity does not establish shared government, contact or identical labor arrangements."
-          },
-          {
-            "text": "Read a modern guide as the exact arrangement experienced by every ancient resident.",
-            "supported": false,
-            "feedback": "The guides are modern and schematic. House phases, later alterations and different records require their own dates and explanations."
+            "feedback": "The guides organize evidence spanning phases. Use separate dates and traces of use to investigate each feature."
           }
         ]
       },
@@ -2999,6 +3224,11 @@
       "id": "old-kingdom--skara-brae",
       "subjects": ["old-kingdom", "skara-brae"],
       "question": "How can we distinguish commemoration, occupied space and later rebuilding when investigating daily work?"
+    },
+    {
+      "id": "dholavira--kuk-wetland-cultivation",
+      "subjects": ["dholavira", "kuk-wetland-cultivation"],
+      "question": "How can excavated structures tell us whether people wanted to store water or move it away?"
     }
   ],
   "orientations": [
@@ -3434,7 +3664,7 @@
       "perspectives": "Earthworks preserve traces of planning and repeated work. They do not name the cultivators or establish their land rights. Modern communities are not represented by archaeological interpretation alone.",
       "scope": "Two separate settings: the New Guinea highlands and a southern Vietnamese mound. Their overlapping broad dates are not a route or shared political history. Lapita is a later reading destination, not evidence of a 2400 BCE island migration.",
       "contextIds": ["kuk-wetland-context"],
-      "subjectIds": ["lapita"],
+      "subjectIds": ["kuk-wetland-cultivation", "lapita"],
       "activity": {
         "prompt": "Explain why linked channels support a drainage interpretation. Then distinguish the approximate date range from a claim that every plot was cultivated every year.",
         "response": "Smaller ditches joining larger channels provide a route for water to leave the margin. Dated fills and stratigraphy place episodes in broad ranges; they do not establish continuous annual use of every field."

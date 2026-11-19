@@ -6,6 +6,7 @@ import AxeBuilder from '@axe-core/playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import process from 'node:process';
+import { printImagePath } from './print-image-path.mjs';
 import console from 'node:console';
 const root = process.env.ATLAS_URL;
 if (!root) throw Error('Use an isolated candidate preview.');
@@ -77,7 +78,7 @@ try {
     else
       await expect(sheet.locator('img')).toHaveAttribute(
         'src',
-        c.media.find((m) => m.id === f.object).image,
+        printImagePath(c.media.find((m) => m.id === f.object).image),
       );
     for (const ref of f.citations) {
       const source = c.sources.find((s) => s.id === ref.source);
