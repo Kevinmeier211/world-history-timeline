@@ -1,7 +1,8 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useLayoutEffect, useMemo, useState } from 'react';
 import { lesson200 } from './lesson-200';
 import { MediaFigure, ObjectImage } from './MediaFigure';
 import type { RuntimeCorpus } from './model';
+import { initialLocation, locationQuery, worldContext } from './navigation';
 import { useSubjectMedia } from './useMediaDetails';
 import './lesson.css';
 
@@ -56,12 +57,12 @@ function MuseumReading({
         <dl className="lesson-dates">
           {subject && (
             <div>
-              <dt>Case dates</dt>
+              <dt>The period</dt>
               <dd>{subject.interval.label}</dd>
             </div>
           )}
           <div>
-            <dt>Object dates</dt>
+            <dt>This object</dt>
             <dd>{object.date.label}</dd>
           </div>
         </dl>
@@ -121,13 +122,9 @@ export function Lesson200({
   openNotebook: () => void;
   onReady: () => void;
 }) {
-  const [comparing, setComparing] = useState(false);
   const [claim, setClaim] = useState('');
-  const comparisonHeading = useRef<HTMLHeadingElement>(null);
+  const mapHref = locationQuery(worldContext(initialLocation));
   useLayoutEffect(onReady, [onReady]);
-  useLayoutEffect(() => {
-    if (comparing) comparisonHeading.current?.focus();
-  }, [comparing]);
 
   return (
     <article className="lesson-200">
@@ -146,7 +143,27 @@ export function Lesson200({
         <h1 data-reading-title tabIndex={-1}>
           {revisit ? 'Try the same method on a new object' : lesson200.title}
         </h1>
+        {!revisit && (
+          <>
+            <p className="lesson-places">
+              {lesson200.places.map((place) => (
+                <span key={place}>{place}</span>
+              ))}
+            </p>
+            <ul className="lesson-questions">
+              {lesson200.questions.map((question) => (
+                <li key={question}>{question}</li>
+              ))}
+            </ul>
+            <p>{lesson200.sitting}</p>
+          </>
+        )}
         <p>{revisit ? lesson200.revisitPrompt : lesson200.intro}</p>
+        {!revisit && (
+          <p>
+            <a href={mapHref}>Show these on the map</a>
+          </p>
+        )}
       </header>
 
       {revisit ? (
@@ -172,74 +189,75 @@ export function Lesson200({
               <details>
                 <summary>Read the museum’s interpretation</summary>
                 <MuseumReading evidence={lesson200.watchtower} corpus={corpus} />
-                {!comparing && (
-                  <button onClick={() => setComparing(true)}>
-                    Compare with the Colima model →
-                  </button>
-                )}
               </details>
             </div>
           </section>
-          {comparing && (
-            <>
-              <section className="lesson-panel" aria-labelledby="lesson-temple">
-                <LessonImage evidence={lesson200.temple} corpus={corpus} />
-                <div>
-                  <h2 id="lesson-temple" ref={comparisonHeading} tabIndex={-1}>
-                    Look at the Colima model
-                  </h2>
-                  <p>{lesson200.temple.observationPrompt}</p>
-                  <details>
-                    <summary>Read the museum’s interpretation</summary>
-                    <MuseumReading evidence={lesson200.temple} corpus={corpus} />
-                  </details>
-                </div>
-              </section>
-              <section className="lesson-response" aria-labelledby="lesson-claim">
-                <h2 id="lesson-claim">Make a claim from the evidence</h2>
-                <PairImages corpus={corpus} />
-                <p id="lesson-claim-prompt">{lesson200.claimPrompt}</p>
-                <form
-                  onSubmit={(event) => {
-                    event.preventDefault();
-                    if (claim.trim()) onSave(claim.trim());
-                  }}
-                >
-                  <label htmlFor="lesson-answer">Your two sentences</label>
-                  <textarea
-                    id="lesson-answer"
-                    aria-describedby="lesson-claim-prompt"
-                    rows={4}
-                    maxLength={2000}
-                    required
-                    value={claim}
-                    onChange={(event) => setClaim(event.target.value)}
-                  />
-                  <div className="actions">
-                    <button className="active" disabled={!claim.trim()}>
-                      Save my claim
-                    </button>
-                    <button type="button" onClick={openNotebook}>
-                      Open Notebook
-                    </button>
-                  </div>
-                </form>
-                <details>
-                  <summary>Check your reasoning</summary>
-                  <ul>
-                    {lesson200.rubric.map((item) => (
-                      <li key={item}>{item}</li>
-                    ))}
-                  </ul>
-                  {claim.trim() ? (
-                    <p>{lesson200.sample}</p>
-                  ) : (
-                    <p>Try your own claim to reveal an example.</p>
-                  )}
-                </details>
-              </section>
-            </>
-          )}
+          <section className="lesson-panel" aria-labelledby="lesson-temple">
+            <LessonImage evidence={lesson200.temple} corpus={corpus} />
+            <div>
+              <h2 id="lesson-temple">Look at the Colima model</h2>
+              <p>{lesson200.temple.observationPrompt}</p>
+              <details>
+                <summary>Read the museum’s interpretation</summary>
+                <MuseumReading evidence={lesson200.temple} corpus={corpus} />
+              </details>
+            </div>
+          </section>
+          <section className="lesson-response" aria-labelledby="lesson-claim">
+            <h2 id="lesson-claim">Make a claim from the evidence</h2>
+            <PairImages corpus={corpus} />
+            <ol className="lesson-prompts">
+              <li>
+                <strong>Observe.</strong> {lesson200.watchtower.observationPrompt}{' '}
+                {lesson200.temple.observationPrompt}
+              </li>
+              <li>
+                <strong>Interpret.</strong> {lesson200.interpretationPrompt}
+              </li>
+              <li>
+                <strong>Name a limit.</strong> {lesson200.limitPrompt}
+              </li>
+            </ol>
+            <p id="lesson-claim-prompt">{lesson200.claimPrompt}</p>
+            <form
+              onSubmit={(event) => {
+                event.preventDefault();
+                if (claim.trim()) onSave(claim.trim());
+              }}
+            >
+              <label htmlFor="lesson-answer">Your two sentences</label>
+              <textarea
+                id="lesson-answer"
+                aria-describedby="lesson-claim-prompt"
+                rows={4}
+                maxLength={2000}
+                required
+                value={claim}
+                onChange={(event) => setClaim(event.target.value)}
+              />
+              <div className="actions">
+                <button className="active" disabled={!claim.trim()}>
+                  Save my claim
+                </button>
+                <button type="button" onClick={openNotebook}>
+                  Open Notebook
+                </button>
+              </div>
+            </form>
+            <details>
+              <summary>Check your reasoning</summary>
+              <ul>
+                {lesson200.checkPrompts.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              {claim.trim() ? (
+                <p>{lesson200.sample}</p>
+              ) : (
+                <p>Try your own claim to reveal an example.</p>
+              )}
+            </details>
+          </section>
         </>
       )}
     </article>

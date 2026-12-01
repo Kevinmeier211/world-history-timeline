@@ -1021,3 +1021,53 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+.xmas-print-room {
+  padding-top: 4mm;
+  margin-top: 5mm;
+  border-top: 1px solid var(--line);
+}
+.xmas-print-room:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+.xmas-print-room h2 {
+  break-after: avoid;
+}
+.xmas-print-room .print-object {
+  break-inside: avoid;
+}
+.print-document .xmas-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5mm;
+  padding: 0.5mm 2.2mm;
+  border-radius: 999px;
+  font-size: 9pt;
+  font-weight: 600;
+  line-height: 1.25;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  vertical-align: middle;
+}
+.print-document .xmas-badge--documented {
+  border-color: var(--xmas-evergreen);
+  color: var(--xmas-evergreen);
+  background: var(--xmas-evergreen-soft);
+}
+.print-document .xmas-badge--debated {
+  border-color: var(--xmas-sky);
+  color: var(--xmas-sky);
+  background: var(--xmas-sky-soft);
+}
+.print-document .xmas-badge--tradition {
+  border-color: var(--xmas-gilt);
+  color: var(--xmas-gilt-ink);
+  background: var(--xmas-gilt-soft);
+}
+.print-document .xmas-badge--not-supported {
+  border-color: var(--xmas-madder);
+  color: var(--xmas-madder);
+  background: var(--xmas-madder-soft);
+}

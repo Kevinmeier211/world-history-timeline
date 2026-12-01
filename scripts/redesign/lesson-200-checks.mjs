@@ -29,8 +29,16 @@ try {
       await expect(start).toBeInViewport({ ratio: 1 });
       await activate(start);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        'Two models around 200 CE',
+        'Two building models',
       );
+      await expect(
+        page.getByText(/Luoyang and Han-ruled regions of China/),
+      ).toBeVisible();
+      await expect(page.getByText(/Colima, western Mexico/)).toBeVisible();
+      const watchtower = page.getByRole('region', { name: 'Look at the watchtower' });
+      const colima = page.getByRole('region', { name: 'Look at the Colima model' });
+      await expect(watchtower).toBeVisible();
+      await expect(colima).toBeVisible();
       await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
       await expect(
         page.getByText('1st–early 3rd century', { exact: true }),
@@ -44,15 +52,12 @@ try {
       await expect(inspection).toBeHidden();
       await expect(button('Inspect object: Central Watchtower')).toBeFocused();
       await activate(
-        page.getByText('Read the museum’s interpretation', { exact: true }),
+        watchtower.getByText('Read the museum’s interpretation', { exact: true }),
       );
       await expect(page.getByText('25–220 CE', { exact: true })).toBeVisible();
       await expect(
         page.getByText('1st–early 3rd century', { exact: true }),
       ).toBeVisible();
-      await activate(button('Compare with the Colima model →'));
-      const colima = page.getByRole('region', { name: 'Look at the Colima model' });
-      await expect(colima.getByRole('heading')).toBeFocused();
       await activate(
         colima.getByText('Read the museum’s interpretation', { exact: true }),
       );
@@ -85,7 +90,7 @@ try {
       ).toBeVisible();
       await activate(button('Open Notebook'));
       await expect(
-        page.getByRole('heading', { name: 'Two models around 200 CE' }),
+        page.getByRole('heading', { name: 'Two building models' }),
       ).toBeVisible();
       await expect(page.getByText(firstAnswer, { exact: true })).toBeHidden();
       await activate(button('Try the method on another object'));
@@ -174,7 +179,13 @@ try {
       }
       await page.goto(`${origin}/?print=lesson-200`);
       await expect(page.locator('.lesson-print.print-page')).toHaveCount(2);
+      await expect(page.locator('.lesson-print.print-page').first()).not.toContainText(
+        'may have served as the lid',
+      );
       await expect(page.locator('.lesson-print.print-page').first()).toContainText(
+        /adult page/i,
+      );
+      await expect(page.locator('.lesson-print.print-page').last()).toContainText(
         'may have served as the lid',
       );
       await expect(page.locator('.lesson-print.print-page').last()).toContainText(

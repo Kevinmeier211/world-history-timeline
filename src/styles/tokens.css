@@ -102,4 +102,24 @@ body {
   --atlas-c-f4f2e9: #f4f2e9;
   --atlas-c-fbfaf4: #fbfaf4;
   --atlas-c-fff: #fff;
+  --xmas-indigo: #182139;
+  --xmas-indigo-deep: #11182b;
+  --xmas-indigo-line: #314266;
+  --xmas-indigo-ink: #f6f0e4;
+  --xmas-indigo-muted: #c8d2e3;
+  --xmas-indigo-gilt: #e5c172;
+  --xmas-evergreen: #24503e;
+  --xmas-evergreen-soft: #e4ede8;
+  --xmas-madder: #8c2623;
+  --xmas-madder-soft: #f5e6e4;
+  --xmas-gilt: #b0852e;
+  --xmas-gilt-ink: #7a5710;
+  --xmas-gilt-soft: #f5ecd7;
+  --xmas-sky: #243b5a;
+  --xmas-sky-soft: #e5ecf4;
+  --xmas-broadside: #f2dede;
+  --xmas-rotor-teal: #2b7a72;
+  --xmas-rotor-coral: #d9644a;
+  --xmas-rotor-amber: #f2c56b;
+  --xmas-rotor-cream: #fdf6e4;
 }

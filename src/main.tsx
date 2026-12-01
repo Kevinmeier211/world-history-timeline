@@ -11,7 +11,12 @@ import { Atlas } from './atlas/App';
 const PrintAtlas = React.lazy(() =>
   import('./atlas/PrintAtlas').then((m) => ({ default: m.PrintAtlas })),
 );
-const printMode = new URLSearchParams(window.location.search).get('print');
+const AtlasRoot = React.lazy(() =>
+  import('./ui/root').then((m) => ({ default: m.AtlasRoot })),
+);
+const query = new URLSearchParams(window.location.search);
+const printMode = query.get('print');
+const chartMode = query.get('chart') === '1';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('missing root');
@@ -21,6 +26,10 @@ ReactDOM.createRoot(root).render(
     {printMode ? (
       <React.Suspense fallback={<p>Preparing print view…</p>}>
         <PrintAtlas />
+      </React.Suspense>
+    ) : chartMode ? (
+      <React.Suspense fallback={<p>Opening the lineage chart…</p>}>
+        <AtlasRoot search={window.location.search} />
       </React.Suspense>
     ) : (
       <Atlas />

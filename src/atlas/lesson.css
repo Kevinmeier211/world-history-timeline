@@ -14,6 +14,26 @@
 .lesson-heading > p:last-child {
   font-size: 18px;
 }
+.lesson-places {
+  display: grid;
+  gap: 4px;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+.lesson-questions {
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+}
+.lesson-questions li + li {
+  margin-top: 4px;
+}
+.lesson-prompts {
+  margin: 0 0 12px;
+  padding-left: 1.2em;
+}
+.lesson-prompts li + li {
+  margin-top: 8px;
+}
 .lesson-links {
   display: flex;
   align-items: center;
@@ -104,5 +124,21 @@
   .lesson-panel .object-figure {
     max-width: 360px;
     margin-inline: auto;
+  }
+  .lesson-panel .image-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .lesson-panel .image-open img {
+    width: 100%;
+    height: auto;
+    min-height: 280px;
+    max-height: 70vh;
+  }
+  .lesson-panel .image-open > span:not(.annotated-image-frame) {
+    position: static;
+    align-self: center;
+    margin: 0 0 12px;
   }
 }

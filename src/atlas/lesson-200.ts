@@ -1,17 +1,26 @@
 /** Shared copy for the short 200 CE activity and its print companion. */
 export const lesson200 = {
-  title: 'Two models around 200 CE',
+  title: 'Two building models',
   year: 200,
   durationMinutes: 8,
   intro:
-    '200 CE is the year selected on the atlas. Each object has its own date range. Compare what you can see in the two models with how the museum explains them.',
+    'The atlas is open at the year 200 CE. That is a shared year on the timeline, not the year both objects were made. The watchtower’s catalogue date covers the first through early third century, and it is not dated to the year 200. The Colima model’s catalogue date is 200 BCE–200 CE.',
+  places: [
+    'Eastern Han watchtower: Luoyang and Han-ruled regions of China.',
+    'Colima model: Colima, western Mexico.',
+  ],
+  questions: [
+    'Why put a building in a tomb?',
+    'Does a small building have to be a toy?',
+  ],
+  sitting:
+    'This sitting compares the two models. The tomb question and the roof question live on the subject pages.',
   watchtower: {
     objectId: 'met-49519',
     subjectId: 'eastern-han',
     observationPrompt:
       'Choose one feature of the tower. What shape is it and where do you see it?',
-    interpretation:
-      'The Met classifies the tower as tomb pottery. The museum explains that Eastern Han burials often included models of buildings to provide for the afterlife.',
+    interpretation: 'The Met classifies the tower as tomb pottery.',
     citation: {
       source: 'met-49519',
       locator: 'Accession 1984.397a, b · Description and Artwork Details',
@@ -32,15 +41,20 @@ export const lesson200 = {
   interpretationPrompt:
     'What possible use does the Met suggest for the Colima model? Keep the museum’s degree of certainty.',
   limitPrompt:
-    'What evidence would you need to argue that people in these regions had contact?',
+    'What record would you need before claiming contact between Han-ruled China and western Mexico?',
   claimPrompt:
-    'Write two sentences about the models. Describe one visible detail from each, explain what the Met suggests about the Colima model, and name evidence you would need to claim contact between the two regions.',
+    'Write about one detail you can see on each model, what the Met suggests about the Colima model, and a record you do not have yet for contact between Han-ruled China and western Mexico.',
+  checkPrompts: [
+    'Point to something you can see on each model.',
+    'Say “the museum suggests” when you are not sure.',
+    'Name a record you do not have yet.',
+  ],
   sample:
-    'The Han model has roofs on several levels, and the Colima model has a building on a raised platform. The Met suggests that the Colima model may have been an incense-burner lid, and a reliably dated record of exchange between the regions would help test a claim of contact.',
+    'The Han model has roofs on several levels, and the Colima model has a building on a raised platform. The Met suggests that the Colima model may have been an incense-burner lid, and a reliably dated record of exchange between Han-ruled China and western Mexico would help test a claim of contact.',
   rubric: [
     'Points to a visible feature on each object.',
     'Attributes the possible use of the Colima model to the museum and preserves the uncertainty.',
-    'Names evidence that could link the regions, such as a dated exchange record.',
+    'Names evidence that could link Han-ruled China and western Mexico, such as a dated exchange record.',
   ],
   revisitPrompt:
     'Try the same approach with the Han well-head model. Name one visible feature and one detail learned from the museum. What extra evidence would help you explain how a full-size well worked?',

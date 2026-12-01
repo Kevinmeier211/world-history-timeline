@@ -217,6 +217,13 @@ h1[tabindex]:focus {
   border-color: transparent;
   background: transparent;
 }
+.app-header nav button small {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
 .search-trigger {
   margin-left: 20px;
 }
