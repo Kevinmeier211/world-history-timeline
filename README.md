@@ -2,7 +2,7 @@
 
 Chronos is a React, Vite and TypeScript atlas of selected world histories from 3300 BCE through 2000 CE. It supports independent adult reading and exploration with an adult for ages 10–14. Start at 200 CE to compare the Eastern Han watchtower and the Colima temple model, record a claim, and revisit it from the Notebook.
 
-**Live private atlas.** [Open Chronos Atlas](https://chronos-atlas-five.vercel.app/) with Vercel sign-in. The [November 19 production receipt](docs/redesign/releases/2026-11-19-production.json) records the live checks for the [200 CE lesson](https://chronos-atlas-five.vercel.app/?page=lesson-200), [Notebook](https://chronos-atlas-five.vercel.app/?page=notebook), and all 140 PDFs in the [download catalog](https://chronos-atlas-five.vercel.app/?print=catalog).
+**Public atlas:** [https://chronos-atlas-five.vercel.app/](https://chronos-atlas-five.vercel.app/). Open the [200 CE lesson](https://chronos-atlas-five.vercel.app/?page=lesson-200), the [Notebook](https://chronos-atlas-five.vercel.app/?page=notebook), and the [print catalog](https://chronos-atlas-five.vercel.app/?print=catalog). The [November 19 production receipt](docs/redesign/releases/2026-11-19-production.json) records the live checks for that lesson, the notebook, and all 140 PDFs in the catalog.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ A source checkout supports live print views. The complete PDF download library c
 
 ## Add the downloadable PDFs
 
-Copy the print ZIP supplied with the matching release. Check its inventory and install it into a new build directory using the same source revision. The November 19 archive includes the 200 CE worksheet and Kuk reader. Individual files are available from the [live download catalog](https://chronos-atlas-five.vercel.app/?print=catalog) with Vercel sign-in.
+Copy the print ZIP supplied with the matching release. Check its inventory and install it into a new build directory using the same source revision. The November 19 archive includes the 200 CE worksheet and Kuk reader. Individual files are available from the [public print catalog](https://chronos-atlas-five.vercel.app/?print=catalog).
 
 ```sh
 npm run print:verify -- --archive /path/to/chronos-print-revision.zip
