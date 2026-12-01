@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
-      if (!new URLSearchParams(location.search).get('print')) {
+      const params = new URLSearchParams(location.search);
+      if (!params.get('print') && params.get('chart') !== '1') {
         const atlasIndex = document.createElement('link');
         atlasIndex.rel = 'preload';
         atlasIndex.as = 'fetch';
@@ -43,6 +44,7 @@
       crossorigin
     />
     <!-- MANDATORY: Declare support for both light and dark themes -->
+    <link rel="icon" href="/favicon.ico" />
     <meta name="color-scheme" content="light dark" />
     <script>
       try {

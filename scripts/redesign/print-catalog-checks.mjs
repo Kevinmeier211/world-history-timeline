@@ -90,7 +90,7 @@ try {
     await page.goto(origin + '/?print=catalog');
     await page.getByRole('searchbox').fill('200 CE');
     await page
-      .getByRole('link', { name: 'Open print view: Two models around 200 CE' })
+      .getByRole('link', { name: 'Open print view: Two building models' })
       .click();
     await expect(page.locator('.lesson-print')).toHaveCount(2);
   } finally {

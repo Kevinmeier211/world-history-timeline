@@ -65,6 +65,7 @@ export function JourneyLibrary({
         {startLesson && (
           <button className="active" onClick={startLesson}>
             Start the 200 CE lesson
+            <small>About 8 minutes</small>
           </button>
         )}
       </div>

@@ -2,6 +2,7 @@ import type { RuntimeCorpus, Subject, Citation } from './model';
 import type { Location } from './navigation';
 import { loadSourceRecords, loadSubject } from './data';
 import { formatYear } from '../lib/years';
+import { captureChristmasNoteContext } from './christmas/model';
 import { lesson200 } from './lesson-200';
 export type NoteSource = {
   id: string;
@@ -295,6 +296,9 @@ export async function captureNoteContext(
       step: 0,
       sources: noteSources(sources, refs),
     };
+  }
+  if (location.destination === 'christmas') {
+    return captureChristmasNoteContext(location.section);
   }
   const ids = [location.subject, location.compare].filter((id): id is string => !!id);
   const subjects = await Promise.all(

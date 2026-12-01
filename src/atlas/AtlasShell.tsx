@@ -1,5 +1,10 @@
 import type { RefObject } from 'react';
-import { initialLocation, readLocation, type Location } from './navigation';
+import {
+  initialLocation,
+  locationQuery,
+  readLocation,
+  type Location,
+} from './navigation';
 import { asset } from './data';
 
 export function AtlasHeader({
@@ -35,7 +40,14 @@ export function AtlasHeader({
         </span>
       </a>
       <nav aria-label="Primary">
-        {(['explore', 'journeys', 'notebook'] as const).map((d) => (
+        {(
+          [
+            ['explore', 'Explore'],
+            ['journeys', 'Journeys'],
+            ['christmas', 'Christmas'],
+            ['notebook', 'Notebook'],
+          ] as const
+        ).map(([d, label]) => (
           <button
             key={d}
             aria-current={
@@ -44,17 +56,34 @@ export function AtlasHeader({
                 ? 'page'
                 : undefined
             }
-            onClick={() =>
-              navigate(
-                location.destination === 'lesson-200' && d === 'explore'
-                  ? location.returnTo
-                    ? readLocation(location.returnTo)
-                    : initialLocation
-                  : { ...location, destination: d },
-              )
-            }
+            onClick={() => {
+              if (
+                d === 'explore' &&
+                (location.destination === 'lesson-200' ||
+                  location.destination === 'christmas')
+              ) {
+                navigate(
+                  location.returnTo ? readLocation(location.returnTo) : initialLocation,
+                );
+                return;
+              }
+              if (d === 'christmas') {
+                navigate({
+                  ...initialLocation,
+                  destination: 'christmas',
+                  christmasTrack: location.christmasTrack,
+                  returnTo:
+                    location.destination === 'christmas'
+                      ? location.returnTo
+                      : locationQuery(location),
+                });
+                return;
+              }
+              navigate({ ...location, destination: d });
+            }}
           >
-            {d[0]!.toUpperCase() + d.slice(1)}
+            {label}
+            {d === 'christmas' && <small>Special exhibition</small>}
           </button>
         ))}
       </nav>
@@ -114,6 +143,7 @@ export function AtlasFooter({ packId }: { packId: string }) {
         <a href={`?print=family&pack=${packId}`} target="_blank" rel="noreferrer">
           Print an exploration sheet
         </a>
+        <a href="?chart=1">Open the lineage chart</a>
       </details>
     </footer>
   );

@@ -11,8 +11,9 @@ import {
 export interface Location {
   journeyFilters?: JourneyFilters;
   legacy: string | null;
-  destination: 'explore' | 'journeys' | 'notebook' | 'lesson-200';
+  destination: 'explore' | 'journeys' | 'notebook' | 'lesson-200' | 'christmas';
   lessonRevisit?: true;
+  christmasTrack?: 'family' | 'magi' | 'gifts' | 'calendar' | 'sound';
   section?: string;
   pinnedComparison?: true;
   view: 'stories' | 'timeline' | 'world';
@@ -49,8 +50,14 @@ export const initialLocation: Location = {
 export function readLocation(search: string): Location {
   const q = new URLSearchParams(search);
   const page = q.get('page');
+  const christmasTracks = ['family', 'magi', 'gifts', 'calendar', 'sound'] as const;
+  const requestedTrack = q.get('ctrack');
+  const christmasTrack = christmasTracks.find((track) => track === requestedTrack);
   const destination =
-    page === 'notebook' || page === 'journeys' || page === 'lesson-200'
+    page === 'notebook' ||
+    page === 'journeys' ||
+    page === 'lesson-200' ||
+    page === 'christmas'
       ? page
       : 'explore';
   const section = q.get('section')?.trim();
@@ -79,6 +86,7 @@ export function readLocation(search: string): Location {
     ...(destination === 'lesson-200' && q.get('revisit') === '1'
       ? { lessonRevisit: true as const }
       : {}),
+    ...(destination === 'christmas' && christmasTrack ? { christmasTrack } : {}),
     ...(section && section.length <= 250 ? { section } : {}),
     ...(q.get('pinned') === '1' ? { pinnedComparison: true as const } : {}),
     view:
@@ -137,6 +145,8 @@ export function locationQuery(l: Location): string {
     if (l[k]) q.set(k, l[k]);
   if (l.evidence) q.set('evidence', '1');
   if (l.destination === 'lesson-200' && l.lessonRevisit) q.set('revisit', '1');
+  if (l.destination === 'christmas' && l.christmasTrack)
+    q.set('ctrack', l.christmasTrack);
   if (l.section) q.set('section', l.section);
   if (l.compare && l.pinnedComparison) q.set('pinned', '1');
   if (l.journey) q.set('step', String(l.step));

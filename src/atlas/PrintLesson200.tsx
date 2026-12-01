@@ -30,9 +30,6 @@ function ObjectCard({
             </>
           )}
         </p>
-        <p>
-          <strong>Catalogue interpretation</strong> {evidence.interpretation}
-        </p>
         <p className="lesson-print-reference">
           {source && <a href={source.url}>{source.institution}</a>}
           {' · '}
@@ -88,7 +85,8 @@ export function PrintLesson200({ corpus }: { corpus: Corpus }) {
         </header>
         <p>
           Look at the photographs first. Describe one part of the tower and one detail
-          beneath the Colima model's roof before reading the catalogue notes.
+          beneath the Colima model's roof before reading the catalogue notes. The next
+          page is the adult page. Finish this page first.
         </p>
         <div className="lesson-print-objects">
           {records.map(({ evidence, object, subject, source }) =>
@@ -123,6 +121,15 @@ export function PrintLesson200({ corpus }: { corpus: Corpus }) {
           <h2 id="lesson-print-guide">Guide the comparison</h2>
           <p>Keep this page aside until the learner has made a first attempt.</p>
         </header>
+        <section>
+          <h3>Catalogue notes</h3>
+          {records.map(({ evidence, object }) => (
+            <p key={evidence.objectId}>
+              <strong>{object?.title ?? evidence.objectId}.</strong>{' '}
+              {evidence.interpretation}
+            </p>
+          ))}
+        </section>
         <section>
           <h3>What to look for</h3>
           <ul className="lesson-print-rubric">

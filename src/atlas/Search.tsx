@@ -10,10 +10,13 @@ import type { ComponentProps, Ref } from 'react';
 import type { RuntimeCorpus, SearchEntry, Subject } from './model';
 import { parseYearNumber, formatYear } from '../lib/years';
 import { loadSearchIndex } from './data';
+import { lesson200 } from './lesson-200';
+import { CHRISTMAS_SEARCH_INDEX } from './christmas/search';
 import {
   normalizeSearch,
   createSubjectSearch,
   explainSearchMatch,
+  textMatchesQuery,
 } from './search-index';
 export function Search({
   corpus,
@@ -21,12 +24,16 @@ export function Search({
   openSubject,
   goYear,
   startJourney,
+  openLesson,
+  openChristmas,
 }: {
   corpus: RuntimeCorpus;
   close: () => void;
   openSubject: (s: Subject) => void;
   goYear: (year: number) => void;
   startJourney: (id: string) => void;
+  openLesson?: () => void;
+  openChristmas?: (section?: string) => void;
 }) {
   const [q, setQ] = useState('');
   const [limit, setLimit] = useState(12);
@@ -55,8 +62,8 @@ export function Search({
     };
   }, []);
   const findSubjects = useMemo(
-    () => createSubjectSearch(corpus.subjects, entries),
-    [corpus.subjects, entries],
+    () => createSubjectSearch(corpus.subjects, entries, corpus.media),
+    [corpus.subjects, entries, corpus.media],
   );
   const year = parseYearNumber(q);
   const zeroYear = year === 0;
@@ -64,18 +71,40 @@ export function Search({
   const hits = query ? findSubjects(q) : [];
   const journeys = query
     ? corpus.journeys.filter((j) =>
-        normalizeSearch(`${j.title} ${j.question} ${j.introduction}`).includes(query),
+        textMatchesQuery(`${j.title} ${j.question} ${j.introduction}`, q),
       )
     : [];
   const terms = query
     ? corpus.glossary.filter((term) =>
-        normalizeSearch(`${term.name} ${term.definition}`).includes(query),
+        textMatchesQuery(`${term.name} ${term.definition}`, q),
+      )
+    : [];
+  const lessonText = [
+    lesson200.title,
+    lesson200.intro,
+    ...lesson200.places,
+    'watchtower',
+    'Central Watchtower',
+    'Colima',
+    lesson200.watchtower.observationPrompt,
+    lesson200.temple.observationPrompt,
+  ].join(' ');
+  const lessonHit = query ? textMatchesQuery(lessonText, q) : false;
+  const christmasHits = query
+    ? CHRISTMAS_SEARCH_INDEX.filter((entry) =>
+        textMatchesQuery(`${entry.title} ${entry.terms}`, q),
       )
     : [];
   return (
-    <dialog ref={dialog} className="search-dialog" onCancel={close} onClose={close}>
+    <dialog
+      ref={dialog}
+      className="search-dialog"
+      aria-labelledby="search-dialog-title"
+      onCancel={close}
+      onClose={close}
+    >
       <div className="search-head">
-        <h2>Find a place, idea or date</h2>
+        <h2 id="search-dialog-title">Find a place, idea or date</h2>
         <button onClick={close}>Close search</button>
       </div>
       <label htmlFor="atlas-search">Subject, concept or year</label>
@@ -115,6 +144,32 @@ export function Search({
           </>
         ) : null}
       </p>
+      {lessonHit && openLesson && (
+        <section className="search-group">
+          <h3>200 CE lesson</h3>
+          <button type="button" onClick={openLesson}>
+            {lesson200.title}
+            <small>
+              Eastern Han watchtower and the Colima model · about{' '}
+              {lesson200.durationMinutes} minutes
+            </small>
+          </button>
+        </section>
+      )}
+      {christmasHits.length > 0 && openChristmas && (
+        <section className="search-group">
+          <h3>Special exhibition · A History of Christmas</h3>
+          {christmasHits.slice(0, 5).map((entry) => (
+            <button
+              key={entry.section}
+              type="button"
+              onClick={() => openChristmas?.(entry.section)}
+            >
+              {entry.title}
+            </button>
+          ))}
+        </section>
+      )}
       <div className="search-results">
         {hits.slice(0, limit).map((s) => {
           const match = explainSearchMatch(s, entries, q);
@@ -172,6 +227,8 @@ export function Search({
         !hits.length &&
         !journeys.length &&
         !terms.length &&
+        !lessonHit &&
+        !christmasHits.length &&
         year === null && (
           <p>
             No match in the current selection. A missing result may mean the topic has

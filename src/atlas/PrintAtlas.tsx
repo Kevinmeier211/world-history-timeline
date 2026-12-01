@@ -20,6 +20,7 @@ import { printMedia } from './print-media';
 import { PrintCatalog } from './PrintCatalog';
 import { RegionalPrint } from './RegionalPrint';
 import { PrintLesson200 } from './PrintLesson200';
+import { PrintChristmas } from './christmas/print-view';
 function PrintImage({ m, c }: { m: Media; c: Corpus }) {
   return (
     <figure className="print-object">
@@ -313,6 +314,16 @@ function Family({ c, p }: { c: Corpus; p: Pack }) {
 export function PrintAtlas() {
   const q = new URLSearchParams(window.location.search);
   const mode = q.get('print');
+  if (mode === 'christmas' || mode === 'christmas-family')
+    return (
+      <main className="print-document print-christmas">
+        <div className="print-toolbar">
+          <a href="?page=christmas">Return to the exhibition</a>
+          <button onClick={() => window.print()}>Print or save PDF</button>
+        </div>
+        <PrintChristmas family={mode === 'christmas-family'} />
+      </main>
+    );
   if (mode === 'catalog')
     return (
       <main className="print-document print-catalog">

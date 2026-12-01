@@ -359,7 +359,10 @@ describe('poster shell', () => {
   it('mounts the redesigned atlas and leaves the v1 canvas deleted', () => {
     const main = readFileSync('src/main.tsx', 'utf8');
     expect(main).toContain("from './atlas/App'");
-    expect(main).not.toContain('AtlasRoot');
+    expect(main).toContain("import('./ui/root')");
+    expect(main).toContain('<Atlas />');
+    expect(main.indexOf('printMode')).toBeLessThan(main.indexOf('chartMode'));
+    expect(main.indexOf('chartMode')).toBeLessThan(main.lastIndexOf('<Atlas />'));
     expect(readFileSync('src/ui/root.tsx', 'utf8')).toContain('PosterApp');
     expect(main).not.toContain('app.css');
     expect(main).not.toContain("has('v1')");

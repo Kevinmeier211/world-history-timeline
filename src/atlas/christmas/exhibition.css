@@ -1,0 +1,1771 @@
+.xmas-exhibition {
+  background: var(--surface);
+  color: var(--ink);
+  padding-bottom: 64px;
+  overflow-x: clip;
+}
+.xmas-body {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 48px) clamp(16px, 3vw, 40px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(32px, 5vw, 56px);
+}
+.xmas-body > *,
+.xmas-rooms > *,
+.xmas-room > *,
+.xmas-stack > *,
+.xmas-room-opening > *,
+.xmas-epilogue > *,
+.xmas-itinerary > *,
+.xmas-interactive-card {
+  min-width: 0;
+}
+.xmas-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--xmas-madder);
+  margin: 0 0 6px;
+}
+.xmas-lead {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 68ch;
+  color: var(--ink);
+}
+.xmas-row-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+.xmas-stack {
+  display: grid;
+  gap: 24px;
+}
+.xmas-indigo-stage,
+.xmas-indigo-plaque {
+  color-scheme: only dark;
+  background: var(--xmas-indigo);
+  color: var(--xmas-indigo-ink);
+  accent-color: var(--xmas-indigo-gilt);
+}
+.xmas-eyebrow--indigo {
+  color: var(--xmas-indigo-gilt);
+}
+.xmas-indigo-copy {
+  color: var(--xmas-indigo-muted);
+  font-size: 17px;
+  line-height: 1.6;
+}
+.xmas-indigo-footnote {
+  font-size: 14px;
+  color: var(--xmas-indigo-muted);
+  margin-top: 10px;
+}
+.xmas-indigo-link {
+  color: var(--xmas-indigo-gilt);
+  font-size: 15px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.xmas-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: center;
+  padding: clamp(24px, 5vw, 56px) clamp(18px, 4vw, 56px);
+  border-bottom: 3px solid var(--xmas-gilt);
+}
+.xmas-hero-top-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-bottom: 20px;
+}
+.xmas-hero h1 {
+  color: var(--xmas-indigo-ink);
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.06;
+  margin: 0 0 16px;
+}
+.xmas-hero-question {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(20px, 2.4vw, 26px);
+  line-height: 1.4;
+  color: var(--xmas-indigo-gilt);
+  margin: 0 0 18px;
+  padding-left: 16px;
+  border-left: 3px solid var(--xmas-gilt);
+}
+.xmas-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+.xmas-btn-gilt {
+  background: var(--xmas-indigo-gilt);
+  color: var(--xmas-indigo-deep);
+  border-color: var(--xmas-indigo-gilt);
+  font-weight: 600;
+}
+.xmas-btn-gilt:hover {
+  background: var(--xmas-indigo-ink);
+  border-color: var(--xmas-indigo-ink);
+}
+.xmas-btn-indigo {
+  background: var(--xmas-indigo-deep);
+  color: var(--xmas-indigo-ink);
+  border-color: var(--xmas-indigo-gilt);
+}
+.xmas-btn-indigo:hover {
+  background: var(--xmas-indigo-line);
+}
+.xmas-btn-indigo-quiet {
+  background: transparent;
+  color: var(--xmas-indigo-ink);
+  border-color: var(--xmas-indigo-line);
+}
+.xmas-btn-indigo-quiet:hover {
+  background: var(--xmas-indigo-line);
+}
+.xmas-btn-primary {
+  background: var(--xmas-evergreen);
+  color: var(--atlas-c-fff);
+  border-color: var(--xmas-evergreen);
+  font-weight: 600;
+}
+:root[data-theme='dark'] .xmas-btn-primary {
+  color: var(--xmas-indigo-deep);
+}
+.xmas-link-btn {
+  padding: 6px 12px;
+  font-size: 14px;
+  min-height: 36px;
+}
+.xmas-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1.5px solid var(--line);
+  white-space: nowrap;
+}
+.xmas-badge--compact {
+  padding: 3px 9px;
+  font-size: 12px;
+}
+.xmas-badge--documented {
+  background: var(--xmas-evergreen-soft);
+  color: var(--xmas-evergreen);
+  border-color: var(--xmas-evergreen);
+}
+.xmas-badge--debated {
+  background: var(--xmas-sky-soft);
+  color: var(--xmas-sky);
+  border-color: var(--xmas-sky);
+}
+.xmas-badge--tradition {
+  background: var(--xmas-gilt-soft);
+  color: var(--xmas-gilt-ink);
+  border-color: var(--xmas-gilt);
+}
+.xmas-badge--not-supported {
+  background: var(--xmas-madder-soft);
+  color: var(--xmas-madder);
+  border-color: var(--xmas-madder);
+}
+.xmas-grade-key {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 14px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.xmas-grade-key-item dt {
+  margin-bottom: 6px;
+}
+.xmas-grade-key-item dd {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+.xmas-itinerary {
+  display: grid;
+  gap: 16px;
+}
+.xmas-track-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.xmas-track-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  text-align: left;
+  padding: 12px 14px;
+}
+.xmas-track-btn span {
+  font-size: 13px;
+  opacity: 0.85;
+}
+.xmas-track-desc {
+  margin: 0;
+  font-size: 16px;
+  color: var(--muted);
+}
+.xmas-room-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.xmas-room-toc button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  min-height: 40px;
+}
+.xmas-toc-num {
+  font-weight: 700;
+  color: var(--xmas-madder);
+}
+.xmas-plate {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.xmas-plate--indigo {
+  background: var(--xmas-indigo-deep);
+  border-color: var(--xmas-indigo-line);
+  color: var(--xmas-indigo-ink);
+}
+.xmas-plate-stage {
+  background: var(--object);
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.xmas-plate--indigo .xmas-plate-stage {
+  background: var(--xmas-indigo-deep);
+  padding: 12px;
+}
+.xmas-plate-stage img {
+  display: block;
+  max-width: 100%;
+  max-height: 480px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+.xmas-plate--compact .xmas-plate-stage img {
+  max-height: 290px;
+}
+.xmas-plate-stage .annotated-image-frame {
+  --annotation-frame-height: 440px;
+  --annotation-padding: 0px;
+}
+.xmas-plate--compact .xmas-plate-stage .annotated-image-frame {
+  --annotation-frame-height: 290px;
+  --annotation-padding: 0px;
+}
+.xmas-plate-stage .annotation-canvas img,
+.xmas-plate-dialog-body .annotation-canvas img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+}
+.xmas-plate-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+.xmas-plate--indigo .xmas-plate-bar {
+  background: var(--xmas-indigo);
+  border-color: var(--xmas-indigo-line);
+}
+.xmas-plate-action {
+  min-height: 36px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+.xmas-plate--indigo .xmas-plate-action {
+  background: var(--xmas-indigo-deep);
+  color: var(--xmas-indigo-ink);
+  border-color: var(--xmas-indigo-line);
+}
+.xmas-plate-caption {
+  padding: 14px 16px;
+}
+.xmas-plate-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+.xmas-plate-meta {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 8px;
+  line-height: 1.45;
+}
+.xmas-plate--indigo .xmas-plate-meta,
+.xmas-plate--indigo .xmas-plate-desc {
+  color: var(--xmas-indigo-muted);
+}
+.xmas-plate-desc {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0 0 10px;
+}
+.xmas-plate-provenance {
+  border-top: 1px solid var(--line);
+  margin-top: 10px;
+  padding-top: 6px;
+  font-size: 14px;
+}
+.xmas-plate--indigo .xmas-plate-provenance {
+  border-color: var(--xmas-indigo-line);
+}
+.xmas-plate--indigo .xmas-plate-provenance a {
+  color: var(--xmas-indigo-gilt);
+}
+.xmas-plate-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.xmas-plate-dialog {
+  max-width: min(960px, 94vw);
+  max-height: 90vh;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+}
+.xmas-plate-dialog-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.xmas-plate-dialog-body img {
+  display: block;
+  margin: 0 auto 14px;
+  max-height: 68vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.xmas-citations {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.xmas-citation-locator {
+  color: var(--muted);
+}
+.xmas-prologue-sort {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--xmas-gilt);
+  border-radius: 6px;
+  padding: clamp(18px, 3vw, 28px);
+}
+.xmas-progress-pill {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--xmas-gilt-soft);
+  color: var(--xmas-gilt-ink);
+}
+.xmas-sort-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.xmas-sort-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+.xmas-sort-item p {
+  font-size: 16px;
+  margin: 0;
+}
+.xmas-sort-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.xmas-sort-choices button {
+  flex: 1;
+  min-width: 92px;
+  padding: 7px 10px;
+  font-size: 13px;
+  min-height: 40px;
+}
+.xmas-sort-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 14px;
+}
+.xmas-strata {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(18px, 3vw, 28px);
+}
+.xmas-strata-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 14px 0 18px;
+}
+.xmas-strata-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+.xmas-strata-board {
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+.xmas-strata-axis,
+.xmas-strata-row {
+  display: grid;
+  grid-template-columns: 168px minmax(560px, 1fr);
+  align-items: center;
+  min-height: 42px;
+  border-bottom: 1px solid var(--line);
+}
+.xmas-strata-axis {
+  min-height: 48px;
+  border-bottom: 2px solid var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+.xmas-strata-label-col {
+  padding-right: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.xmas-strata-track-col {
+  position: relative;
+  height: 100%;
+  min-height: 40px;
+}
+.xmas-strata-cluster-band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--xmas-gilt-soft);
+  border-left: 1px dashed var(--xmas-gilt);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 2px;
+  font-size: 11px;
+  color: var(--xmas-gilt-ink);
+}
+.xmas-strata-tick {
+  position: absolute;
+  bottom: 4px;
+  transform: translate(-50%);
+  font-size: 12px;
+  color: var(--muted);
+}
+.xmas-strata-baseline {
+  position: absolute;
+  left: 2%;
+  right: 3%;
+  top: 50%;
+  border-top: 1px solid var(--line);
+}
+.xmas-strata-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  line-height: 1;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+}
+.xmas-strata-dot.xmas-tone--sky {
+  color: var(--xmas-sky);
+  border-color: var(--xmas-sky);
+}
+.xmas-strata-dot.xmas-tone--gilt {
+  color: var(--xmas-gilt-ink);
+  border-color: var(--xmas-gilt);
+}
+.xmas-strata-dot.xmas-tone--evergreen {
+  color: var(--xmas-evergreen);
+  border-color: var(--xmas-evergreen);
+}
+.xmas-strata-dot.xmas-tone--madder {
+  color: var(--xmas-madder);
+  border-color: var(--xmas-madder);
+}
+.xmas-strata-dot.is-selected {
+  background: var(--xmas-indigo);
+  color: var(--xmas-indigo-gilt);
+  border-color: var(--xmas-indigo);
+  z-index: 2;
+}
+.xmas-strata-detail {
+  margin-top: 18px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.xmas-strata-detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+.xmas-strata-detail-actions {
+  margin-top: 12px;
+}
+.xmas-rooms {
+  display: grid;
+  gap: clamp(36px, 5vw, 60px);
+}
+.xmas-filter-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--xmas-evergreen-soft);
+  border: 1px solid var(--xmas-evergreen);
+  border-radius: 6px;
+}
+.xmas-room {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--xmas-evergreen);
+  border-radius: 6px;
+  padding: clamp(20px, 3.5vw, 36px);
+  display: grid;
+  gap: 24px;
+}
+.xmas-room-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+.xmas-room-num {
+  color: var(--xmas-madder);
+}
+.xmas-family-tag {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--xmas-evergreen-soft);
+  color: var(--xmas-evergreen);
+}
+.xmas-room-subtitle {
+  font-size: 19px;
+  color: var(--muted);
+  margin: 0;
+}
+.xmas-room-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: clamp(18px, 3vw, 32px);
+  align-items: start;
+}
+.xmas-look-first {
+  background: var(--xmas-gilt-soft);
+  border-left: 3px solid var(--xmas-gilt);
+  padding: 14px 16px;
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 18px;
+}
+.xmas-look-first p:last-child {
+  margin-bottom: 0;
+  font-size: 16px;
+}
+.xmas-core-paragraph {
+  margin-bottom: 16px;
+}
+.xmas-core-paragraph p {
+  margin-bottom: 6px;
+}
+.xmas-two-dates {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 18px 0;
+}
+.xmas-two-dates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.xmas-date-pair {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.xmas-date-subject {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
+.xmas-date-pair dd {
+  margin: 0 0 3px;
+}
+.xmas-date-note {
+  color: var(--muted);
+}
+.xmas-historical-drawer {
+  border-top: 1px solid var(--line);
+  padding-top: 6px;
+}
+.xmas-drawer-body {
+  display: grid;
+  gap: 16px;
+  padding: 10px 0 4px 14px;
+  border-left: 2px solid var(--line);
+}
+.xmas-drawer-section h4 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  font-family: var(--font-serif);
+}
+.xmas-interactive-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(16px, 2.5vw, 24px);
+}
+.xmas-interactive-card h4 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+.xmas-tab-row {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: inline proximity;
+  gap: 4px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.xmas-tab-row [role='tab'] {
+  flex: none;
+  scroll-snap-align: start;
+  position: relative;
+  border: 0;
+  border-radius: 4px 4px 0 0;
+  background: transparent;
+  color: var(--ink);
+  padding: 10px 14px;
+  font-size: 15px;
+  min-height: 44px;
+}
+.xmas-tab-row [role='tab'][aria-selected='true'] {
+  color: var(--xmas-evergreen);
+  font-weight: 600;
+  background: var(--paper);
+}
+.xmas-tab-row [role='tab'][aria-selected='true']:after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--xmas-evergreen);
+}
+.xmas-gospel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.xmas-gospel-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+}
+.xmas-gospel-box h5 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-family: var(--font-serif);
+}
+.xmas-gospel-box ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.xmas-return-object {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+}
+.xmas-strip-nav {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: inline proximity;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+}
+.xmas-strip-nav [role='tab'] {
+  flex: none;
+  width: 195px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  padding: 10px 12px 14px;
+  font-size: 14px;
+  background: var(--paper);
+}
+.xmas-strip-nav [role='tab'][aria-selected='true']:after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  border-block-end: 3px solid var(--xmas-gilt);
+}
+.xmas-strip-step {
+  font-size: 12px;
+  color: var(--xmas-madder);
+  font-weight: 600;
+}
+.xmas-strip-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 20px;
+  align-items: start;
+}
+.xmas-pictogram-plate {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+.xmas-pictogram-svg {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.xmas-pictogram-svg text {
+  fill: var(--ink);
+  stroke: none;
+  font-size: 11px;
+  font-family: var(--font-body);
+}
+.xmas-two-col-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+  margin-bottom: 18px;
+}
+.xmas-indigo-plaque {
+  border-radius: 6px;
+  padding: clamp(18px, 3vw, 28px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+.xmas-latin-quote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.5vw, 30px);
+  line-height: 1.25;
+}
+.xmas-latin-date {
+  display: block;
+  font-size: clamp(32px, 3.8vw, 44px);
+  color: var(--xmas-indigo-ink);
+  margin-bottom: 6px;
+}
+.xmas-latin-quote em {
+  color: var(--xmas-indigo-gilt);
+}
+.xmas-roman-count {
+  margin: 4px 0 0;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--xmas-indigo-muted);
+}
+.xmas-wheel-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+.xmas-calendar-wheel {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.xmas-wheel-ring {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+.xmas-wheel-inner,
+.xmas-wheel-axis {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+.xmas-chord-west {
+  stroke: var(--xmas-gilt);
+  stroke-width: 2.5;
+}
+.xmas-chord-east {
+  stroke: var(--xmas-sky);
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+}
+.xmas-dot-gilt {
+  fill: var(--xmas-gilt);
+}
+.xmas-dot-sky {
+  fill: var(--xmas-sky);
+}
+.xmas-dot-madder {
+  fill: var(--xmas-madder);
+}
+.xmas-dot-evergreen {
+  fill: var(--xmas-evergreen);
+}
+.xmas-wheel-label {
+  fill: var(--muted);
+  font-size: 10px;
+}
+.xmas-wheel-note {
+  fill: var(--ink);
+  font-size: 10px;
+}
+.xmas-wheel-note-strong {
+  fill: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+}
+.xmas-wheel-caption {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 8px 0 0;
+}
+.xmas-two-explanations {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.xmas-explanation-col {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+}
+.xmas-explanation-divider {
+  background: var(--xmas-gilt-soft);
+  border: 1px solid var(--xmas-gilt);
+  border-radius: 6px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+.xmas-community-rows {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.xmas-community-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px 16px;
+}
+.xmas-community-obs {
+  margin: 4px 0;
+  font-size: 15px;
+}
+.xmas-community-note {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.xmas-community-date {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--xmas-madder);
+  white-space: nowrap;
+}
+.xmas-drift-simulator {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+.xmas-drift-controls input[type='range'],
+.xmas-compare-slider-wrap input[type='range'] {
+  width: 100%;
+  accent-color: var(--xmas-evergreen);
+  margin: 10px 0;
+}
+.xmas-drift-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.xmas-drift-buttons button {
+  padding: 6px 10px;
+  font-size: 13px;
+  min-height: 36px;
+}
+.xmas-ruler-row {
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.xmas-ruler-tag {
+  font-size: 13px;
+  font-weight: 600;
+}
+.xmas-ruler-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 14px;
+}
+.xmas-ruler-bar--shifted {
+  background: var(--xmas-sky-soft);
+  border-color: var(--xmas-sky);
+}
+.xmas-season-grid {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.xmas-season-grid li {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 14px;
+}
+.xmas-season-time {
+  display: block;
+  font-size: 12px;
+  color: var(--xmas-madder);
+  font-weight: 600;
+  margin: 2px 0 6px;
+}
+.xmas-season-grid p {
+  font-size: 13px;
+  margin: 0;
+  color: var(--muted);
+}
+.xmas-law-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 20px;
+  align-items: start;
+}
+.xmas-statute-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--xmas-madder);
+  border-radius: 6px;
+  padding: 20px;
+}
+.xmas-big-statute {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 4px 0 14px;
+}
+.xmas-law-question {
+  margin: 14px 0;
+  padding: 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 15px;
+}
+.xmas-broadside-card {
+  background: var(--xmas-broadside);
+}
+.xmas-broadside-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.xmas-broadside-notes {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px;
+}
+.xmas-triptych-diagram {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1fr;
+  gap: 8px;
+  margin: 12px 0 20px;
+}
+.xmas-triptych-wing,
+.xmas-triptych-center {
+  padding: 14px;
+  border-radius: 6px;
+  text-align: center;
+  border: 1px solid var(--line);
+}
+.xmas-triptych-wing {
+  background: var(--paper);
+}
+.xmas-triptych-center {
+  background: var(--xmas-gilt-soft);
+  border-color: var(--xmas-gilt);
+}
+.xmas-triptych-wing span,
+.xmas-triptych-center span {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.xmas-testimony-grid,
+.xmas-distances-grid,
+.xmas-living-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.xmas-distances-grid,
+.xmas-living-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.xmas-testimony-card,
+.xmas-distance-card,
+.xmas-living-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+}
+.xmas-testimony-card h5,
+.xmas-distance-card h5 {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+.xmas-windsor-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.xmas-windsor-frame {
+  position: relative;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.xmas-windsor-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.xmas-edit-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--xmas-madder);
+  color: var(--atlas-c-fff);
+  border: 2px solid var(--atlas-c-fff);
+  font-weight: 700;
+  font-size: 14px;
+  display: grid;
+  place-items: center;
+}
+.xmas-edit-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.xmas-compare-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.xmas-compare-pair figure {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px;
+}
+.xmas-compare-pair img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: contain;
+}
+.xmas-compare-pair figcaption {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+.xmas-lineage-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.xmas-lineage-filters button {
+  padding: 6px 10px;
+  font-size: 13px;
+  min-height: 36px;
+}
+.xmas-lineage-columns {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.xmas-lineage-col {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--xmas-evergreen);
+  border-radius: 6px;
+  padding: 12px;
+}
+.xmas-lineage-col--nicholas {
+  border-top-color: var(--xmas-madder);
+}
+.xmas-lineage-col--christkind {
+  border-top-color: var(--xmas-gilt);
+}
+.xmas-lineage-col--father-christmas {
+  border-top-color: var(--xmas-evergreen);
+}
+.xmas-lineage-col--parallel {
+  border-top-color: var(--xmas-sky);
+}
+.xmas-lineage-col.is-dimmed {
+  opacity: 0.35;
+}
+.xmas-lineage-col h5 {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+.xmas-lineage-nodes {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+.xmas-lineage-node {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.xmas-lineage-node:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.xmas-lineage-year {
+  font-weight: 700;
+  color: var(--xmas-madder);
+  font-size: 13px;
+}
+.xmas-lineage-link-note {
+  font-size: 13px;
+  color: var(--xmas-evergreen);
+  margin: 6px 0 0;
+}
+.xmas-lineage-dashed {
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px dashed var(--line);
+  padding-top: 6px;
+  margin: 6px 0 0;
+}
+.xmas-parol-stage {
+  border-radius: 8px;
+  padding: clamp(20px, 3.5vw, 32px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 24px;
+  align-items: center;
+}
+.xmas-parol-stage h4 {
+  color: var(--xmas-indigo-ink);
+  font-family: var(--font-serif);
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+.xmas-rotor-status {
+  padding: 12px 14px;
+  background: var(--xmas-indigo-deep);
+  border: 1px solid var(--xmas-indigo-line);
+  border-radius: 6px;
+  font-size: 15px;
+  color: var(--xmas-indigo-ink);
+}
+.xmas-rotor-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+.xmas-rotor-counter {
+  font-size: 14px;
+  color: var(--xmas-indigo-muted);
+}
+.xmas-parol-svg {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+.xmas-parol-rim {
+  fill: var(--xmas-indigo-deep);
+  stroke: var(--xmas-indigo-gilt);
+  stroke-width: 2.5;
+}
+.xmas-parol-ring-inner {
+  fill: none;
+  stroke: var(--xmas-indigo-line);
+  stroke-width: 1.5;
+}
+.xmas-lamp-amber {
+  fill: var(--xmas-rotor-amber);
+  stroke: var(--xmas-indigo-deep);
+  stroke-width: 1;
+}
+.xmas-lamp-teal {
+  fill: var(--xmas-rotor-teal);
+  stroke: var(--xmas-indigo-deep);
+  stroke-width: 1;
+}
+.xmas-lamp-coral {
+  fill: var(--xmas-rotor-coral);
+  stroke: var(--xmas-rotor-amber);
+  stroke-width: 1.5;
+}
+.xmas-lamp-cream {
+  fill: var(--xmas-rotor-cream);
+}
+.xmas-lamp-dim {
+  fill: var(--xmas-indigo-line);
+  opacity: 0.35;
+}
+.xmas-secondary-gallery {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.xmas-secondary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+.xmas-atlas-bridges {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.xmas-bridge-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px;
+}
+.xmas-bridge-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+  padding: 12px 14px;
+}
+.xmas-bridge-btn span {
+  font-size: 14px;
+  color: var(--muted);
+}
+.xmas-room-notebook {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px;
+}
+.xmas-notebook-question {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+.xmas-claim-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px 20px;
+  margin-top: 10px;
+}
+.xmas-rubric-details {
+  font-size: 14px;
+}
+.xmas-map-section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(18px, 3vw, 28px);
+}
+.xmas-map-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 18px;
+}
+.xmas-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+  gap: 20px;
+  align-items: start;
+}
+.xmas-map-canvas {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  background: var(--sea);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+.xmas-map-land {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.xmas-map-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  min-height: 28px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--xmas-madder);
+  color: var(--atlas-c-fff);
+  border: 2px solid var(--paper);
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.xmas-map-pin.is-selected {
+  background: var(--xmas-indigo);
+  color: var(--xmas-indigo-gilt);
+  border-color: var(--xmas-indigo-gilt);
+  z-index: 3;
+}
+:root[data-theme='dark'] .xmas-map-pin:not(.is-selected),
+:root[data-theme='dark'] .xmas-edit-pin {
+  color: var(--xmas-indigo-deep);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .xmas-map-pin:not(.is-selected),
+  :root:not([data-theme='light']) .xmas-edit-pin {
+    color: var(--xmas-indigo-deep);
+  }
+}
+.xmas-map-detail {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.xmas-map-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+.xmas-map-facts dt {
+  font-weight: 600;
+  color: var(--muted);
+}
+.xmas-map-facts dd {
+  margin: 0;
+}
+.xmas-map-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+.xmas-map-list button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding: 8px 10px;
+  min-height: 44px;
+}
+.xmas-map-list button small {
+  display: block;
+  color: var(--muted);
+}
+.xmas-map-index {
+  font-weight: 700;
+  color: var(--xmas-madder);
+}
+.xmas-map-list button[aria-pressed='true'] .xmas-map-index,
+.xmas-map-list button[aria-pressed='true'] small,
+.xmas-track-btn[aria-pressed='true'] span {
+  color: inherit;
+}
+.xmas-epilogue {
+  display: grid;
+  gap: 32px;
+}
+.xmas-revisit-box,
+.xmas-ledger-section,
+.xmas-personal-section,
+.xmas-living-section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(18px, 3vw, 28px);
+}
+.xmas-revisit-grid,
+.xmas-ledger-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.xmas-revisit-card,
+.xmas-ledger-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+}
+.xmas-guess-tag {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+.xmas-revisit-claim,
+.xmas-ledger-statement {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 8px 0;
+}
+.xmas-ledger-corrected {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+.xmas-ledger-explain {
+  font-size: 14px;
+  color: var(--muted);
+}
+.xmas-personal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin-top: 16px;
+}
+.xmas-custom-checklist {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  margin: 0;
+}
+.xmas-custom-checklist legend {
+  font-weight: 600;
+  padding: 0 6px;
+}
+.xmas-custom-grid {
+  display: grid;
+  gap: 8px;
+}
+.xmas-custom-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.xmas-checkbox {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+  margin-top: 2px;
+  accent-color: var(--xmas-evergreen);
+}
+@supports not (accent-color: var(--xmas-evergreen)) {
+  .xmas-checkbox {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    border: 0;
+  }
+  .xmas-custom-option {
+    position: relative;
+    padding-left: 38px;
+  }
+  .xmas-checkbox + .xmas-custom-text:before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 12px;
+    width: 18px;
+    height: 18px;
+    border: 2px solid var(--xmas-evergreen);
+    background: var(--paper);
+    border-radius: 3px;
+  }
+  .xmas-checkbox:checked + .xmas-custom-text:before {
+    background: var(--xmas-evergreen);
+  }
+}
+.xmas-custom-text {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+.xmas-custom-text small {
+  color: var(--muted);
+  font-weight: 400;
+}
+.xmas-personal-receipt {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--xmas-evergreen);
+  border-radius: 6px;
+  padding: 18px;
+}
+.xmas-receipt-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 18px;
+  padding: 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 14px;
+}
+.xmas-receipt-stats dt {
+  font-weight: 600;
+  color: var(--muted);
+}
+.xmas-receipt-stats dd {
+  margin: 2px 0 0;
+  font-weight: 600;
+}
+.xmas-receipt-timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+.xmas-receipt-bar-row {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.xmas-receipt-year {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--xmas-madder);
+}
+.xmas-receipt-track {
+  position: relative;
+  height: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+.xmas-receipt-marker {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--xmas-evergreen);
+}
+@media (max-width: 960px) {
+  .xmas-hero,
+  .xmas-room-opening,
+  .xmas-two-col-stage,
+  .xmas-two-explanations,
+  .xmas-law-spread,
+  .xmas-broadside-layout,
+  .xmas-windsor-stage,
+  .xmas-parol-stage,
+  .xmas-map-layout,
+  .xmas-personal-layout,
+  .xmas-strip-stage,
+  .xmas-return-object,
+  .story-exhibition-banner {
+    grid-template-columns: 1fr;
+  }
+  .xmas-grade-key,
+  .xmas-lineage-columns,
+  .xmas-season-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .xmas-track-bar,
+  .xmas-sort-list,
+  .xmas-gospel-grid,
+  .xmas-two-dates-grid,
+  .xmas-testimony-grid,
+  .xmas-distances-grid,
+  .xmas-living-grid,
+  .xmas-revisit-grid,
+  .xmas-ledger-grid,
+  .xmas-compare-pair,
+  .xmas-triptych-diagram,
+  .xmas-receipt-stats,
+  .xmas-grade-key,
+  .xmas-lineage-columns,
+  .xmas-season-grid,
+  .xmas-community-row,
+  .xmas-ruler-row,
+  .xmas-receipt-bar-row {
+    grid-template-columns: 1fr;
+  }
+}

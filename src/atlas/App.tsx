@@ -59,6 +59,9 @@ const Lesson200 = lazy(() =>
     }),
   ),
 );
+const ChristmasExhibition = lazy(() =>
+  import('./christmas').then((module) => ({ default: module.ChristmasExhibition })),
+);
 const Compare = lazy(() =>
   import('./Compare').then(
     (module) => ({ default: module.Compare }),
@@ -205,6 +208,7 @@ export function Atlas() {
   const [draftPersisted, setDraftPersisted] = useState(true);
   const saveDialog = useRef<HTMLDialogElement>(null);
   const searchButton = useRef<HTMLButtonElement>(null);
+  const latestLocation = useRef(location);
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     try {
@@ -213,6 +217,9 @@ export function Atlas() {
       /* Appearance still works for this visit. */
     }
   }, [dark]);
+  useEffect(() => {
+    latestLocation.current = location;
+  }, [location]);
   useEffect(() => {
     if (saveDraft) {
       if (!saveDialog.current?.open) saveDialog.current?.showModal();
@@ -233,6 +240,7 @@ export function Atlas() {
   useEffect(() => {
     if (
       location.destination !== 'lesson-200' &&
+      location.destination !== 'christmas' &&
       (location.destination !== 'explore' || (!location.subject && !location.journey))
     )
       return;
@@ -244,6 +252,7 @@ export function Atlas() {
   }, [location]);
   const navigate = useCallback(
     (next: Location, replace = false) => {
+      latestLocation.current = next;
       changeLocation(next, replace);
       search.current?.close();
       setMessage('');
@@ -430,6 +439,8 @@ export function Atlas() {
   if (error) pageTitle = 'Content unavailable · Chronos Atlas';
   else if (location.destination === 'lesson-200')
     pageTitle = `${lesson200.title} · Chronos Atlas`;
+  else if (location.destination === 'christmas')
+    pageTitle = 'A History of Christmas · Chronos Atlas';
   else if (location.destination === 'notebook') pageTitle = 'Notebook · Chronos Atlas';
   else if (location.destination === 'journeys')
     pageTitle = 'Investigations · Chronos Atlas';
@@ -988,6 +999,51 @@ export function Atlas() {
                 />
               </Suspense>
             )}
+            {location.destination === 'christmas' && (
+              <Suspense
+                fallback={
+                  <section className="page-reading" aria-busy="true">
+                    <h1>Opening A History of Christmas…</h1>
+                  </section>
+                }
+              >
+                <ChristmasExhibition
+                  corpus={corpus}
+                  track={location.christmasTrack ?? 'full'}
+                  section={location.section}
+                  onChangeTrack={(track: string) => {
+                    const tracks = [
+                      'family',
+                      'magi',
+                      'gifts',
+                      'calendar',
+                      'sound',
+                    ] as const;
+                    const christmasTrack = tracks.find((item) => item === track);
+                    const next = { ...latestLocation.current, christmasTrack };
+                    latestLocation.current = next;
+                    navigate(next);
+                  }}
+                  onSelectSection={(section: string) => {
+                    const next = { ...latestLocation.current, section };
+                    latestLocation.current = next;
+                    navigate(next, true);
+                  }}
+                  onClose={() =>
+                    navigate(
+                      location.returnTo
+                        ? readLocation(location.returnTo)
+                        : initialLocation,
+                    )
+                  }
+                  openSubject={(subject: Subject) => openSubject(subject)}
+                  onSave={(title: string, question: string, answer: string) =>
+                    save(title, question, 'question', answer)
+                  }
+                  onReady={focusReading}
+                />
+              </Suspense>
+            )}
             {location.destination === 'journeys' && (
               <JourneyLibraryLoader
                 corpus={corpus}
@@ -1069,6 +1125,15 @@ export function Atlas() {
           openSubject={openSubject}
           goYear={goYear}
           startJourney={startJourney}
+          openLesson={startLesson}
+          openChristmas={(section) =>
+            navigate({
+              ...initialLocation,
+              destination: 'christmas',
+              section,
+              returnTo: locationQuery(location),
+            })
+          }
         />
       )}
       <dialog
