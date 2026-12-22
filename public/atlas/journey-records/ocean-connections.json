@@ -1,0 +1,73 @@
+{
+  "journey": "ocean-connections",
+  "revision": "ff7adaba3867be42616dc57c70637ea085800ce6c86e99dae6ed42fc141182ea",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Locate Portugal and Calicut. Explain what changed for European access while preserving the existing lives and commerce of Indian Ocean ports."
+    },
+    {
+      "index": 1,
+      "narrative": "Look closely at rank, dress and pose. The commission links makers and patrons; do not assume the artist simply copied a European world."
+    },
+    {
+      "index": 2,
+      "narrative": "Study a crucifix and the history of interpreters. Separate a ruler’s baptism, local practices and the long life of a religious tradition."
+    },
+    {
+      "index": 3,
+      "narrative": "Observe Krishna sheltering the villagers. Distinguish the production of this painting from the sacred story it represents."
+    },
+    {
+      "index": 4,
+      "narrative": "Inspect the jar’s fish and plants. Compare production and intended audiences with Benin ivory; a material resemblance cannot provide a shipping history."
+    },
+    {
+      "index": 5,
+      "narrative": "Trace China, Manila and Acapulco. The Mexican jar shown in the dossier is later, around 1680–1700. Use archaeological wreck evidence for the earlier network; keep the chronology visible."
+    },
+    {
+      "index": 6,
+      "narrative": "The VOC’s surviving account describes policy and resistance. Consider the author’s purpose and the people whose voices are not preserved in this letter. Connections could be coercive, and people contested them."
+    }
+  ],
+  "conclusion": "Ocean connections were made through skilled work, interpretation and political decisions. They also involved conquest, enslavement and resistance. A specific commission, a translation, a wreck and an official letter support different claims. No single arrow can explain all of them.",
+  "evidence": {
+    "prompt": "What is a defensible use of Coen’s 1621 letter?",
+    "options": [
+      {
+        "text": "Read the letter for company decisions and reported resistance, then seek Bandanese accounts.",
+        "supported": true,
+        "feedback": "Coen’s position and audience define what the letter can disclose. Other accounts can add perspectives on how decisions were experienced and resisted."
+      },
+      {
+        "text": "Use the company reports to reconstruct how Bandanese households decided where to move.",
+        "supported": false,
+        "feedback": "The letter reports company actions and resistance from an official perspective. Decisions in particular households require other evidence."
+      },
+      {
+        "text": "Use the letter’s account of resistance to determine which families consented to the new trade terms.",
+        "supported": false,
+        "feedback": "The letter records an official’s account of events. Consent and family decisions would need attributed testimony or other records from the people concerned."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Explain whose decisions this report describes and whose perspective you would seek next.",
+    "returnPrompt": "Name another perspective you would seek before retelling the event.",
+    "feedback": "The letter can reveal company policy and resistance. Its official’s perspective does not replace the experiences of people attacked.",
+    "title": "Read a company official’s report",
+    "object": null,
+    "text": "Coen wrote to the Dutch East India Company’s directors on 6 May 1621. The archive’s transcription describes resistance, food and company manpower, including the use of hunger against opponents. An official reported his own decisions to superiors.",
+    "citations": [
+      {
+        "source": "banda-archive",
+        "locator": "Coen letter; VOC 1.04.02, inventory 1073"
+      }
+    ],
+    "notice": [
+      "Who wrote the report, and for whom?",
+      "Whose account would you add before telling the whole history?"
+    ]
+  }
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "ethiopia_solomonic",
+    "name": "Solomonic Ethiopia",
+    "family": "sub_saharan",
+    "start": 1270,
+    "end": 1974,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1270–1974.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1270,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates Solomonic Ethiopia from 1270 to 1974. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1270 to 1974.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "kongo",
+    "name": "Kongo",
+    "family": "sub_saharan",
+    "start": 1390,
+    "end": 1914,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.1390–1914.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1390,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates Kongo from about 1390 to 1914. This row starts at 1390 and ends at 1914. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says about 1390 to 1914.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "oyo",
+    "name": "Oyo",
+    "family": "sub_saharan",
+    "start": 1400,
+    "end": 1835,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.1400–1835.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1400,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates Oyo from about 1400 to 1835. This row starts at 1400 and ends at 1835. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says about 1400 to 1835.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "ashanti",
+    "name": "Ashanti",
+    "family": "sub_saharan",
+    "start": 1701,
+    "end": 1901,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: c.1701–1901.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1701,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates Ashanti from about 1701 to 1901. This row starts at 1701 and ends at 1901. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says about 1701 to 1901.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "sokoto",
+    "name": "Sokoto Caliphate",
+    "family": "sub_saharan",
+    "start": 1804,
+    "end": 1903,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1804–1903.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1804,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates the Sokoto Caliphate from 1804 to 1903. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1804 to 1903.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "zulu",
+    "name": "Zulu Kingdom",
+    "family": "sub_saharan",
+    "start": 1816,
+    "end": 1897,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1816–1897.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1816,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates the Zulu Kingdom from 1816 to 1897. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1816 to 1897.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "european_partition_africa",
+    "name": "European partition of Africa",
+    "family": "sub_saharan",
+    "start": 1880,
+    "end": 1914,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.1880–1914.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "period",
+    "anchor": [
+      {
+        "year": 1880,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates the European partition of Africa from about 1880 to 1914. This row starts at 1880 and ends at 1914. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says about 1880 to 1914.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "african_independence",
+    "name": "African independence",
+    "family": "sub_saharan",
+    "start": 1950,
+    "end": 1975,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: independence 1950s–70s. Skeleton uses 1950–1975.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "period",
+    "anchor": [
+      {
+        "year": 1950,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates African independence in the 1950s to the 1970s and does not name this row. This row uses 1950 to 1975 as that band. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says the 1950s to the 1970s.",
+      "1950 and 1975 stand in for that band."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "south_africa_union",
+    "name": "Union of South Africa",
+    "family": "sub_saharan",
+    "start": 1910,
+    "end": 1948,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Union 1910. Skeleton ends at the apartheid date the checklist also gives.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1910,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates the Union of South Africa at 1910 and does not give it an end. This row ends at 1948, the apartheid year the checklist also gives. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist dates the Union at 1910.",
+      "1948 is the apartheid year on the checklist, not a new end."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "south_africa_apartheid",
+    "name": "Apartheid South Africa",
+    "family": "sub_saharan",
+    "start": 1948,
+    "end": 1994,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: apartheid 1948–94.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1948,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates apartheid South Africa from 1948 to 1994. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1948 to 1994.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "ghana_republic",
+    "name": "Ghana",
+    "family": "sub_saharan",
+    "start": 1950,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Appendix B says independence in the 1950s–70s and does not name each state or a country year. Skeleton uses 1950–2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1950,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates independence in the 1950s to the 1970s and does not name this state or give it a year. This row uses 1950 to 2000 as a placeholder. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist does not name this state or give it a year.",
+      "1950 and 2000 are placeholders, not a founding claim."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "nigeria",
+    "name": "Nigeria",
+    "family": "sub_saharan",
+    "start": 1950,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Appendix B says independence in the 1950s–70s and does not name each state or a country year. Skeleton uses 1950–2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1950,
+        "xKey": "sub_saharan_africa"
+      }
+    ],
+    "summary": "Appendix B dates independence in the 1950s to the 1970s and does not name this state or give it a year. This row uses 1950 to 2000 as a placeholder. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist does not name this state or give it a year.",
+      "1950 and 2000 are placeholders, not a founding claim."
+    ],
+    "sourceIds": ["unesco_gha", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

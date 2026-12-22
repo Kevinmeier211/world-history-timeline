@@ -3,7 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      const params = new URLSearchParams(location.search);
+      if (!params.get('print') && params.get('chart') !== '1') {
+        const atlasIndex = document.createElement('link');
+        atlasIndex.rel = 'preload';
+        atlasIndex.as = 'fetch';
+        atlasIndex.href = '%BASE_URL%atlas/index.json';
+        atlasIndex.crossOrigin = 'anonymous';
+        document.head.append(atlasIndex);
+      }
+    </script>
+    <!-- Preload the body face only. Let the page request other weights and
+         language subsets when they are used alongside the first images. -->
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <!-- MANDATORY: Declare support for both light and dark themes -->
+    <link rel="icon" href="/favicon.ico" />
     <meta name="color-scheme" content="light dark" />
     <script>
       try {
@@ -11,13 +32,7 @@
           localStorage.getItem('color-scheme') ?? 'light dark';
       } catch (e) {}
     </script>
-    <title>CHRONOS ATLAS — Interactive Timeline of World History (3300 BCE – Present)</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <title>Chronos Atlas — States and peoples, 3300 BCE to 2000 CE</title>
   </head>
   <body>
     <div id="root"></div>

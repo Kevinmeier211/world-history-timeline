@@ -1,0 +1,20 @@
+{
+  "subject": "caral",
+  "revision": "df2626e5ef03452d92983abaa361e2e347026827ea7af33acaebacb89e63722f",
+  "media": [
+    {
+      "id": "caral-renewal-diagram",
+      "caption": "Modern conceptual guide. Subdivision, filling and renewal explain how earlier space can enter later construction. Shapes and bag symbols are not a surveyed room, measured volume or sequence applying to every building.",
+      "notice": [
+        "Find the earlier space, subdivision and construction fill.",
+        "Explain which tasks are needed before building over filled space."
+      ],
+      "creator": "Chronos / Codex; source-based editorial diagram",
+      "place": "Modern functional guide; no surveyed plan or exact historical dimensions",
+      "material": "Original SVG diagram",
+      "representedDate": "Selected Caral-Supe construction and renewal described in the 2005 project booklet; no one room or universal sequence reconstructed.",
+      "relevance": "Makes practical tasks and relationships visible without inventing a measured ancient plan, individual worker or complete social arrangement.",
+      "printWidthMm": 145
+    }
+  ]
+}

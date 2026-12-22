@@ -1,0 +1,99 @@
+{
+  "title": "A History of Ideas",
+  "subtitle": "How people argued about self-rule, tested what counts as proof, and asked where the mind lives.",
+  "dateSpan": "c. 1600 BCE – 1997 CE",
+  "introNote": "Ideas do not march along a single straight road. They are proposed, challenged, translated, narrowed, forgotten, and reinvented across regions. Each stop in this wing pairs a surviving physical object or manuscript with a testable primary argument and its sharpest contemporary objection.",
+  "methodologyNote": "Solid links mark documented reading, citation, translation, or reply. Dotted links mark connections that historians actively debate. Parallel cards compare independent answers to the same human question without claiming contact. Stops marked 'Research packet queued' are structural placeholders awaiting verified primary texts, museum accession numbers, and CC0/public-domain plates.",
+  "pathways": [
+    {
+      "id": "democracy",
+      "title": "Who gets to govern?",
+      "shortTitle": "Democracy & Self-Rule",
+      "question": "Who has the authority to make a law—and who counts as 'the people'?",
+      "subtitle": "From Athenian allotment and Haudenosaunee consensus to revolutionary declarations, suffrage petitions, and constitutional rights.",
+      "dateSpan": "5th century BCE – 1997 CE",
+      "openingDilemma": {
+        "prompt": "Compare Article 6 of France's 1789 Declaration of the Rights of Man with Article VI of Olympe de Gouges's 1791 reply. If a document promises that 'all citizens' participate in making law, what evidence do you need to know who could actually exercise that power?",
+        "familyPrompt": "Imagine your school or neighborhood writes a rule saying 'everyone gets a say.' Who might still be left out—and how would you check?"
+      },
+      "branches": [
+        {
+          "id": "opening",
+          "label": "Opening Dilemma",
+          "question": "A public claim of equality and an immediate challenge."
+        },
+        {
+          "id": "authority",
+          "label": "Branch A · Who authorizes a law?",
+          "question": "How societies reasoned about lotteries, councils, consent, and representation."
+        },
+        {
+          "id": "people",
+          "label": "Branch B · Who counts as 'the people'?",
+          "question": "How excluded groups tested promises of political equality."
+        }
+      ],
+      "crossLinksNote": "Connects directly to Chronos dossiers on Athens, Haudenosaunee diplomacy, the Haitian Revolution, Te Tiriti o Waitangi, Partition, and South Africa."
+    },
+    {
+      "id": "evidence",
+      "title": "How do we know?",
+      "shortTitle": "History of Evidence",
+      "question": "How did societies build methods to test claims against reality?",
+      "subtitle": "From Babylonian sky-watching diaries and Nyāya logic to Ibn al-Haytham's optics, Galileo's drawings, controlled trials, and epidemiology.",
+      "dateSpan": "c. 7th century BCE – 1948 CE",
+      "openingDilemma": {
+        "prompt": "Two experts disagree about why people are getting sick or why a planet moves the way it does. What kind of record, comparison, or test would persuade someone who does not already trust either expert?",
+        "familyPrompt": "If two people give you opposite advice for curing a cold, how could you design a fair test to see which one actually works?"
+      },
+      "branches": [
+        {
+          "id": "observation",
+          "label": "Observation & Formal Inference",
+          "question": "Recording patterns over centuries and defining valid reasoning."
+        },
+        {
+          "id": "experiment",
+          "label": "Controlled Tests & Public Proof",
+          "question": "Making experiments repeatable, visual, and comparable."
+        },
+        {
+          "id": "trials",
+          "label": "Comparative Trials & Epidemiology",
+          "question": "Counting cases, mapping outbreaks, and randomizing treatment."
+        }
+      ],
+      "crossLinksNote": "Connects directly to Chronos dossiers on Nalanda, Abbasid Iraq, and Sputnik."
+    },
+    {
+      "id": "mind",
+      "title": "Where does the mind live?",
+      "shortTitle": "Mind & Brain",
+      "question": "How did observation, anatomy, and philosophy move the seat of thought from the heart to the brain?",
+      "subtitle": "From the Edwin Smith Papyrus and Aristotle's heart to Galen, Ibn Sīnā, Vesalius, Willis, Broca, Cajal's neurons, and the 1968 brain-death criteria.",
+      "dateSpan": "c. 1600 BCE – 1968 CE",
+      "openingDilemma": {
+        "prompt": "When you feel afraid, your heart races; when you are hit on the head, your speech or balance can stop. Without modern brain scanners, what evidence would convince you whether thought lives in the heart or the brain?",
+        "familyPrompt": "Why do we still say 'I know it by heart' or 'broken-hearted' even though scientists say thinking and feeling happen in the brain?"
+      },
+      "branches": [
+        {
+          "id": "heart-vs-brain",
+          "label": "Heart vs. Brain in Antiquity",
+          "question": "Early surgical case notes and competing philosophical models."
+        },
+        {
+          "id": "anatomy",
+          "label": "Dissection, Ventricles & Cortex",
+          "question": "Checking classical authority against human anatomy."
+        },
+        {
+          "id": "cells-and-boundaries",
+          "label": "Localization, Neurons & Redefining Death",
+          "question": "Mapping speech, seeing individual cells, and debating the boundary of life."
+        }
+      ],
+      "crossLinksNote": "Bridges the History of Evidence pathway through Galen, Ibn Sīnā, Vesalius, and 20th-century clinical criteria."
+    }
+  ]
+}

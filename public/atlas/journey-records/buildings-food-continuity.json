@@ -1,0 +1,57 @@
+{
+  "journey": "buildings-food-continuity",
+  "revision": "3813c9b3ced84ee2fb51c83eb1642e1e3acf955ef9e8ff5ecec652460e0adc64",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Look for room marks and an open space in the 1850 record of Pueblo Bonito’s ruins. The plan’s publication is much later than the selected case. Archaeological accounts add masonry, smaller habitation and storage spaces, while the earlier food study tests particular vessel samples. None identifies every occupant or turns all constructed alignments into a recovered journey. Attributed Pueblo statements establish continuing significance."
+    },
+    {
+      "index": 1,
+      "narrative": "Keep the 1907 print separate from archaeological evidence of neighborhoods, making and local environmental change. Ask which observations support a proposed explanation and which people or tasks remain unknown. Changing settlement patterns do not establish the disappearance of a people; attributed contemporary perspectives supply their own contexts."
+    },
+    {
+      "index": 2,
+      "narrative": "Use the published feature drawing to distinguish surviving floor features, fallen roof material and a later reconstructed shelter. The roof-wood constraint after about 1160 does not supply a completion day. A separately modeled maize sample concerns the Middle Plateau rather than use of this room. The disputed case retains its unknown endpoints, while current Muscogee statements explain continuing relationships."
+    }
+  ],
+  "conclusion": "Buildings, food and materials reveal work at different scales. Explain a particular observation through its site, sample, date and source. Then ask how the explanation changes when another record or an attributed community account enters the inquiry. Neither a single building nor a display interval supplies the whole history of a people.",
+  "evidence": {
+    "prompt": "Which explanation uses the supplied Pueblo Bonito plan carefully?",
+    "options": [
+      {
+        "text": "Use the plan’s publication date to assign most of the depicted rooms to the same building episode.",
+        "supported": false,
+        "feedback": "The date belongs to the record of the ruins. The rooms have construction and use histories that need dating evidence from the site itself."
+      },
+      {
+        "text": "Compare the 1850 room groupings with archaeology to investigate building and habitation in earlier phases.",
+        "supported": true,
+        "feedback": "The 1850 plan records visible ruins at a later date. Excavation and architectural study can help relate its drawn features to distinct construction and habitation phases."
+      },
+      {
+        "text": "Treat circular features on this plan and another site as evidence of a single governing institution.",
+        "supported": false,
+        "feedback": "The repeated shape supports comparison. An institutional link would need contextual evidence that securely connects the two sites and their use of those features."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A later drawing, a question about work",
+    "object": "chaco-plan-1850",
+    "text": "This plan was published in 1850 as a record of ruins at Pueblo Bonito. Rows of room marks surround an open space, with broken areas on one side. Its small labels are the recorder’s words. It does not show every room occupied at one ancient moment.",
+    "citations": [
+      {
+        "source": "chaco-plan-1850",
+        "locator": "Inspected source plan and file record"
+      }
+    ],
+    "notice": [
+      "Find an open space and a row of room marks.",
+      "Point to an area the drawing shows as broken or ruined."
+    ],
+    "claimPrompt": "Describe a visible relationship. What other evidence would help explain building, storing food or living in these spaces?",
+    "returnPrompt": "Return with a new question about how people built, provisioned or maintained a place.",
+    "feedback": "The drawing supports observations about its room marks, open space and recorded ruins. Explaining particular workers, food stores, room uses and ancient dates requires additional evidence."
+  }
+}

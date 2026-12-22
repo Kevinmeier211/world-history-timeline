@@ -1,0 +1,210 @@
+[
+  {
+    "id": "adena",
+    "name": "Adena",
+    "family": "north_american",
+    "start": -1000,
+    "end": -200,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.1000–200 BCE.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "culture",
+    "anchor": [
+      {
+        "year": -1000,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates Adena from about 1000 BCE to 200 BCE. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 1000 BCE to 200 BCE.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "cahokia",
+    "name": "Cahokia",
+    "family": "north_american",
+    "start": 1050,
+    "end": 1350,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Cahokia c.1050–1350.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1050,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates Cahokia from about 1050 to 1350. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 1050 to 1350.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "haudenosaunee",
+    "name": "Haudenosaunee Confederacy",
+    "family": "north_american",
+    "start": 1400,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: 15th century–. Skeleton starts at 1400, the edge of that century, and ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "confederation",
+    "anchor": [
+      {
+        "year": 1400,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B places the Haudenosaunee Confederacy from the 15th century with no end. This row starts at 1400, the edge of that century, and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist says the 15th century and gives no end.",
+      "1400 is the edge of that century, not a new date."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "new_france",
+    "name": "New France",
+    "family": "north_american",
+    "start": 1534,
+    "end": 1763,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1534–1763.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1534,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates New France from 1534 to 1763. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1534 to 1763.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "thirteen_colonies",
+    "name": "Thirteen Colonies",
+    "family": "north_american",
+    "start": 1607,
+    "end": 1776,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1607–1776.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1607,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates the Thirteen Colonies from 1607 to 1776. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1607 to 1776.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "united_states",
+    "name": "United States",
+    "family": "north_american",
+    "start": 1776,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: USA 1776–. Skeleton ends at 2000.",
+    "importance": 3,
+    "weight": 0.48,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1776,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates the United States from 1776 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1776.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "canada",
+    "name": "Canada",
+    "family": "north_american",
+    "start": 1867,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Canada 1867–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1867,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates Canada from 1867 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1867.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "russian_america",
+    "name": "Russian America",
+    "family": "north_american",
+    "start": 1799,
+    "end": 1867,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: 1799–1867.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1799,
+        "xKey": "north_america"
+      }
+    ],
+    "summary": "Appendix B dates Russian America from 1799 to 1867. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1799 to 1867.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["field_museum", "dpla"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

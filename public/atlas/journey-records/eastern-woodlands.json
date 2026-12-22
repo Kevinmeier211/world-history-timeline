@@ -1,0 +1,67 @@
+{
+  "journey": "eastern-woodlands",
+  "revision": "b770270ed186e8fd12ceda4f5800b6ecfb3e8ba2b62f1b439e100525cafa6f4b",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Inspect the surviving clay and reconstructed shelter, then investigate the revised dating. The reading year is a context, not a settled construction date."
+    },
+    {
+      "index": 1,
+      "narrative": "Return to an earlier Ohio network. Compare forms of gathering without making Hopewell the founder of every later woodland society."
+    },
+    {
+      "index": 2,
+      "narrative": "Put village work beside the calibration problem. Two possible date clusters do not mean a village existed continuously between them."
+    },
+    {
+      "index": 3,
+      "narrative": "Separate negotiation, the treaty clauses, U.S. ratification and Onondaga explanations of wampum. Identify the further evidence needed to test a promise."
+    },
+    {
+      "index": 4,
+      "narrative": "Compare printed assertions with the treaty. A national newspaper can document agency, disagreement and unequal rights, while later removal tests the limits of written promises."
+    },
+    {
+      "index": 5,
+      "narrative": "Use Ojibwe accounts to investigate harvesting, finishing and care for rice waters. Keep the archive’s unnamed person and probable location explicit."
+    }
+  ],
+  "conclusion": "Council spaces, village fields, spoken agreements, printed pages and rice waters connected practical work with responsibilities and authority. The evidence is uneven, and the histories are distinct. Neither a revised archaeological date, a printed promise nor forced movement establishes the disappearance of a people. Carry one specific question back to its sources.",
+  "evidence": {
+    "prompt": "Which explanation respects both the records and the people whose histories they concern?",
+    "options": [
+      {
+        "text": "The reconstructed Earthlodge and its date identify what people agreed there during a particular council.",
+        "supported": false,
+        "feedback": "Plans and dating can help explain the building and its phases. Particular discussions require accounts connected to that meeting."
+      },
+      {
+        "text": "The wild-rice photograph and its caption can establish the harvest calendar used across the Eastern Woodlands.",
+        "supported": false,
+        "feedback": "The catalogue qualifies the image’s location and date. Ojibwe accounts explain particular harvesting and finishing practices, which need their own setting."
+      },
+      {
+        "text": "Treaties and newspapers record commitments and arguments. Their effects need evidence of local practice.",
+        "supported": true,
+        "feedback": "Canandaigua preserves treaty clauses. The Cherokee constitution records assertions and exclusions. Follow each document with evidence about how people encountered its provisions."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Distinguish the signing date, ratification date and evidence needed to test a promise.",
+    "returnPrompt": "Find a later record that could test one promise.",
+    "feedback": "Treaty clauses state commitments; later evidence is needed to test performance. Ratification alone establishes neither complete consent nor successful enforcement.",
+    "title": "A written commitment needs an outcome inquiry",
+    "object": "canandaigua-ratification",
+    "text": "Canandaigua’s clauses state peace and land commitments. The treaty was signed in November 1794; this U.S. ratification instrument is dated January 1795. Recording and ratifying promises did not by themselves establish how every later official acted.",
+    "citations": [
+      {
+        "source": "canandaigua-archive",
+        "locator": "NAID 12013172: contents and recto"
+      },
+      { "source": "canandaigua-onondaga", "locator": "Articles I–III and VII" }
+    ],
+    "notice": ["Name what each date records.", "What would help test one promise?"]
+  }
+}

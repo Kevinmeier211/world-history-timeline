@@ -1,0 +1,62 @@
+{
+  "verifiedAt": "2026-11-19T23:44:06.470Z",
+  "productionUrl": "https://chronos-atlas-five.vercel.app",
+  "deploymentId": "dpl_2cRztwv9d2Ey4qY9U2147QT4485y",
+  "source": {
+    "githubBaseCommit": "767ef42a35f6d42ed391ce30c401d3ca9d89efa9",
+    "buildBaseCommit": "2a9ccad94d2c57e9d7a28ff97d62e83f6c208fe6",
+    "builtWorkingSourceSHA256": "5d8b590dd2c664e00fab4a46998594c5963190d6ec4a1613618c214cda42e029"
+  },
+  "artifacts": {
+    "indexSHA256": "088544953d3d2021075f6b66f8c363154c0eae22ec24def138e32cfc4362243d",
+    "entryBundle": "assets/index-D6HvCBA3.js",
+    "entryBundleSHA256": "df18b0342a5bc7702c2db12b6d4f2c94a57fe44dc92339048753d88f02de9258",
+    "corpusSHA256": "b9982b64ae235a21c8f247d825b48b9d1a5e6635f3896319b9bc44e86ce308d1",
+    "catalogSHA256": "0cf9fdb76605717388128d55a4672cff6efae4f3a4a4f583bf82fbb9ede35c60",
+    "exactCoreFiles": 9,
+    "exactPdfs": 140,
+    "pdfPages": 2092
+  },
+  "browser": [
+    {
+      "width": 1440,
+      "lesson": "pass",
+      "notebook": "save, reload, revise, export and fresh-context import passed",
+      "downloads": ["lesson-200.pdf", "reader-haitian-revolution.pdf"],
+      "mobileEmulation": false
+    },
+    {
+      "width": 390,
+      "lesson": "pass",
+      "notebook": "save, reload, revise, export and fresh-context import passed",
+      "downloads": ["lesson-200.pdf", "reader-haitian-revolution.pdf"],
+      "mobileEmulation": true
+    }
+  ],
+  "deploymentProtection": {
+    "vercelAuthentication": "all deployments",
+    "temporaryCredentialRevoked": true,
+    "unauthenticatedAfterCleanup": [
+      {
+        "path": "/?page=lesson-200",
+        "status": 302,
+        "redirect": "https://vercel.com/sso-api"
+      },
+      {
+        "path": "/?page=notebook",
+        "status": 302,
+        "redirect": "https://vercel.com/sso-api"
+      },
+      {
+        "path": "/?print=catalog",
+        "status": 302,
+        "redirect": "https://vercel.com/sso-api"
+      },
+      {
+        "path": "/atlas/exports/lesson-200.pdf",
+        "status": 302,
+        "redirect": "https://vercel.com/sso-api"
+      }
+    ]
+  }
+}

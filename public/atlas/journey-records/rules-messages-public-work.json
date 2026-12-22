@@ -1,0 +1,54 @@
+{
+  "journey": "rules-messages-public-work",
+  "revision": "17c0df43a17f450414180cbaaf0168d0d0f57e35c83728cb1343d2e3e8117a34",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Distinguish a measuring device, a prescribed document and an excavated record. Follow the people preparing and processing the materials."
+    },
+    {
+      "index": 1,
+      "narrative": "Use the map to keep Girnar, Dhauli and Kandahar evidence separate. Name the work an instruction requires and the local evidence needed to test its results."
+    },
+    {
+      "index": 2,
+      "narrative": "Inspect the earlier jar, then read the later civic rules. Explain why supplying water or selling goods did not itself grant Assembly participation."
+    }
+  ],
+  "conclusion": "Rules needed people and material work. A common standard, a royal instruction and a civic eligibility procedure are different institutions. Explain one mechanism, identify whose experience survives and ask what evidence could test the account.",
+  "evidence": {
+    "prompt": "Which comparison respects both institutions and ordinary work?",
+    "options": [
+      {
+        "text": "A published rule is enough to reconstruct what local officials did and how it affected each community.",
+        "supported": false,
+        "feedback": "A rule states an intended practice. Look for local administrative material and dated testimony to understand its application."
+      },
+      {
+        "text": "Evidence that people worked in a public place identifies who could vote or hold office there.",
+        "supported": false,
+        "feedback": "Work and political eligibility are documented in different ways. A gathering place or water vessel cannot tell us an individual’s legal status."
+      },
+      {
+        "text": "A rule, a work record and evidence of public participation can describe different parts of institutional life.",
+        "supported": true,
+        "feedback": "Each record supports a different claim. Follow the written instruction with evidence of local practice and assess eligibility through legal or civic records."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A pictured task is not a census",
+    "object": "met-247244",
+    "text": "The museum identifies women at a fountain on this water jar, dated about 510–500 BCE. The painted scene represents work. It does not identify each figure’s legal status or measure how everyone in Athens obtained water.",
+    "citations": [
+      { "source": "met-247244", "locator": "Description and Artwork Details" }
+    ],
+    "notice": [
+      "Find the pictured containers and fountain.",
+      "Distinguish the jar’s function from the scene painted on it."
+    ],
+    "claimPrompt": "Describe the work shown. Why can this scene alone not establish each figure’s political rights?",
+    "returnPrompt": "Name another source needed to investigate status or water access.",
+    "feedback": "The scene makes a task visible. A representation does not supply every person’s status, a household census or a measure of later practice."
+  }
+}

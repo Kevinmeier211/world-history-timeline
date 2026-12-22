@@ -1,0 +1,20 @@
+{
+  "qin-administration": { "label": "Imperial Qin frame, 221–206 BCE" },
+  "haitian-revolution": { "label": "Revolutionary investigation, 1791–1804" },
+  "tiriti": {
+    "label": "Initial signing 6 February 1840; further signings through 1840"
+  },
+  "south-africa-rights": {
+    "label": "Democratic transition and final constitution, 1994–1997"
+  },
+  "world-war-one": { "label": "Conventional war frame, 1914–1918" },
+  "world-war-two": {
+    "label": "Persecution 1933–1945; wider war contexts 1937/1939–1945",
+    "note": "The Holocaust frame has its own dates. Japanese expansion in China began before the war in Europe in 1939."
+  },
+  "sputnik": { "label": "Sputnik 1 launched 4 October 1957" },
+  "song-art": {
+    "note": "The Northern Song lasted from 960 to 1127 and the Southern Song from 1127 to 1279. The Liao and Jin states have their own chronologies."
+  },
+  "uluburun": { "meaning": "event-window" }
+}

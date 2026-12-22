@@ -1,0 +1,98 @@
+[
+  {
+    "id": "longshan",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "los_millares",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "majiayao",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "maratha",
+    "reason": "gemini-v1 names no parent; nearest same-family end is vijayanagara at a gap of 28 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "mature_harappan",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "maya_preclassic",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "megalithic_celts",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "merovingian_franks",
+    "reason": "gemini-v1 names no parent; nearest same-family end is western_roman_empire at a gap of 5 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "mexico",
+    "reason": "gemini-v1 names no parent; nearest same-family end is maya_postclassic at a gap of 124 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "minoan",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "minoans_mycenaeans",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "mongolia",
+    "reason": "gemini-v1 names no parent; nearest same-family end is mughal at a gap of 54 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "mughal",
+    "reason": "gemini-v1 names no parent; nearest same-family end is timurid at a gap of 19 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "muromachi",
+    "reason": "gemini-v1 names no parent; nearest same-family end is kamakura at a gap of 3 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "mycenaean",
+    "reason": "gemini-v1 names no parent; nearest same-family end is early_cycladic at a gap of 400 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "nanda",
+    "reason": "gemini-v1 names no parent; nearest same-family end is vedic_period at a gap of 255 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "naqada_iii",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "nazca",
+    "reason": "gemini-v1 names no parent; nearest same-family end is chavin_culture at a gap of 100 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "nazca_moche",
+    "reason": "gemini-v1 parents chavin_culture have no year inside both lifetimes ± 50; nearest same-family end is chavin_culture at a gap of 100 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "neolithic_erlitou_china",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  },
+  {
+    "id": "nepal",
+    "reason": "gemini-v1 names no parent; nearest same-family end is mughal_empire at a gap of 11 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "new_france",
+    "reason": "gemini-v1 names no parent; nearest same-family end is cahokia at a gap of 184 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "nok_culture",
+    "reason": "gemini-v1 names no parent; nearest same-family end is kerma at a gap of 500 continuous years, outside a shared-boundary handoff."
+  },
+  {
+    "id": "norte_chico",
+    "reason": "gemini-v1 names no parent; no earlier same-family polity ends on or before this start."
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "journey": "clay-work-local-histories",
+  "revision": "1358fd4c93be69d1ee5a9b62dbf79f1f6a3f74c9d2046f63ec7bc0256f4a1ed9",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Observe the heating-object shapes, then read how the account connects them to cooking. Set that work beside building and maintaining the plaza. The modern terrain image and excavated deposits answer different questions about the place."
+    },
+    {
+      "index": 1,
+      "narrative": "Look at the figure’s ornaments and modeled details before proposing a social meaning. Its missing excavated findspot matters. Compare a portable figure with earth building and the revised dating of supposed households at San Lorenzo."
+    },
+    {
+      "index": 2,
+      "narrative": "Follow the original modern stamp-action guide. Then distinguish the museum’s plaster cast, ancient ceramic samples and scientific studies of materials, dates and diet. Similar decoration starts an inquiry; it does not recover a canoe’s itinerary."
+    }
+  ],
+  "conclusion": "Clay could supply heat, represent a body or become a useful decorated container. Making and using these forms involved different skills and social settings. Material observations, dated contexts and carefully chosen comparisons explain more than assigning every similar object one use or one origin.",
+  "evidence": {
+    "prompt": "What next investigation would best test a ceramic-transfer interpretation?",
+    "options": [
+      {
+        "text": "Date the coral tool more closely and compare its context with others from the same settlement.",
+        "supported": false,
+        "feedback": "This can refine settlement chronology. To test transfer of the pottery, compare its ingredients with sources that could have supplied them."
+      },
+      {
+        "text": "Compare the sherd’s minerals with clay and temper sources, keeping its dated deposit in view.",
+        "supported": true,
+        "feedback": "Material comparison tests provenance. Nonlocal ingredients can strengthen a transfer interpretation. Movement of raw materials remains worth considering alongside transfer of a finished vessel."
+      },
+      {
+        "text": "Compare the burial isotope results with food baselines and the placement of the sherd in the deposit.",
+        "supported": false,
+        "feedback": "This comparison can investigate diet and context. The clay and temper data most directly test where this pottery’s ingredients came from."
+      },
+      {
+        "text": "Compare the form and decoration of this sherd with other examples in the region’s catalogue.",
+        "supported": false,
+        "feedback": "Forms and decorative choices help us ask about shared styles. Material composition and deposition are more direct tests of transfer."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "Small actions make a larger pattern",
+    "object": "lapita-stamp-guide",
+    "text": "The museum essay describes potters pressing toothed tools into clay before firing. This original modern guide uses a hypothetical tool and pattern to explain that operation. It does not reproduce a recovered ancient tool, motif or vessel. The separate museum photograph shows a modern plaster cast.",
+    "citations": [
+      { "source": "lapita", "locator": "Ceramic technique and proposed vessel uses" }
+    ],
+    "notice": [
+      "Find the teeth, the single impression and the repeated marks. An adult can read the labels aloud.",
+      "Draw one small paper mark, then repeat it to make a band of your own."
+    ],
+    "claimPrompt": "Explain how repetition made your pattern. What else would you need before claiming that a pot traveled?",
+    "returnPrompt": "Come back to the pattern and add a question about the material or place where the object was found.",
+    "feedback": "The guide supports explaining a making operation. Similar marks alone do not date a vessel, establish its material source or identify a voyage; those require different evidence."
+  }
+}

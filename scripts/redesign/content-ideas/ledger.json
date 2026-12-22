@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ledger-france-1789-equality",
+    "pathwayId": "democracy",
+    "statement": "“Article 6 of the 1789 Declaration said all citizens could participate, so revolutionary France introduced political equality.”",
+    "grade": "not-supported",
+    "corrected": "Article 6 stated a general principle of citizen participation, while the 1791 constitutional machinery defined only a subset of adult men as 'active' political citizens and excluded women altogether.",
+    "explanation": "Olympe de Gouges's 1791 Article VI is powerful precisely because it exposes the gap between universal-sounding language and the censitary, male-only electorate.",
+    "stopId": "dem-paris-1789-1791",
+    "citations": [
+      { "source": "elysee-ddhc-1789", "locator": "Article 6 (August 1789)" },
+      {
+        "source": "an-suffrage-1791",
+        "locator": "Active vs. passive citizenship rules"
+      }
+    ]
+  },
+  {
+    "id": "ledger-democracy-insult",
+    "pathwayId": "democracy",
+    "statement": "“Democracy” has been a universally admired political ideal ever since classical Athens.",
+    "grade": "not-supported",
+    "corrected": "In much eighteenth-century Atlantic political writing, 'democracy' was an unstable or negative label associated with faction and mob rule; its broad positive modern meaning developed gradually around the age of revolutions and the nineteenth century.",
+    "explanation": "Madison's Federalist No. 10 contrasts a republic with 'pure democracy,' and 1790s British polemics used 'democrat' as abuse, though positive democratic self-identification was already emerging before 1800.",
+    "stopId": "dem-locke-rousseau-madison",
+    "citations": [
+      {
+        "source": "oup-reimagining-democracy",
+        "locator": "Introduction & Atlantic usage"
+      },
+      { "source": "loc-federalist-10", "locator": "Pure democracy vs. republic" }
+    ]
+  },
+  {
+    "id": "ledger-magna-carta-everyone",
+    "pathwayId": "democracy",
+    "statement": "“Magna Carta (1215) gave liberty and democratic rights to all English people.”",
+    "grade": "not-supported",
+    "corrected": "Magna Carta constrained royal action and acquired a broad later afterlife, but its immediate 1215 crisis was between King John and powerful barons, its enforcement clause empowered twenty-five barons, and unfree peasants were excluded.",
+    "explanation": "Clause 61 makes the baronial enforcement machinery visible; 'free men' in 1215 was not synonymous with the whole population.",
+    "stopId": "dem-magna-carta-1215",
+    "citations": [
+      { "source": "tna-magna-carta-text", "locator": "Clause 61" },
+      {
+        "source": "uol-magna-carta-context",
+        "locator": "Baronial elite and social scope"
+      }
+    ]
+  },
+  {
+    "id": "ledger-haudenosaunee-us-const",
+    "pathwayId": "democracy",
+    "statement": "“The 1787 U.S. Constitution was directly modeled on the Haudenosaunee Confederacy.”",
+    "grade": "debated",
+    "corrected": "Colonial contact, treaty diplomacy, and a living Haudenosaunee constitutional tradition are documented, but the narrower causal claim that specific 1787 U.S. constitutional structures were copied from the Confederacy remains actively disputed by historians.",
+    "explanation": "Chronos labels the influence question 'debated' while presenting Onondaga/Haudenosaunee governance as a sovereign parallel constitutional order in its own right.",
+    "stopId": "dem-haudenosaunee",
+    "citations": [
+      { "source": "wmq-1996-forum", "locator": "Vol. 53, No. 3 (July 1996)" },
+      {
+        "source": "onondaga-clan-mothers",
+        "locator": "Traditional governance overview"
+      }
+    ]
+  },
+  {
+    "id": "ledger-haiti-labor-freedom",
+    "pathwayId": "democracy",
+    "statement": "“Once Haiti abolished slavery, formerly enslaved people were simply free in the modern sense.”",
+    "grade": "not-supported",
+    "corrected": "Abolition was revolutionary and real, but Haiti's 1801 constitution simultaneously restricted plantation cultivators' mobility in the name of maintaining export agriculture; emancipation, labor freedom, and sovereignty were distinct struggles.",
+    "explanation": "Article 3 of the 1801 Constitution abolished servitude forever, while Articles 14–16 treated plantations as manufactories requiring an assembled workforce.",
+    "stopId": "dem-haiti-1805",
+    "citations": [{ "source": "haiti-const-1801", "locator": "Articles 3, 14–16" }]
+  },
+  {
+    "id": "ledger-nz-1893-record",
+    "pathwayId": "democracy",
+    "statement": "“1893 gave all New Zealand women an identical voting experience and a complete electoral record.”",
+    "grade": "not-supported",
+    "corrected": "Women won parliamentary voting rights and voted at strikingly high rates (82% of enrolled women on general rolls), but Māori seats had no individual electoral rolls—leaving Māori women's turnout an estimate rather than an individual count.",
+    "explanation": "Twelve smaller contemporary suffrage petitions also did not survive, reminding readers that archives record different communities unevenly.",
+    "stopId": "dem-nz-1893",
+    "citations": [
+      {
+        "source": "nzh-women-vote-1893",
+        "locator": "General vs. Māori electorate turnout"
+      }
+    ]
+  },
+  {
+    "id": "ledger-india-1951-rolls",
+    "pathwayId": "democracy",
+    "statement": "“India adopted universal adult franchise, so the first election simply included every eligible adult on equal terms.”",
+    "grade": "not-supported",
+    "corrected": "The franchise rule was extraordinarily broad (173.2 million electors), but roughly 2.8 million women were ultimately left off the first rolls because relational entries ('wife of' / 'mother of') conflicted with administrative requirements for personal names.",
+    "explanation": "Converting formal legal equality into an actual voter roll collided with prevailing social naming conventions—echoing Ambedkar's 1949 warning.",
+    "stopId": "dem-india-1949",
+    "citations": [
+      {
+        "source": "eci-first-election-1951",
+        "locator": "Vol. I (General), electoral roll deletions"
+      }
+    ]
+  },
+  {
+    "id": "ledger-sa-1994-complete",
+    "pathwayId": "democracy",
+    "statement": "“The 1994 election instantly completed political equality in South Africa.”",
+    "grade": "not-supported",
+    "corrected": "April 1994 decisively ended the apartheid racial franchise nationally, but voting required massive improvisation without a final national voters' roll amid uneven ID documents and violence; the 1996 Constitution then entrenched the right, which still had to be exercised in practice.",
+    "explanation": "Section 19 did not cause the 1994 election; it followed and constitutionalized the nonracial settlement (certified Dec 1996, in force Feb 1997).",
+    "stopId": "dem-south-africa-1994",
+    "citations": [
+      {
+        "source": "omalley-sa-1994",
+        "locator": "1994 administration and ballot returns"
+      },
+      { "source": "sa-const-1996-s19", "locator": "Section 19(2)–(3)" }
+    ]
+  },
+  {
+    "id": "ledger-house-of-wisdom",
+    "pathwayId": "evidence",
+    "statement": "“Ibn al-Haytham worked at Baghdad's 'House of Wisdom,' a grand medieval university of sciences.”",
+    "grade": "not-supported",
+    "corrected": "Contemporary sources attest Baghdad's Bayt al-Ḥikma only as the early Abbasid palace library under Hārūn al-Rashīd and al-Maʾmūn (not a research college)—and Ibn al-Haytham composed his Book of Optics two centuries later in 11th-century Cairo (c. 1011–1021).",
+    "explanation": "Historians Dimitri Gutas and Kevin van Bladel show there is no primary evidence for 'college of sciences' claims; Ibn al-Haytham's real link to Abbasid Baghdad is textual, via the wider Greco-Arabic translation movement.",
+    "stopId": "ev-ibn-al-haytham",
+    "citations": [
+      { "source": "brill-bayt-al-hikma", "locator": "Bayt al-Ḥikma entry (EI3)" },
+      { "source": "mcgill-opticae-1572", "locator": "Cairo composition c. 1011–1021" }
+    ]
+  },
+  {
+    "id": "ledger-lind-immediate-cure",
+    "pathwayId": "evidence",
+    "statement": "“James Lind's 1747 scurvy trial immediately convinced the Royal Navy to issue lemon juice, and only bureaucratic stubbornness delayed it 48 years.”",
+    "grade": "not-supported",
+    "corrected": "Lind's own 1753 treatise held mixed conclusions and advised boiling citrus juice into a thick syrup ('rob') that destroyed heat-sensitive vitamin C, while Captain Cook's voyages promoted malt and wort; general Royal Navy lemon-juice rations waited until Blane and Trotter's 1795 reform.",
+    "explanation": "Even after 1795, when the Navy unwittingly substituted lime juice around 1860 before vitamin C was understood, scurvy returned on polar expeditions.",
+    "stopId": "ev-lind-1747",
+    "citations": [
+      { "source": "wellcome-lind-1753", "locator": "pp. 191–193" },
+      { "source": "pmc-lind-1747-1795", "locator": "Boiled rob, Cook & 1795 mandate" }
+    ]
+  },
+  {
+    "id": "ledger-snow-pump-handle",
+    "pathwayId": "evidence",
+    "statement": "“John Snow single-handedly ended the 1854 London cholera epidemic by removing the Broad Street pump handle.”",
+    "grade": "not-supported",
+    "corrected": "The Broad Street outbreak was already declining before the handle was removed on 8 September 1854; Snow's strongest causal proof against miasma came from his 300,000-person South London water-company natural experiment (Table IX: 315 vs. 37 deaths per 10,000 houses).",
+    "explanation": "Snow also collaborated with Rev. Henry Whitehead to locate the index case, and Victorian authorities initially rejected his waterborne theory even after the 1855 second edition.",
+    "stopId": "ev-snow-1854",
+    "citations": [
+      { "source": "wellcome-snow-1855", "locator": "pp. 74–75 & Table IX" },
+      { "source": "berkeley-snow-stats", "locator": "South London natural experiment" }
+    ]
+  },
+  {
+    "id": "ledger-mrc-first-trial",
+    "pathwayId": "evidence",
+    "statement": "“The 1948 MRC streptomycin study was the first controlled clinical trial (or the first double-blind trial).”",
+    "grade": "not-supported",
+    "corrected": "James Lind ran a controlled comparative trial in 1747, and the MRC itself ran the first double-blind trial in 1943 (patulin for the common cold). The 1948 breakthrough was concealed random allocation via sealed envelopes to block selection bias.",
+    "explanation": "As Richard Doll noted, Austin Bradford Hill adopted randomization 'to control allocation biases, not for any esoteric statistical reason.'",
+    "stopId": "ev-mrc-1948",
+    "citations": [
+      { "source": "pmc-mrc-1948", "locator": "BMJ 1948;2(4582):769–782" },
+      {
+        "source": "pmc-mrc-randomisation",
+        "locator": "1943 patulin trial & Doll quote"
+      }
+    ]
+  },
+  {
+    "id": "ledger-aristotle-silly-heart",
+    "pathwayId": "mind",
+    "statement": "“Aristotle thought the heart was the seat of the mind simply because he ignored observation.”",
+    "grade": "not-supported",
+    "corrected": "Aristotle argued for the heart from real observations—opening fertilized eggs to see the heart beat first, noting that a fresh brain feels cold and bloodless, and observing that the brain's surface does not feel when touched.",
+    "explanation": "His measurements were largely accurate for what could be observed without nerve-tracing experiments or microscopes.",
+    "stopId": "mind-heart-vs-brain",
+    "citations": [
+      {
+        "source": "aristotle-animals-pd",
+        "locator": "History of Animals I.16 & VI.3; Parts of Animals II.7"
+      }
+    ]
+  },
+  {
+    "id": "ledger-galen-ventricles",
+    "pathwayId": "mind",
+    "statement": "“Galen invented the medieval theory that separate mental faculties live in separate brain ventricles.”",
+    "grade": "not-supported",
+    "corrected": "Galen viewed the ventricles as reservoirs of psychic pneuma while placing mental faculties in the brain substance itself; assigning separate faculties to separate ventricles began two centuries later with Posidonius and Nemesius (c. 390–400 CE).",
+    "explanation": "Historian Christopher Green (2003) traced how later late-antique and medieval writers transformed Galen's anatomy into ventricular 'cell doctrine.'",
+    "stopId": "mind-galen",
+    "citations": [
+      { "source": "green-ventricular-2003", "locator": "JHBS 39(2): 131–142" }
+    ]
+  },
+  {
+    "id": "ledger-harvard-1968-same-as-today",
+    "pathwayId": "mind",
+    "statement": "“The 1968 Harvard brain-death criteria are the same clinical test doctors used in the 1990s.”",
+    "grade": "not-supported",
+    "corrected": "Harvard 1968 required absent tendon (spinal) reflexes, a mandatory 24-hour repeat exam, and treated EEG as of great confirmatory value—whereas the 1981 UDDA separated legal definition from bedside practice, and the 1995 AAN parameter recognized spinal reflexes as compatible with brain death and made EEG optional.",
+    "explanation": "Teaching 1968, 1981, and 1995 side by side shows how clinical evidence and legal standards evolved before 2000.",
+    "stopId": "mind-harvard-1968",
+    "citations": [
+      { "source": "harvard-1968-jama", "locator": "JAMA 205(6): 337–340" },
+      { "source": "presidents-comm-1981", "locator": "UDDA (1981)" },
+      { "source": "aan-1995-parameter", "locator": "Neurology 45(5): 1012–1014" }
+    ]
+  }
+]

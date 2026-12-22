@@ -1,0 +1,201 @@
+[
+  {
+    "id": "first_french_republic",
+    "name": "First French Republic",
+    "family": "latin_west",
+    "start": 1792,
+    "end": 1804,
+    "confidence": "debated",
+    "dateNote": "Appendix B dates the First Republic at 1792 and the Empire at 1804 and does not give the republic an end.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1792,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Appendix B dates a First French Republic at 1792 and the Empire at 1804. This row ends in 1804 because the checklist gives the republic no separate end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist year for the republic is 1792.",
+      "The row ends at the checklist start of the Empire."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "first_french_empire",
+    "name": "First French Empire",
+    "family": "latin_west",
+    "start": 1804,
+    "end": 1814,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Empire 1804–14.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "empire",
+    "anchor": [
+      {
+        "year": 1804,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Appendix B dates the First French Empire from 1804 to 1814. This row uses that span and does not add a later restoration. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1804 to 1814.",
+      "No restoration is dated on this row."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "belgium",
+    "name": "Belgium",
+    "family": "latin_west",
+    "start": 1800,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Section 15 includes modern UN members. Appendix B does not date Belgium. Skeleton uses 1800–2000 and does not claim a founding year.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1800,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Belgium is drawn from 1800 to 2000 because Appendix B does not date it. The start is a placeholder, not a founding year. The cited pages were not opened.",
+    "keyFacts": [
+      "Appendix B does not date Belgium.",
+      "1800 is a placeholder, not a founding claim."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "family": "latin_west",
+    "start": 1800,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Section 15 includes modern UN members. Appendix B does not date Switzerland. Skeleton uses 1800–2000 and does not claim a founding year.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1800,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Switzerland is drawn from 1800 to 2000 because Appendix B does not date it. The start is a placeholder, not a founding year. The cited pages were not opened.",
+    "keyFacts": [
+      "Appendix B does not date Switzerland.",
+      "1800 is a placeholder, not a founding claim."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "western_european_microstates",
+    "name": "Western European micro-states",
+    "family": "latin_west",
+    "start": 1800,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Section 15 groups micro-states. Appendix B does not name or date them. Skeleton uses 1800–2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "confederation",
+    "anchor": [
+      {
+        "year": 1800,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Western European micro-states are drawn from 1800 to 2000 because Appendix B does not name or date them. The span is a placeholder. The cited pages were not opened.",
+    "keyFacts": [
+      "Appendix B does not name these states.",
+      "1800 is a placeholder, not a founding claim."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "los_millares",
+    "name": "Los Millares",
+    "family": "latin_west",
+    "start": -3200,
+    "end": -2200,
+    "confidence": "approximate",
+    "dateNote": "Widely cited Los Millares span is c. 3200–2200 BCE. Not an Appendix B line. Pages were not opened.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "culture",
+    "anchor": [
+      {
+        "year": -3200,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "Los Millares is a widely cited early span. Dates are not re-verified.",
+    "keyFacts": ["Widely cited span. Pages were not opened."],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Widely cited span. The cited pages were not opened for this row."
+  },
+  {
+    "id": "aragon",
+    "name": "Crown of Aragon",
+    "family": "latin_west",
+    "start": 1137,
+    "end": 1469,
+    "confidence": "debated",
+    "dateNote": "A conventional start for the Crown of Aragon is 1137. The checklist union is 1469. Pages were not opened.",
+    "importance": 3,
+    "weight": 0.4,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1137,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "The Crown of Aragon from a conventional start in 1137 until the checklist union of the crowns in 1469. Dates were not re-verified.",
+    "keyFacts": ["Parent of the 1469 union."],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Bibliography pointers only. The cited pages were not opened for this row."
+  },
+  {
+    "id": "castile",
+    "name": "Crown of Castile",
+    "family": "latin_west",
+    "start": 1230,
+    "end": 1469,
+    "confidence": "debated",
+    "dateNote": "A conventional start for the Crown of Castile is 1230. The checklist union is 1469. Pages were not opened.",
+    "importance": 3,
+    "weight": 0.4,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1230,
+        "xKey": "western_europe"
+      }
+    ],
+    "summary": "The Crown of Castile from a conventional start in 1230 until the checklist union of the crowns in 1469. Dates were not re-verified.",
+    "keyFacts": ["Parent of the 1469 union."],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Bibliography pointers only. The cited pages were not opened for this row."
+  }
+]

@@ -1,0 +1,159 @@
+/* Parchment cartographic light is the default. Night atlas is the secondary theme. */
+
+:root {
+  color-scheme: light;
+  --paper: #f1e8d2;
+  --map-water: #e6eef2;
+  --map-point: #162d43;
+  --map-selected: #99380e;
+  --dialog-shade: rgb(15 25 26 / 55%);
+  --paper-shade: #e6dbc0;
+  --ink: #2a241c;
+  --ink-muted: #6b6154;
+  --rule: #cdbf9f;
+  --frame: #4a4234;
+  --focus: #b4531f;
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-label: 'Barlow Condensed', sans-serif;
+  --font-body: 'Source Sans 3', sans-serif;
+  --font-serif: 'Source Serif 4', serif;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #14161b;
+  --paper-shade: #1b1e25;
+  --ink: #e9e3d3;
+  --ink-muted: #a59f90;
+  --rule: #2a2e37;
+  --frame: #0b0c10;
+  --focus: #f2a65a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --paper: #14161b;
+    --paper-shade: #1b1e25;
+    --ink: #e9e3d3;
+    --ink-muted: #a59f90;
+    --rule: #2a2e37;
+    --frame: #0b0c10;
+    --focus: #f2a65a;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Researched atlas palette. Values are shared by screen and print compositions. */
+:root {
+  --atlas-c-0003: #0003;
+  --atlas-c-0004: #0004;
+  --atlas-c-14251dcc: #14251dcc;
+  --atlas-c-16261a: #16261a;
+  --atlas-c-18221c: #18221c;
+  --atlas-c-202d26: #202d26;
+  --atlas-c-26382f: #26382f;
+  --atlas-c-293f45: #293f45;
+  --atlas-c-2d3c31: #2d3c31;
+  --atlas-c-355e49: #355e49;
+  --atlas-c-36503a: #36503a;
+  --atlas-c-506052: #506052;
+  --atlas-c-52664e: #52664e;
+  --atlas-c-56675b: #56675b;
+  --atlas-c-9a4b16: #9a4b16;
+  --atlas-c-a04e1d: #a04e1d;
+  --atlas-c-a7ccab: #a7ccab;
+  --atlas-c-b5c3b5: #b5c3b5;
+  --atlas-c-b6c8ca: #b6c8ca;
+  --atlas-c-cbd0c2: #cbd0c2;
+  --atlas-c-d1e1e6: #d1e1e6;
+  --atlas-c-d6d8cd: #d6d8cd;
+  --atlas-c-dbe3d6: #dbe3d6;
+  --atlas-c-ddddbc: #ddddbc;
+  --atlas-c-dfe6d8: #dfe6d8;
+  --atlas-c-e0d9e9: #e0d9e9;
+  --atlas-c-e0eaeb: #e0eaeb;
+  --atlas-c-e7d6ca: #e7d6ca;
+  --atlas-c-eadfb5: #eadfb5;
+  --atlas-c-ecd6c5: #ecd6c5;
+  --atlas-c-ecece3: #ecece3;
+  --atlas-c-eeece2: #eeece2;
+  --atlas-c-f1f0e5: #f1f0e5;
+  --atlas-c-f4bc80: #f4bc80;
+  --atlas-c-f4f2e9: #f4f2e9;
+  --atlas-c-fbfaf4: #fbfaf4;
+  --atlas-c-fff: #fff;
+
+  /* History of Christmas winter exhibition pigments (AA-verified on light paper and indigo stage). */
+  --xmas-indigo: #182139;
+  --xmas-indigo-deep: #11182b;
+  --xmas-indigo-line: #314266;
+  --xmas-indigo-ink: #f6f0e4;
+  --xmas-indigo-muted: #c8d2e3;
+  --xmas-indigo-gilt: #e5c172;
+  --xmas-evergreen: #24503e;
+  --xmas-evergreen-soft: #e4ede8;
+  --xmas-madder: #8c2623;
+  --xmas-madder-soft: #f5e6e4;
+  --xmas-gilt: #b0852e;
+  --xmas-gilt-ink: #7a5710;
+  --xmas-gilt-soft: #f5ecd7;
+  --xmas-sky: #243b5a;
+  --xmas-sky-soft: #e5ecf4;
+  --xmas-broadside: #f2dede;
+  --xmas-rotor-teal: #2b7a72;
+  --xmas-rotor-coral: #d9644a;
+  --xmas-rotor-amber: #f2c56b;
+  --xmas-rotor-cream: #fdf6e4;
+}
+
+:root[data-theme='dark'] {
+  --xmas-evergreen: #85bfa1;
+  --xmas-evergreen-soft: #1c3127;
+  --xmas-madder: #eb9387;
+  --xmas-madder-soft: #361d1c;
+  --xmas-gilt: #e5c172;
+  --xmas-gilt-ink: #e5c172;
+  --xmas-gilt-soft: #2e2514;
+  --xmas-sky: #9ec0ea;
+  --xmas-sky-soft: #1a2738;
+  --xmas-broadside: #342123;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --xmas-evergreen: #85bfa1;
+    --xmas-evergreen-soft: #1c3127;
+    --xmas-madder: #eb9387;
+    --xmas-madder-soft: #361d1c;
+    --xmas-gilt: #e5c172;
+    --xmas-gilt-ink: #e5c172;
+    --xmas-gilt-soft: #2e2514;
+    --xmas-sky: #9ec0ea;
+    --xmas-sky-soft: #1a2738;
+    --xmas-broadside: #342123;
+  }
+}

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "paracas",
+    "name": "Paracas",
+    "family": "andean",
+    "start": -800,
+    "end": 100,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.800 BCE–100 CE.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "culture",
+    "anchor": [
+      {
+        "year": -800,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Appendix B dates Paracas from about 800 BCE to 100 CE. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 800 BCE to 100 CE.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "nazca",
+    "name": "Nazca",
+    "family": "andean",
+    "start": -100,
+    "end": 800,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.100 BCE–800.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "culture",
+    "anchor": [
+      {
+        "year": -100,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Appendix B dates Nazca from about 100 BCE to 800 CE. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 100 BCE to 800 CE.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "moche",
+    "name": "Moche",
+    "family": "andean",
+    "start": 100,
+    "end": 700,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.100–700.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "culture",
+    "anchor": [
+      {
+        "year": 100,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Appendix B dates Moche from about 100 to 700. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 100 to 700.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "wari",
+    "name": "Wari",
+    "family": "andean",
+    "start": 600,
+    "end": 1000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.600–1000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 600,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Appendix B dates Wari from about 600 to 1000. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 600 to 1000.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "tiwanaku",
+    "name": "Tiwanaku",
+    "family": "andean",
+    "start": 500,
+    "end": 1000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: c.500–1000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 500,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Appendix B dates Tiwanaku from about 500 to 1000. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 500 to 1000.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "argentina",
+    "name": "Argentina",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Argentina is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "chile",
+    "name": "Chile",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Chile is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "peru_republic",
+    "name": "Peru",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Peru is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "bolivia",
+    "name": "Bolivia",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Bolivia is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "ecuador",
+    "name": "Ecuador",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Ecuador is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "colombia",
+    "name": "Colombia",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Colombia is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "venezuela",
+    "name": "Venezuela",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Venezuela is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "paraguay",
+    "name": "Paraguay",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Paraguay is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "family": "andean",
+    "start": 1810,
+    "end": 2000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B dates the independence cluster to the 1810s–1830s and gives no single year or end. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1810,
+        "xKey": "andean"
+      }
+    ],
+    "summary": "Uruguay is in the Appendix B independence cluster of the 1810s to the 1830s, which gives no single year. This row starts at 1810 and ends at 2000. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist gives no single independence year.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["museo_larco", "field_museum"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

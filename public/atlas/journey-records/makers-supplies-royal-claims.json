@@ -1,0 +1,62 @@
+{
+  "journey": "makers-supplies-royal-claims",
+  "revision": "fa2efafa99deedc01f2e05a438513ac596be59ed9dd13107b6193c4eca615c08",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Inspect the beaker and the original modern guide. Explain shaping, polishing and controlled firing, then distinguish the Kerma capital from this vessel’s recorded Abydos grave. A findspot alone does not identify its potter, owner’s origin or route."
+    },
+    {
+      "index": 1,
+      "narrative": "Use the separate relief, composite source plan and royal inscription to ask how a palace represented power. Then read the much later archive letter about provisions for captives. Its editorial date is around 732 BCE, not the 883–859 BCE relief interval; an instruction does not prove fulfilment."
+    },
+    {
+      "index": 2,
+      "narrative": "Read the granite shabti within the selected reign, then compare Kawa’s workforce claims and the separately dated Sanam workshop. A matching faience mould and uninscribed fragment support making; they do not identify where the granite figure was manufactured."
+    }
+  ],
+  "conclusion": "Institutions could gather resources, organise skilled work and claim authority over people. Excavated objects and spaces, royal inscriptions and administrative orders reveal different parts of those practices. Explain a concrete task first, then ask whose account survives and what would establish its result.",
+  "evidence": {
+    "prompt": "How could you investigate whether an official provision order was carried out?",
+    "options": [
+      {
+        "text": "Use earlier protective imagery to infer how officials distributed and supervised provisions.",
+        "supported": false,
+        "feedback": "The relief records an image and its represented setting. Provisioning calls for administrative or practical records linked to that work."
+      },
+      {
+        "text": "Compare the terms of another order to reconstruct the deliveries made to the named recipients.",
+        "supported": false,
+        "feedback": "Another order can establish whether instructions recurred. A delivery record or testimony would give more direct evidence of fulfilment."
+      },
+      {
+        "text": "Use storeroom capacity and the layout of the building to estimate the rations each person received.",
+        "supported": false,
+        "feedback": "A plan and capacity estimate explain how space could be used. To infer actual rations, connect them to records of an allocation."
+      },
+      {
+        "text": "Compare the dated order with independent records of delivery or accounts from recipients.",
+        "supported": true,
+        "feedback": "The order tells us what someone instructed. Evidence linked to delivery or recipients could help test whether those instructions were carried out."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "An order needs checking",
+    "text": "A letter from Nimrud’s palace archive orders provisions for captives and warns against neglect. Its proposed date, around 732 BCE, is later than the selected 883–859 BCE relief. It preserves an official order, not a recipient’s report that food arrived. The modern guide distinguishes claim, order and outcome.",
+    "object": "institution-evidence-guide",
+    "citations": [
+      {
+        "source": "nimrud-captives-letter",
+        "locator": "Online translation: commands to provide for captives and warning against neglect; editorial date (732)"
+      }
+    ],
+    "notice": [
+      "Find the three labels in the modern guide.",
+      "Describe the difference between being told to provide something and showing that it was received."
+    ],
+    "claimPrompt": "What evidence would help you check whether people received the ordered supplies?",
+    "returnPrompt": "Return with another possible source. Explain which part of the question it could answer.",
+    "feedback": "A separate delivery record or recipient account could help investigate fulfilment. The instruction alone does not show that provisions reached people; unavailable evidence should remain a gap."
+  }
+}

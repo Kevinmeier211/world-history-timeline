@@ -1,0 +1,62 @@
+{
+  "journey": "west-central-workshops",
+  "revision": "39e04919946f280e9360b0e03685bf69fa1fb88a68ffb93c97520c5caa647944",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Separate Sa‘di’s poem, copying likely in Herat and painting probably in Bukhara. Keep the catalogue’s uncertainty visible."
+    },
+    {
+      "index": 1,
+      "narrative": "Inspect the birds on the Iznik dish, then choose the tughra. Compare material, use and specialized work rather than treating every object as a palace commission."
+    },
+    {
+      "index": 2,
+      "narrative": "Read the carpet as costly craft within a wider silk economy. Bring New Julfa’s 1604 forced relocation into the account, and compare state patronage with the Ottoman case."
+    },
+    {
+      "index": 3,
+      "narrative": "Open the lacquer case and its additional views. Its date falls after Karim Khan’s death. A practical object and an idealized courtly image do not establish the same facts."
+    }
+  ],
+  "conclusion": "Courts could commission beautiful work while makers also worked for markets and urban institutions. Silk connected farming, skilled production and commerce with coercion and unequal power. A literary painting, official emblem and practical case reveal different things; none can stand alone for everyone’s experience.",
+  "evidence": {
+    "prompt": "Which account best respects both the silk evidence and the history of New Julfa?",
+    "options": [
+      {
+        "text": "The later success of merchants in New Julfa shows that their community negotiated the move in advance.",
+        "supported": false,
+        "feedback": "Later commercial prominence tells us about conditions after settlement. The 1604 record directly documents forced relocation."
+      },
+      {
+        "text": "The carpet’s older Polonaise label is the strongest evidence that its workshop was in Poland.",
+        "supported": false,
+        "feedback": "The collection record traces that older attribution and discusses Iranian production centers. The specific workshop for this piece remains unresolved."
+      },
+      {
+        "text": "Different skills made luxury silk possible, and records separately document New Julfa’s forced relocation.",
+        "supported": true,
+        "feedback": "The workshop account identifies multiple kinds of work. Records of deportation and settlement establish the terms under which the community moved."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Explain why the carpet and the relocation account answer different questions about work and freedom.",
+    "returnPrompt": "Name a source that could reveal one worker’s choices.",
+    "feedback": "Later trade cannot make the 1604 deportation voluntary. A carpet does not identify every worker’s freedom or circumstances.",
+    "title": "Craft and movement need different evidence",
+    "object": "met-451028",
+    "text": "Ghougassian describes forced Armenian relocation in 1604 and settlement at New Julfa in 1605. Later commercial importance does not make that movement voluntary. The carpet shows costly craft; it is not a record of every worker’s freedom.",
+    "citations": [
+      {
+        "source": "julfa-forced",
+        "locator": "Origin, settlement and population, 1604–1605"
+      },
+      { "source": "met-451028", "locator": "Description and production centers" }
+    ],
+    "notice": [
+      "Describe a feature of the carpet.",
+      "Which separate source would you use to explain the forced relocation?"
+    ]
+  }
+}

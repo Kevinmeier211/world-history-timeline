@@ -1,0 +1,58 @@
+{
+  "journey": "war-signals",
+  "revision": "a713139d49a4d3a2a35fd66e397d2600e7d26c25cf7c11ef5e5404b1d140347b",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Read a recruiting appeal as persuasion within a global imperial war."
+    },
+    {
+      "index": 1,
+      "narrative": "Keep war chronology, genocide and individual experience visible."
+    },
+    {
+      "index": 2,
+      "narrative": "Investigate scientific success and a particular archive of political responses."
+    }
+  ],
+  "conclusion": "Events did not happen by themselves. Institutions and choices connected science, state power, propaganda and violence. People’s lives should not disappear behind either triumphal images or totals.",
+  "evidence": {
+    "prompt": "Why does this atlas keep more than one starting date for the Second World War context?",
+    "options": [
+      {
+        "text": "War in Asia and Europe followed different timelines, and Holocaust history has its own chronology.",
+        "supported": true,
+        "feedback": "The USHMM accounts distinguish Japanese expansion, Germany’s invasion of Poland and the chronology of persecution and mass murder."
+      },
+      {
+        "text": "The 1939 invasion of Poland provides the best starting point for both Asia’s war and Europe’s war.",
+        "supported": false,
+        "feedback": "The European date is crucial to the war in Europe. Japan’s conquest in Asia had already begun before the invasion of Poland."
+      },
+      {
+        "text": "The Holocaust’s 1933 starting point also dates the start of fighting in Asia and Europe.",
+        "supported": false,
+        "feedback": "1933 begins the USHMM’s Holocaust chronology. The outbreak and escalation of fighting in Asia and Europe have distinct dates and evidence."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Choose two dates and explain the different histories they mark.",
+    "returnPrompt": "Retell two of these histories with their own dates and meanings.",
+    "feedback": "War in Asia, war in Europe and the Holocaust have connected but distinct chronologies. One date cannot stand for all of them.",
+    "title": "Read the dates separately",
+    "object": null,
+    "text": "USHMM describes Japan’s 1931 conquest of Manchuria, its 1937 invasion of China and Germany’s September 1939 invasion of Poland. The Holocaust has a distinct 1933–1945 frame. These connected histories do not share one starting date.",
+    "citations": [
+      {
+        "source": "ww2",
+        "locator": "German and Japanese Expansion; Invasion of Poland"
+      },
+      { "source": "holocaust", "locator": "Definition and chronology" }
+    ],
+    "notice": [
+      "Put the dates in order, keeping their different meanings.",
+      "Explain why one region’s starting date cannot describe all these histories."
+    ]
+  }
+}

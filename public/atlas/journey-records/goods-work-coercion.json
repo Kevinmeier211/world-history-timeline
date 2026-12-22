@@ -1,0 +1,56 @@
+{
+  "journey": "goods-work-coercion",
+  "revision": "ca466faa50db922434ac111e17647bd5a1e1b0badcdab390b9ca3a0f2e059820",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Banda’s spice commerce depended on cultivation, processing and food supplied through trade. The colonial council’s removal decision and Coen’s report expose policies used to impose company control. Later sources trace enslaved cultivation and continuing diaspora communities. A public statement from 2021 and Farid’s separately attributed essay add living purposes for remembrance; they are not 1621 eyewitness accounts or one universal community position. The three modern island-reference points orient names without reconstructing a campaign, plantation or path of flight."
+    },
+    {
+      "index": 1,
+      "narrative": "This stop’s 1726 date belongs to the Santo Cristo’s Cavite register for a voyage toward Acapulco. The study follows Julián Ignacio’s entry, including lacquered furnishings and ceramics described as Japanese. Registration does not establish every object’s manufacture, arrival or sale. The pictured object is a Mexican tin-glazed earthenware jar dated ca. 1680–1700; it is not identified in that entry or as cargo from the different 1595 wreck. Earlier 1618/1619 reports explain skilled shipbuilding and community burdens, without supplying the working lives behind every shipment."
+    }
+  ],
+  "conclusion": "Identify a particular task or policy and the record supporting your explanation. Then ask what further evidence would establish a worker’s experience or a completed movement. A register, an official intention, a material object and a living public claim supply different information; comparison does not join them into one voyage or outcome.",
+  "evidence": {
+    "prompt": "Which conclusion is supported by these particular sources?",
+    "options": [
+      {
+        "text": "The overlap between the jar’s date and the trading period places it in the 1726 shipment in the register.",
+        "supported": false,
+        "feedback": "The register identifies a shipment. Tying the accession to that cargo would take an object-specific association."
+      },
+      {
+        "text": "Read the jar’s catalogue, the shipping register and the Banda records as distinct sources with their own dates.",
+        "supported": true,
+        "feedback": "The catalogue identifies the object. The register documents a particular consignment. The Banda records help investigate a different place and set of actions."
+      },
+      {
+        "text": "The company report supplies the account of how Bandanese families experienced and responded to the campaign.",
+        "supported": false,
+        "feedback": "Company records reveal its perspective. To understand those subjected to its actions, seek evidence that brings in those people’s experiences."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A jar and a shipping record",
+    "object": "met-9198",
+    "text": "The Met identifies this Mexican jar as tin-glazed earthenware, ca. 1680–1700. A study of the Santo Cristo’s 1726 register lists Julián Ignacio’s lacquered furnishings, ceramics described as Japanese, clothing and books. It does not identify this jar in that entry or establish successful delivery. These are editorial paraphrases.",
+    "citations": [
+      {
+        "source": "met-9198",
+        "locator": "Date, Geography and Medium; supplied photograph"
+      },
+      {
+        "source": "manila-santo-cristo-2022",
+        "locator": "PDF 4 note 5; PDF 14: registered goods"
+      }
+    ],
+    "notice": [
+      "Find a floral form and a repeated blue border, then read the two dates."
+    ],
+    "claimPrompt": "Describe one pattern. What further record would identify this jar with a particular shipment?",
+    "returnPrompt": "Return with one question about an unknown maker or movement.",
+    "feedback": "Looking supports a description of decoration. The catalogue identifies the jar; the register describes other goods. A voyage needs a documented association."
+  }
+}

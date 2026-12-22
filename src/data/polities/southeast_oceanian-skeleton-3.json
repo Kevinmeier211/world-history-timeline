@@ -1,0 +1,80 @@
+[
+  {
+    "id": "new_zealand",
+    "name": "New Zealand",
+    "family": "southeast_oceanian",
+    "start": 1840,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Appendix B dates the Treaty of Waitangi at 1840 and does not name a later end. Skeleton uses 1840–2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1840,
+        "xKey": "austronesia_japan_sea"
+      }
+    ],
+    "summary": "Appendix B dates the Treaty of Waitangi at 1840 and does not name a later end. This row uses 1840 to 2000. 2000 is the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "The checklist dates the Treaty of Waitangi at 1840.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["field_museum", "unesco_mow"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "australia",
+    "name": "Australia",
+    "family": "southeast_oceanian",
+    "start": 1901,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Australia federation 1901–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1901,
+        "xKey": "austronesia_japan_sea"
+      }
+    ],
+    "summary": "Appendix B dates Australian federation from 1901 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1901.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["field_museum", "unesco_mow"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "pacific_microstates",
+    "name": "Pacific micro-states",
+    "family": "southeast_oceanian",
+    "start": 1800,
+    "end": 2000,
+    "confidence": "debated",
+    "dateNote": "Section 15 groups micro-states. Appendix B does not name the later Pacific states. Skeleton uses 1800–2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "confederation",
+    "anchor": [
+      {
+        "year": 1800,
+        "xKey": "austronesia_japan_sea"
+      }
+    ],
+    "summary": "Section 15 groups micro-states. Appendix B does not name the later Pacific states. This row uses 1800 to 2000 as a placeholder. The cited pages were not opened.",
+    "keyFacts": [
+      "Appendix B does not name these states.",
+      "1800 and 2000 are placeholders, not founding years."
+    ],
+    "sourceIds": ["field_museum", "unesco_mow"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "journey": "cities-work-water",
+  "revision": "7c2c15ed1d34da1507153d9b2453c75bd9e8aef897a8087eab0b977790121fe1",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Look at the tablet, then the diagram. Separate an incised sign, a numerical impression and the proposed grain-account reading. List one task an institution might track and one kind of work the record leaves out."
+    },
+    {
+      "index": 1,
+      "narrative": "Find the well, East/South reservoirs and dashed research area. Explain why excavated structures and radar interpretations use different conventions. Ask what evidence would connect a household to access to water."
+    },
+    {
+      "index": 2,
+      "narrative": "Use the landscape diagram and cong photograph to distinguish construction, food production and burial evidence. Then read the reservoir correction. Decide which conclusions concern practical work and which require social interpretation."
+    }
+  ],
+  "conclusion": "Each case connects material work with larger institutions through a different surviving record. Write one supported explanation and one question requiring new evidence. Shared needs do not establish one origin, equal access or a direct connection between these places.",
+  "evidence": {
+    "prompt": "Which explanation best fits the supplied evidence?",
+    "options": [
+      {
+        "text": "Grain accounts and excavated waterworks suggest different ways of coordinating work. Local access needs more evidence.",
+        "supported": true,
+        "feedback": "The grain account and excavated features answer different questions. Identifying who could use the resources requires evidence at the household or neighborhood level."
+      },
+      {
+        "text": "The radar interpretation provides the same ground-level evidence as the excavated Dholavira reservoirs.",
+        "supported": false,
+        "feedback": "The radar team identified potential buried structures and called for archaeological confirmation. The excavated reservoirs were observed directly."
+      },
+      {
+        "text": "Shared techniques of organizing water and labor trace the transmission of writing from Uruk to the other sites.",
+        "supported": false,
+        "feedback": "Similar problems give us a basis for comparison. A claim of movement between the sites needs dated and independently linked evidence."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "Grain and the work of recording",
+    "object": "met-327384",
+    "text": "The museum reads this tablet as a probable grain account. Recording grain could help organize distribution, but missing verbs limit the exact interpretation. This object does not supply a complete list of households or explain every recipient’s circumstances.",
+    "citations": [
+      { "source": "met-327384", "locator": "Description and Artwork Details" }
+    ],
+    "notice": [
+      "Find repeated and different marks.",
+      "Which parts of the explanation depend on interpretation?"
+    ],
+    "claimPrompt": "Explain one practical use for a grain record. Name a question about its recipients that remains unanswered.",
+    "returnPrompt": "Compare this record with a water structure using evidence for each.",
+    "feedback": "A grain account supports an inquiry into organization. A precise reading, recipients’ identities and their experiences still need evidence beyond the surviving marks."
+  }
+}

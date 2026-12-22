@@ -1,0 +1,236 @@
+[
+  {
+    "id": "vijayanagara",
+    "name": "Vijayanagara",
+    "family": "indian",
+    "start": 1336,
+    "end": 1646,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Vijayanagara 1336–1646.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1336,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates Vijayanagara from 1336 to 1646. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1336 to 1646.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "india_1857",
+    "name": "South Asia in 1857–1858",
+    "family": "indian",
+    "start": 1857,
+    "end": 1858,
+    "confidence": "debated",
+    "dateNote": "Appendix B ends the Mughal line at 1857 and starts the British Raj at 1858. It does not name the interval.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "period",
+    "anchor": [
+      {
+        "year": 1857,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B ends the Mughal line at 1857 and starts the British Raj at 1858. It does not name this interval. This row uses those two years. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist years are 1857 and 1858.",
+      "The checklist does not name this interval."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "maratha",
+    "name": "Maratha",
+    "family": "indian",
+    "start": 1674,
+    "end": 1818,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Maratha 1674–1818.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1674,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates the Maratha from 1674 to 1818. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1674 to 1818.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "sikh_empire",
+    "name": "Sikh Empire",
+    "family": "indian",
+    "start": 1799,
+    "end": 1849,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Sikh Empire 1799–1849.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "empire",
+    "anchor": [
+      {
+        "year": 1799,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates the Sikh Empire from 1799 to 1849. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1799 to 1849.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "british_raj",
+    "name": "British Raj",
+    "family": "indian",
+    "start": 1858,
+    "end": 1947,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: British Raj 1858–1947.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1858,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates the British Raj from 1858 to 1947. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1858 to 1947.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "india",
+    "name": "India",
+    "family": "indian",
+    "start": 1947,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: India/Pakistan 1947–. Skeleton ends at 2000.",
+    "importance": 3,
+    "weight": 0.48,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1947,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates India and Pakistan from 1947 with no end. This row is India and stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1947.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "pakistan",
+    "name": "Pakistan",
+    "family": "indian",
+    "start": 1947,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: India/Pakistan 1947–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1947,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates India and Pakistan from 1947 with no end. This row is Pakistan and stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1947.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "bangladesh",
+    "name": "Bangladesh",
+    "family": "indian",
+    "start": 1971,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Bangladesh 1971–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1971,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates Bangladesh from 1971 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1971.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "tibetan_empire",
+    "name": "Tibetan Empire",
+    "family": "indian",
+    "start": 618,
+    "end": 842,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Tibetan Empire c.618–842.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "empire",
+    "anchor": [
+      {
+        "year": 618,
+        "xKey": "indus_india"
+      }
+    ],
+    "summary": "Appendix B dates Tibetan Empire from about 618 to 842. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 618 to 842.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["british_library", "cambridge_histories"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

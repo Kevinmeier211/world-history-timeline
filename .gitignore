@@ -6,7 +6,15 @@ node_modules/
 # Build output
 dist/
 dist-ssr/
+dist-print/
 *.local
+
+# Media pipeline cache and test artifacts
+media-cache/
+test-results/
+playwright-report/
+coverage/
+*.tsbuildinfo
 
 # Logs
 npm-debug.log*
@@ -24,3 +32,12 @@ pnpm-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Reproducible local release artifacts; source and manifests are kept separately.
+public/atlas/exports/
+tmp/
+
+# Private research and reproducible local receipts; never stage with the application.
+output/
+docs/reference/local-only/
+.playwright-cli/

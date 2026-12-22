@@ -1,0 +1,57 @@
+{
+  "journey": "makers-patrons-markets",
+  "revision": "edf3213ec6fd3cf309edb937805c35df682e9fc877d8ab564acda9b08863a10b",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Observe the jar’s fish, plants and repeated decoration. The catalogue supplies its technical identification. Wider accounts distinguish official models, supervision, private production and markets. The 1542 record concerns similar jars; it does not identify this accession’s batch, every worker, a fulfilled order or a particular voyage."
+    },
+    {
+      "index": 1,
+      "narrative": "Keep the decorated tughra separate from the ceramic dish and the separately catalogued 1549 signed lamp. A named decorator identifies one relationship, not every maker. Excavation and technical abstracts add limited material evidence; the mediated 1670s market account concerns another time and source. None supplies one universal recipe or the complete experience of an Ottoman workshop."
+    },
+    {
+      "index": 2,
+      "narrative": "The selected folio is catalogued around 1590–95. Compare its representation with accounts of translation, writing, painting and the House of Books. Project names, teams, copies and attributed preface arguments have distinct dates and evidentiary limits. Courtly sponsorship does not prove equal power among participants, a universal audience or every worker’s identity."
+    }
+  ],
+  "conclusion": "Explain a particular task and the relationship that supported it. Then distinguish what an object shows, what a catalogue identifies and what another record says about commissioning, buying or translation. A named patron, decorator or project does not recover every working life.",
+  "evidence": {
+    "prompt": "Which explanation best fits the supplied photograph of the Ming jar and its source account?",
+    "options": [
+      {
+        "text": "The pattern and documented 1542 order together identify this individual accession as part of that batch.",
+        "supported": false,
+        "feedback": "The 1542 record concerns similar jars. A claim tying this accession to that order requires a documented association."
+      },
+      {
+        "text": "The shared decoration in these objects supports assigning them to one workshop under the same patron.",
+        "supported": false,
+        "feedback": "Decorative comparison can raise a question about workshop practice. Identifying one patron or workshop needs a source tied to the individual objects."
+      },
+      {
+        "text": "The image shows the design. Catalogue and production records help explain material and manufacture.",
+        "supported": true,
+        "feedback": "Photographs support observation of visible features. Identifying techniques and relating objects to wider production call for further records."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A visible pattern, a question about work",
+    "object": "met-42549",
+    "text": "The Met identifies a mid-sixteenth-century Jingdezhen porcelain jar with cobalt under the glaze and coloured enamels above it. Fish, plants and repeated borders can be observed in the photograph. The technical identification uses catalogue research; the image does not name every maker or buyer.",
+    "citations": [
+      {
+        "source": "met-42549",
+        "locator": "Catalogue: date, material and supplied photograph"
+      }
+    ],
+    "notice": [
+      "Find a fish, a plant and a repeated border.",
+      "Point to an arrangement a decorator could have worked on; keep the unseen side unknown."
+    ],
+    "claimPrompt": "Describe a visible pattern. Which other source would help explain who shaped, decorated, ordered or bought the jar?",
+    "returnPrompt": "Return with a new question about one task or working relationship.",
+    "feedback": "The picture shows arrangement. The catalogue identifies materials. Naming workers, buyers or a particular order needs more evidence; a record for similar jars does not identify this batch."
+  }
+}

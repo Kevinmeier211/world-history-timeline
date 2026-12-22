@@ -1,0 +1,57 @@
+{
+  "journey": "objects-work-exchange",
+  "revision": "9122e97a63d20fc7364793a78f372b54c8ef501cbf9a7963a4d7ffc7ebd06bf8",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Read the family inscription, then distinguish it from civic tax rules and public caravan commemoration. A name on this memorial does not supply an occupation or journey."
+    },
+    {
+      "index": 1,
+      "narrative": "Compare a royal coin with the temple-maintenance account. The selected object, earlier commands and surviving records have different dates; a named official is not every worker."
+    },
+    {
+      "index": 2,
+      "narrative": "The excavation photograph shows five coins with different issue dates. Read them with deposit evidence and nearby domestic/craft traces, keeping the earlier port account on its own clock."
+    }
+  ],
+  "conclusion": "Connections become historical explanations through specific practices and evidence: civic regulation, distribution, maintenance, local production and recorded finds. Similar objects or overlapping dates alone do not reconstruct a journey.",
+  "evidence": {
+    "prompt": "What further evidence would best support a claim that this named Palmyrene family financed a particular caravan?",
+    "options": [
+      {
+        "text": "A dated record linking named family members with the financing of that particular caravan.",
+        "supported": true,
+        "feedback": "The claim names particular people and work. A record connecting those people, the investment and a journey addresses each part."
+      },
+      {
+        "text": "A dated description of caravan finance in that city and a monument naming the family.",
+        "supported": false,
+        "feedback": "These two records help reconstruct a setting. Evidence of the family’s role would still need to link its names to that particular caravan."
+      },
+      {
+        "text": "A description of the family’s clothing alongside an inventory of goods traded on the route.",
+        "supported": false,
+        "feedback": "The clothing can show a chosen display. Goods carried on a route can show what was available, while a record of investment would need a link to the family."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "Named people, a separate trade question",
+    "object": "met-322375",
+    "text": "The museum describes a Palmyrene family’s funerary relief with named figures and ancestors in an Aramaic inscription. Naming people on a burial marker does not by itself connect those people with a particular caravan.",
+    "citations": [
+      {
+        "source": "met-322375",
+        "locator": "Description: family inscription and burial marker"
+      }
+    ],
+    "notice": [
+      "Describe how the figures are arranged.",
+      "What does naming people add to the record?"
+    ],
+    "claimPrompt": "What dated evidence would connect these named people with one particular caravan?",
+    "returnPrompt": "Choose another record and ask what work it can establish.",
+    "feedback": "A specific claim needs a record linking the named people with that activity. The family inscription alone supplies no caravan role or route."
+  }
+}

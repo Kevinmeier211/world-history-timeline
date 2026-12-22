@@ -1,0 +1,20 @@
+{
+  "subject": "qin-administration",
+  "revision": "df2626e5ef03452d92983abaa361e2e347026827ea7af33acaebacb89e63722f",
+  "media": [
+    {
+      "id": "qin-records-diagram",
+      "caption": "Modern comparison guide. A measuring device and a written administrative record do different jobs. No ancient inscription, exact object outline or quantitative dataset is reproduced.",
+      "notice": [
+        "Distinguish the objects or messages in the separate panels.",
+        "Name the evidence that would test the proposed practical result."
+      ],
+      "creator": "Chronos / Codex; source-based editorial diagram",
+      "place": "Modern conceptual guide; no facsimile, surveyed plan or travel route",
+      "material": "Original SVG diagram",
+      "representedDate": "Imperial case 221–206 BCE; Liye documents mainly 222–208 BCE.",
+      "relevance": "Connects the historical task with its surviving evidence and a specific limit.",
+      "printWidthMm": 145
+    }
+  ]
+}

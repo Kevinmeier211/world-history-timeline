@@ -1,0 +1,58 @@
+{
+  "journey": "skills-records-protection",
+  "revision": "4bf34fe5fc2f11f7a777d5691ebbd993b494e04ff127dd7f625ef966f4edad6f",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "The 1833 Act’s selected clauses define powers and covered categories. The 1836 extract reports an inspector questioning boys, examining a time book and intending punishment. Ask what the selected record establishes and what would require evidence of what happened afterward. The extract does not supply every age, break, book finding or completed penalty, and a reported benefit elsewhere is not a census of all workplaces."
+    },
+    {
+      "index": 1,
+      "narrative": "Observe the print’s rows of people, equipment and roof supports as an artistic arrangement. Its NDL catalogue attribution is bracketed [1872]; the modern reproduction has another, unknown date. Separate sources explain women learning filament handling and teaching elsewhere, alongside regional farming, schooling and later cold storage. Neither the orderly picture nor technical learning establishes everyone’s working conditions. The 1911 law and its 1916 implementation are later, separate evidence."
+    },
+    {
+      "index": 2,
+      "narrative": "The case remains the particular photograph and caption dated 3 December 1908. Looking supports observations; the caption supplies Hine’s disputed workplace account. A later federal law and the Bureau’s report concern different dates and a defined administrative scope. They do not identify this child’s age, prove every mill complied or establish that this single photograph caused legislation. Ask which further record could test a particular claim."
+    }
+  ],
+  "conclusion": "Explain a practical task with a particular source, then name the evidence needed to assess a worker’s protection. Training, an artistic arrangement, an investigative action and a legal rule answer related questions without becoming the same kind of proof. Preserve the people, places, dates and access limits of each record.",
+  "evidence": {
+    "prompt": "Which conclusion distinguishes the supplied records carefully?",
+    "options": [
+      {
+        "text": "The orderly work in the Tomioka print establishes the daily hours and choices of the workers it depicts.",
+        "supported": false,
+        "feedback": "The artist shows a working arrangement. Hours, limits on movement and other employment conditions require records tied to those claims."
+      },
+      {
+        "text": "The Hine photograph and the date of a later report show that the photograph caused the legal change.",
+        "supported": false,
+        "feedback": "These objects have distinct dates. Causation would require evidence about who saw the image and how it shaped the decisions under study."
+      },
+      {
+        "text": "A training record can document skills and an inspection can document action. Protection needs evidence of outcomes.",
+        "supported": true,
+        "feedback": "Teaching sources, photographs, inspection records and later reports have distinct scopes. Claims about protection need evidence of circumstances and enforcement."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A drawing of work is one kind of record",
+    "object": "tomioka-reeling-print",
+    "text": "This woodblock print arranges workers and equipment; it is not a photograph. NDL catalogues it as [1872]. A separate account describes learned silk reeling. The image does not establish hours or freedom.",
+    "citations": [
+      {
+        "source": "tomioka-ndl-print",
+        "locator": "Selected composition; NDL catalogue attribution"
+      },
+      {
+        "source": "tomioka-instructors-2022",
+        "locator": "Exposed Introduction: learning reeling operations"
+      }
+    ],
+    "notice": ["Find the two rows, the passage and a repeated roof support."],
+    "claimPrompt": "Describe one pattern. What other source could explain a worker’s hours or choices?",
+    "returnPrompt": "Return with one source you would seek to investigate that question.",
+    "feedback": "Rows and roof supports are visible. Working hours and freedom need other evidence. Separate records supply the print’s date and account of learning."
+  }
+}

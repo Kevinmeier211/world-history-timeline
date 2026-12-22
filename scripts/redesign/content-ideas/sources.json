@@ -1,0 +1,731 @@
+[
+  {
+    "id": "agora-i3967",
+    "title": "Marble kleroterion, Ancient Agora inventory I 3967",
+    "institution": "American School of Classical Studies at Athens (Agora Excavations)",
+    "url": "https://agathe.gr/id/agora/object/i%203967",
+    "type": "archaeology",
+    "published": "3rd century BCE",
+    "accessed": "2026-11-29",
+    "scope": "Excavation database record for Pentelic marble allotment machine found near the Metroon; excavation photography subject to Greek cultural-property permissions."
+  },
+  {
+    "id": "aristotle-athpol",
+    "title": "Athenian Constitution (Athenaion Politeia), §§42–44",
+    "institution": "Humanitext Reader",
+    "author": "Aristotle (school of)",
+    "url": "https://reader.humanitext.ai/en/read/urn%3Acts%3AgreekLit%3Atlg0086.tlg003.humanitext-grc1%3A42",
+    "type": "primary",
+    "published": "Late 4th century BCE",
+    "accessed": "2026-11-29",
+    "scope": "Primary Greek text and English translation describing citizen deme registration, Council, Assembly, and selection by lot."
+  },
+  {
+    "id": "aristotle-politics-3-11",
+    "title": "Politics, Book III, Chapter 11 (1281a40–b10)",
+    "institution": "MIT Internet Classics Archive",
+    "author": "Aristotle",
+    "url": "https://classics.mit.edu/Aristotle/politics.3.three.html",
+    "type": "primary",
+    "published": "4th century BCE",
+    "accessed": "2026-11-29",
+    "scope": "English translation of Aristotle's discussion of collective judgment by 'the many' and its limits."
+  },
+  {
+    "id": "plato-republic-8",
+    "title": "The Republic, Book VIII",
+    "institution": "Wikisource",
+    "author": "Plato",
+    "url": "https://en.wikisource.org/wiki/The_Republic_of_Plato/Book_8",
+    "type": "primary",
+    "published": "c. 375 BCE",
+    "accessed": "2026-11-29",
+    "scope": "Classical elite critique of democracy's equality and liberty as sources of instability and tyranny."
+  },
+  {
+    "id": "bl-magna-carta-1215",
+    "title": "Magna Carta, 15 June 1215 (Cotton MS Augustus II 106)",
+    "institution": "British Library",
+    "url": "https://searcharchives.bl.uk/catalog/040-001102110",
+    "type": "archive",
+    "published": "1215",
+    "accessed": "2026-11-29",
+    "scope": "Catalogue record for one of the four surviving 1215 contemporary engrossments; digital image rights separate from physical parchment."
+  },
+  {
+    "id": "tna-magna-carta-text",
+    "title": "Magna Carta (1215) English Translation, Clause 61",
+    "institution": "The National Archives (UK)",
+    "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/british-library-magna-carta-1215-runnymede/",
+    "type": "primary",
+    "published": "1215",
+    "accessed": "2026-11-29",
+    "scope": "Translation of the 1215 Runnymede charter including the security clause (clause 61) establishing twenty-five baronial enforcers."
+  },
+  {
+    "id": "uol-magna-carta-context",
+    "title": "Magna Carta 1215: its social and political context",
+    "institution": "University of London Press",
+    "url": "https://read.uolpress.co.uk/read/magna-carta/section/04a1a094-dabc-46d1-8d9e-068891c5d896",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Modern historical scholarship documenting the baronial scope and social exclusions of the 1215 charter."
+  },
+  {
+    "id": "bl-innocent-annulment",
+    "title": "Shameful and Demeaning: The Annulment of Magna Carta (24 August 1215)",
+    "institution": "British Library",
+    "url": "https://www.bl.uk/stories/blogs/posts/shameful-and-demeaning-the-annulment-of-magna-carta",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Account of Pope Innocent III's papal bull annulling Magna Carta as coercive and illegal."
+  },
+  {
+    "id": "ecodices-marsilius-ms28",
+    "title": "Marsilius of Padua, Defensor pacis (Couvent des Cordeliers, Ms. 28)",
+    "institution": "e-codices — Virtual Manuscript Library of Switzerland",
+    "author": "Marsilius of Padua",
+    "url": "https://www.e-codices.ch/en/list/one/fcc/0028",
+    "type": "archive",
+    "published": "c. 1400 (copied from 1324 text)",
+    "accessed": "2026-11-29",
+    "scope": "Manuscript overview and digitization record (CC BY-NC digital images, commercial reuse requires library permission)."
+  },
+  {
+    "id": "fordham-marsilius-i12",
+    "title": "Defensor Pacis, Discourse I, Chapter 12 (§§3–4)",
+    "institution": "Fordham University Internet Medieval Sourcebook",
+    "author": "Marsilius of Padua",
+    "url": "https://sourcebooks.web.fordham.edu/source/marsiglio4.asp",
+    "type": "primary",
+    "published": "24 June 1324",
+    "accessed": "2026-11-29",
+    "scope": "Excerpt in which Marsilius cites Aristotle to define the human legislator as the citizen body or its prevailing part, while excluding children, slaves, foreigners, and women."
+  },
+  {
+    "id": "sep-marsilius",
+    "title": "Marsilius of Padua",
+    "institution": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/marsilius-padua/",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Scholarly overview of Defensor pacis completion date (24 June 1324), Marsilius's transformation of Aristotle, and Pope John XXII's 1327 condemnation."
+  },
+  {
+    "id": "putney-ms65-text",
+    "title": "The Putney Debates, The General Council of Officers (28–29 October 1647, Worcester College MS 65)",
+    "institution": "Online Library of Liberty / David M. Hart transcription",
+    "author": "William Clarke (transcriber, 1662)",
+    "url": "https://davidmhart.com/liberty/Books/1647-PutneyDebates/Officers_PutneyDebates-T111-ebook.html",
+    "type": "primary",
+    "published": "Debated Oct 1647; fair copy 1662",
+    "accessed": "2026-11-29",
+    "scope": "Transcription of the franchise debate between Thomas Rainborough, Henry Ireton, and Maximilian Petty from Worcester College MS 65, ff. 34v–35r."
+  },
+  {
+    "id": "erara-rousseau-1762",
+    "title": "Du contract social, ou, Principes du droit politique (1762 first edition, Df 92)",
+    "institution": "Bibliothèque de Genève / e-rara",
+    "author": "Jean-Jacques Rousseau",
+    "url": "https://www.e-rara.ch/gep_r/rousseau/content/titleinfo/2089949",
+    "type": "archive",
+    "published": "1762",
+    "accessed": "2026-11-29",
+    "scope": "First edition printed in Amsterdam by Marc Michel Rey; digitized under Public Domain Mark on e-rara."
+  },
+  {
+    "id": "locke-second-treatise",
+    "title": "Second Treatise of Government (§§95–99)",
+    "institution": "Natural Law, Natural Rights, and American Constitutionalism",
+    "author": "John Locke",
+    "url": "https://www.nlnrac.org/earlymodern/locke/documents/second-treatise.html",
+    "type": "primary",
+    "published": "1689/1690",
+    "accessed": "2026-11-29",
+    "scope": "Text of Locke's argument that consent forms political society and authorizes majority decisions."
+  },
+  {
+    "id": "rousseau-social-contract-iii15",
+    "title": "Du contrat social, Livre III, Chapitre 15 (1762 edition)",
+    "institution": "Wikisource",
+    "author": "Jean-Jacques Rousseau",
+    "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_III/Chapitre_15",
+    "type": "primary",
+    "published": "1762",
+    "accessed": "2026-11-29",
+    "scope": "Rousseau's argument that legislative sovereignty cannot be represented."
+  },
+  {
+    "id": "loc-federalist-10",
+    "title": "The Federalist Papers: No. 10 (23 November 1787)",
+    "institution": "Library of Congress",
+    "author": "James Madison",
+    "url": "https://guides.loc.gov/federalist-papers/text-1-10",
+    "type": "primary",
+    "published": "23 November 1787",
+    "accessed": "2026-11-29",
+    "scope": "Madison's distinction between a 'pure democracy' and a representative republic designed to control faction."
+  },
+  {
+    "id": "brutus-no-1",
+    "title": "Brutus No. 1 (18 October 1787)",
+    "institution": "University of Chicago Press (The Founders' Constitution)",
+    "author": "Brutus (Anti-Federalist)",
+    "url": "https://press-pubs.uchicago.edu/founders/documents/v1ch4s14.html",
+    "type": "primary",
+    "published": "18 October 1787",
+    "accessed": "2026-11-29",
+    "scope": "Anti-Federalist critique arguing that an extended republic distances representatives from citizens and magnifies elite power."
+  },
+  {
+    "id": "oup-reimagining-democracy",
+    "title": "Re-imagining Democracy in the Age of Revolutions: America, France, Britain, Ireland 1750–1850",
+    "institution": "Oxford University Press",
+    "url": "https://academic.oup.com/book/35372",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Comparative scholarship tracing the shifting, contested, and often negative 18th-century usage of the word 'democracy.'"
+  },
+  {
+    "id": "onondaga-clan-mothers",
+    "title": "Clan Mothers — Government of the Onondaga Nation",
+    "institution": "Onondaga Nation",
+    "url": "https://www.onondaganation.org/government/clan-mothers/",
+    "type": "primary",
+    "accessed": "2026-11-29",
+    "scope": "The Onondaga Nation's own institutional explanation of Clan Mother authority to select, counsel, warn, and remove Hoyane (chiefs)."
+  },
+  {
+    "id": "onondaga-hiawatha-belt",
+    "title": "Hiawatha Belt — Wampum & Living Records",
+    "institution": "Onondaga Nation",
+    "url": "https://www.onondaganation.org/culture/wampum/hiawatha-belt/",
+    "type": "primary",
+    "accessed": "2026-11-29",
+    "scope": "Onondaga Nation account of the Hiawatha Belt as a living record returned to Onondaga in 1989; cultural patrimony subject to Nation protocols."
+  },
+  {
+    "id": "wmq-1996-forum",
+    "title": "Indians and Others in Early America (Forum on Haudenosaunee Influence)",
+    "institution": "William and Mary Quarterly (Vol. 53, No. 3)",
+    "url": "https://www.jstor.org/stable/i348506",
+    "type": "scholarship",
+    "published": "July 1996",
+    "accessed": "2026-11-29",
+    "scope": "Peer-reviewed historiographical forum staging competing arguments over direct Haudenosaunee influence on the 1787 U.S. Constitution."
+  },
+  {
+    "id": "elysee-ddhc-1789",
+    "title": "La Déclaration des droits de l'homme et du citoyen (Article 6, 20–26 August 1789)",
+    "institution": "Présidence de la République (Élysée)",
+    "url": "https://www.elysee.fr/la-presidence/la-declaration-des-droits-de-l-homme-et-du-citoyen",
+    "type": "primary",
+    "published": "August 1789",
+    "accessed": "2026-11-29",
+    "scope": "Official transcription of the 1789 Declaration, Article 6 on law as expression of the general will."
+  },
+  {
+    "id": "an-ddhc-minute",
+    "title": "1789, construire un nouvel ordre politique (Archives nationales AE/II/1129)",
+    "institution": "Archives nationales de France",
+    "url": "https://www.archives-nationales.culture.gouv.fr/ateliers-pedagogiques/1789-construire-un-nouvel-ordre-politique",
+    "type": "archive",
+    "published": "1789",
+    "accessed": "2026-11-29",
+    "scope": "Archival teaching record identifying AE/II/1129 as the original-minute tradition (distinct from UNESCO-listed collation AE II 2982); digital image © Archives nationales."
+  },
+  {
+    "id": "an-degouges-1791",
+    "title": "Déclaration des droits de la femme et de la citoyenne (Article VI, September 1791)",
+    "institution": "Assemblée nationale de France",
+    "author": "Olympe de Gouges",
+    "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/declaration-des-droits-de-la-femme-et-de-la-citoyenne-olympe-de-gouges",
+    "type": "primary",
+    "published": "September 1791",
+    "accessed": "2026-11-29",
+    "scope": "Official transcription and historical context for Olympe de Gouges's 1791 counter-declaration."
+  },
+  {
+    "id": "bnf-degouges-pamphlet",
+    "title": "Les droits de la femme. A la Reine (Paris, 1791, FRBNF36057180)",
+    "institution": "Bibliothèque nationale de France (Gallica)",
+    "author": "Olympe de Gouges",
+    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k64848397",
+    "type": "archive",
+    "published": "1791",
+    "accessed": "2026-11-29",
+    "scope": "Digitized 24-page 1791 pamphlet; underlying text public domain, digital file governed by Gallica reuse conditions (not CC0)."
+  },
+  {
+    "id": "an-suffrage-1791",
+    "title": "La Constitution de 1791 met en place un suffrage censitaire indirect",
+    "institution": "Assemblée nationale de France",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1788-1848-les-premieres-reflexions-autour-du-suffrage/la-constitution-de-1791-met-en-place-un-suffrage-censitaire-indirect",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Institutional historical summary of active vs. passive citizenship rules (age, sex, domicile, service, and direct-tax thresholds) under the 1791 Constitution."
+  },
+  {
+    "id": "haiti-const-1801",
+    "title": "Constitution de la colonie française de Saint-Domingue (1801, Arts. 1, 3–4, 14–17)",
+    "institution": "Haiti-Référence",
+    "url": "https://www.haiti-reference.info/pages/plan/histoire-et-societe/documents-historiques/constitutions/1801-texte/",
+    "type": "primary",
+    "published": "1801",
+    "accessed": "2026-11-29",
+    "scope": "Full French transcription documenting permanent abolition of servitude (Art. 3) alongside agricultural labor restrictions (Arts. 14–17)."
+  },
+  {
+    "id": "loc-haiti-1801-litho",
+    "title": "Lithograph '1er. Juillet 1801…' (Toussaint Louverture proclaiming the 1801 Constitution, LCCN 2004669332)",
+    "institution": "Library of Congress",
+    "url": "https://www.loc.gov/resource/ppmsca.31021/",
+    "type": "archive",
+    "published": "19th century (representing 1 July 1801)",
+    "accessed": "2026-11-29",
+    "scope": "LOC Prints & Photographs record LC-DIG-ppmsca-31021; rights advisory 'No known restrictions on publication' (distinct from CC0)."
+  },
+  {
+    "id": "bnf-haiti-1805",
+    "title": "Constitution d'Haïti (20 May 1805, Preliminary Declaration Arts. 1–2, 12–13)",
+    "institution": "Bibliothèque nationale de France (Gallica bpt6k316887c)",
+    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k316887c",
+    "type": "archive",
+    "published": "20 May 1805",
+    "accessed": "2026-11-29",
+    "scope": "Digitized 1805 Haitian Constitution establishing sovereignty and permanent abolition alongside exclusionary foreign-property rules; physical shelfmark unresolved."
+  },
+  {
+    "id": "spencer-lamartiniere",
+    "title": "Marie-Jeanne Lamartinière (Haitian Revolution, 1802)",
+    "institution": "Spencer Museum of Art",
+    "url": "https://spencerart.ku.edu/art/collections-online/object/58504",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Contextual note on Marie-Jeanne Lamartinière as a named woman soldier at Crête-à-Pierrot (1802); notes later portraits are retrospective."
+  },
+  {
+    "id": "anz-suffrage-petition",
+    "title": "The 1893 Women's Suffrage Petition (Archives New Zealand LE1 1893/7a / AEBE 25903 LE1)",
+    "institution": "Archives New Zealand",
+    "url": "https://www.archives.govt.nz/discover-our-stories/womens-suffrage-petition",
+    "type": "archive",
+    "published": "1893",
+    "accessed": "2026-11-29",
+    "scope": "Archival overview of the surviving 1893 petition held at He Tohu; digitized archival material licensed CC BY 2.0 unless otherwise stated."
+  },
+  {
+    "id": "nzh-mary-bevan",
+    "title": "Mary Bevan (Mere Ruiha Hakaraia), Sheet 304 — 1893 Suffrage Petition",
+    "institution": "NZHistory / National Library of New Zealand (R24946368)",
+    "url": "https://nzhistory.govt.nz/suffragist/mary-bevan",
+    "type": "archive",
+    "published": "1893",
+    "accessed": "2026-11-29",
+    "scope": "Biographical and petition-sheet record for Ngāti Raukawa signatory Mere Ruiha Hakaraia (Mary Bevan) of Ōtaki."
+  },
+  {
+    "id": "nzh-women-vote-1893",
+    "title": "Women vote in first general election & Māori seats (November–December 1893)",
+    "institution": "NZHistory (Ministry for Culture and Heritage)",
+    "url": "https://nzhistory.govt.nz/page/women-vote-first-general-election",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Enrollment and turnout figures (109,461 enrolled; 90,290 voted in general seats; estimated ~4,000 Māori women in Māori electorates lacking individual rolls)."
+  },
+  {
+    "id": "india-ambedkar-1949",
+    "title": "Constituent Assembly Debates, 25 November 1949 (§§11.165.325, 11.165.329–330)",
+    "institution": "Constitution of India (CLPR Archive)",
+    "author": "B. R. Ambedkar",
+    "url": "https://www.constitutionofindia.net/debates/25-nov-1949/",
+    "type": "primary",
+    "published": "25 November 1949",
+    "accessed": "2026-11-29",
+    "scope": "Ambedkar's closing address warning of India's 'life of contradictions' between 'one man one vote' and social/economic inequality."
+  },
+  {
+    "id": "eci-first-election-1951",
+    "title": "Report on the First General Elections in India 1951–52, Volume I (General)",
+    "institution": "Election Commission of India",
+    "url": "https://www.eci.gov.in/eci-publication/",
+    "type": "archive",
+    "published": "1955",
+    "accessed": "2026-11-29",
+    "scope": "Official election report recording 173,212,343 electors, deletion of relational female entries, and early polling in Kinnaur (Shyam Saran Negi)."
+  },
+  {
+    "id": "sa-const-1996-s19",
+    "title": "Constitution of the Republic of South Africa, 1996 — Chapter 2, Section 19 (Political rights)",
+    "institution": "South African Government",
+    "url": "https://www.gov.za/documents/constitution/chapter-2-bill-rights",
+    "type": "primary",
+    "published": "Certified 4 December 1996; in force 4 February 1997",
+    "accessed": "2026-11-29",
+    "scope": "Official text of Section 19(2)–(3) guaranteeing free, fair, regular elections, secret voting, and standing for office for adult citizens."
+  },
+  {
+    "id": "nts-sa-ballot-1994",
+    "title": "South African Voting Ballot, 1994 (NTS/02/25/BRN/05/01/352)",
+    "institution": "National Trust for Scotland (paired with SAHA AL2446_0686)",
+    "url": "https://www.nts.org.uk/collections/object/object-110006314",
+    "type": "archive",
+    "published": "April 1994",
+    "accessed": "2026-11-29",
+    "scope": "Surviving 1994 ballot artifact; no item-level CC0/PD declaration located—image clearance unresolved."
+  },
+  {
+    "id": "omalley-sa-1994",
+    "title": "The 1994 Elections — Administrative Record and Returns",
+    "institution": "Nelson Mandela Foundation (O'Malley Archives)",
+    "url": "https://omalley.nelsonmandela.org/index.php/site/q/03lv02039/04lv02128/05lv02130.htm",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Records improvised administration without a final national voters' roll, temporary IDs, and roughly 19.7 million ballots cast (19,533,498 valid National Assembly votes)."
+  },
+  {
+    "id": "latimes-sa-1994-voters",
+    "title": "Voters, Including Bomb Victim, Relish Making Mark on History (27 April 1994)",
+    "institution": "Los Angeles Times",
+    "url": "https://www.latimes.com/archives/la-xpm-1994-04-27-mn-50945-story.html",
+    "type": "primary",
+    "published": "27 April 1994",
+    "accessed": "2026-11-29",
+    "scope": "Contemporary election-day reporting naming first-time voters Dorah Kubela (69, Soweto), Francina Malatye (49), and Zibani Dube (19, voting from a hospital bed)."
+  },
+  {
+    "id": "nyam-edwin-smith",
+    "title": "Edwin Smith Surgical Papyrus (c. 1600 BCE, Dynasties 16–17)",
+    "institution": "New York Academy of Medicine (NYAM) Library",
+    "url": "https://nyam.org/library-resources/library-collections/edwin-smith-surgical-papyrus/",
+    "type": "archive",
+    "published": "c. 1600 BCE copy",
+    "accessed": "2026-11-29",
+    "scope": "Collection record for the Edwin Smith Surgical Papyrus; NYAM scans are © 2016 NYAM (permission required)."
+  },
+  {
+    "id": "breasted-edwin-smith-1930",
+    "title": "The Edwin Smith Surgical Papyrus (2 vols., facsimile plates and translation)",
+    "institution": "University of Chicago Press / HathiTrust (001575902)",
+    "author": "James Henry Breasted",
+    "url": "https://catalog.hathitrust.org/Record/001575902",
+    "type": "primary",
+    "published": "1930",
+    "accessed": "2026-11-29",
+    "scope": "Facsimile and translation of Case 6 (Gloss B) describing the brain's surface as 'corrugations which form in molten copper'; notes translation debate over 'ais.'"
+  },
+  {
+    "id": "bnf-aristotle-grec1853",
+    "title": "Aristotle, De partibus animalium (BnF Grec 1853, 10th century Byzantine codex)",
+    "institution": "Bibliothèque nationale de France (Gallica)",
+    "author": "Aristotle",
+    "url": "https://gallica.bnf.fr/ark:/12148/btv1b84192492",
+    "type": "archive",
+    "published": "10th century CE copy of 4th c. BCE treatise",
+    "accessed": "2026-11-29",
+    "scope": "10th-century parchment manuscript (453 folios); Gallica noncommercial reuse terms apply."
+  },
+  {
+    "id": "hippocrates-sacred-disease",
+    "title": "On the Sacred Disease (c. 400 BCE, trans. Francis Adams, 1849, public domain)",
+    "institution": "Internet Classics / Public Domain Edition",
+    "author": "Hippocratic Corpus",
+    "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+    "type": "primary",
+    "published": "c. 400 BCE (1849 Adams translation)",
+    "accessed": "2026-11-29",
+    "scope": "Public-domain worldwide translation of Ch. XVII (Littré ch. 14) placing joys, sorrows, and thought in the brain."
+  },
+  {
+    "id": "aristotle-animals-pd",
+    "title": "History of Animals (trans. D'Arcy Thompson, 1910) & Parts of Animals (trans. William Ogle, 1882)",
+    "institution": "Public Domain Translations / MIT Classics",
+    "author": "Aristotle",
+    "url": "https://classics.mit.edu/Aristotle/parts_anim.html",
+    "type": "primary",
+    "published": "4th century BCE",
+    "accessed": "2026-11-29",
+    "scope": "Aristotle's observational arguments for the heart (embryo heartbeat, coolness/insensitivity of brain, vascular center)."
+  },
+  {
+    "id": "galen-php-kuhn",
+    "title": "On the Doctrines of Hippocrates and Plato (PHP, Books II–III; Kühn Vol. V, 1821–1833)",
+    "institution": "Public Domain Edition (Kühn)",
+    "author": "Galen of Pergamon",
+    "url": "https://www.nlm.nih.gov/hmd/arabic/E8.html",
+    "type": "primary",
+    "published": "Late 2nd century CE",
+    "accessed": "2026-11-29",
+    "scope": "Galen's anatomical refutation of Stoic cardiocentrism and recurrent laryngeal nerve demonstrations."
+  },
+  {
+    "id": "green-ventricular-2003",
+    "title": "Where did the ventricular localization of mental faculties come from?",
+    "institution": "Journal of the History of the Behavioral Sciences 39(2): 131–142",
+    "author": "Christopher D. Green",
+    "url": "https://onlinelibrary.wiley.com/journal/15206696",
+    "type": "scholarship",
+    "published": "2003",
+    "accessed": "2026-11-29",
+    "scope": "Demonstrates Galen placed mental faculties in the brain substance (ventricles held pneuma); assigning separate faculties to ventricles began with Posidonius and Nemesius (c. 390–400 CE)."
+  },
+  {
+    "id": "nlm-avicenna-msa53",
+    "title": "Ibn Sīnā, al-Qānūn fī al-ṭibb (Canon of Medicine, NLM MS A 53, early 15th c. Timurid copy)",
+    "institution": "U.S. National Library of Medicine",
+    "author": "Ibn Sīnā (Avicenna)",
+    "url": "http://resource.nlm.nih.gov/9403778",
+    "type": "archive",
+    "published": "Early 15th century copy of early 11th c. text",
+    "accessed": "2026-11-29",
+    "scope": "492-leaf manuscript; NLM believes item to be in the public domain (Public Domain Mark 1.0)."
+  },
+  {
+    "id": "sep-islamic-psych",
+    "title": "Arabic and Islamic Psychology and Philosophy of Mind",
+    "institution": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/arabic-islamic-mind/",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Documents Avicenna's five internal senses and Floating Man in al-Shifāʾ (Kitāb al-Nafs, I.1 & V.7), his heart-brain synthesis, and Averroes's critique."
+  },
+  {
+    "id": "nlm-vesalius-1543",
+    "title": "De humani corporis fabrica libri septem (Basel: Oporinus, 1543, NLM 2295005R)",
+    "institution": "U.S. National Library of Medicine",
+    "author": "Andreas Vesalius",
+    "url": "http://resource.nlm.nih.gov/2295005R",
+    "type": "archive",
+    "published": "1543",
+    "accessed": "2026-11-29",
+    "scope": "Original 1543 printing (WZ 240 V575dh 1543 OVR); NLM believes item to be in the public domain."
+  },
+  {
+    "id": "lanska-vesalius-2022",
+    "title": "Vesalius and the rete mirabile (Journal of the History of the Neurosciences 31(2–3))",
+    "institution": "Journal of the History of the Neurosciences",
+    "author": "Douglas J. Lanska",
+    "url": "https://www.tandfonline.com/journals/njhn20",
+    "type": "scholarship",
+    "published": "2022",
+    "accessed": "2026-11-29",
+    "scope": "Documents Vesalius's 1538 error, his 1543 reversal denying the human rete mirabile, and Jacobus Sylvius's 1551 Galenist attack."
+  },
+  {
+    "id": "wellcome-willis-1664",
+    "title": "Cerebri anatome: cui accessit nervorum descriptio et usus (London, 1664, Wellcome EPB/B/54960)",
+    "institution": "Wellcome Collection",
+    "author": "Thomas Willis (plates by Christopher Wren; 1681 English trans. Samuel Pordage)",
+    "url": "https://wellcomecollection.org/works/kv8rzxwe",
+    "type": "archive",
+    "published": "1664 (English translation 1681)",
+    "accessed": "2026-11-29",
+    "scope": "Public Domain Mark digitization; documents Wren's base-of-brain plate, Richard Lower's dissections, and Greek νευρολογία (1664, p. 229) rendered 'Neurology' (1681)."
+  },
+  {
+    "id": "broca-1861-paper",
+    "title": "Remarques sur le siége de la faculté du langage articulé (Bull. Soc. Anat. 36: 330–357, August 1861)",
+    "institution": "Société anatomique de Paris / Sorbonne Université reserves",
+    "author": "Paul Broca",
+    "url": "https://www.sorbonne-universite.fr/sites/default/files/media/2020-09/z%20-%20collection%20pathologies%20dupuytren%20-%20depliant%20A4%20-%20E%20-%20BD.pdf",
+    "type": "primary",
+    "published": "August 1861",
+    "accessed": "2026-11-29",
+    "scope": "Primary publication on Louis Victor Leborgne (died 17 April 1861); specimen now in Sorbonne Université reserves (Musée Dupuytren closed 2016)."
+  },
+  {
+    "id": "cajal-nobel-1906",
+    "title": "The Structure and Connexions of Neurons (Nobel Lecture, 12 December 1906)",
+    "institution": "Nobel Foundation",
+    "author": "Santiago Ramón y Cajal",
+    "url": "https://www.nobelprize.org/uploads/2018/06/cajal-lecture.pdf",
+    "type": "primary",
+    "published": "12 December 1906",
+    "accessed": "2026-11-29",
+    "scope": "Cajal's Nobel lecture defending the Neuron Doctrine the day after Camillo Golgi defended reticular theory."
+  },
+  {
+    "id": "harvard-1968-jama",
+    "title": "A Definition of Irreversible Coma (Ad Hoc Committee of the Harvard Medical School, JAMA 205(6): 337–340)",
+    "institution": "Journal of the American Medical Association (AMA copyright through 2063 — cite & brief quote only)",
+    "author": "Henry K. Beecher (chair) et al.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5694976/",
+    "type": "primary",
+    "published": "5 August 1968",
+    "accessed": "2026-11-29",
+    "scope": "Landmark 1968 clinical report defining irreversible coma as a new criterion of death (absent tendon reflexes, 24h repeat, flat EEG confirmatory)."
+  },
+  {
+    "id": "presidents-comm-1981",
+    "title": "Defining Death: A Report on the Medical, Legal and Ethical Issues in the Determination of Death (July 1981)",
+    "institution": "President's Commission / U.S. Government Printing Office (Internet Archive / HathiTrust)",
+    "url": "https://archive.org/details/definingdeathrep00unit",
+    "type": "primary",
+    "published": "July 1981",
+    "accessed": "2026-11-29",
+    "scope": "U.S. federal public-domain work (17 U.S.C. § 105) endorsing the Uniform Determination of Death Act (UDDA) whole-brain legal standard."
+  },
+  {
+    "id": "aan-1995-parameter",
+    "title": "Practice Parameters for Determining Brain Death in Adults (Summary Statement, Neurology 45(5): 1012–1014)",
+    "institution": "American Academy of Neurology",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7746374/",
+    "type": "primary",
+    "published": "May 1995",
+    "accessed": "2026-11-29",
+    "scope": "1995 clinical standard establishing coma, absent brainstem reflexes, and apnea (formal PaCO2 threshold), with spinal reflexes compatible and EEG optional."
+  },
+  {
+    "id": "jonas-1974-critique",
+    "title": "Against the Stream: Comments on the Definition and Redefinition of Death (Philosophical Essays, pp. 132–140)",
+    "institution": "Prentice-Hall",
+    "author": "Hans Jonas",
+    "url": "https://archive.org/details/definingdeathrep00unit",
+    "type": "scholarship",
+    "published": "1974",
+    "accessed": "2026-11-29",
+    "scope": "Philosophical critique questioning sharp boundaries between life and death and raising concerns about organ-procurement motives."
+  },
+  {
+    "id": "bm-32312-diary",
+    "title": "Babylonian Astronomical Diary BM 32312 (W_1876-1117-2041, 652/651 BCE; Sachs & Hunger 1988, Vol. 1, pp. 42–46)",
+    "institution": "The British Museum, London",
+    "url": "https://www.britishmuseum.org/collection/object/W_1876-1117-2041",
+    "type": "archaeology",
+    "published": "652/651 BCE (published 1974 / 1988)",
+    "accessed": "2026-11-29",
+    "scope": "Oldest datable surviving Babylonian astronomical diary; photography © Trustees of the British Museum (CC BY-NC-SA 4.0, not CC0)."
+  },
+  {
+    "id": "pmc-babylon-aurora",
+    "title": "Earliest datable records of aurora-like phenomena in the astronomical diaries from Babylonia",
+    "institution": "PubMed Central (PMC5127895)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5127895/",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Analysis of BM 32312 Col. iv 20' ('very red rainbow' in the east) among the earliest datable aurora-like observations."
+  },
+  {
+    "id": "upenn-nyaya-612",
+    "title": "Gaṅgeśa, Tattvacintāmaṇi pratyakṣakhaṇḍa (Ms. Coll. 390 Item 612, 18th–19th c. copy)",
+    "institution": "University of Pennsylvania, Kislak Center (OPenn)",
+    "author": "Gaṅgeśa",
+    "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item612.html",
+    "type": "archive",
+    "published": "18th–19th c. copy of 13th c. treatise",
+    "accessed": "2026-11-29",
+    "scope": "5-leaf Sanskrit manuscript with red-ink highlights and yellow-masked scribal edits; Public Domain Mark 1.0 (metadata CC-BY-4.0)."
+  },
+  {
+    "id": "nyayasutra-logic",
+    "title": "Nyāyasūtra (1.1.3, 1.1.32, 1.2.6) & Classical Indian Epistemology (Nyāya–Buddhist Pramāṇa Debates)",
+    "institution": "OPenn / Classical Indological Editions",
+    "author": "Gautama Akṣapāda, Vātsyāyana & Dharmakīrti",
+    "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item612.html",
+    "type": "primary",
+    "published": "c. 100–200 CE (and subsequent commentaries)",
+    "accessed": "2026-11-29",
+    "scope": "Four pramāṇas (1.1.3), five-step perception-anchored proof (1.1.32), fallacy taxonomy (1.2.6), and documented debate with Dignāga and Dharmakīrti (Pramāṇavārttika 3.29)."
+  },
+  {
+    "id": "mcgill-opticae-1572",
+    "title": "Opticae thesaurus: Alhazeni Arabis libri septem, nunc primùm editi (Basel, 1572, folio H153o 1572)",
+    "institution": "McGill University Libraries, Osler Library (Internet Archive)",
+    "author": "Ibn al-Haytham (Alhazen), ed. Friedrich Risner",
+    "url": "https://archive.org/details/McGillLibrary-osl_opticae-thesaurus_folioH153o1572-22043",
+    "type": "archive",
+    "published": "August 1572 (from c. 1011–1021 Cairo Arabic original; MS Fatih 3212 copied 1083–84)",
+    "accessed": "2026-11-29",
+    "scope": "Public-domain 1572 Latin folio pairing with Süleymaniye MS Fatih 3212; notes Sabra's 1967 correction reattributing De crepusculis to Ibn Muʿādh."
+  },
+  {
+    "id": "brill-bayt-al-hikma",
+    "title": "Bayt al-Ḥikma (Encyclopaedia of Islam, THREE)",
+    "institution": "Brill Reference Works",
+    "author": "Dimitri Gutas & Kevin van Bladel",
+    "url": "https://referenceworks.brill.com/display/entries/EI3O/COM-22882.xml",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Shows Bayt al-Ḥikma was the early Abbasid palace library under Hārūn al-Rashīd and al-Maʾmūn—not a research college—and distinguishes it from 11th-c. Cairo."
+  },
+  {
+    "id": "si-sidereus-1610",
+    "title": "Sidereus nuncius (Venice: Apud Thomam Baglionum, 13 March 1610)",
+    "institution": "Smithsonian Libraries and Archives (Heralds of Science)",
+    "author": "Galileo Galilei",
+    "url": "https://library.si.edu/digital-library/book/sidereusnuncius00gali",
+    "type": "archive",
+    "published": "13 March 1610",
+    "accessed": "2026-11-29",
+    "scope": "CC0 1.0 Public Domain digitization (DOI: 10.5479/sil.95438.39088015628597); Pleiades diagram slightly trimmed."
+  },
+  {
+    "id": "loc-galileo-1610",
+    "title": "Starry Messenger: Galileo's Rapidly Published Findings (1610) & Harriot Comparison",
+    "institution": "Library of Congress",
+    "url": "https://www.loc.gov/static/collections/finding-our-place-in-the-cosmos-with-carl-sagan/articles-and-essays/modeling-the-cosmos/galileo-and-the-telescope.html",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Documents Galileo's 500-copy rapid print run, Thomas Harriot's earlier unpublished July 1609 drawing, and contemporary optical and Tychonic objections."
+  },
+  {
+    "id": "wellcome-lind-1753",
+    "title": "A Treatise of the Scurvy, in Three Parts (Edinburgh, 1753, Wellcome EPB/B/59763)",
+    "institution": "Wellcome Collection, London",
+    "author": "James Lind",
+    "url": "https://wellcomecollection.org/works/bg2gxrzz",
+    "type": "archive",
+    "published": "1753 (1747 HMS Salisbury trial, pp. 191–193)",
+    "accessed": "2026-11-29",
+    "scope": "Public Domain Mark digitization preserving the 12-sailor, 6-arm comparative trial and Lind's baseline assignment of two worst cases to sea-water."
+  },
+  {
+    "id": "pmc-lind-1747-1795",
+    "title": "Lind and scurvy: 1747 to 1795 (PMC1276007)",
+    "institution": "PubMed Central / James Lind Library",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1276007/",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Explains why Royal Navy lemon-juice rations waited until 1795: Lind's vitamin-destroying boiled 'rob,' Captain Cook's malt/wort report, and Blane/Trotter's reform."
+  },
+  {
+    "id": "wellcome-snow-1855",
+    "title": "On the Mode of Communication of Cholera (2nd ed., London: John Churchill, 1855, Wellcome M21993)",
+    "institution": "Wellcome Collection, London",
+    "author": "John Snow",
+    "url": "https://wellcomecollection.org/works/uqa27qrt",
+    "type": "archive",
+    "published": "1855",
+    "accessed": "2026-11-29",
+    "scope": "Public Domain Mark digitization with Map 1 (Broad Street), Map 2 (South London water districts), pp. 74–75, and Table IX."
+  },
+  {
+    "id": "berkeley-snow-stats",
+    "title": "Does Treatment Have an Effect? — John Snow's 1854 'Grand Experiment' (Table IX)",
+    "institution": "UC Berkeley Statistics (SticiGui / Freedman)",
+    "url": "https://www.stat.berkeley.edu/users/stark//SticiGui/Text/experiments.htm",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Statistical analysis of Snow's 300,000-resident South London natural experiment (315 vs. 37 deaths per 10,000 houses) and observational limits."
+  },
+  {
+    "id": "pmc-mrc-1948",
+    "title": "Streptomycin Treatment of Pulmonary Tuberculosis: A Medical Research Council Investigation (BMJ 1948;2(4582):769–782)",
+    "institution": "PubMed Central (PMC2091872, © BMJ Publishing Group)",
+    "author": "Medical Research Council (Austin Bradford Hill et al.)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2091872/",
+    "type": "primary",
+    "published": "30 October 1948",
+    "accessed": "2026-11-29",
+    "scope": "In-copyright BMJ report (free to read on PMC); documents stratified sealed-envelope random allocation."
+  },
+  {
+    "id": "pmc-mrc-randomisation",
+    "title": "Use of randomisation in the Medical Research Council's clinical trial of streptomycin (PMC1114162)",
+    "institution": "PubMed Central / British Medical Journal",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1114162/",
+    "type": "scholarship",
+    "accessed": "2026-11-29",
+    "scope": "Records the 1943 MRC double-blind patulin trial precursor, Richard Doll's statement on controlling allocation bias, and 1950/1952 resistance follow-up trials."
+  }
+]

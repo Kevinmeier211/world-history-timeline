@@ -1,0 +1,65 @@
+{
+  "journey": "independence-citizenship",
+  "revision": "91f900c6bcfde61cb506445e10fe2519817b0197c25121ef87ff2d6a26218b09",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Inspect the signatures and the short text. Use the phases to distinguish the declaration from Dutch recognition and the later unitary state."
+    },
+    {
+      "index": 1,
+      "narrative": "Follow the independence and boundary-announcement sequence. Use the place study to ask why a national milestone did not settle every family’s security."
+    },
+    {
+      "index": 2,
+      "narrative": "Find what changed on the stamp and what remained underneath. Then read the debate to identify the powers that changed hands at independence."
+    },
+    {
+      "index": 3,
+      "narrative": "Move from the 1994 voting photograph to the 1996 constitutional text. Distinguish the right to govern from the rights that constrain government."
+    }
+  ],
+  "conclusion": "A proclamation, a transfer of sovereignty, an election and a constitutional right do different work. Each can change institutions without settling every question of safety, participation or material life. Explain the particular mechanism before comparing outcomes.",
+  "evidence": {
+    "prompt": "Which conclusion best uses the evidence encountered on this journey?",
+    "options": [
+      {
+        "text": "An independence announcement identifies when governing powers changed hands and rights became enforceable.",
+        "supported": false,
+        "feedback": "An announcement dates a declaration. The Indonesian records, for example, separately date the declaration and later transfer of sovereignty."
+      },
+      {
+        "text": "The border timetable and constitution show when affected families secured the livelihoods they had before.",
+        "supported": false,
+        "feedback": "These records show official dates and provisions. A claim about a family’s livelihood depends on testimony or records of conditions after the change."
+      },
+      {
+        "text": "Announcements, transfers and constitutions document distinct changes. Their effects need separate evidence.",
+        "supported": true,
+        "feedback": "Date and name each change, such as a declaration, transfer of authority or constitutional commitment. Use later records to investigate outcomes."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A declaration and a separate outcome",
+    "object": "indonesia-proclamation",
+    "text": "The proclamation announces independence and addresses a transfer of power. This typed facsimile differs from the handwritten archival draft. The declaration alone does not show who controlled every place afterward.",
+    "citations": [
+      {
+        "source": "indonesia-proclamation-archive",
+        "locator": "Printed p. 7: proclamation draft and context"
+      },
+      {
+        "source": "indonesia-proclamation-image",
+        "locator": "Typed facsimile and description"
+      }
+    ],
+    "notice": [
+      "Find the signatures and dated line.",
+      "Use this summary when the small scan is hard to read."
+    ],
+    "claimPrompt": "Explain what is declared. Name a later source needed before claiming control of every place.",
+    "returnPrompt": "Compare a declaration with evidence about its implementation.",
+    "feedback": "A declaration records an announcement; later evidence tests control and people’s experiences. Independence and equal rights need distinct dated inquiries."
+  }
+}

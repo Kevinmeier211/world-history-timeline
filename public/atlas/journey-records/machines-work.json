@@ -1,0 +1,55 @@
+{
+  "journey": "machines-work",
+  "revision": "2380612eb06b29009bd61689d565f832d6b16ba1e2acfba871a0ca276415f96f",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Distinguish emancipation, its threatened reversal and independence."
+    },
+    { "index": 1, "narrative": "Use inspection to test implementation." },
+    { "index": 2, "narrative": "Find the local skills and wider supply system." },
+    {
+      "index": 3,
+      "narrative": "Describe what is visible, then consider the competing accounts."
+    }
+  ],
+  "conclusion": "Work changed through resistance, law, institutions, skilled adaptation and campaigning. Mechanization alone does not explain who had freedom, protection or control.",
+  "evidence": {
+    "prompt": "What can the Hine image and caption establish most directly?",
+    "options": [
+      {
+        "text": "The machines in the photograph give enough information to reconstruct this worker’s daily hours.",
+        "supported": false,
+        "feedback": "Photographed machinery establishes the setting. A shift record, inspection report or testimony would be needed to establish hours."
+      },
+      {
+        "text": "The photograph records a particular setting, and the caption reports the overseer’s response.",
+        "supported": true,
+        "feedback": "The image shows a young figure and machinery. Hine’s caption gives his account of the conversation. Work hours, age and prevalence each need further evidence."
+      },
+      {
+        "text": "Hine’s caption establishes an employment history for the child depicted beside the machinery.",
+        "supported": false,
+        "feedback": "The caption preserves a reported exchange. To reconstruct an employment history, seek records dated to the child’s time in that workplace."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "A photograph and a caption",
+    "object": "loc-hine",
+    "text": "Lewis Hine made this photograph on 3 December 1908. His caption supplies information and reports an overseer’s denial. The image and written report have different evidentiary roles; age, hours and pay cannot all be read from the photograph.",
+    "citations": [
+      {
+        "source": "hine",
+        "locator": "Photograph LC-DIG-nclc-01451; caption card, Hine 358"
+      }
+    ],
+    "notice": [
+      "Describe the person’s position beside the machinery.",
+      "Name something the caption adds."
+    ],
+    "claimPrompt": "Separate one visible observation from one question about age, hours or pay that needs another record.",
+    "returnPrompt": "Name a record that could help answer your question.",
+    "feedback": "The photograph records a scene; Hine’s caption reports more. Neither one scene nor its caption measures conditions for every worker."
+  }
+}

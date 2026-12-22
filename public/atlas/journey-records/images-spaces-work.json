@@ -1,0 +1,62 @@
+{
+  "journey": "images-spaces-work",
+  "revision": "74c3147f678aacda22c116b911808e4e53da49e80fb43b7032f09c16a75c64e2",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Use the four modern numbered notes on the unchanged photograph. Separate crossing threads, painted forms and broken edges from the catalogue’s material identification and motif interpretation. The reported southern-coastal origin does not locate manufacture or prove a journey from the highland centre."
+    },
+    {
+      "index": 1,
+      "narrative": "At Tlajinga, cores and production debris support blade making; courtyards and drains show how homes connected to shared facilities. The guide explains relationships rather than measured architecture. Different buildings and samples retain their own dates; these remains do not supply a recovered city constitution."
+    },
+    {
+      "index": 2,
+      "narrative": "Inspect the two vessels as well as the guide. Workshop and domestic evidence from named archaeological settings adds labor and exchange questions, while the museum objects retain their unknown precise findspots. Northern and southern interpretations do not become one uniform Moche kingdom."
+    }
+  ],
+  "conclusion": "Useful explanations connect a specific activity with material evidence: making a fabric, producing cutting tools, preparing food or working clay. Context helps explain organization, while an object’s appearance, an excavated workshop and a regional model answer different questions. Keep those sources connected without giving one object the provenance or certainty of another.",
+  "evidence": {
+    "prompt": "What would most directly strengthen a claim that a particular vessel was made in a particular workshop?",
+    "options": [
+      {
+        "text": "A close match between the vessel’s decorative motifs and designs found across the same region.",
+        "supported": false,
+        "feedback": "Shared motifs identify a tradition or comparison set. Further evidence is needed to locate an individual object’s production."
+      },
+      {
+        "text": "A documented context linking the vessel to that workshop, supported by evidence of how it was made.",
+        "supported": true,
+        "feedback": "This links the specific vessel to production. Find context and material evidence that can test the association rather than a resemblance alone."
+      },
+      {
+        "text": "A museum date and cultural attribution that both place the vessel in the workshop’s wider period.",
+        "supported": false,
+        "feedback": "The overlap gives a time and region to investigate. Dating and attribution at that scale leave several possible production places."
+      },
+      {
+        "text": "A map of the vessel’s later collection history and the workshop’s documented local distribution.",
+        "supported": false,
+        "feedback": "Those records describe circulation and collection. Evidence connecting the excavated workshop to the vessel’s manufacture is needed for this claim."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "title": "What can you show in this photograph?",
+    "object": "met-315784",
+    "text": "The photograph shows a fragment of painted cloth. Crossing threads, red forms and incomplete edges are visible. The museum identifies cotton and painting, interprets related figures, and says the cloth is reported to come from Peru’s southern coast. The modern numbered notes point to surviving details; they leave missing cloth blank.",
+    "citations": [
+      {
+        "source": "met-315784",
+        "locator": "Description paragraphs 1–5; Artwork Details; existing photograph"
+      }
+    ],
+    "notice": [
+      "Find the pale fabric and a red painted form.",
+      "Point to an incomplete edge; leave the missing part blank."
+    ],
+    "claimPrompt": "Name one thing you can show in the photograph and one thing you would need another source to establish.",
+    "returnPrompt": "Return with a new question about making, using or moving the cloth. Say which source might help.",
+    "feedback": "Visible threads, forms and edges support observations. A maker’s name, the original complete design, chemical ingredients and a travel route require additional evidence; the catalogue supplies qualified interpretations rather than those missing records."
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "reviewedCommit": "2a9ccad94d2c57e9d7a28ff97d62e83f6c208fe6",
+  "imageReceipt": "docs/redesign/review/MEDIA-DELIVERY-2026-11-04.json",
+  "media": {
+    "met-49519": {
+      "additionalImageAlts": [
+        "Frontal colour view of the green watchtower, showing the stacked balconies and rooflines.",
+        "Black-and-white side view of the same model. The narrow profile shows how far the roof and balconies project."
+      ]
+    },
+    "met-317600": {
+      "additionalImageAlts": [
+        "Frontal view of the peaked roof and the short stairway ascending the platform between two raised corner features."
+      ]
+    },
+    "met-52010": {
+      "alt": "Black-and-white photograph of a cylindrical pottery granary on short feet, with a broad round roof and a small rectangular opening near the base."
+    },
+    "met-52527": {
+      "alt": "Black-and-white photograph of a round well-head model with an arched frame rising from the rim and a small fitting at the top."
+    },
+    "met-251870": {
+      "alt": "Blue-green, roughly rectangular gem with bevelled edges. The engraved profile of Julia Domna shows rows of waves in her hair."
+    },
+    "met-39385": {
+      "additionalImageAlts": [
+        "Reverse of the gold coin. A standing figure extends an arm beside an animal, with lettering around the rim."
+      ]
+    },
+    "met-312736": {
+      "alt": "Broad carved stone face with narrow eye recesses, a projecting nose and a partly open mouth."
+    },
+    "met-327384": {
+      "additionalImageAlts": [
+        "Other face of the clay tablet, with groups of wedge-shaped and circular impressions separated by lines."
+      ]
+    },
+    "met-324062": {
+      "additionalImageAlts": [
+        "Black-and-white photograph of the back of the seal, showing a raised grip on the square slab."
+      ]
+    },
+    "met-544883": {
+      "alt": "Black-and-white photograph of a standing stone funerary figure with a headdress, crossed arms and lines of writing on the lower body."
+    },
+    "met-452833": {
+      "additionalImageAlts": [
+        "A second overhead photograph of the bowl in brighter light, showing the seated figure and curving decoration against the pale glaze."
+      ]
+    },
+    "met-314362": {
+      "additionalImageAlts": [
+        "Rear view of the curled seated figure, showing rows of raised bumps down its rounded back."
+      ]
+    },
+    "loc-hine": {
+      "date": {
+        "start": 1908,
+        "end": 1908,
+        "label": "3 December 1908",
+        "precision": "exact",
+        "note": "Hine’s caption card dates the photograph to 3 December 1908."
+      },
+      "rights": "Library of Congress records no known restrictions on publication. The National Child Labor Committee placed no restrictions on use of the Hine material when donating the collection."
+    },
+    "loc-war-poster": {
+      "date": {
+        "start": 1917,
+        "end": 1917,
+        "label": "[1917]",
+        "precision": "approximate",
+        "note": "The Library of Congress supplies the year in brackets. The imprint gives no exact date."
+      },
+      "rights": "Library of Congress records no known restrictions on publication for this U.S. World War I poster."
+    },
+    "met-451490": {
+      "additionalImageAlts": [
+        "Another overhead view of the dish, showing both birds, the flower stems and the blue border around the rim."
+      ]
+    },
+    "met-717577": {
+      "additionalImageAlts": [
+        "Reverse view of the counterweight with two rounded ends framing the central fitting.",
+        "Close view of the upright fitting and engraved curves on one end of the counterweight."
+      ]
+    },
+    "laine-radiocarbon-2022": {
+      "alt": "Two panels of radiocarbon probability curves. The left groups samples by archaeological phase. The right treats the samples as one phase. Several rows show separate peaks near 1500 and 1600 CE.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "rights": "© The Authors 2022. Creative Commons Attribution 4.0 International (CC BY 4.0). Figure resized and converted to WebP without cropping."
+    },
+    "partition-punjab-map": {
+      "title": "Archive reference for the 1947 Punjab boundary map",
+      "creator": "Map held by The National Archives. Reference card by Chronos Atlas.",
+      "date": {
+        "start": 1947,
+        "end": 1947,
+        "label": "1947",
+        "note": "The archival map key dates the award to 17 August 1947. The atlas card refers to that document.",
+        "precision": "exact"
+      },
+      "material": "Atlas reference card for a printed map held by The National Archives",
+      "alt": "Text reference card for the Punjab boundary map at The National Archives, CO 1054/76.",
+      "caption": "Open the archive image to see the map key. The solid line marks the awarded Punjab boundary. The dashed line marks a Sikh demand extending toward the River Chenab.",
+      "notice": [
+        "On the linked map, find the solid and dashed lines in the key.",
+        "Locate Lahore and Amritsar.",
+        "Ask whose concerns a border line records and whose daily lives it cannot show."
+      ],
+      "rights": "Chronos Atlas reference card. The archive requires Image Library permission for public reproduction of its scan. View the original at The National Archives.",
+      "credit": "Reference card by Chronos Atlas. Original map held by The National Archives, CO 1054/76.",
+      "printCredit": "Chronos Atlas reference card. Original map held by The National Archives, CO 1054/76.",
+      "printCaption": "The linked map distinguishes the awarded boundary from a Sikh demand. Look for its solid and dashed lines.",
+      "depiction": "archive reference card"
+    },
+    "partition-telegram": {
+      "title": "Archive reference for the September 1947 telegram",
+      "creator": "UK High Commissioner in India to the Secretary of State for Commonwealth Relations. Reference card by Chronos Atlas.",
+      "date": {
+        "start": 1947,
+        "end": 1947,
+        "label": "23 September 1947",
+        "note": "The archival telegram was sent on 23 September and received on 24 September. The atlas card refers to that document.",
+        "precision": "exact"
+      },
+      "material": "Atlas reference card for a typed telegram held by The National Archives",
+      "alt": "Text reference card for the telegram sent on 23 September 1947, The National Archives, DO 142/416.",
+      "caption": "Read the excerpt in the dossier or open the archive for the telegram. Its heading and numbered paragraphs organize reports from Punjab and Delhi for an official audience.",
+      "notice": [
+        "In the linked telegram or its transcript, identify the sender, recipient and date.",
+        "Notice how places and incidents are numbered.",
+        "Compare the report’s administrative language with a later personal memory."
+      ],
+      "rights": "Chronos Atlas reference card. View the scan at The National Archives. Its Crown text can be quoted under the Open Government Licence v3.0. Public reproduction of the scan requires separate permission.",
+      "credit": "Reference card by Chronos Atlas. Original telegram held by The National Archives, DO 142/416.",
+      "printCredit": "Chronos Atlas reference card. Original telegram held by The National Archives, DO 142/416.",
+      "printCaption": "The telegram was sent on 23 September and received on 24 September 1947. The dossier gives an excerpt.",
+      "depiction": "archive reference card"
+    },
+    "indonesia-proclamation": {
+      "rights": "Wikimedia Commons identifies the government-issued proclamation as public domain in Indonesia under Article 43 of Law 28 of 2014.",
+      "credit": "Indonesian independence proclamation, via Wikimedia Commons. Converted to WebP at the original dimensions."
+    },
+    "dholavira-water-diagram": {
+      "alt": "Solid boxes show the castle well and storm drain west of the East Reservoir, with South reservoirs below. A separate dashed note under the boxes describes a radar study east of the East Reservoir. Its proposed water structures await excavation. The figure combines phases and gives no scale or flow directions."
+    },
+    "kerma-making-guide": {
+      "source": "met-545772",
+      "representedDate": "The Met dates the comparison beaker to c. 1802–1640 BCE. The panels explain manufacture without dating an individual firing.",
+      "alt": "Three panels show a vessel outline under Shape, a polishing tool at the rim under Polish, and heat marks above a dark-topped vessel under Fire. The arrows connect making tasks."
+    },
+    "institution-evidence-guide": {
+      "source": "nimrud-captives-letter",
+      "representedDate": "A ninth-century BCE royal inscription and a letter assigned to the reign of Tiglath-pileser III (744–727 BCE). The letter has no exact date.",
+      "alt": "An icon of a written claim and an icon of a written order lead to a question mark under Outcome. The arrows ask what additional evidence could show that provisions arrived."
+    },
+    "sanam-mould-match": {
+      "date": {
+        "start": null,
+        "end": null,
+        "label": "Sanam shabti fragment and mould; individual manufacture years unknown",
+        "note": "The workshop has a broad archaeological chronology. This uninscribed faience fragment is not assigned to Taharqo or substituted for the Met granite shabti. The photograph was published in 2026; its exact acquisition date is unstated.",
+        "precision": "unknown"
+      },
+      "place": "Sanam, Sudan. Shabti fragment from the workshop, mould from inside the temple.",
+      "caption": "The excavators match a faience shabti fragment found in the workshop to a mould found inside the temple. The fragment is uninscribed; it does not name Taharqo. The small original scale has no readable unit, so no centimetre measurement is inferred. This is a different material and object from the selected Met granite figure. The 512-pixel source retains its natural-size ceiling; format conversion adds no recovered detail."
+    },
+    "teotihuacan-household-guide": {
+      "source": "teot-patt-households"
+    },
+    "moche-evidence-guide": {
+      "source": "moche-production-2009"
+    },
+    "hopewell-moundcity-1848": {
+      "date": {
+        "start": 1848,
+        "end": 1848,
+        "label": "Published 1848",
+        "precision": "exact",
+        "note": "The surveyors dated the drawing 1846. Plate XIX appeared in the 1848 volume. The modern reproduction has no stated date."
+      },
+      "caption": "Squier and Davis surveyed Mound City in 1846 and published the plan in 1848 as Plate XIX. The enclosure and mound symbols appear beside the Scioto River; a canal and other recorded features share the sheet. This is a later survey, not a single ancient construction phase. It is a different plan from the existing North Fork Works image of Hopewell Mound Group. The small source reproduction retains its original limits.",
+      "printCaption": "Mound City, surveyed in 1846 and published in 1848. Ancient features and a nineteenth-century canal share the sheet. The separate North Fork Works plan records Hopewell Mound Group."
+    },
+    "ocmulgee-earthlodge-feature-plan": {
+      "credit": "Thompson et al., 2025/2026, Figure 3. Courtesy Victor D. Thompson and University of Georgia Laboratory of Archaeology; drawing adapted from Fairbanks 1946, Figure X.",
+      "printCredit": "Thompson et al., Fig. 3; courtesy Thompson/UGA; drawing after Fairbanks 1946, Fig. X.",
+      "rights": "The article publishes the composite under CC BY 4.0. The figure credits its archival photographs and adapted drawing without separately licensing those components."
+    }
+  },
+  "assetSHA256": {
+    "/atlas/media/partition-punjab-map-thumb.webp": "844b08242470da485e875c1b23101b29de2e4617864bb837285a76f89940bc76",
+    "/atlas/media/partition-punjab-map.webp": "fea034707ac71d206ae46e7625f204953806dbe5f5df7d25b2ad1f3809722e03",
+    "/atlas/media/partition-telegram-thumb.webp": "36f7691a2bc2fb9af3eea44ac24e39b26e88da4834c231cfcedf9bddf2532ecd",
+    "/atlas/media/partition-telegram.webp": "56b5edca027899bc8e59868662d32a9e466077733175d18ae68a96673bf332da"
+  }
+}

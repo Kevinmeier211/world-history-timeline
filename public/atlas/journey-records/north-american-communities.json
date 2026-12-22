@@ -1,0 +1,61 @@
+{
+  "journey": "north-american-communities",
+  "revision": "e329c1275e4158922705c195d79e8295c4fada1de48118f1ed5193b48ab20b3e",
+  "stops": [
+    {
+      "index": 0,
+      "narrative": "Inspect heating objects and ask how food preparation belonged to a monumental landscape built by hunter-fisher-gatherers. Individual objects in the later publication are not precisely dated."
+    },
+    {
+      "index": 1,
+      "narrative": "Distinguish a ceremonial enclosure from a permanent town. Compare a modern restoration with an 1848 survey; both need interpretation."
+    },
+    {
+      "index": 2,
+      "narrative": "Read the cacao analysis as evidence of movement, then separate that result from an exact route or a claim about every household."
+    },
+    {
+      "index": 3,
+      "narrative": "Investigate neighborhoods and work, then consider the debate about population after the urban center changed. Compare Cahokia with Chaco without assuming contact or identical government."
+    }
+  ],
+  "conclusion": "Food, skilled work, exchange and gathering took different forms across North America. Monumental building does not require one universal governing system. Changes in a center’s role do not establish the disappearance of a people, and later photographs must be read alongside archaeology and community accounts.",
+  "evidence": {
+    "prompt": "Which statement stays within the Chaco cacao study’s evidence?",
+    "options": [
+      {
+        "text": "Three positive fragments tell us how often most Pueblo Bonito residents drank cacao.",
+        "supported": false,
+        "feedback": "The result comes from a small set of selected fragments. Investigating consumption frequencies or access needs other evidence and a wider sample."
+      },
+      {
+        "text": "Cacao traces in sampled Pueblo Bonito vessel fragments support use there, with trade routes still open.",
+        "supported": true,
+        "feedback": "The team selected five samples and found theobromine in three probable cylinder-jar fragments. The study supports cacao use and ingredient movement at the sampled context."
+      },
+      {
+        "text": "The traces locate the cacao’s growing area and identify the path that brought it to Pueblo Bonito.",
+        "supported": false,
+        "feedback": "Residues indicate an ingredient. A proposed growing area and trade route would need evidence about origins, intermediaries and dated movements."
+      }
+    ]
+  },
+  "familyEvidence": {
+    "claimPrompt": "Name one study finding and explain why it cannot show what every household drank.",
+    "returnPrompt": "What additional samples or records could help investigate who had access to cacao?",
+    "feedback": "Selected fragments support cacao use and ingredient movement. They do not establish universal access, an exact route or the purpose of every room.",
+    "title": "A building photograph and a separate study",
+    "object": "chaco-corner-door",
+    "text": "A 2009 study tested fragments representing five Pueblo Bonito vessels. Three probable cylinder-jar samples yielded theobromine, interpreted as cacao evidence. This is a selected sample. The architecture photograph is not a picture of the tested fragments or the chemical analysis.",
+    "citations": [
+      {
+        "source": "chaco-cacao",
+        "locator": "Sample selection and results, pp. 2110–2112"
+      }
+    ],
+    "notice": [
+      "Separate what the photograph shows from what the study measured.",
+      "Could these samples establish what every household drank?"
+    ]
+  }
+}

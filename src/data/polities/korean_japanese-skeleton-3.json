@@ -1,0 +1,54 @@
+[
+  {
+    "id": "japan",
+    "name": "Japan",
+    "family": "korean_japanese",
+    "start": 1947,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Japan 1947–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1947,
+        "xKey": "austronesia_japan_sea"
+      }
+    ],
+    "summary": "Appendix B dates Japan from 1947 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1947.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["korea_national", "tokyo_national"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "ryukyu",
+    "name": "Ryukyu Kingdom",
+    "family": "korean_japanese",
+    "start": 1429,
+    "end": 1879,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Ryukyu Kingdom 1429–1879.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1429,
+        "xKey": "austronesia_japan_sea"
+      }
+    ],
+    "summary": "Appendix B dates the Ryukyu Kingdom from 1429 to 1879. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1429 to 1879.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["korea_national", "tokyo_national"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]

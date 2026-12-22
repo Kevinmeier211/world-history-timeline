@@ -1,0 +1,316 @@
+[
+  {
+    "id": "scythians",
+    "name": "Scythians",
+    "family": "slavic_steppe",
+    "start": -900,
+    "end": -200,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Scythians c.900–200 BCE.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "people",
+    "anchor": [
+      {
+        "year": -900,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Scythians from about 900 BCE to 200 BCE. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 900 BCE to 200 BCE.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "huns",
+    "name": "Huns",
+    "family": "slavic_steppe",
+    "start": 370,
+    "end": 469,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Huns c.370–469.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "people",
+    "anchor": [
+      {
+        "year": 370,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Huns from about 370 to 469. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 370 to 469.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "avars",
+    "name": "Avars",
+    "family": "slavic_steppe",
+    "start": 567,
+    "end": 822,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Avars 567–822.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "people",
+    "anchor": [
+      {
+        "year": 567,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Avars from 567 to 822. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 567 to 822.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "khazars",
+    "name": "Khazars",
+    "family": "slavic_steppe",
+    "start": 650,
+    "end": 1000,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Khazars c.650–1000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 650,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Khazars from about 650 to 1000. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 650 to 1000.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "kievan_rus",
+    "name": "Kievan Rus",
+    "family": "slavic_steppe",
+    "start": 882,
+    "end": 1240,
+    "confidence": "approximate",
+    "dateNote": "Appendix B: Kievan Rus c.882–1240. The migrated russia_soviet bundle stays.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 882,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Kievan Rus from about 882 to 1240. This row uses that span. The migrated Russia bundle stays. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is about 882 to 1240.",
+      "A migrated row still carries the longer Russia span.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "golden_horde",
+    "name": "Golden Horde",
+    "family": "slavic_steppe",
+    "start": 1242,
+    "end": 1502,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Golden Horde 1242–1502.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1242,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates the Golden Horde from 1242 to 1502. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1242 to 1502.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "rus_1502",
+    "name": "Steppe between Golden Horde and the Tsardom",
+    "family": "slavic_steppe",
+    "start": 1502,
+    "end": 1547,
+    "confidence": "debated",
+    "dateNote": "Appendix B ends the Golden Horde at 1502 and starts the Tsardom at 1547. It does not name the interval.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "period",
+    "anchor": [
+      {
+        "year": 1502,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B ends the Golden Horde in 1502 and starts the Tsardom in 1547. It does not name the interval, and this row uses those two years. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist years are 1502 and 1547.",
+      "The checklist does not name this interval.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "tsardom_of_russia",
+    "name": "Tsardom of Russia",
+    "family": "slavic_steppe",
+    "start": 1547,
+    "end": 1721,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Tsardom 1547–1721.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1547,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates the Tsardom of Russia from 1547 to 1721. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1547 to 1721.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "russian_empire",
+    "name": "Russian Empire",
+    "family": "slavic_steppe",
+    "start": 1721,
+    "end": 1917,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Russian Empire 1721–1917.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "empire",
+    "anchor": [
+      {
+        "year": 1721,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates the Russian Empire from 1721 to 1917. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1721 to 1917.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "russia_1917",
+    "name": "Russia in 1917–1922",
+    "family": "slavic_steppe",
+    "start": 1917,
+    "end": 1922,
+    "confidence": "debated",
+    "dateNote": "Appendix B ends the Russian Empire at 1917 and starts the USSR at 1922. It does not name the interval.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "period",
+    "anchor": [
+      {
+        "year": 1917,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B ends the Russian Empire at 1917 and starts the USSR at 1922. It does not name this interval. This row uses those two years. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist years are 1917 and 1922.",
+      "The checklist does not name this interval."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "ussr",
+    "name": "USSR",
+    "family": "slavic_steppe",
+    "start": 1922,
+    "end": 1991,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: USSR 1922–91.",
+    "importance": 3,
+    "weight": 0.48,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1922,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates the USSR from 1922 to 1991. This row uses that span. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist span is 1922 to 1991.",
+      "The pages cited on this row were not opened."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "family": "slavic_steppe",
+    "start": 1991,
+    "end": 2000,
+    "confidence": "conventional",
+    "dateNote": "Appendix B: Russia 1991–. Skeleton ends at 2000.",
+    "importance": 2,
+    "weight": 0.35,
+    "kind": "state",
+    "anchor": [
+      {
+        "year": 1991,
+        "xKey": "eastern_med_europe"
+      }
+    ],
+    "summary": "Appendix B dates Russia from 1991 with no end. This row stops at 2000, the chart end. The cited pages were not opened.",
+    "keyFacts": [
+      "Checklist start is 1991.",
+      "2000 is the chart end, not a checklist end."
+    ],
+    "sourceIds": ["cambridge_histories", "british_library"],
+    "verification": "unverified",
+    "evidence": "Appendix B checklist. The cited pages were not opened for this row."
+  }
+]
