@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global document, localStorage, Storage */
 import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
@@ -71,7 +72,7 @@ try {
       await expect(page.locator('.app-message')).toContainText(
         'Export the notebook now',
       );
-    await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+    await clickAtlasNavigation(page, 'Notebook');
     if (blocked) {
       await expect(page.locator('.notebook-view > .eyebrow')).toHaveText(
         'Available for this visit',
@@ -102,7 +103,7 @@ try {
       .getByRole('button', { name: 'Return to evidence; keep draft', exact: true })
       .click();
     await expect(page.locator('.dossier h1')).toContainText('Tang');
-    await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+    await clickAtlasNavigation(page, 'Notebook');
     await expect(
       page.getByRole('textbox', { name: 'Your thinking now', exact: true }),
     ).toHaveValue('Rules and actual practice need separate evidence.');

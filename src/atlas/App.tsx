@@ -29,10 +29,12 @@ import { useJourneyDetails, type JourneyReadingState } from './use-journey-detai
 import type { Note, NotebookSession } from './Notebook';
 import { NotebookLoader } from './NotebookLoader';
 import { captureNoteContext, downloadNotebook, mergeNotebooks } from './notebook-data';
+import { useLessonDraft, answerLimit } from './use-lesson-draft';
 import { useNotebook } from './use-notebook';
 import { useAtlasData } from './use-atlas-data';
 import { useAtlasNavigation, type ReadingTarget } from './use-atlas-navigation';
 import {
+  readResume,
   readQuestionDraft,
   readEditDraft,
   saveSessionDraft,
@@ -60,7 +62,36 @@ const Lesson200 = lazy(() =>
   ),
 );
 const ChristmasExhibition = lazy(() =>
-  import('./christmas').then((module) => ({ default: module.ChristmasExhibition })),
+  import('./christmas/ChristmasExhibition').then(
+    (module) => ({ default: module.ChristmasExhibition }),
+    () => ({
+      default: ({ onClose }: { onClose: () => void }) => (
+        <section className="page-reading" role="alert">
+          <h1>A History of Christmas could not open</h1>
+          <div className="actions">
+            <button onClick={() => window.location.reload()}>Reload exhibition</button>
+            <button onClick={onClose}>Back to the atlas</button>
+          </div>
+        </section>
+      ),
+    }),
+  ),
+);
+const IdeasExhibition = lazy(() =>
+  import('./ideas/IdeasExhibition').then(
+    (module) => ({ default: module.IdeasExhibition }),
+    () => ({
+      default: ({ onClose }: { onClose: () => void }) => (
+        <section className="page-reading" role="alert">
+          <h1>A History of Ideas could not open</h1>
+          <div className="actions">
+            <button onClick={() => window.location.reload()}>Reload exhibition</button>
+            <button onClick={onClose}>Back to the atlas</button>
+          </div>
+        </section>
+      ),
+    }),
+  ),
 );
 const Compare = lazy(() =>
   import('./Compare').then(
@@ -203,12 +234,18 @@ export function Atlas() {
     },
     [requestReadingTarget, focusReading],
   );
+  const [resume, setResume] = useState(readResume);
   const [dark, setDark] = useState(readTheme);
   const [saveDraft, setSaveDraft] = useState<QuestionDraft | null>(readQuestionDraft);
+  const lessonDraft = useLessonDraft();
+  const reviewingClaim =
+    saveDraft?.location.destination === 'lesson-200' &&
+    !saveDraft.location.lessonRevisit;
+  const [saveError, setSaveError] = useState('');
+  const [retriedSources, setRetriedSources] = useState(false);
   const [draftPersisted, setDraftPersisted] = useState(true);
   const saveDialog = useRef<HTMLDialogElement>(null);
   const searchButton = useRef<HTMLButtonElement>(null);
-  const latestLocation = useRef(location);
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     try {
@@ -217,9 +254,6 @@ export function Atlas() {
       /* Appearance still works for this visit. */
     }
   }, [dark]);
-  useEffect(() => {
-    latestLocation.current = location;
-  }, [location]);
   useEffect(() => {
     if (saveDraft) {
       if (!saveDialog.current?.open) saveDialog.current?.showModal();
@@ -241,23 +275,26 @@ export function Atlas() {
     if (
       location.destination !== 'lesson-200' &&
       location.destination !== 'christmas' &&
+      location.destination !== 'ideas' &&
       (location.destination !== 'explore' || (!location.subject && !location.journey))
     )
       return;
     try {
-      localStorage.setItem('chronos.resume', locationQuery(location));
+      const position = locationQuery(location);
+      localStorage.setItem('chronos.resume', position);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setResume(position);
     } catch {
       /* Current navigation still works. */
     }
   }, [location]);
   const navigate = useCallback(
     (next: Location, replace = false) => {
-      latestLocation.current = next;
       changeLocation(next, replace);
       search.current?.close();
       setMessage('');
     },
-    [changeLocation],
+    [changeLocation, setMessage],
   );
   const patch = (next: Partial<Location>, focus?: ReadingTarget | null) => {
     navigate({ ...location, ...next });
@@ -319,6 +356,7 @@ export function Atlas() {
     navigate({
       ...goToTime(location, year, chapter?.id ?? location.pack),
       view,
+      storyMoment: view === 'stories' ? true : undefined,
       preview,
     });
   }
@@ -332,6 +370,41 @@ export function Atlas() {
       ...initialLocation,
       destination: 'lesson-200',
       returnTo: locationQuery(origin),
+    });
+  }
+  function openChristmas(options?: { track?: 'full' | 'family'; section?: string }) {
+    const year = visibleYear();
+    const origin =
+      location.destination === 'explore' && !location.subject && year !== location.year
+        ? { ...location, year, pack: chapterAt(year)?.id ?? location.pack }
+        : location;
+    navigate({
+      ...initialLocation,
+      destination: 'christmas',
+      christmasTrack: options?.track === 'family' ? 'family' : undefined,
+      section: options?.section,
+      returnTo:
+        location.destination === 'christmas'
+          ? location.returnTo
+          : locationQuery(origin),
+    });
+  }
+  function openIdeas(options?: {
+    pathway?: 'democracy' | 'evidence' | 'mind';
+    section?: string;
+  }) {
+    const year = visibleYear();
+    const origin =
+      location.destination === 'explore' && !location.subject && year !== location.year
+        ? { ...location, year, pack: chapterAt(year)?.id ?? location.pack }
+        : location;
+    navigate({
+      ...initialLocation,
+      destination: 'ideas',
+      ideasPathway: options?.pathway,
+      section: options?.section,
+      returnTo:
+        location.destination === 'ideas' ? location.returnTo : locationQuery(origin),
     });
   }
   function save(title: string, question: string, kind: Note['kind'], answer = '') {
@@ -349,6 +422,7 @@ export function Atlas() {
     });
   }
   function closeSave() {
+    setSaveError('');
     saveToken.current++;
     setSaving(false);
     setSaveDraft(null);
@@ -434,6 +508,17 @@ export function Atlas() {
       ),
     );
   }
+  const last = resume && readLocation(resume);
+  const resumeTitle =
+    last &&
+    (last.destination === 'christmas'
+      ? 'A History of Christmas'
+      : last.destination === 'ideas'
+        ? 'A History of Ideas'
+        : last.destination === 'lesson-200'
+          ? lesson200.title
+          : (corpus?.journeys.find((j) => j.id === last.journey)?.title ??
+            corpus?.subjects.find((s) => s.id === last.subject)?.name));
   const selected = corpus?.subjects.find((s) => s.id === location.subject);
   let pageTitle = 'Chronos Atlas';
   if (error) pageTitle = 'Content unavailable · Chronos Atlas';
@@ -441,6 +526,8 @@ export function Atlas() {
     pageTitle = `${lesson200.title} · Chronos Atlas`;
   else if (location.destination === 'christmas')
     pageTitle = 'A History of Christmas · Chronos Atlas';
+  else if (location.destination === 'ideas')
+    pageTitle = 'A History of Ideas · Chronos Atlas';
   else if (location.destination === 'notebook') pageTitle = 'Notebook · Chronos Atlas';
   else if (location.destination === 'journeys')
     pageTitle = 'Investigations · Chronos Atlas';
@@ -499,6 +586,10 @@ export function Atlas() {
     return (
       <main className="page-reading">
         <h1>Atlas content could not load</h1>
+        <p>
+          Check your connection and reload the atlas. Your notebook is stored
+          separately.
+        </p>
         <p>{error}</p>
         <div className="actions">
           <button onClick={() => window.location.reload()}>Reload</button>
@@ -515,6 +606,7 @@ export function Atlas() {
         Skip to atlas
       </a>
       <AtlasHeader
+        key={location.destination}
         location={location}
         dark={dark}
         navigate={navigate}
@@ -522,6 +614,36 @@ export function Atlas() {
         openSearch={() => search.current?.open()}
         toggleTheme={() => setDark((value) => !value)}
       />
+      {(bibliography === 'loading' || bibliography === 'failed') && (
+        <div
+          className="app-message bibliography-status"
+          role="status"
+          tabIndex={-1}
+          ref={bibliographyNotice}
+        >
+          <span>
+            {bibliography === 'loading'
+              ? 'Loading source titles and record links. Reading and pictures stay available.'
+              : 'Source titles and record links could not load. Reading and pictures stay available.'}
+          </span>
+          {bibliography === 'failed' && (
+            <button
+              ref={bibliographyRetry}
+              onClick={() => {
+                setRetriedSources(true);
+                retryBibliography();
+              }}
+            >
+              Retry source records
+            </button>
+          )}
+        </div>
+      )}
+      {retriedSources && (
+        <span role="status" className="sr-only">
+          {bibliography === 'ready' ? 'Source titles and links are available.' : ''}
+        </span>
+      )}
       {!corpus || !pack ? (
         <main id="main" className="page-reading" tabIndex={-1}>
           <h1>Opening the atlas…</h1>
@@ -543,19 +665,19 @@ export function Atlas() {
                       aria-pressed={!location.subject && location.view === 'timeline'}
                       onClick={() => switchExploration('timeline')}
                     >
-                      Living timeline
+                      Timeline
                     </button>
                     <button
                       aria-pressed={!location.subject && location.view === 'world'}
                       onClick={() => switchExploration('world')}
                     >
-                      Meanwhile elsewhere
+                      Map
                     </button>
                     <button
                       aria-pressed={!location.subject && location.view === 'stories'}
                       onClick={() => switchExploration('stories')}
                     >
-                      Stories &amp; objects
+                      Stories
                     </button>
                   </div>
                   <div className="explore-scope">
@@ -611,7 +733,20 @@ export function Atlas() {
                       </div>
                     </details>
                   </div>
-                  {location.subject && (
+                  {!location.subject && location.view !== 'stories' && (
+                    <button
+                      className="edit-visible-year"
+                      aria-label={'Edit year, ' + formatYear(location.year)}
+                      onClick={() => {
+                        document
+                          .querySelector<HTMLInputElement>('.date-jump input')
+                          ?.focus();
+                      }}
+                    >
+                      {formatYear(location.year)}
+                    </button>
+                  )}
+                  {(location.subject || location.view === 'stories') && (
                     <form
                       className="year-form"
                       onSubmit={(e) => {
@@ -637,6 +772,17 @@ export function Atlas() {
                     </form>
                   )}
                 </section>
+                {resume &&
+                  !location.subject &&
+                  !location.journey &&
+                  location.view === 'timeline' &&
+                  !location.preview && (
+                    <div className="continue-reading">
+                      <button onClick={() => navigate(readLocation(resume))}>
+                        Continue {resumeTitle || 'previous reading'} →
+                      </button>
+                    </div>
+                  )}
                 {location.journey && !journey && (
                   <aside role="status" className="page-reading">
                     <h2>This saved investigation is unavailable</h2>
@@ -836,6 +982,10 @@ export function Atlas() {
                             pack={pack}
                             openSubject={openSubject}
                             openPack={openPack}
+                            changeScope={(moment) =>
+                              patch({ storyMoment: moment ? true : undefined }, null)
+                            }
+                            openChristmas={(track) => openChristmas({ track })}
                           />
                         ) : location.view === 'world' ? (
                           worldPanel
@@ -860,7 +1010,7 @@ export function Atlas() {
                           <VisitEntry
                             moment={() => switchExploration('world')}
                             investigate={() => startJourney(pack.journey)}
-                            navigate={navigate}
+                            clearResume={() => setResume(null)}
                           />
                         )}
                         {!journey &&
@@ -940,6 +1090,20 @@ export function Atlas() {
                       const subject = corpus.subjects.find((s) => s.id === id);
                       return subject ? [subject.name] : [];
                     })}
+                    partners={
+                      firstPin && pinnedSubjects.length === 1
+                        ? corpus.subjects.filter(
+                            (other) =>
+                              other.id !== firstPin.id &&
+                              comparisonScope(corpus, firstPin, other) ===
+                                'Guided comparison',
+                          )
+                        : []
+                    }
+                    pin={pins.toggle}
+                    remove={(index) =>
+                      setPinnedSubjects((items) => items.filter((_, i) => i !== index))
+                    }
                     clear={() => setPinnedSubjects([])}
                     compare={() => {
                       const [left, right] = pinnedSubjects;
@@ -982,6 +1146,9 @@ export function Atlas() {
                   key={location.lessonRevisit ? 'revisit' : 'first-reading'}
                   corpus={corpus}
                   revisit={location.lessonRevisit}
+                  showMap={() => navigate({ ...initialLocation, view: 'world' })}
+                  draft={lessonDraft}
+                  saved={book.notes.some((n) => n.id === lessonDraft.savedId)}
                   onClose={() =>
                     navigate(
                       location.returnTo
@@ -992,9 +1159,15 @@ export function Atlas() {
                   onSave={(answer) =>
                     save(lesson200.title, lesson200.claimPrompt, 'comparison', answer)
                   }
-                  openNotebook={() =>
-                    navigate({ ...initialLocation, destination: 'notebook' })
-                  }
+                  openNotebook={() => {
+                    navigate({ ...initialLocation, destination: 'notebook' });
+                    if (
+                      !location.lessonRevisit &&
+                      lessonDraft.savedId &&
+                      book.notes.some((n) => n.id === lessonDraft.savedId)
+                    )
+                      requestReadingTarget('savedClaim');
+                  }}
                   onReady={focusReading}
                 />
               </Suspense>
@@ -1002,7 +1175,11 @@ export function Atlas() {
             {location.destination === 'christmas' && (
               <Suspense
                 fallback={
-                  <section className="page-reading" aria-busy="true">
+                  <section
+                    className="page-reading"
+                    data-reading-ready="false"
+                    aria-busy="true"
+                  >
                     <h1>Opening A History of Christmas…</h1>
                   </section>
                 }
@@ -1011,24 +1188,21 @@ export function Atlas() {
                   corpus={corpus}
                   track={location.christmasTrack ?? 'full'}
                   section={location.section}
-                  onChangeTrack={(track: string) => {
-                    const tracks = [
-                      'family',
-                      'magi',
-                      'gifts',
-                      'calendar',
-                      'sound',
-                    ] as const;
-                    const christmasTrack = tracks.find((item) => item === track);
-                    const next = { ...latestLocation.current, christmasTrack };
-                    latestLocation.current = next;
-                    navigate(next);
-                  }}
-                  onSelectSection={(section: string) => {
-                    const next = { ...latestLocation.current, section };
-                    latestLocation.current = next;
-                    navigate(next, true);
-                  }}
+                  onChangeTrack={(next) =>
+                    patch(
+                      {
+                        christmasTrack: next === 'full' ? undefined : next,
+                        section: undefined,
+                      },
+                      null,
+                    )
+                  }
+                  onSelectSection={(section, next) =>
+                    patch({
+                      section,
+                      christmasTrack: next === 'full' ? undefined : next,
+                    })
+                  }
                   onClose={() =>
                     navigate(
                       location.returnTo
@@ -1036,9 +1210,54 @@ export function Atlas() {
                         : initialLocation,
                     )
                   }
-                  openSubject={(subject: Subject) => openSubject(subject)}
-                  onSave={(title: string, question: string, answer: string) =>
-                    save(title, question, 'question', answer)
+                  openSubject={(subject) => openSubject(subject)}
+                  onSave={(title, question, answer) =>
+                    save(title, question, 'question', answer ?? '')
+                  }
+                  onReady={focusReading}
+                />
+              </Suspense>
+            )}
+            {location.destination === 'ideas' && (
+              <Suspense
+                fallback={
+                  <section
+                    className="page-reading"
+                    data-reading-ready="false"
+                    aria-busy="true"
+                  >
+                    <h1>Opening A History of Ideas…</h1>
+                  </section>
+                }
+              >
+                <IdeasExhibition
+                  pathway={location.ideasPathway ?? 'all'}
+                  section={location.section}
+                  onChangePathway={(next) =>
+                    patch(
+                      {
+                        ideasPathway: next === 'all' ? undefined : next,
+                        section: undefined,
+                      },
+                      null,
+                    )
+                  }
+                  onSelectSection={(section, next) =>
+                    patch({ section, ideasPathway: next === 'all' ? undefined : next })
+                  }
+                  onClose={() =>
+                    navigate(
+                      location.returnTo
+                        ? readLocation(location.returnTo)
+                        : initialLocation,
+                    )
+                  }
+                  openSubject={(subjectId) => {
+                    const match = corpus.subjects.find((s) => s.id === subjectId);
+                    if (match) openSubject(match);
+                  }}
+                  onSave={(title, question, kind, answer) =>
+                    save(title, question, kind, answer ?? '')
                   }
                   onReady={focusReading}
                 />
@@ -1068,6 +1287,9 @@ export function Atlas() {
             {location.destination === 'notebook' && (
               <NotebookLoader
                 onReady={notebookReady}
+                hasLessonDraft={!!lessonDraft.claim}
+                savedClaimId={lessonDraft.savedId}
+                openLesson={startLesson}
                 book={book}
                 onChange={updateBook}
                 navigate={navigate}
@@ -1085,27 +1307,8 @@ export function Atlas() {
           <AtlasFooter packId={pack.id} />
         </>
       )}
-      {(bibliography === 'loading' || bibliography === 'failed' || message) && (
+      {message && (
         <div className="app-messages">
-          {(bibliography === 'loading' || bibliography === 'failed') && (
-            <div
-              className="app-message bibliography-status"
-              role="status"
-              tabIndex={-1}
-              ref={bibliographyNotice}
-            >
-              <span>
-                {bibliography === 'loading'
-                  ? 'Loading source titles and record links. Reading and pictures stay available.'
-                  : 'Source titles and record links could not load. Reading and pictures stay available.'}
-              </span>
-              {bibliography === 'failed' && (
-                <button ref={bibliographyRetry} onClick={retryBibliography}>
-                  Retry source records
-                </button>
-              )}
-            </div>
-          )}
           {message && (
             <div className="app-message" role="status">
               <span>{message}</span>
@@ -1126,21 +1329,18 @@ export function Atlas() {
           goYear={goYear}
           startJourney={startJourney}
           openLesson={startLesson}
-          openChristmas={(section) =>
-            navigate({
-              ...initialLocation,
-              destination: 'christmas',
-              section,
-              returnTo: locationQuery(location),
-            })
-          }
+          openChristmas={(section) => openChristmas({ section })}
+          openIdeas={(pathway, section) => openIdeas({ pathway, section })}
         />
       )}
       <dialog
         ref={saveDialog}
         className="save-dialog"
         aria-labelledby="keep-question-title"
-        onCancel={closeSave}
+        onCancel={(event) => {
+          if (reviewingClaim && saving) event.preventDefault();
+          else closeSave();
+        }}
         onClose={() => {
           if (!saveDialog.current?.open) closeSave();
         }}
@@ -1152,40 +1352,63 @@ export function Atlas() {
             const f = new FormData(e.currentTarget);
             const token = ++saveToken.current;
             setSaving(true);
-            const context = await captureNoteContext(corpus, saveDraft.location);
-            if (token !== saveToken.current) return;
-            const note: Note = {
-              id: crypto.randomUUID(),
-              title: saveDraft.title,
-              kind: saveDraft.kind,
-              question: String(f.get('question')),
-              answer: String(f.get('answer')),
-              collection: String(f.get('collection') || 'Household'),
-              saved: new Date().toISOString(),
-              location: locationQuery({
-                ...saveDraft.location,
-                object: context.object,
-              }),
-              context,
-            };
-            const latest = getLatestBook();
-            const persisted = await updateBook({
-              ...latest,
-              notes: [note, ...latest.notes],
-            });
-            // A cancelled save may finish after a different draft has opened.
-            if (token !== saveToken.current) return;
-            closeSave();
-            if (persisted) {
-              setMessage('Saved on this device. Revisit it from Notebook.');
+            setSaveError('');
+            try {
+              const context = await captureNoteContext(corpus, saveDraft.location);
+              if (token !== saveToken.current) return;
+              const note: Note = {
+                id: crypto.randomUUID(),
+                title: saveDraft.title,
+                kind: saveDraft.kind,
+                question: String(f.get('question')),
+                answer: String(f.get('answer')),
+                collection: String(f.get('collection') || 'Household'),
+                saved: new Date().toISOString(),
+                location: locationQuery({
+                  ...saveDraft.location,
+                  object: context.object,
+                }),
+                context,
+              };
+              const latest = getLatestBook();
+              const persisted = await updateBook(
+                {
+                  ...latest,
+                  notes: [note, ...latest.notes],
+                },
+                reviewingClaim,
+              );
+              // A cancelled save may finish after a different draft has opened.
+              if (token !== saveToken.current) return;
+              if (reviewingClaim && !persisted) {
+                setSaving(false);
+                setSaveError(
+                  'Could not save on this device. Your answer is still here. Copy it or try again.',
+                );
+                return;
+              }
+              closeSave();
+              if (reviewingClaim) lessonDraft.confirmed(note.id);
+              else if (persisted)
+                setMessage('Saved on this device. Revisit it from Notebook.');
+            } catch {
+              if (token !== saveToken.current) return;
+              setSaving(false);
+              setSaveError(
+                'Could not prepare this entry. Check the source records and try again.',
+              );
             }
           }}
         >
-          <h2 id="keep-question-title">Keep a question</h2>
+          <h2 id="keep-question-title">
+            {reviewingClaim ? 'Review your claim' : 'Keep a question'}
+          </h2>
           <p>{saveDraft?.title}</p>
           <p role="status">
             {draftPersisted
-              ? 'Draft kept in this tab across reloads. Cancel discards it.'
+              ? reviewingClaim
+                ? 'Draft kept in this tab. Cancel returns to your answer.'
+                : 'Draft kept in this tab across reloads. Cancel discards it.'
               : 'Draft storage is unavailable. Keep this tab open until you save or copy your answer.'}
           </p>
           <label>
@@ -1206,11 +1429,14 @@ export function Atlas() {
             <textarea
               name="answer"
               disabled={saving}
-              maxLength={10000}
+              maxLength={reviewingClaim ? answerLimit : 10000}
+              required={reviewingClaim}
               value={saveDraft?.answer ?? ''}
-              onChange={(e) =>
-                setSaveDraft((d) => (d ? { ...d, answer: e.target.value } : d))
-              }
+              onChange={(e) => {
+                const answer = e.target.value;
+                if (reviewingClaim) lessonDraft.change(answer);
+                setSaveDraft((d) => (d ? { ...d, answer } : d));
+              }}
             />
           </label>
           <label>
@@ -1225,15 +1451,20 @@ export function Atlas() {
               }
             />
           </label>
+          {saveError && <p role="alert">{saveError}</p>}
           <div className="actions">
             <button
-              disabled={saving}
+              disabled={saving || (reviewingClaim && !saveDraft?.answer.trim())}
               aria-label="Save on this device"
               aria-busy={saving}
             >
               {saving ? 'Saving…' : 'Save on this device'}
             </button>
-            <button type="button" onClick={closeSave}>
+            <button
+              type="button"
+              disabled={reviewingClaim && saving}
+              onClick={closeSave}
+            >
               Cancel
             </button>
           </div>

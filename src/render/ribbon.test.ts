@@ -75,7 +75,7 @@ describe('ribbon components', () => {
     const text = document.querySelector('.ribbon-label');
     expect(text?.textContent).toBe('Roman Empire');
     expect(text?.getAttribute('transform')).toBe('rotate(90 100 180)');
-    expect(text?.getAttribute('font-size')).toBe('12');
+    expect(text?.getAttribute('font-size')).toBe('14');
     expect(
       document.querySelector('.ribbon-uncertain')?.getAttribute('stroke-dasharray'),
     ).toBe('1.5 2.5');

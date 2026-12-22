@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global window, localStorage */
 import { chromium } from 'playwright';
 import { expect } from '@playwright/test';
@@ -82,7 +83,7 @@ async function healthy(width) {
   await expect(page.locator('.bibliography-status')).toHaveCount(0);
   const subjectId = await page.locator('.story-feature').getAttribute('data-subject');
   const source = citedSource(subjectId);
-  await page.getByRole('button', { name: 'Read this case →' }).click();
+  await page.locator('.story-feature .story-read-button').click();
   await expect(page.locator('.dossier[data-reading-ready=true] h1')).toBeVisible();
   const notes = page.locator('.dossier .citations').first();
   await notes.locator('summary').click();
@@ -114,10 +115,10 @@ async function delayed(width) {
     'Loading source titles and record links. Reading and pictures stay available.',
   );
   assert.equal(requests, 1);
-  await page.getByRole('button', { name: 'Living timeline', exact: true }).click();
+  await page.getByRole('button', { name: 'Timeline', exact: true }).click();
   await expect(page.locator('.living-timeline')).toBeVisible();
   assert.equal(requests, 1);
-  await page.getByRole('button', { name: 'Stories & objects', exact: true }).click();
+  await page.getByRole('button', { name: 'Stories', exact: true }).click();
   release();
   await expect(
     page.locator('.story-image-credit a', { hasText: 'original record' }).first(),
@@ -170,9 +171,9 @@ async function fault(width, name, body, options = {}) {
     'Original records remain linked',
   );
   if (options.switchViews) {
-    await page.getByRole('button', { name: 'Living timeline', exact: true }).click();
+    await page.getByRole('button', { name: 'Timeline', exact: true }).click();
     await expect(page.locator('.living-timeline')).toBeVisible();
-    await page.getByRole('button', { name: 'Stories & objects', exact: true }).click();
+    await page.getByRole('button', { name: 'Stories', exact: true }).click();
     await expect(page.locator('.story-gallery')).toBeVisible();
     await page.waitForTimeout(1600);
     assert.equal(requests, 1);
@@ -198,7 +199,7 @@ async function fault(width, name, body, options = {}) {
     await expect(page.locator('.story-gallery [data-context-title]')).toBeFocused();
   const subjectId = await page.locator('.story-feature').getAttribute('data-subject');
   const source = citedSource(subjectId);
-  await page.getByRole('button', { name: 'Read this case →' }).click();
+  await page.locator('.story-feature .story-read-button').click();
   const notes = page.locator('.dossier .citations').first();
   await notes.locator('summary').click();
   await expect(notes.locator(`a[href="${source.url}"]`)).toContainText(source.title);
@@ -376,6 +377,7 @@ async function notebookRecovery(width, scenario) {
     assert.equal(requests, 1, 'Saving must not retry the bibliography.');
     const message = page.locator('.app-message:not(.bibliography-status)');
     await expect(message).toContainText('Saved on this device');
+    await status.scrollIntoViewIfNeeded();
     const bibliographyBounds = await status.boundingBox();
     const savedBounds = await message.boundingBox();
     assert.ok(
@@ -401,7 +403,7 @@ async function notebookRecovery(width, scenario) {
       saved,
       'Recovery must not invent details in the saved snapshot.',
     );
-    await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+    await clickAtlasNavigation(page, 'Notebook');
     const entries = page.locator('.notebook-list > article');
     await expect(entries).toHaveCount(2);
     await entries.first().locator('.saved-context > summary').click();
@@ -447,7 +449,7 @@ async function notebookRecovery(width, scenario) {
         (source) => source.title && /^https?:\/\//.test(source.url) && source.consulted,
       ),
     );
-    await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+    await clickAtlasNavigation(page, 'Notebook');
     await page.reload();
     await expect(entries).toHaveCount(3);
     assert.deepEqual(await stored(), after);

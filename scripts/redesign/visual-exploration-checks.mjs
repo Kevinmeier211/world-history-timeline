@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global document, window, console */
 import { URL } from 'node:url';
 import { chromium } from 'playwright';
@@ -70,7 +71,7 @@ try {
     await expect(page.locator('.story-feature .story-image-credit')).toContainText(
       'The Metropolitan Museum of Art',
     );
-    await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
+    await page.locator('.story-feature .story-read-button').click();
     await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
     await expect(page.locator('.dossier h1')).toBeFocused();
     assert.equal(new URL(page.url()).searchParams.get('object'), 'met-317600');
@@ -86,7 +87,7 @@ try {
     await expect(page.locator('.story-directory > summary')).toContainText(
       String(corpus.subjects.length),
     );
-    await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
+    await page.locator('.story-feature .story-read-button').click();
     await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
     await page
       .getByRole('button', { name: 'Show in world context', exact: true })
@@ -134,13 +135,14 @@ try {
     );
     await check('diagram-story');
     await page.screenshot({ path: `${out}/uluburun-${width}.png` });
-    await page.getByRole('button', { name: 'Living timeline', exact: true }).click();
+    await page.getByRole('button', { name: 'Timeline', exact: true }).click();
     await page.locator('.explore-refine > summary').click();
     await page.getByRole('button', { name: 'Full history', exact: true }).click();
     await page.locator('.timeline-reference > summary').click();
     await expect(page.locator('.era-row')).toHaveCount(8);
-    await page.getByRole('button', { name: 'Stories & objects', exact: true }).click();
+    await page.getByRole('button', { name: 'Stories', exact: true }).click();
     await expect(page.locator('.story-gallery')).toBeVisible();
+    await page.locator('.story-gallery-intro button').last().click();
     await page.locator('.explore-refine > summary').click();
     await page.getByLabel('Region', { exact: true }).selectOption('Africa');
     await expect(page.locator('.story-gallery-intro')).toContainText('Africa');
@@ -154,9 +156,7 @@ try {
     );
     await page.goto(`${root}/?view=stories&pack=C8&scale=era`);
     await page.locator('.story-gallery').waitFor();
-    await page
-      .getByRole('button', { name: 'Use dark appearance', exact: true })
-      .click();
+    await clickAtlasNavigation(page, 'Use dark appearance');
     await check('dark');
     await page.screenshot({ path: `${out}/dark-${width}.png` });
     assert.deepEqual(external, []);
@@ -183,7 +183,7 @@ try {
   );
   await page.goto(`${root}/?view=stories`);
   await expect(page.locator('.story-feature .image-error')).toBeVisible();
-  await page.getByRole('button', { name: 'Read this case →', exact: true }).click();
+  await page.locator('.story-feature .story-read-button').click();
   await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
   await expect(page.locator('.dossier h1')).toHaveText('Colima architectural models');
   results.push({

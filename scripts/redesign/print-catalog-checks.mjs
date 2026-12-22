@@ -75,6 +75,7 @@ try {
     await expect(page.locator('.family-print')).toBeVisible();
 
     await page.goto(origin + '/?page=journeys&jtrack=family');
+    await page.locator('.short-activity-choices > summary').click();
     const shortFallback = page
       .getByRole('link', { name: 'Print this case and its activity' })
       .first();

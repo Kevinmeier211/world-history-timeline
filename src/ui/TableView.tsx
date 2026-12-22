@@ -21,13 +21,17 @@ const COLUMNS: readonly { key: TableSortKey | 'kind'; label: string }[] = [
 
 export function TableView({
   rows,
+  query,
+  setQuery,
   onOpen,
 }: {
   rows: readonly TableRow[];
+  query: string;
+  setQuery: (query: string) => void;
   onOpen: (row: TableRow) => void;
 }) {
   const scroller = useRef<HTMLDivElement>(null);
-  const [query, setQuery] = useState('');
+  const [narrow, setNarrow] = useState(false);
   const [sortKey, setSortKey] = useState<TableSortKey>('start');
   const [sortDir, setSortDir] = useState<'asc' | 'desc'>('asc');
   const [scrollTop, setScrollTop] = useState(0);
@@ -36,12 +40,14 @@ export function TableView({
     () => sortTable(filterTable(rows, query), sortKey, sortDir),
     [query, rows, sortDir, sortKey],
   );
-  const window = rowWindow(shown.length, scrollTop, height);
+  const rowHeight = narrow ? 100 : TABLE_ROW_PX;
+  const window = rowWindow(shown.length, scrollTop, height, rowHeight);
 
   useEffect(() => {
     const port = scroller.current;
     if (!port || typeof ResizeObserver === 'undefined') return;
     const measure = () => {
+      setNarrow(port.clientWidth > 0 && port.clientWidth < 840);
       setHeight(port.clientHeight);
       setScrollTop(port.scrollTop);
     };
@@ -60,8 +66,10 @@ export function TableView({
   };
 
   return (
-    <div className="table-view">
-      <p className="chart-note">Table view lists the same polities, one row each.</p>
+    <div className="table-view" data-narrow={narrow}>
+      <p className="chart-note">
+        Filter polities and notes. Select a row to inspect its dates and sources.
+      </p>
       <input
         className="table-filter"
         type="search"
@@ -113,7 +121,7 @@ export function TableView({
           {shown.length === 0 ? (
             <p className="chart-note">No rows match.</p>
           ) : (
-            <div className="table-body" style={{ height: shown.length * TABLE_ROW_PX }}>
+            <div className="table-body" style={{ height: shown.length * rowHeight }}>
               {shown.slice(window.start, window.end).map((row, offset) => {
                 const index = window.start + offset;
                 return (
@@ -121,8 +129,9 @@ export function TableView({
                     key={`${row.kind}:${row.id}`}
                     role="row"
                     className="table-row"
+                    data-point={row.start === row.end}
                     aria-rowindex={index + 2}
-                    style={{ top: index * TABLE_ROW_PX }}
+                    style={{ top: index * rowHeight, height: rowHeight }}
                   >
                     <div role="cell">
                       <button type="button" onClick={() => onOpen(row)}>
@@ -133,9 +142,7 @@ export function TableView({
                     <div role="cell">{formatYear(row.end)}</div>
                     <div role="cell">{row.familyName}</div>
                     <div role="cell">{String(row.importance)}</div>
-                    <div role="cell">
-                      {row.kind === 'polity' ? 'Polity' : 'Callout'}
-                    </div>
+                    <div role="cell">{row.kind === 'polity' ? 'Polity' : 'Note'}</div>
                   </div>
                 );
               })}

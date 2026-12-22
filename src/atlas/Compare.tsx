@@ -92,8 +92,10 @@ export function Compare({
       </label>
       <div className="compare-pair compare-roster">
         {subjects.map((s) => {
+          const image = corpus.media.find((m) => s.objectIds.includes(m.id));
           return (
             <article key={s.id}>
+              {image && <ObjectImage object={image} thumb />}
               <h2>{s.name}</h2>
               <p>{s.interval.label}</p>
             </article>

@@ -1,0 +1,1071 @@
+[
+  {
+    "id": "room-1",
+    "number": 1,
+    "gallery": "I · Texts, Calendars & Images",
+    "title": "Who came to Bethlehem?",
+    "subtitle": "Two separate Gospels, and the choices painters and carvers made over fifteen centuries.",
+    "dateSpan": "Late 1st century CE – c. 1900",
+    "familyStop": true,
+    "familyOrder": 1,
+    "trails": ["magi"],
+    "leadMediaId": "ethiopian-gospels-w850",
+    "lookFirstPrompt": "Look at the Ethiopian page before reading the label. Find the oxen and donkeys tucked into their own middle frames, then count the groups of haloed visitors. Can you find both Magi and shepherds in a single Gospel?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "The familiar Christmas crèche blends two separate stories. In the Gospel of Matthew, unnamed visitors from the east follow a star to a house and offer three kinds of gifts—gold, frankincense, and myrrh—without stating how many travelers arrived or calling them kings. In the Gospel of Luke, an angel tells shepherds in the fields to find a baby wrapped in swaddling cloths and lying in a manger.",
+        "citations": [
+          { "source": "xmas-gospels-usccb", "locator": "Matthew 2:1–12; Luke 2:8–20" }
+        ]
+      },
+      {
+        "text": "Neither Gospel names a day or month for the birth in Roman-era Judea. Centuries later, artists in Ethiopia, the Byzantine Mediterranean, Italy, and Puerto Rico stitched both texts together and filled in what the words left open: the ox and ass (drawn from Isaiah 1:3), three crowned riders on horseback, and radiant light around a kneeling mother.",
+        "citations": [
+          { "source": "xmas-walters-w850", "locator": "Walters W.850, fol. 2v" },
+          { "source": "xmas-saam-reyes-magos", "locator": "SAAM 1996.91.31" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Gospel infancy narratives",
+        "primaryLabel": "Text composition",
+        "primaryDate": "Late 1st century CE (approximate)",
+        "secondLabel": "Birth date in texts",
+        "secondDate": "Day and month unassigned",
+        "note": "Both Matthew and Luke place Mary and Joseph in a Jewish setting in Bethlehem under Roman rule, without giving a calendar date."
+      },
+      {
+        "subject": "Puerto Rican Los Reyes Magos",
+        "primaryLabel": "Carving made",
+        "primaryDate": "c. 1875–1900",
+        "secondLabel": "Feast kept",
+        "secondDate": "January 6 (Epiphany / Three Kings' Day)",
+        "note": "The Smithsonian connects these Caban-group carvings to January 6 gift-giving in Puerto Rico; 1996.91.31 is the museum accession number, not the carving's date."
+      }
+    ],
+    "drawerTitle": "How Nativity imagery changed across fourteen centuries",
+    "drawerSections": [
+      {
+        "heading": "Where did the ox and ass come from?",
+        "text": "Fourth-century Roman Christian sarcophagi already depict an ox and an ass leaning over the child—sometimes without Mary present. Popular retellings often credit the apocryphal Gospel of Pseudo-Matthew, but that text dates to around the seventh century. Early artists instead drew on the Hebrew prophet Isaiah ('The ox knows its owner, and the ass its master's crib,' Isaiah 1:3).",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-gospels-usccb", "locator": "Isaiah 1:3; Luke 2:7" }
+        ]
+      },
+      {
+        "heading": "How Magi became three crowned kings",
+        "text": "On the sixth-century Byzantine silver flask (Met 1984.196) and in Ravenna's mosaics, the Magi wear Persian tunics and peaked caps rather than royal crowns. Three gifts encouraged the count of three travelers; medieval Western traditions supplied names (Caspar, Melchior, Balthazar), crowns (reading Psalm 72), and mounts—leading all the way to Sassetta's Sienese retinue (c. 1433) and the Caban carvers' three horses in late nineteenth-century Puerto Rico.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-met-flask", "locator": "Met 1984.196" },
+          { "source": "xmas-met-sassetta", "locator": "Met 43.98.1" },
+          { "source": "xmas-saam-reyes-magos", "locator": "SAAM 1996.91.31" }
+        ]
+      },
+      {
+        "heading": "Bridget of Sweden's 1372 vision and the kneeling Virgin",
+        "text": "For over a millennium, Eastern and Western art showed Mary resting on a mattress beside the manger (visible in T’oros Roslin's 1262 Armenian miniature). After the mystic Bridget of Sweden described a 1372 vision in Bethlehem of Mary kneeling in prayer before a radiant infant on the ground, Italian painters such as Bartolo di Fredi (1374) rapidly adopted the kneeling posture.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-met-bartolo", "locator": "Met 25.120.288 (1374)" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": [
+      "los-reyes-magos-caban",
+      "byzantine-flask-1984-196",
+      "bartolo-adoration-shepherds",
+      "sassetta-journey-magi",
+      "bosch-adoration-magi-1475"
+    ],
+    "interactive": "gospels-strip",
+    "atlasLinks": [
+      {
+        "subjectId": "roman-world",
+        "label": "The Roman world around 200 CE",
+        "note": "Background on the Roman imperial networks through which early Christian texts circulated."
+      },
+      {
+        "subjectId": "aksum",
+        "label": "Aksum and Adulis",
+        "note": "Historical context for early Christianity in the Ethiopian highlands."
+      },
+      {
+        "subjectId": "byzantium",
+        "label": "Byzantium across changing centuries",
+        "note": "Context for sixth-century Eastern Mediterranean metalwork and visual liturgy."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 1 · Who came to Bethlehem?",
+      "question": "Name one detail that the Ethiopian painter or Puerto Rican carvers decided to show even though Matthew 2 and Luke 2 leave it open.",
+      "sampleClaim": "Matthew 2 mentions three gifts but does not state how many visitors came or that they rode horses; the Puerto Rican carvers chose to depict three crowned kings on horseback.",
+      "rubric": [
+        "Names a visible clue in either the Ethiopian folio or the Puerto Rican carving.",
+        "Distinguishes what the Gospel text says from what the artist added.",
+        "Notes that the artwork was created centuries after the events it depicts."
+      ],
+      "citations": [
+        { "source": "xmas-walters-w850", "locator": "Walters W.850, fol. 2v" },
+        { "source": "xmas-saam-reyes-magos", "locator": "SAAM 1996.91.31" },
+        { "source": "xmas-gospels-usccb", "locator": "Matthew 2:1–12; Luke 2:8–20" }
+      ]
+    }
+  },
+  {
+    "id": "room-2",
+    "number": 2,
+    "gallery": "I · Texts, Calendars & Images",
+    "title": "Rome in December & choosing a date",
+    "subtitle": "Saturnalia lamps, inclusive Roman counting, and the 354 CE calendar where two theories collide.",
+    "dateSpan": "1st century BCE – 354 CE",
+    "familyStop": false,
+    "trails": ["calendar"],
+    "leadMediaId": "roman-lamp-terracotta",
+    "lookFirstPrompt": "Before examining the Roman calendar, look at this simple clay lamp. Why did lamps, wax tapers, and small clay gifts define December across the Roman Mediterranean long before December 25 became a Christian feast?",
+    "grade": "debated",
+    "coreParagraphs": [
+      {
+        "text": "Rome's December belonged to Saturnalia (beginning December 17 and popularly stretching to the 23rd): public banquets, role reversal where enslaved people dined first, mock kings, wax tapers (cerei), and clay figurines (sigillaria), followed by evergreen sprigs and gifts (strenae) on the Kalends of January. Around 200 CE, Christian writer Clement of Alexandria listed competing spring guesses for Jesus's birth—none of them in December.",
+        "citations": [
+          {
+            "source": "xmas-saturnalia-uchicago",
+            "locator": "Macrobius 1.10; Seneca Ep. 18; Martial 14.1"
+          },
+          {
+            "source": "xmas-mcgowan-2002",
+            "locator": "Clement of Alexandria, Stromata 1.21"
+          }
+        ]
+      },
+      {
+        "text": "The earliest surviving record of Christmas on December 25 appears in the Roman Chronography of 354 (drawing on a list usually dated to 336): 'VIII kal. Ian. natus Christus in Betleem Iudeae.' Why December 25? Historians actively debate two explanations—internal Christian calendar calculation versus Roman winter solar symbolism—and neither is conclusively proven.",
+        "citations": [
+          {
+            "source": "xmas-chronograph-354",
+            "locator": "Part XII: Depositio Martyrum"
+          },
+          {
+            "source": "xmas-nothaft-2012",
+            "locator": "Church History 81:4, pp. 903–911"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Roman Depositio Martyrum",
+        "primaryLabel": "Compilation",
+        "primaryDate": "354 CE (Filocalus)",
+        "secondLabel": "Underlying feast list",
+        "secondDate": "c. 336 CE (inferred from episcopal dates)",
+        "note": "The entry records when Roman Christians kept the commemoration; it does not explain who first chose December 25 or why."
+      },
+      {
+        "subject": "Aurelian & Sol Invictus",
+        "primaryLabel": "Temple dedicated",
+        "primaryDate": "274 CE (no Dec 25 source)",
+        "secondLabel": "First Dec 25 Sol record",
+        "secondDate": "354 CE (same document as Christmas)",
+        "note": "No surviving source connects Emperor Aurelian's 274 sun temple or October games to December 25 prior to the 354 calendar."
+      }
+    ],
+    "drawerTitle": "Testing both scholarly explanations for December 25",
+    "drawerSections": [
+      {
+        "heading": "The Calculation Hypothesis (March 25 + 9 months)",
+        "text": "Early Western Christians calculated Jesus's crucifixion on March 25 (the traditional Roman spring equinox). Drawing on an ancient symbolic idea that great figures died on the same calendar date they were conceived, March 25 became the Annunciation—and counting nine months forward lands directly on December 25. In the Greek East, a parallel April 6 reckoning yields January 6. Caution: while Julius Africanus (221 CE) mentions March 25, no surviving fragment of his work explicitly names December 25.",
+        "grade": "debated",
+        "citations": [
+          {
+            "source": "xmas-mcgowan-2002",
+            "locator": "Calculation Hypothesis overview"
+          },
+          { "source": "xmas-nothaft-2012", "locator": "pp. 905–909" }
+        ]
+      },
+      {
+        "heading": "The Solar / Festival Context Hypothesis",
+        "text": "The same Chronography of 354 that records Christ's birth on December 25 also marks that date in its civil calendar with 'N·INVICTI·CM·XXX' (thirty chariot races for the birthday of the Unconquered Sun). Scholars such as Steven Hijmans emphasize that no earlier text proves a December 25 Sol festival under Aurelian (274 CE); the two commemorations first surface side by side in mid-fourth-century Rome, making solar symbolism an active cultural context rather than a simple one-way copy.",
+        "grade": "debated",
+        "citations": [
+          { "source": "xmas-hijmans-sol", "locator": "Hijmans 2003 / 2019 discussion" },
+          { "source": "xmas-nothaft-2012", "locator": "pp. 903–911" }
+        ]
+      },
+      {
+        "heading": "What Saturnalia explains—and what it does not",
+        "text": "Saturnalia and the Kalends of January prove that midwinter feasting, candles, role-playing, and gift exchange already thrived across the Roman Empire. What surviving evidence does NOT support is direct, unbroken descent of Christmas trees, holly, Santa Claus, or medieval Lords of Misrule from Saturnalia.",
+        "grade": "not-supported",
+        "citations": [
+          { "source": "xmas-saturnalia-uchicago", "locator": "Encyclopaedia Romana" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": [],
+    "interactive": "two-explanations",
+    "atlasLinks": [
+      {
+        "subjectId": "skara-brae",
+        "label": "Skara Brae: households in stone",
+        "note": "Nearby Orkney monuments like Maeshowe show how much older Northern midwinter solstice watching was than any Roman festival."
+      },
+      {
+        "subjectId": "roman-world",
+        "label": "The Roman world around 200 CE",
+        "note": "Urban calendars, civic banquets, and lamps in the imperial Mediterranean."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 2 · Why December 25 remains debated",
+      "question": "Why does finding both Christ's birth and Sol Invictus in the same 354 CE calendar prevent historians from proving a simple 'copied from Aurelian' story?",
+      "sampleClaim": "Because no source places a Sol Invictus feast on December 25 before the 354 CE calendar, we cannot prove which December 25 observance came first—and internal March 25 + 9 months calculations offer an independent path.",
+      "rubric": [
+        "Cites the Chronography of 354 accurately.",
+        "Identifies both the Calculation Hypothesis and Roman solar symbolism.",
+        "Avoids claiming certainty where surviving fourth-century texts are silent."
+      ],
+      "citations": [
+        { "source": "xmas-chronograph-354", "locator": "Depositio Martyrum" },
+        { "source": "xmas-nothaft-2012", "locator": "pp. 903–911" },
+        { "source": "xmas-hijmans-sol", "locator": "Hijmans reply" }
+      ]
+    }
+  },
+  {
+    "id": "room-3",
+    "number": 3,
+    "gallery": "I · Texts, Calendars & Images",
+    "title": "One birth, three winter dates",
+    "subtitle": "How Eastern Epiphany, Armenian liturgy, and a 13-day calendar shift gave the world December 25, January 6, and January 7.",
+    "dateSpan": "c. 380 CE – Present calendars",
+    "familyStop": false,
+    "trails": ["calendar", "magi"],
+    "leadMediaId": "toros-roslin-w539",
+    "lookFirstPrompt": "Look at how master illuminator T’oros Roslin places the Nativity cave directly beneath two columns of Armenian script in 1262. Notice Mary resting on a crimson bolster and the dark rock cave—how does this differ from a wooden barn?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "When Rome was celebrating December 25 in the mid-fourth century, much of the Christian East honored Jesus's birth and baptism together on January 6 (Epiphany / Theophany). In a famous homily at Antioch around 386 CE, John Chrysostom told his congregation that the December 25 feast had arrived from the West less than ten years earlier.",
+        "citations": [
+          {
+            "source": "xmas-mcgowan-2002",
+            "locator": "John Chrysostom, Homily on the Nativity (c. 386 CE)"
+          }
+        ]
+      },
+      {
+        "text": "Not every church changed. The Armenian Apostolic Church still keeps Nativity and Theophany united on January 6. Meanwhile, churches following the older Julian or Ethiopian calendars still observe December 25 (or 29 Tahsas for Ethiopian Genna)—which, because the Julian and Gregorian calendars currently sit 13 days apart (1900–2099), falls on January 7 on civil calendars.",
+        "citations": [
+          { "source": "xmas-armenian-diocese", "locator": "Nativity and Theophany" },
+          { "source": "xmas-uoc-calendar", "locator": "2021 Calendar, p. 13" },
+          { "source": "xmas-met-ethiopian-317618", "locator": "Met 1998.66" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Julian vs. Gregorian calendar offset",
+        "primaryLabel": "Liturgical date",
+        "primaryDate": "25 December (Julian) / 29 Tahsas (Ethiopian)",
+        "secondLabel": "Civil Gregorian date (1900–2099)",
+        "secondDate": "7 January (13-day shift)",
+        "note": "After 2100, the Julian–Gregorian gap grows to 14 days—showing why calendar conversions always depend on the century."
+      },
+      {
+        "subject": "Armenian Apostolic Nativity",
+        "primaryLabel": "Civil calendar",
+        "primaryDate": "6 January (Armenia & Eastern Diocese)",
+        "secondLabel": "Jerusalem Patriarchate (Julian)",
+        "secondDate": "19 January Gregorian (6 Jan Julian + 13 days)",
+        "note": "Armenian liturgy preserves the older single feast combining Christ's birth and baptism."
+      }
+    ],
+    "drawerTitle": "From Advent to Epiphany: how the Twelve Days formed",
+    "drawerSections": [
+      {
+        "heading": "Why twelve days connect December 25 and January 6",
+        "text": "Once Western churches adopted December 25 for the Nativity while keeping January 6 for Epiphany (the visit of the Magi), the stretch between them became a unified festive season. By the sixth century, church councils treated the twelve days from December 25 through January 5 as an extended liturgical season, preceded by four Sundays of Advent preparation.",
+        "grade": "documented",
+        "citations": [
+          {
+            "source": "xmas-cofe-season",
+            "locator": "Common Worship: Advent, Christmas & Epiphany"
+          }
+        ]
+      },
+      {
+        "heading": "Armenian and Ethiopian Gospel craftsmanship",
+        "text": "T’oros Roslin's 1262 Gospels at Hromkla (Walters W.539), the 1434/35 Armenian Four Gospels (Met 2010.108), and the late fourteenth-century Ethiopian Gospel Book (Met 1998.66) remind visitors that Christmas was never solely a Western European festival. Each tradition built its own visual theology, chant, and seasonal fasts.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-walters-w539", "locator": "Walters W.539, fol. 208v" },
+          { "source": "xmas-met-armenian-1434", "locator": "Met 2010.108" },
+          { "source": "xmas-met-ethiopian-317618", "locator": "Met 1998.66" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": ["armenian-gospels-1434", "ethiopian-gospels-met"],
+    "interactive": "calendar-drift",
+    "atlasLinks": [
+      {
+        "subjectId": "aksum",
+        "label": "Aksum and Adulis",
+        "note": "Fourth-century Ethiopian royal Christianity laid the groundwork for Ge'ez liturgy and Genna."
+      },
+      {
+        "subjectId": "byzantium",
+        "label": "Byzantium across changing centuries",
+        "note": "Constantinople and Antioch bridged Roman December 25 and Eastern January 6 traditions."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 3 · One birth, three winter dates",
+      "question": "Explain the difference between why the Armenian Church keeps January 6 and why Ukrainian Orthodox and Ethiopian Orthodox communities currently celebrate on January 7.",
+      "sampleClaim": "The Armenian Church kept the ancient January 6 feast uniting birth and baptism, whereas Ukrainian Orthodox and Ethiopian communities still keep December 25 / 29 Tahsas on older calendars that currently fall 13 days after Gregorian December 25.",
+      "rubric": [
+        "Distinguishes an older liturgical date (January 6) from calendar drift (13 days).",
+        "Names at least two specific communities accurately.",
+        "Recognizes that the 13-day offset applies during 1900–2099."
+      ],
+      "citations": [
+        { "source": "xmas-armenian-diocese", "locator": "Nativity and Theophany" },
+        { "source": "xmas-uoc-calendar", "locator": "2021 Calendar, p. 13" }
+      ]
+    }
+  },
+  {
+    "id": "room-4",
+    "number": 4,
+    "gallery": "I · Texts, Calendars & Images",
+    "title": "Manger, carol, misrule & northern mist",
+    "subtitle": "From Bede's sparse note on Yule to Charlemagne's crown, Francis at Greccio, Boy Bishops, and the earliest English carols.",
+    "dateSpan": "725 – 1520 CE",
+    "familyStop": false,
+    "trails": ["sound"],
+    "leadMediaId": "enamel-shepherds-1165",
+    "lookFirstPrompt": "Inspect the twelfth-century Mosan enamel plaque: an angel unrolls a Latin ribbon above startled shepherds. Medieval Christmas lived equally in glowing church metalwork, midnight mangers, and boisterous street carols.",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "In 725 CE, the English monk Bede recorded that pre-Christian Anglo-Saxons called winter months Giuli (Yule) and began their year on December 25 with 'Mothers' Night' (Modranecht)—yet gave almost no detail of the rites. Three centuries after the fact, Icelandic writer Snorri Sturluson credited tenth-century King Hákon the Good with aligning Norse Jól to Christmas. Most modern claims about specific pagan Yule customs belong to later tradition rather than documented sources.",
+        "citations": [
+          {
+            "source": "xmas-wordorigins",
+            "locator": "Old English Cristesmæsse (Wulfstan c. 1000) & 1101 xpes mæssan"
+          }
+        ]
+      },
+      {
+        "text": "Across medieval Europe, Christmas fused royal power (Charlemagne crowned in Rome on December 25, 800; William I in London in 1066), intimate devotion, and rowdy inversion. At Greccio in 1223, Francis of Assisi staged midnight Mass over a hay-filled manger with a live ox and ass—without statues or actors. Meanwhile, cathedral choirboys ruled as 'Boy Bishops' until December 28, courts appointed Lords of Misrule, and early fifteenth-century parchment rolls preserved English polyphonic carols like 'Ther is no rose.'",
+        "citations": [
+          { "source": "xmas-celano-greccio", "locator": "First Life, ch. 30, §§84–87" },
+          {
+            "source": "xmas-trinity-carol",
+            "locator": "Trinity College MS O.3.58, item 13"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Greccio living manger",
+        "primaryLabel": "Midnight Mass",
+        "primaryDate": "24–25 December 1223",
+        "secondLabel": "Earliest written account",
+        "secondDate": "c. 1228–1229 (Thomas of Celano)",
+        "note": "Celano wrote several years after the gathering and describes hay, manger, ox, ass, and Mass—no wooden figurines or costumed actors."
+      },
+      {
+        "subject": "The words 'Christmas' and 'Xmas'",
+        "primaryLabel": "Cristesmæsse",
+        "primaryDate": "c. 1000 (Wulfstan of York)",
+        "secondLabel": "Chi-rho abbreviation",
+        "secondDate": "1101 (Peterborough Chronicle: 'xpes mæssan')",
+        "note": "'X' in Xmas comes from the Greek letter Chi (Χ), the first letter of Christos—not a modern attempt to cross Christ out."
+      }
+    ],
+    "drawerTitle": "What medieval records show—and where they stay silent",
+    "drawerSections": [
+      {
+        "heading": "Modeling 'we do not know': pre-Christian Yule",
+        "text": "Bede's 725 CE treatise 'The Reckoning of Time' proves that the name Giuli existed before Christianization, and Snorri's thirteenth-century Heimskringla reflects later Norse memory of midwinter feasting and toasts. Beyond those brief passages, almost all vivid reconstructions of ancient Viking Yule ceremonies—especially claims of decorated indoor evergreens—lack contemporary evidence and are graded Tradition.",
+        "grade": "tradition",
+        "citations": [
+          {
+            "source": "xmas-wordorigins",
+            "locator": "Cristesmæsse / etymology overview"
+          }
+        ]
+      },
+      {
+        "heading": "Carols on a parchment roll and Twelfth Night games",
+        "text": "Early medieval caroles began as ring-dances with verses and refrains before entering church choirs. Trinity College Library's early fifteenth-century carol roll (MS O.3.58) preserves thirteen notated English songs—including 'Ther is no rose'—designed so several singers could share one long strip of parchment. Long after medieval courts faded, comic role-drawing on Twelfth Night (seen in Thomas Rowlandson's 1811 print) carried misrule into nineteenth-century parlors.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-trinity-carol", "locator": "MS O.3.58" },
+          { "source": "xmas-met-rowlandson", "locator": "Met 787875 (1811)" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": ["rowlandson-twelfth-night-1811"],
+    "interactive": "yule-greccio",
+    "atlasLinks": [
+      {
+        "subjectId": "byzantium",
+        "label": "Byzantium across changing centuries",
+        "note": "Compare Western imperial Christmas coronations (800 CE) with Eastern imperial ceremony."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 4 · Reading silence in early records",
+      "question": "Why does Thomas of Celano's account of Greccio (1223) change the common picture of St. Francis inventing the modern figurine nativity scene?",
+      "sampleClaim": "Celano describes hay, a manger, an ox, an ass, and a midnight Mass—with no actors or carved figurines—showing that sculpted crèches developed gradually later.",
+      "rubric": [
+        "Names what Celano actually records (manger, hay, ox, ass, Mass).",
+        "Notes the gap between 1223 and later sculpted Nativity sets.",
+        "Recognizes the difference between documented evidence and later tradition."
+      ],
+      "citations": [
+        { "source": "xmas-celano-greccio", "locator": "First Life, ch. 30" }
+      ]
+    }
+  },
+  {
+    "id": "room-5",
+    "number": 5,
+    "gallery": "II · Saints, Bans & Ocean Crossings",
+    "title": "From Myra to the Dutch hearth",
+    "subtitle": "How a fourth-century Anatolian bishop with no surviving biography became a medieval legend and a beloved December 5 family feast.",
+    "dateSpan": "4th century – 1668 CE",
+    "familyStop": true,
+    "familyOrder": 2,
+    "trails": ["gifts"],
+    "leadMediaId": "jan-steen-sk-a-385",
+    "lookFirstPrompt": "Look closely at Jan Steen's Dutch living room before reading the annotations. Find the crying boy's shoe, the laughing girl's tin bucket, the loaf of spiced bread, and the boy pointing up the chimney. What story is unfolding?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "No contemporary fourth-century document mentions Nicholas, bishop of Myra in Lycia (modern Demre, Turkey). His earliest written witnesses appear in the sixth century, and the famous story of him secretly tossing three bags of gold through a window to rescue three poor daughters (painted by Bicci di Lorenzo in 1433–35) survives in Lives written centuries later.",
+        "citations": [{ "source": "xmas-met-bicci", "locator": "Met 88.3.89" }]
+      },
+      {
+        "text": "After Italian sailors carried Nicholas's relics to Bari in 1087, his December 6 feast spread across Europe as a day for secret gifts to children. During the sixteenth-century Reformation, Martin Luther encouraged German Protestants to shift gift-giving to Christmas Eve under the Christkind (Christ Child)—yet in the Dutch Republic, Jan Steen's 1665–68 painting proves how vibrantly St Nicholas Eve (Sinterklaas) endured inside family homes.",
+        "citations": [
+          { "source": "xmas-rijks-steen", "locator": "Rijksmuseum SK-A-385" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Bicci di Lorenzo's dowries panel",
+        "primaryLabel": "Painting made",
+        "primaryDate": "1433–1435 (Florence)",
+        "secondLabel": "Subject period",
+        "secondDate": "4th-century Lycia (biographies written centuries later)",
+        "note": "The gold spheres tossed through the window illustrate medieval hagiography, not eyewitness fourth-century testimony."
+      },
+      {
+        "subject": "Jan Steen's Feast of St Nicholas",
+        "primaryLabel": "Painting made",
+        "primaryDate": "1665–1668 (Dutch Republic)",
+        "secondLabel": "Feast depicted",
+        "secondDate": "December 5–6 (St Nicholas Eve, not December 25)",
+        "note": "Dutch families kept Sinterklaas separately from Christmas Day; later New York writers merged St. Nicholas with December 25."
+      }
+    ],
+    "drawerTitle": "Inspecting the clues in Bicci di Lorenzo and Jan Steen",
+    "drawerSections": [
+      {
+        "heading": "Why St. Nicholas split in the Reformation",
+        "text": "Sixteenth-century Protestant reformers rejected the cult of saints, prompting German Lutheran households to redirect children's presents from December 6 (St. Nicholas) to December 24 (the Christkind, an ethereal messenger of the Christ Child). Centuries later, German immigrants carried 'Christkindl' to Pennsylvania, where English speakers heard it as 'Kriss Kringle' and folded it into Santa Claus.",
+        "grade": "documented",
+        "citations": [{ "source": "xmas-rijks-steen", "locator": "SK-A-385 context" }]
+      },
+      {
+        "heading": "Reading Steen's household like a historian",
+        "text": "Steen's canvas is a theatrical comedy, not a photograph—yet it shows objects his seventeenth-century audience immediately recognized: a birch switch tucked into a wooden shoe, gingerbread and imported-spice duivekater bread, a saint figurine, and a child pointing toward the chimney where Sinterklaas was playfully said to drop sweets.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-rijks-steen", "locator": "Rijksmuseum SK-A-385" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": ["bicci-st-nicholas-dowries"],
+    "interactive": "steen-pins",
+    "atlasLinks": [
+      {
+        "subjectId": "banda-1621",
+        "label": "Banda: monopoly and forced displacement (1621)",
+        "note": "Dutch East India Company control over nutmeg and mace supplied the very spices baked into Dutch Sinterklaas and European winter cakes."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 5 · Reading clues in Jan Steen's painting",
+      "question": "What two details in Jan Steen's 1665–68 painting later reappeared—transformed—in nineteenth-century New York stories of Santa Claus?",
+      "sampleClaim": "Steen shows children leaving footwear for nighttime treats (or a switch) and a boy pointing up the chimney where St. Nicholas was said to deliver gifts—motifs later adapted into stockings and chimneys on Christmas Eve.",
+      "rubric": [
+        "Identifies concrete details visible in SK-A-385 (shoe, chimney, treats, switch).",
+        "Notes that Steen depicts St. Nicholas Eve (Dec 5–6), not December 25.",
+        "Avoids treating a Dutch genre painting as an exact photograph."
+      ],
+      "citations": [
+        { "source": "xmas-rijks-steen", "locator": "Rijksmuseum SK-A-385" },
+        { "source": "xmas-met-bicci", "locator": "Met 88.3.89" }
+      ]
+    }
+  },
+  {
+    "id": "room-6",
+    "number": 6,
+    "gallery": "II · Saints, Bans & Ocean Crossings",
+    "title": "Christmas on trial",
+    "subtitle": "Why parliaments in Edinburgh, London, and Boston outlawed the feast—and why citizens rioted to defend it.",
+    "dateSpan": "1575 – 1681 CE",
+    "familyStop": false,
+    "trails": ["calendar"],
+    "leadMediaId": "jan-steen-sk-a-385",
+    "lookFirstPrompt": "Imagine setting the 1659 Massachusetts court fine of five shillings directly beside Jan Steen's Dutch family painting made just six years later. What can a law reveal about officials—and what can a painting show that a court order cannot?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "Far from being universally cherished, Christmas was legally abolished across parts of Britain and New England in the sixteenth and seventeenth centuries. Reformed Protestants objected on two grounds: the Bible named no December 25 holy day, and traditional Twelve-Day revelry brought heavy drinking, gambling, and rowdy street intimidation by young men demanding food and money from wealthy households.",
+        "citations": [
+          {
+            "source": "xmas-scotland-records",
+            "locator": "National Records of Scotland (1575, 1640)"
+          },
+          { "source": "xmas-parliament-1647", "locator": "History of Parliament Trust" }
+        ]
+      },
+      {
+        "text": "Scotland's Kirk abolished holy days in 1575 and Parliament ended the Yule vacation in 1640. England's Parliament ordered a fast on Christmas 1644 and abolished Christmas, Easter, and Whitsun in June 1647—sparking fierce riots in Canterbury that December. Across the Atlantic on May 11, 1659, the Massachusetts Bay General Court set a five-shilling fine for observing Christmas by feasting or skipping work, a ban repealed only in 1681.",
+        "citations": [
+          {
+            "source": "xmas-parliament-1647",
+            "locator": "1644 order; June 1647 ordinance; Canterbury riot"
+          },
+          {
+            "source": "xmas-mass-1659",
+            "locator": "General Court Records, Vol. IV, Pt. I, p. 366"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Massachusetts Bay Christmas Ban",
+        "primaryLabel": "Statute enacted",
+        "primaryDate": "11 May 1659 (five-shilling fine)",
+        "secondLabel": "Statute repealed",
+        "secondDate": "1681 (under Crown pressure)",
+        "note": "Warning: the '1659 Boston public notice' poster circulating online has no holding archive and is likely a modern reproduction; rely on the printed General Court Records (p. 366)."
+      },
+      {
+        "subject": "English Parliamentary Abolition",
+        "primaryLabel": "Ordinance passed",
+        "primaryDate": "June 1647 (Parliament)",
+        "secondLabel": "Common myth corrected",
+        "secondDate": "No Cromwell mince-pie law existed",
+        "note": "Parliament—not Oliver Cromwell personally—abolished festival days, and no statute specifically outlawed mince pies."
+      }
+    ],
+    "drawerTitle": "Laws, riots, and the defense of 'Old Father Christmas'",
+    "drawerSections": [
+      {
+        "heading": "Why shops stayed open and Canterbury rioted",
+        "text": "In December 1647, Parliament ordered English markets to remain open on December 25. When Canterbury's mayor tried to enforce normal trading, angry townspeople kicked a football through the streets, smashed shop windows of merchants who stayed open, and seized the city gates—an episode contemporaries mocked as the 'Plum Porridge' uprising that helped ignite the Second English Civil War.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-parliament-1647", "locator": "Canterbury, December 1647" }
+        ]
+      },
+      {
+        "heading": "Defending 'Old Father Christmas' in print",
+        "text": "Pamphleteers fought back with satire, personifying the holiday as a white-bearded old gentleman put on trial—as in 'The Vindication of Christmas' (1652/53) and Josiah King's 'Examination and Tryal of Old Father Christmas' (1678/1687). At this stage, English Father Christmas was an emblem of hospitality, spiced ale, and feasting for adults—not a gift-bringer for children.",
+        "grade": "documented",
+        "citations": [
+          {
+            "source": "xmas-loc-father-christmas",
+            "locator": "American Folklife Center (2018)"
+          }
+        ]
+      }
+    ],
+    "secondaryMediaIds": [],
+    "interactive": "law-vs-painting",
+    "atlasLinks": [
+      {
+        "subjectId": "portuguese-voyage",
+        "label": "An ocean route to Calicut",
+        "note": "Context for the early modern maritime world in which European confessions and festivals diverged."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 6 · Comparing a statute and a painting",
+      "question": "Comparing the 1659 Massachusetts statute with Jan Steen's 1665–68 Dutch painting, what kind of evidence does each source give—and what does each leave out?",
+      "sampleClaim": "The Massachusetts statute proves what colonial magistrates tried to forbid, not whether everyone obeyed; Steen's painting shows household customs his Dutch audience recognized, though it is staged comedy rather than a census.",
+      "rubric": [
+        "Distinguishes prescriptive legal text from painted domestic scenes.",
+        "Accurately cites the 1659 five-shilling fine (and avoids the Cromwell mince-pie myth).",
+        "Notes that Steen depicts Dutch St. Nicholas Eve, not English Christmas."
+      ],
+      "citations": [
+        { "source": "xmas-mass-1659", "locator": "Vol. IV, Pt. I, p. 366" },
+        { "source": "xmas-rijks-steen", "locator": "Rijksmuseum SK-A-385" }
+      ]
+    }
+  },
+  {
+    "id": "room-7",
+    "number": 7,
+    "gallery": "II · Saints, Bans & Ocean Crossings",
+    "title": "Across oceans: Acolman, Agra, Naples & Rangihoua",
+    "subtitle": "How local artists, printers, and hosts reshaped Christmas across Mexico, Mughal India, Naples, and Aotearoa New Zealand.",
+    "dateSpan": "1587 – 1903 CE",
+    "familyStop": false,
+    "trails": ["magi", "sound"],
+    "leadMediaId": "posada-posadas-recto",
+    "lookFirstPrompt": "Look at the bright pink 1903 Mexico City broadside by José Guadalupe Posada, then flip the sheet over. Notice the litany, the street procession carrying a Nativity scene, and songs set to the national anthem.",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "Between 1550 and 1850, missions, trade networks, and empires carried Christmas narratives across the Atlantic, Indian, and Pacific oceans—where local painters, woodcarvers, musicians, and leaders transformed them. At Emperor Akbar's Mughal court (1602–04), Indian artists painted the Adoration of the Magi in Persian script and jewel pigments; in Guatemala and Naples, sculptors turned crèches into vivid street worlds.",
+        "citations": [
+          {
+            "source": "xmas-cleveland-mughal",
+            "locator": "Cleveland 2005.145.36.b (1602–04)"
+          },
+          { "source": "xmas-met-guatemala", "locator": "Met 64.164.168a, b" },
+          { "source": "xmas-met-neapolitan", "locator": "Met 64.164.5a–c" }
+        ]
+      },
+      {
+        "text": "In New Spain, Mexico's INAH attributes the 1587 start of December 16–24 misas de aguinaldo to Augustinians at Acolman; three centuries later, Posada's 1903 broadside captures thriving neighborhood Las Posadas processions. And in the Southern Hemisphere on Christmas Day 1814 at Rangihoua (Aotearoa New Zealand), the Ngāpuhi rangatira Ruatara hosted the gathering and translated Samuel Marsden's sermon into te reo Māori.",
+        "citations": [
+          {
+            "source": "xmas-inah-acolman",
+            "locator": "INAH Museo Virreinal de Acolman"
+          },
+          { "source": "xmas-loc-posada", "locator": "LCCN 99615890 (recto & verso)" },
+          { "source": "xmas-nz-ruatara", "locator": "Manatū Taonga, Rangihoua 1814" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Acolman & Mexico City Posadas",
+        "primaryLabel": "Acolman authorization",
+        "primaryDate": "1587 (attributed by INAH; papal bull debated)",
+        "secondLabel": "Extant street broadside",
+        "secondDate": "1903 (Posada / Vanegas Arroyo, Mexico City)",
+        "note": "Popular accounts linking Posadas directly to an Aztec Panquetzaliztli replacement remain Tradition; Posada's 1903 sheet documents early twentieth-century practice."
+      },
+      {
+        "subject": "Mughal Mirror of Holiness",
+        "primaryLabel": "Manuscript painted",
+        "primaryDate": "1602–1604 (Akbar's court)",
+        "secondLabel": "Visual sources",
+        "secondDate": "Flemish prints adapted into Indo-Persian painting",
+        "note": "Mughal court artists like Manohar actively transformed Christian imagery for imperial patrons rather than passively imitating Europe."
+      }
+    ],
+    "drawerTitle": "Local hosts, court painters, and spice-trade ingredients",
+    "drawerSections": [
+      {
+        "heading": "Ruatara first: hosting Christmas 1814 in Aotearoa",
+        "text": "On December 25, 1814 at Rangihoua in the Bay of Islands, the Ngāpuhi leader Ruatara made the first Christian Christmas service in New Zealand possible: he arranged the ground, invited neighboring rangatira, built a pulpit, and translated Samuel Marsden's Luke 2 sermon for his people. Naming Ruatara first restores local agency to a moment often told solely through missionary eyes.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-nz-ruatara", "locator": "Manatū Taonga account" }
+        ]
+      },
+      {
+        "heading": "Spice monopolies inside the Christmas pie",
+        "text": "Early modern European Christmas mince pies (originally baked with chopped mutton or beef alongside dried fruit), spiced wassail bowls, and German Lebkuchen depended on nutmeg, mace, cloves, and cinnamon carried across the Indian Ocean and Pacific—connecting festive kitchens directly to colonial monopolies such as the Dutch VOC seizure of the Banda Islands in 1621.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-rijks-steen", "locator": "Spiced festive breads, SK-A-385" }
+        ]
+      }
+    ],
+    "secondaryMediaIds": [
+      "posada-posadas-verso",
+      "mughal-adoration-magi",
+      "manohar-madonna-child",
+      "guatemala-nativity-mary",
+      "neapolitan-creche-angel"
+    ],
+    "interactive": "posada-flip",
+    "atlasLinks": [
+      {
+        "subjectId": "mughal-books",
+        "label": "Akbar’s books and translators",
+        "note": "The exact imperial translation workshop that produced Cleveland's 1602–04 Mughal Adoration of the Magi."
+      },
+      {
+        "subjectId": "banda-1621",
+        "label": "Banda: monopoly and forced displacement",
+        "note": "Background on the nutmeg and mace trade that flavored European winter feasting."
+      },
+      {
+        "subjectId": "manila-network",
+        "label": "Silver, porcelain and the Pacific",
+        "note": "Background on the trans-Pacific links joining New Spain and the Philippines."
+      },
+      {
+        "subjectId": "tiriti",
+        "label": "Te Tiriti o Waitangi (1840)",
+        "note": "Context for Māori authority and British encounters in the Bay of Islands after 1814."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 7 · How local makers transformed a traveling story",
+      "question": "What does turning over Posada's 1903 Mexico City broadside—or comparing Akbar's Mughal Magi with Naples's silk angel—show about how Christmas traveled?",
+      "sampleClaim": "Rather than staying uniform, the Nativity story was remade through local materials, languages, and politics—from Persian-script Mughal court painting to pink penny song-sheets sung on Mexico City streets.",
+      "rubric": [
+        "Cites specific details from at least two regional objects or places.",
+        "Respects date gaps (such as 1587 Acolman vs. 1903 Mexico City).",
+        "Highlights the active choices of local artists, printers, or hosts."
+      ],
+      "citations": [
+        { "source": "xmas-loc-posada", "locator": "LCCN 99615890" },
+        { "source": "xmas-cleveland-mughal", "locator": "Cleveland 2005.145.36.b" },
+        { "source": "xmas-nz-ruatara", "locator": "Rangihoua 1814" }
+      ]
+    }
+  },
+  {
+    "id": "room-8",
+    "number": 8,
+    "gallery": "II · Saints, Bans & Ocean Crossings",
+    "title": "Whose holiday, whose labor?",
+    "subtitle": "Reading Harriet Jacobs and Frederick Douglass beside Victorian charity cards and wartime parcels.",
+    "dateSpan": "1774 – 1862 CE",
+    "familyStop": false,
+    "trails": ["gifts"],
+    "leadMediaId": "homer-camp-boxes-1862",
+    "lookFirstPrompt": "Look at Winslow Homer's 1862 engraving of soldiers unpacking parcels sent from home, then read Harriet Jacobs's 1861 account beside it. Whose hands made Christmas gifts possible—and whose labor stayed hidden?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "The same week of December never meant the same thing to every household. In December 1843 London, Charles Dickens published A Christmas Carol and Henry Cole commissioned the first commercial Christmas card—placing a cheerful family toast at center flanked by panels of feeding and clothing the poor—amid fierce debates over industrial factory labor.",
+        "citations": [
+          {
+            "source": "xmas-vam-card-1843",
+            "locator": "V&A MSL.3293-1987 & Cole diary"
+          }
+        ]
+      },
+      {
+        "text": "Across the Atlantic under slavery, the days between Christmas and New Year carried sharp contradiction. In her 1861 autobiography, Harriet Jacobs recalls sewing clothes and toys for her children while hidden in a tiny North Carolina garret—watching her young son thank 'Santa Claus' while she longed to tell him who had stitched them. Both Jacobs and Frederick Douglass (1845) describe Johnkannaus (Jonkonnu) masked musicians alongside the dread of January 1 hiring day that separated enslaved families.",
+        "citations": [
+          {
+            "source": "xmas-jacobs-1861",
+            "locator": "Incidents in the Life of a Slave Girl, ch. III & XXII, pp. 179–180"
+          },
+          { "source": "xmas-douglass-1845", "locator": "Narrative, ch. X" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Harriet Jacobs's Christmas testimony",
+        "primaryLabel": "Book published",
+        "primaryDate": "1861 (Boston)",
+        "secondLabel": "Events recalled",
+        "secondDate": "Earlier years in North Carolina (exact year left open)",
+        "note": "Both Boston (publication) and Edenton, North Carolina (remembered events) belong in the geographic record."
+      },
+      {
+        "subject": "Cole & Horsley's Christmas card",
+        "primaryLabel": "Printed & sold",
+        "primaryDate": "December 1843 (1,000 copies at 1 shilling)",
+        "secondLabel": "Commercial impact",
+        "secondDate": "A commercial flop in 1843; cards boomed only in the 1860s–80s",
+        "note": "One shilling was steep for ordinary workers; affordable color printing arrived decades later."
+      }
+    ],
+    "drawerTitle": "Charity, Jonkonnu, and the 'safety-valve' debate",
+    "drawerSections": [
+      {
+        "heading": "Frederick Douglass on plantation holidays (1845)",
+        "text": "In Chapter X of his 1845 Narrative, Frederick Douglass wrote that enslavers allowed six days between Christmas and New Year not out of genuine kindness, but as 'safety-valves' to discharge rebellious spirit and make enslaved workers return exhausted after encouraged drunkenness—a piercing primary critique of holiday paternalism.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-douglass-1845", "locator": "Narrative (1845), ch. X" }
+        ]
+      },
+      {
+        "heading": "Johnkannaus / Jonkonnu across Jamaica and North Carolina",
+        "text": "Described in Jamaica by Edward Long in 1774 and witnessed by Harriet Jacobs in coastal North Carolina, Jonkonnu (Johnkannaus) brought horned headdresses, cowbells, drums, and satirical songs to December streets. Historians debate its precise West African and Caribbean lineages, while primary testimonies confirm how powerfully Afro-Atlantic communities claimed public space during Christmas week.",
+        "grade": "debated",
+        "citations": [{ "source": "xmas-jacobs-1861", "locator": "ch. XXII" }]
+      }
+    ],
+    "secondaryMediaIds": [
+      "belisario-jonkonnu-1837",
+      "leech-fezziwig-1843",
+      "nast-christmas-eve-1863"
+    ],
+    "interactive": "labor-triptych",
+    "atlasLinks": [
+      {
+        "subjectId": "factory-reform",
+        "label": "Factory reform (1833–1836)",
+        "note": "Industrial child labor debates that directly shaped Dickens's 1843 A Christmas Carol."
+      },
+      {
+        "subjectId": "haitian-revolution",
+        "label": "Haiti: freedom fought for in a plantation world",
+        "note": "Broader Atlantic slavery and emancipation context."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 8 · Whose Christmas work reaches the page?",
+      "question": "Compare the work visible in Henry Cole's 1843 card diagram with the hidden sewing Harriet Jacobs describes in 1861. Why do both perspectives matter for a history of Christmas?",
+      "sampleClaim": "Cole's card spotlights public Victorian charity around a family toast, whereas Jacobs reveals an enslaved mother's secret labor and the fear of January 1 separation—showing that the same holiday week carried vastly different stakes depending on freedom and class.",
+      "rubric": [
+        "Names a concrete detail from both sources.",
+        "Keeps Jacobs's North Carolina memory and 1861 Boston publication distinct.",
+        "Connects gift-giving to the real human labor behind it."
+      ],
+      "citations": [
+        { "source": "xmas-jacobs-1861", "locator": "ch. XXII, pp. 179–180" },
+        { "source": "xmas-vam-card-1843", "locator": "V&A MSL.3293-1987" }
+      ]
+    }
+  },
+  {
+    "id": "room-9",
+    "number": 9,
+    "gallery": "III · Trees, Presses & Living Stars",
+    "title": "The tree & the printer's worktable",
+    "subtitle": "How Alsace forest laws, edited engravings, New York poetry, and Civil War woodcuts assembled the modern domestic Christmas.",
+    "dateSpan": "1494 – 1886 CE",
+    "familyStop": true,
+    "familyOrder": 3,
+    "trails": ["gifts"],
+    "leadMediaId": "iln-windsor-tree-1848",
+    "lookFirstPrompt": "Inspect this December 1848 London engraving of Queen Victoria and Prince Albert's Windsor Castle tree—specifically Victoria's crown, Albert's sash and moustache, and the royal setting. What did an American magazine editor erase two years later so the picture could sell to republican households?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "The indoor decorated Christmas tree is surprisingly young. Medieval guild 'trees' in Tallinn (1441) and Riga (1510) were outdoor props danced round and burned, not parlor trees. Municipal ledgers in Strasbourg (1494) and Sélestat (December 21, 1521—paying four shillings to guard fir trees) show growing winter cutting, while a Strasbourg chronicle around 1605 gives the earliest description of decorated indoor trees hung with paper roses, apples, wafers, and sugar—with no candles yet. The story of Martin Luther wiring candles to a fir is a later Tradition.",
+        "citations": [
+          {
+            "source": "xmas-selestat-1521",
+            "locator": "Sélestat Municipal Account Book, 21 Dec 1521, p. 239"
+          }
+        ]
+      },
+      {
+        "text": "Nineteenth-century printing presses assembled almost everything else people call 'traditional': an anonymous 1823 Troy, New York newspaper poem ('A Visit from St. Nicholas,' authorship debated between Clement Clarke Moore and Henry Livingston Jr.); the 1848 Windsor tree engraving edited for Godey's Lady's Book (1850); Winslow Homer's 1858 parlor tree; Thomas Nast's Harper's Weekly Santas (beginning January 3, 1863); Louis Prang's chromolithograph cards (1881); and Edward Johnson's hand-wired electric tree lights in New York (December 22, 1882).",
+        "citations": [
+          { "source": "xmas-loc-iln-1848", "locator": "LCCN 96522234 (Dec 1848)" },
+          { "source": "xmas-mcny-1823", "locator": "Troy Sentinel, 23 Dec 1823" },
+          { "source": "xmas-met-nast-1863", "locator": "Harper's Weekly, 3 Jan 1863" },
+          { "source": "xmas-met-prang-1881", "locator": "Met 2019.469.1 (1881)" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "From royal British print to American parlor",
+        "primaryLabel": "Illustrated London News",
+        "primaryDate": "December 1848 (London)",
+        "secondLabel": "Godey's Lady's Book reprint",
+        "secondDate": "December 1850 (Philadelphia — crown & sash removed)",
+        "note": "Editing a single woodblock transformed a royal German-British custom into an aspirational American middle-class ideal."
+      },
+      {
+        "subject": "Red-suited Santa Claus",
+        "primaryLabel": "Nast & print standardization",
+        "primaryDate": "1863–1886 (after Weir's green/brown 1837 St. Nicholas)",
+        "secondLabel": "Coca-Cola Sundblom ads",
+        "secondDate": "1931 (consolidated, did NOT invent, the red suit)",
+        "note": "Coca-Cola's own archive confirms Haddon Sundblom drew on well-established red-suited Santas from Nast, Prang, and 1915–23 White Rock ads."
+      }
+    ],
+    "drawerTitle": "Domestication, federal law, and how gift-bringers stayed distinct",
+    "drawerSections": [
+      {
+        "heading": "Moving Christmas indoors (1809–1870)",
+        "text": "Social historian Stephen Nissenbaum showed how nineteenth-century urban writers and publishers deliberately moved Christmas off rowdy working-class streets into the private family parlor centered on children and purchased gifts. On June 28, 1870, the US Congress passed an act making Christmas a paid holiday—initially for federal employees in the District of Columbia only.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-mcny-1823", "locator": "New York print context" },
+          { "source": "xmas-crs-1870", "locator": "16 Stat. 168; CRS Report R41990" }
+        ]
+      },
+      {
+        "heading": "Why Father Christmas and Santa Claus started as different figures",
+        "text": "Robert W. Weir's c. 1837 painting shows a brown-and-green New York St. Nicholas beside a hearth; Thomas Nast's 1863 Civil War woodcut puts Santa in Union stars-and-stripes. Across the ocean, English Old Father Christmas began as a fifteenth-century and 1616 masque figure of adult feasting and punch bowls—merging with the American gift-bringer only in the late Victorian decades.",
+        "grade": "documented",
+        "citations": [
+          { "source": "xmas-saam-weir", "locator": "SAAM 1977.51" },
+          { "source": "xmas-met-nast-1863", "locator": "Met 429261" },
+          {
+            "source": "xmas-loc-father-christmas",
+            "locator": "American Folklife Center"
+          }
+        ]
+      }
+    ],
+    "secondaryMediaIds": [
+      "godeys-christmas-tree-1850",
+      "homer-christmas-tree-1858",
+      "wellcome-father-christmas-1851",
+      "saam-weir-st-nicholas",
+      "nast-santa-camp-1863",
+      "vedder-prang-card-1881"
+    ],
+    "interactive": "tree-edit-and-lineage",
+    "atlasLinks": [
+      {
+        "subjectId": "cherokee-print",
+        "label": "Cherokee printing (1821–1839)",
+        "note": "Contemporaneous nineteenth-century North American newspaper and print-culture revolution."
+      },
+      {
+        "subjectId": "hine-labor",
+        "label": "A child in a cotton mill (1908)",
+        "note": "Industrial childhood realities running alongside idealized Victorian parlor holiday prints."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 9 · How images are edited to travel",
+      "question": "Why did Godey's Lady's Book erase Queen Victoria's tiara and Prince Albert's royal sash when reprinting the 1848 tree engraving in Philadelphia in 1850?",
+      "sampleClaim": "Removing British royal insignia turned an aristocratic Windsor Castle custom into an everyday middle-class family scene that American readers could imitate at home.",
+      "rubric": [
+        "Identifies concrete visual changes between 1848 and 1850.",
+        "Connects the edit to the new American magazine audience.",
+        "Recognizes that print circulation drove how quickly the indoor tree spread."
+      ],
+      "citations": [
+        { "source": "xmas-loc-iln-1848", "locator": "LCCN 96522234" },
+        { "source": "xmas-met-homer-1858", "locator": "Met 36.13.5(2)" }
+      ]
+    }
+  },
+  {
+    "id": "room-10",
+    "number": 10,
+    "gallery": "III · Trees, Presses & Living Stars",
+    "title": "Across trenches, orbit & lantern workshops",
+    "subtitle": "How far a Christmas voice could travel from 1818 to 2000—and the living craftspeople who turn on the stars.",
+    "dateSpan": "1818 – 2000 CE (+ Living Traditions)",
+    "familyStop": true,
+    "familyOrder": 4,
+    "trails": ["sound"],
+    "leadMediaId": "apollo-8-earthrise",
+    "lookFirstPrompt": "Come down from lunar orbit (December 24, 1968) to a soldier's Flanders diary (1914), an Iowa farm table (1936), and a lantern workbench in San Fernando, Pampanga. Step the interactive lantern rotor once—whose hands keep a tradition alive?",
+    "grade": "documented",
+    "coreParagraphs": [
+      {
+        "text": "Measure the twentieth century by listening distance. In 1818, Joseph Mohr and Franz Xaver Gruber performed 'Stille Nacht' in one Austrian parish church; in 1928, King's College Cambridge sent Nine Lessons and Carols across BBC radio; on December 24, 1968, Apollo 8's crew read Genesis from lunar orbit on the same day William Anders photographed Earthrise.",
+        "citations": [
+          { "source": "xmas-stille-nacht-1818", "locator": "Oberndorf, 24 Dec 1818" },
+          {
+            "source": "xmas-kings-carols",
+            "locator": "Truro 1880; King's 1918; BBC 1928"
+          },
+          {
+            "source": "xmas-nasa-earthrise",
+            "locator": "NASA AS08-14-2383 (24 Dec 1968)"
+          }
+        ]
+      },
+      {
+        "text": "Between those broadcasts, the century remade Christmas again: localized unofficial Western Front truces in December 1914; the Soviet Union banning Christmas trees around 1929 and reviving a secular New Year tree (Yolka) in Pravda on December 28, 1935; Melbourne's Carols by Candlelight (1938); Montgomery Ward's Rudolph booklet (1939); Japan's secular 'Kentucky for Christmas' (1974); and Edwin 'Potpot' David's 1980s giant parol lanterns in San Fernando, Pampanga.",
+        "citations": [
+          {
+            "source": "xmas-nam-truce-1914",
+            "locator": "Rifleman Eve (25 Dec 1914) & Lt.-Col. Schoolbred (31 Dec 1914)"
+          },
+          { "source": "xmas-si-rudolph", "locator": "Montgomery Ward booklet (1939)" },
+          {
+            "source": "xmas-pia-lanterns",
+            "locator": "Edwin David (1980s) & 2024 family workshop"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Western Front Christmas Truce diaries",
+        "primaryLabel": "Localized truces",
+        "primaryDate": "24–26 December 1914 (selected Flanders sectors)",
+        "secondLabel": "Diary reporting",
+        "secondDate": "25 Dec 1914 (Eve) vs. 31 Dec 1914 (Schoolbred)",
+        "note": "Primary diaries confirm greetings, ration swaps, and informal kickabouts in specific sectors while fighting continued elsewhere; organized match scores lack evidence."
+      },
+      {
+        "subject": "San Fernando Giant Lanterns (Parol)",
+        "primaryLabel": "Historical timeline entry",
+        "primaryDate": "1980s (Edwin 'Potpot' David; oral parol tradition 1908)",
+        "secondLabel": "Living Traditions coda (post-2000)",
+        "secondDate": "2024 reporting (Edmar & rotor-maker Angelica David)",
+        "note": "Post-2000 interviews sit in the clearly dated Living Traditions coda below, keeping the historical atlas timeline bounded at 2000 CE."
+      }
+    ],
+    "drawerTitle": "Three listening distances, wartime limits, and global secularization",
+    "drawerSections": [
+      {
+        "heading": "Reading 1914 truce diaries without romanticizing war",
+        "text": "Rifleman William Eve recorded on December 25, 1914 meeting German soldiers between the lines and kicking a ball around; Lieutenant-Colonel Schoolbred wrote six days later describing a brief local cease-fire to bury the dead. Putting the two dates side by side shows why truces happened only in selected sectors, never halted the war across the front, and were stamped out by command in 1915.",
+        "grade": "documented",
+        "citations": [
+          {
+            "source": "xmas-nam-truce-1914",
+            "locator": "National Army Museum transcriptions"
+          },
+          { "source": "xmas-loc-ww1-1914", "locator": "LCCN 2014698374" }
+        ]
+      },
+      {
+        "heading": "When Christmas travels without theology: Soviet Yolka & Japanese Kurisumasu",
+        "text": "Twentieth-century states and markets proved holiday symbols can separate completely from Christian worship. After suppressing religious Christmas trees in the late 1920s, Soviet authorities rehabilitated the evergreen in December 1935 as a secular New Year Yolka with Grandfather Frost (Ded Moroz). In Japan—where Christians remain a tiny minority—department-store displays (1904), Fujiya strawberry sponge cake (1910), and KFC's 1974 'Kentucky for Christmas' campaign built a joyful secular winter celebration.",
+        "grade": "documented",
+        "citations": [
+          {
+            "source": "xmas-coca-cola-1931",
+            "locator": "20th-century commercial holiday context"
+          }
+        ]
+      }
+    ],
+    "secondaryMediaIds": ["loc-ww1-christmas-1914", "loc-iowa-christmas-1936"],
+    "interactive": "truce-and-rotor",
+    "atlasLinks": [
+      {
+        "subjectId": "world-war-one",
+        "label": "1914–1918: a global war made by decisions",
+        "note": "Wider conflict context surrounding the localized December 1914 Western Front truces."
+      },
+      {
+        "subjectId": "sputnik",
+        "label": "Sputnik: a signal heard around a divided world",
+        "note": "Cold War space-age broadcasting context leading to Apollo 8's 1968 lunar telecast."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Room 10 · Whose work would you otherwise have missed?",
+      "question": "Choose one maker, host, writer, or community from this exhibition whose Christmas work you would otherwise have missed. What trace did they leave behind?",
+      "sampleClaim": "I had never heard of rotor-makers like Angelica David in San Fernando, Pampanga, or Ngāpuhi host Ruatara in 1814—both show that Christmas traditions survive only because specific local people build, translate, and operate them.",
+      "rubric": [
+        "Names a specific person or workshop from the exhibition.",
+        "Identifies the concrete trace (object, diary, broadside, or craft).",
+        "Distinguishes historical timeline dates (to 2000 CE) from living post-2000 documentation."
+      ],
+      "citations": [
+        { "source": "xmas-pia-lanterns", "locator": "PIA 2024 workshop report" },
+        { "source": "xmas-nasa-earthrise", "locator": "NASA AS08-14-2383" },
+        { "source": "xmas-nam-truce-1914", "locator": "National Army Museum" }
+      ]
+    }
+  }
+]

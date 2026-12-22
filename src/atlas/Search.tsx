@@ -9,15 +9,18 @@ import {
 import type { ComponentProps, Ref } from 'react';
 import type { RuntimeCorpus, SearchEntry, Subject } from './model';
 import { parseYearNumber, formatYear } from '../lib/years';
-import { loadSearchIndex } from './data';
 import { lesson200 } from './lesson-200';
-import { CHRISTMAS_SEARCH_INDEX } from './christmas/search';
+import { loadSearchIndex } from './data';
 import {
+  textMatchesQuery,
   normalizeSearch,
   createSubjectSearch,
   explainSearchMatch,
-  textMatchesQuery,
 } from './search-index';
+import type { ChristmasSearchEntry } from './christmas/search-index';
+import type { IdeasSearchEntry } from './ideas/search-index';
+import type { IdeaPathwayId } from './ideas-model';
+
 export function Search({
   corpus,
   close,
@@ -26,18 +29,22 @@ export function Search({
   startJourney,
   openLesson,
   openChristmas,
+  openIdeas,
 }: {
   corpus: RuntimeCorpus;
   close: () => void;
   openSubject: (s: Subject) => void;
   goYear: (year: number) => void;
   startJourney: (id: string) => void;
-  openLesson?: () => void;
+  openLesson: () => void;
   openChristmas?: (section?: string) => void;
+  openIdeas?: (pathway?: IdeaPathwayId, section?: string) => void;
 }) {
   const [q, setQ] = useState('');
   const [limit, setLimit] = useState(12);
   const [entries, setEntries] = useState<SearchEntry[]>([]);
+  const [christmasIndex, setChristmasIndex] = useState<ChristmasSearchEntry[]>([]);
+  const [ideasIndex, setIdeasIndex] = useState<IdeasSearchEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const dialog = useRef<HTMLDialogElement>(null);
@@ -47,6 +54,16 @@ export function Search({
   }, []);
   useEffect(() => {
     let active = true;
+    import('./christmas/search-index')
+      .then((module) => {
+        if (active) setChristmasIndex(module.CHRISTMAS_SEARCH_INDEX);
+      })
+      .catch(() => {});
+    import('./ideas/search-index')
+      .then((module) => {
+        if (active) setIdeasIndex(module.IDEAS_SEARCH_INDEX);
+      })
+      .catch(() => {});
     loadSearchIndex()
       .then((data) => {
         if (active) setEntries(data);
@@ -79,36 +96,69 @@ export function Search({
         textMatchesQuery(`${term.name} ${term.definition}`, q),
       )
     : [];
-  const lessonText = [
-    lesson200.title,
-    lesson200.intro,
-    ...lesson200.places,
-    'watchtower',
-    'Central Watchtower',
-    'Colima',
-    lesson200.watchtower.observationPrompt,
-    lesson200.temple.observationPrompt,
-  ].join(' ');
-  const lessonHit = query ? textMatchesQuery(lessonText, q) : false;
-  const christmasHits = query
-    ? CHRISTMAS_SEARCH_INDEX.filter((entry) =>
-        textMatchesQuery(`${entry.title} ${entry.terms}`, q),
-      )
-    : [];
+  const christmasHits =
+    query && openChristmas
+      ? christmasIndex.filter((item) =>
+          textMatchesQuery(`${item.title} ${item.terms}`, q),
+        )
+      : [];
+  const ideasHits =
+    query && openIdeas
+      ? ideasIndex.filter((item) => textMatchesQuery(`${item.title} ${item.terms}`, q))
+      : [];
+  const lessonHit =
+    query &&
+    textMatchesQuery(
+      [
+        lesson200.title,
+        ...lesson200.places,
+        'Central Watchtower Colima',
+        lesson200.watchtower.observationPrompt,
+        lesson200.temple.observationPrompt,
+      ].join(' '),
+      q,
+    );
+  const counts = [
+    [Math.min(hits.length, limit), 'case'],
+    [lessonHit ? 1 : 0, 'lesson'],
+    [journeys.length, 'investigation'],
+    [terms.length, 'glossary term'],
+    [christmasHits.length + ideasHits.length, 'exhibition stop'],
+  ] as const;
+  const total =
+    counts.reduce((sum, [n]) => sum + n, 0) + (year !== null && !zeroYear ? 1 : 0);
   return (
     <dialog
       ref={dialog}
+      aria-labelledby="search-heading"
       className="search-dialog"
-      aria-labelledby="search-dialog-title"
+      onKeyDown={(event) => {
+        if (
+          !(event.target instanceof HTMLElement) ||
+          !['ArrowUp', 'ArrowDown'].includes(event.key) ||
+          event.target.matches('input')
+        )
+          return;
+        const choices = Array.from(
+          event.currentTarget.querySelectorAll<HTMLElement>('input,button,summary'),
+        ).filter((item) => item.getClientRects().length);
+        const next =
+          choices[choices.indexOf(event.target) + (event.key === 'ArrowDown' ? 1 : -1)];
+        if (next) {
+          event.preventDefault();
+          next.focus();
+        }
+      }}
       onCancel={close}
       onClose={close}
     >
       <div className="search-head">
-        <h2 id="search-dialog-title">Find a place, idea or date</h2>
+        <h2 id="search-heading">Find a place, idea or date</h2>
         <button onClick={close}>Close search</button>
       </div>
       <label htmlFor="atlas-search">Subject, concept or year</label>
       <input
+        aria-describedby="search-help"
         id="atlas-search"
         value={q}
         onChange={(e) => {
@@ -117,7 +167,27 @@ export function Search({
         }}
         placeholder="Try Buddhism, water, Han, or 1200 BCE"
         type="search"
+        onKeyDown={(e) => {
+          if (e.nativeEvent.isComposing) return;
+          if (e.key === 'Escape') {
+            e.preventDefault();
+            close();
+            return;
+          }
+          const first = dialog.current?.querySelector<HTMLElement>(
+            '.year-hit, .search-group button, .search-results button, .search-group summary',
+          );
+          if (first && e.key === 'Enter') {
+            e.preventDefault();
+            first.click();
+          }
+          if (first && e.key === 'ArrowDown') {
+            e.preventDefault();
+            first.focus();
+          }
+        }}
       />
+      <small id="search-help">Use ↓ and ↑ to move, Enter to open, Esc to close.</small>
       {!query && !zeroYear && (
         <p>
           Search the explanations, names and glossary, or enter a date to explore the
@@ -139,37 +209,21 @@ export function Search({
         ) : query ? (
           <>
             {year !== null && `Go to ${formatYear(year)} by date. `}
-            {hits.length} subjects · {journeys.length} investigations · {terms.length}{' '}
-            glossary terms
+            {!total && !loading && '0 results'}
+            {total > 0 && (
+              <>
+                {total} {total === 1 ? 'result' : 'results'}
+                {hits.length > limit ? ' shown' : ''}
+                {counts.some(([n]) => n > 0) ? ' · ' : ''}
+              </>
+            )}
+            {counts
+              .filter(([n]) => n)
+              .map(([n, label]) => n + ' ' + label + (n === 1 ? '' : 's'))
+              .join(' · ')}
           </>
         ) : null}
       </p>
-      {lessonHit && openLesson && (
-        <section className="search-group">
-          <h3>200 CE lesson</h3>
-          <button type="button" onClick={openLesson}>
-            {lesson200.title}
-            <small>
-              Eastern Han watchtower and the Colima model · about{' '}
-              {lesson200.durationMinutes} minutes
-            </small>
-          </button>
-        </section>
-      )}
-      {christmasHits.length > 0 && openChristmas && (
-        <section className="search-group">
-          <h3>Special exhibition · A History of Christmas</h3>
-          {christmasHits.slice(0, 5).map((entry) => (
-            <button
-              key={entry.section}
-              type="button"
-              onClick={() => openChristmas?.(entry.section)}
-            >
-              {entry.title}
-            </button>
-          ))}
-        </section>
-      )}
       <div className="search-results">
         {hits.slice(0, limit).map((s) => {
           const match = explainSearchMatch(s, entries, q);
@@ -186,6 +240,18 @@ export function Search({
           );
         })}
       </div>
+      {lessonHit && (
+        <section className="search-group">
+          <h3>200 CE lesson</h3>
+          <button onClick={openLesson}>
+            {lesson200.title}
+            <small>
+              Eastern Han watchtower and the Colima model · {lesson200.durationMinutes}{' '}
+              minutes
+            </small>
+          </button>
+        </section>
+      )}
       {hits.length > limit && (
         <button onClick={() => setLimit(limit + 12)}>
           Show more subjects ({hits.length - limit} remaining)
@@ -222,13 +288,39 @@ export function Search({
           ))}
         </section>
       )}
+      {christmasHits.length > 0 && openChristmas && (
+        <section className="search-group">
+          <h3>Special exhibition · A History of Christmas</h3>
+          {christmasHits.map((hit) => (
+            <button key={hit.section} onClick={() => openChristmas(hit.section)}>
+              {hit.title}
+              <small>Open in A History of Christmas exhibition →</small>
+            </button>
+          ))}
+        </section>
+      )}
+      {ideasHits.length > 0 && openIdeas && (
+        <section className="search-group">
+          <h3>Special wing · A History of Ideas</h3>
+          {ideasHits.map((hit) => (
+            <button
+              key={hit.section}
+              onClick={() => openIdeas(hit.pathway, hit.section)}
+            >
+              {hit.title}
+              <small>Open in A History of Ideas wing →</small>
+            </button>
+          ))}
+        </section>
+      )}
       {query &&
         !loading &&
+        !lessonHit &&
         !hits.length &&
         !journeys.length &&
         !terms.length &&
-        !lessonHit &&
         !christmasHits.length &&
+        !ideasHits.length &&
         year === null && (
           <p>
             No match in the current selection. A missing result may mean the topic has

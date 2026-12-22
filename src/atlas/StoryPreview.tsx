@@ -105,7 +105,7 @@ export function StoryPreview({
             priority={priority}
             fallbackControls={false}
           />
-          <span>Look closer ↗</span>
+          <span>Look closer →</span>
         </button>
       )}
       <div className="preview-copy">
@@ -130,6 +130,7 @@ export function StoryPreview({
         )}
         <div className="preview-actions">
           <button
+            id={'read-preview-' + subject.id}
             className="preview-read"
             onClick={() => openSubject(subject, object?.id)}
           >

@@ -99,7 +99,9 @@ describe('poster shell', () => {
 
     await user.selectOptions(screen.getByRole('combobox', { name: 'View' }), 'table');
     expect(
-      screen.getByText('Table view lists the same polities, one row each.'),
+      screen.getByText(
+        'Filter polities and notes. Select a row to inspect its dates and sources.',
+      ),
     ).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Theme: system' }));
@@ -283,6 +285,10 @@ describe('poster shell', () => {
     expect(screen.queryByRole('button', { name: 'Invented polity' })).toBeNull();
     await user.click(han);
     expect(window.location.hash).toContain('sel=han_dynasty');
+    expect(
+      screen.getByRole('dialog', { name: 'Qin & Han Dynasties' }),
+    ).toHaveTextContent('Polity');
+    await user.click(screen.getByRole('button', { name: /Read the polity dossier/ }));
     expect(screen.getByRole('dialog', { name: 'Dossier' })).toHaveTextContent(
       'Qin & Han Dynasties',
     );

@@ -148,3 +148,79 @@ it('gives a subsequent focus movement priority over an earlier pointer origin', 
   fireEvent.click(screen.getByText('Return'));
   await waitFor(() => expect(origin).toHaveFocus());
 });
+
+function InspectionReader() {
+  useAtlasNavigation(true);
+  return createElement(
+    'main',
+    null,
+    createElement('h1', { 'data-reading-title': true, tabIndex: -1 }, 'Reading'),
+    createElement(
+      'div',
+      { className: 'dossier-opening' },
+      createElement(
+        'figure',
+        { 'data-media-id': 'tablet' },
+        createElement('button', { className: 'image-open' }, 'Inspect tablet'),
+      ),
+    ),
+    createElement(
+      'article',
+      { className: 'lesson-200' },
+      createElement(
+        'section',
+        { className: 'lesson-panel' },
+        createElement('button', { className: 'image-open' }, 'Inspect well'),
+      ),
+    ),
+    ...['room-1', 'room-10'].map((id) =>
+      createElement(
+        'section',
+        { id, key: id, 'data-room-id': id },
+        createElement('h2', { tabIndex: -1 }, id),
+        createElement(
+          'div',
+          { className: 'xmas-room-lead-plate' },
+          createElement(
+            'figure',
+            { className: 'xmas-plate' },
+            createElement('button', { 'data-inspect-plate': '' }, 'Inspect ' + id),
+          ),
+        ),
+      ),
+    ),
+  );
+}
+
+it.each([
+  ['?subject=han&object=tablet#inspect', 'Inspect tablet'],
+  ['?subject=han&object=other#inspect', 'Reading'],
+  ['?subject=han&object=tablet', 'Reading'],
+  ['?page=lesson-200&revisit=1#inspect', 'Inspect well'],
+  ['?page=christmas&section=room-10#inspect', 'Inspect room-10'],
+  ['?page=christmas&section=room-10', 'room-10'],
+])(
+  'resolves the inspection target for %s without clicking it',
+  async (address, label) => {
+    history.replaceState(null, '', address);
+    const clicked = vi.fn();
+    render(createElement(InspectionReader));
+    const target = screen.getByText(label);
+    target.addEventListener('click', clicked);
+    await act(async () => readyFonts());
+    await waitFor(() => expect(target).toHaveFocus());
+    expect(clicked).not.toHaveBeenCalled();
+  },
+);
+
+it('leaves the reader in control when input precedes the image link', async () => {
+  history.replaceState(null, '', '?subject=han&object=tablet#inspect');
+  render(createElement(InspectionReader));
+  fireEvent.wheel(document, { deltaY: 100 });
+  await act(async () => {
+    readyFonts();
+    await new Promise((resolve) => setTimeout(resolve, 20));
+  });
+  expect(screen.getByText('Inspect tablet')).not.toHaveFocus();
+  expect(HTMLElement.prototype.scrollIntoView).not.toHaveBeenCalled();
+});

@@ -1,0 +1,1233 @@
+[
+  {
+    "id": "dem-paris-1789-1791",
+    "pathwayId": "democracy",
+    "order": 1,
+    "branchId": "opening",
+    "branchLabel": "Opening Dilemma",
+    "title": "Paris, 1789 & 1791: Equality in Law, Inequality in Citizenship",
+    "subtitle": "Article 6 of the Declaration of the Rights of Man beside Article VI of Olympe de Gouges's 1791 reply.",
+    "year": 1791,
+    "dateLabel": "August 1789 & September 1791 CE",
+    "place": "Paris, France",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Declaration of the Rights of Man (AE/II/1129) & Olympe de Gouges, Les droits de la femme. A la Reine (1791, 24 pp.)",
+      "institution": "Archives nationales de France & Bibliothèque nationale de France (Gallica)",
+      "identifier": "Archives nationales AE/II/1129 (distinct from UNESCO-listed collation AE II 2982) · BnF FRBNF36057180 / ark:/12148/bpt6k64848397",
+      "dateLabel": "1789 & 1791 CE",
+      "rightsStatus": "Underlying 1789/1791 texts public domain; Archives nationales image © Archives nationales; BnF Gallica scan subject to noncommercial reuse terms (not CC0).",
+      "recordUrl": "https://gallica.bnf.fr/ark:/12148/bpt6k64848397",
+      "secondaryNote": "Archives nationales AE/II/1129 and UNESCO's Memory of the World dossier (AE II 2982, BB34 I1, no. 8) describe distinct documentary states and are kept separate here."
+    },
+    "namedParticipant": {
+      "name": "Olympe de Gouges",
+      "role": "Author and political pamphleteer (non-officeholder)",
+      "note": "Intervened outside elected office by rewriting the 1789 Declaration sentence for sentence so women appeared explicitly inside the political nation rather than being grammatically absorbed into 'man' or 'citizen.'",
+      "citations": [
+        {
+          "source": "an-degouges-1791",
+          "locator": "Article VI and historical context"
+        },
+        {
+          "source": "bnf-degouges-pamphlet",
+          "locator": "Les droits de la femme (1791)"
+        }
+      ]
+    },
+    "lookFirstPrompt": "Compare Article 6 (1789) and Article VI (1791) side by side. Mark every word naming who gets to participate in making law—then ask what a woman in Paris still needed before she could exercise that power.",
+    "summary": "Between 20 and 26 August 1789, France's Declaration of the Rights of Man and of the Citizen defined law as the expression of the general will and gave 'all citizens' a right to concur in making it. In September 1791, Olympe de Gouges rewrote the declaration line by line, changing the political subject to 'all female and male citizens'—exposing how universal language coexisted with an active/passive, male-only voting system.",
+    "coreParagraphs": [
+      {
+        "text": "Article 6 of the 1789 Declaration promises that all citizens may participate personally or through representatives in forming the law. Two years later, Olympe de Gouges's Article VI reproduces that structure almost sentence for sentence while making the suppressed sex category visible, demanding equal eligibility for public dignities, offices, and employments according to ability.",
+        "citations": [
+          { "source": "elysee-ddhc-1789", "locator": "Article 6 (20–26 August 1789)" },
+          { "source": "an-degouges-1791", "locator": "Article VI (September 1791)" }
+        ]
+      },
+      {
+        "text": "In practice, the 1791 constitutional order split the population into 'active' and 'passive' citizens. Voting required being male, at least 25, domiciled, not a domestic servant, and meeting a direct-tax threshold, with higher property qualifications for second-stage electors. Women were excluded from the electorate altogether.",
+        "citations": [
+          {
+            "source": "an-suffrage-1791",
+            "locator": "Suffrage censitaire indirect (1791)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "1789 Declaration & 1791 Counter-Declaration",
+        "primaryLabel": "Debated & published",
+        "primaryDate": "20–26 August 1789 & September 1791",
+        "secondLabel": "Surviving archival states",
+        "secondDate": "1789 manuscript traditions (AE/II/1129 & AE II 2982) · 1791 printed pamphlet (BnF)",
+        "note": "Both texts survive in contemporary 1789/1791 physical states, though the 1789 Declaration exists in distinct manuscript collations."
+      }
+    ],
+    "passage": {
+      "speaker": "Olympe de Gouges (answering the 1789 Declaration, Article 6)",
+      "work": "Déclaration des droits de la femme et de la citoyenne",
+      "dateLabel": "September 1791",
+      "text": "Law must be the expression of the general will; all female and male citizens must concur personally, or through their representatives, in its formation.",
+      "locator": "Article VI",
+      "url": "https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/declaration-des-droits-de-la-femme-et-de-la-citoyenne-olympe-de-gouges",
+      "citations": [
+        { "source": "an-degouges-1791", "locator": "Article VI" },
+        { "source": "elysee-ddhc-1789", "locator": "Article 6" }
+      ]
+    },
+    "objection": {
+      "heading": "Active vs. Passive Citizenship in the 1791 Constitution",
+      "challenger": "1791 Constitutional Assembly framework",
+      "text": "The Assembly treated universal rights language as distinct from active political suffrage, filtering voting through age (25+), residence, non-servant status, and direct-tax thresholds—though the National Assembly notes it was broader than a tiny handful of rich men.",
+      "whoWasLeftOut": "Women were excluded from the electorate altogether, alongside men who were under 25, domestic servants, or below the direct-tax threshold.",
+      "citations": [
+        { "source": "an-suffrage-1791", "locator": "Active vs. passive citizen rules" }
+      ]
+    },
+    "whatEvidenceCannotShow": "Neither a constitutional manuscript nor de Gouges's pamphlet tells us how representative her position was among French women, how ordinary readers interpreted 'citizen,' or how many excluded people would have voted if enfranchised.",
+    "forks": [
+      {
+        "id": "fork-paris-to-haiti",
+        "kind": "documented",
+        "label": "Follow the reply: Haiti confronts French rights language (1791–1805)",
+        "targetStopId": "dem-haiti-1805",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Revolutionaries in Saint-Domingue tested French revolutionary claims against plantation slavery and colonial sovereignty.",
+        "citations": [{ "source": "haiti-const-1801", "locator": "Articles 1, 3–4" }]
+      },
+      {
+        "id": "fork-paris-to-athens",
+        "kind": "parallel",
+        "label": "Trace lawmaking authority back to Classical Athens",
+        "targetStopId": "dem-athens-lot",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Step back to Branch A to compare how different societies answered who has authority to make binding law.",
+        "citations": [{ "source": "aristotle-athpol", "locator": "§§42–44" }]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Promise vs. Power",
+      "question": "What would a woman in Paris in 1791 still have needed before she could exercise the lawmaking power Olympe de Gouges claimed for her in Article VI?",
+      "starterStem": "One freedom claimed was..., but exercising that power would also have required...",
+      "rubric": [
+        "Distinguish a stated constitutional principle from election rules and participation records.",
+        "Name at least one exclusion built into the 1791 active-citizen system."
+      ],
+      "citations": [
+        { "source": "an-degouges-1791", "locator": "Article VI" },
+        { "source": "an-suffrage-1791", "locator": "Active/passive rules" }
+      ]
+    }
+  },
+  {
+    "id": "dem-athens-lot",
+    "pathwayId": "democracy",
+    "order": 2,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Who authorizes a law?",
+    "title": "Classical Athens: Can the Many Govern?",
+    "subtitle": "Selection by lot, Aristotle on collective judgment, and a legally policed boundary of citizenship.",
+    "year": -350,
+    "dateLabel": "Late 4th century BCE · 3rd c. BCE stone",
+    "place": "Athens, Greece",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Marble kleroterion (allotment machine), eleven rows of slots",
+      "institution": "Museum of the Ancient Agora, Athens (ASCSA Agora Excavations)",
+      "identifier": "Ancient Agora inventory I 3967 (Pentelic marble, found near the Metroon)",
+      "dateLabel": "3rd century BCE",
+      "rightsStatus": "Physical marble outside copyright; Agora excavation photography subject to Greek cultural-property law and ASCSA publication permissions (not CC0).",
+      "recordUrl": "https://agathe.gr/id/agora/object/i%203967"
+    },
+    "lookFirstPrompt": "Before reading anything, study the rows of slots in the stone kleroterion. What problem would a city be trying to solve by putting citizens into a machine that randomizes selection? What kinds of power might lottery prevent, and what can't lottery fix?",
+    "summary": "Athenian democracy filled its Council and many offices by random lottery rather than election, while policing citizenship strictly through deme registers. Aristotle's Politics III.11 asked whether 'the many' deliberating together can sometimes judge better than a few exceptional individuals—immediately questioning whether that holds for every democracy.",
+    "coreParagraphs": [
+      {
+        "text": "The Athenian Constitution (§§42–44) begins at the boundary of citizenship—eighteen-year-olds undergoing scrutiny before entry on the deme register—and then describes offices assigned by lot alongside the Council and Assembly.",
+        "citations": [{ "source": "aristotle-athpol", "locator": "§§42.1, 43–44" }]
+      },
+      {
+        "text": "In Politics III.11 (1281a40–b10), Aristotle tests the case for collective judgment: many ordinary people pooling their partial virtues and perspectives may judge better than a single superior individual—just as a feast funded by many guests can surpass one paid for by one host.",
+        "citations": [
+          {
+            "source": "aristotle-politics-3-11",
+            "locator": "Book III, Ch. 11 (1281a40–b10)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Athenian Constitution & Kleroterion I 3967",
+        "primaryLabel": "Treatise & democratic system",
+        "primaryDate": "Late 4th century BCE",
+        "secondLabel": "Surviving marble kleroterion I 3967",
+        "secondDate": "3rd century BCE",
+        "note": "Kleroterion I 3967 is later than Aristotle's lifetime; it documents the continuing material technology of allotment rather than the literal machine in front of Aristotle."
+      }
+    ],
+    "passage": {
+      "speaker": "Aristotle",
+      "work": "Politics",
+      "dateLabel": "4th century BCE",
+      "text": "The many, of whom each individual is but an ordinary person, when they meet together may very likely be better than the few good, if regarded not individually but collectively.",
+      "locator": "Book III, Chapter 11 (1281a40–b10)",
+      "url": "https://classics.mit.edu/Aristotle/politics.3.three.html",
+      "citations": [
+        { "source": "aristotle-politics-3-11", "locator": "III.11, 1281a40–b10" }
+      ]
+    },
+    "objection": {
+      "heading": "Plato's Critique of Democratic Disorder",
+      "challenger": "Plato (Republic, Book VIII)",
+      "text": "In Republic VIII, Plato argues that democracy's elevation of unqualified freedom and equality breeds disorder, erodes expertise and lawful restraint, and creates the opening for a demagogue to turn excessive liberty into tyranny.",
+      "whoWasLeftOut": "Political citizenship was restricted to adult male citizens; women, enslaved people, and resident foreigners (metics) were excluded from the Assembly and allotment system.",
+      "citations": [
+        { "source": "plato-republic-8", "locator": "Book VIII" },
+        { "source": "aristotle-athpol", "locator": "§42.1" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-athens-to-marsilius",
+        "kind": "documented",
+        "label": "Follow the reply: Marsilius of Padua cites Aristotle (1324)",
+        "targetStopId": "dem-marsilius-1324",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Marsilius explicitly invokes Aristotle while transforming the idea of the citizen body into the supreme 'human legislator.'",
+        "citations": [
+          {
+            "source": "fordham-marsilius-i12",
+            "locator": "Discourse I, ch. 12, §§3–4"
+          },
+          { "source": "sep-marsilius", "locator": "Aristotle and the human legislator" }
+        ]
+      },
+      {
+        "id": "fork-athens-to-magna-carta",
+        "kind": "parallel",
+        "label": "Compare another answer: Magna Carta (1215)",
+        "targetStopId": "dem-magna-carta-1215",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Conceptual comparison (no Athens-to-Runnymede transmission): distributing offices by lot vs. binding a king through baronial charter.",
+        "citations": [{ "source": "tna-magna-carta-text", "locator": "Clause 61" }]
+      },
+      {
+        "id": "fork-athens-to-haudenosaunee",
+        "kind": "parallel",
+        "label": "Compare another answer: Onondaga / Haudenosaunee governance",
+        "targetStopId": "dem-haudenosaunee",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Sovereign Indigenous order of Clan Mother selection, counsel, warning, and removal.",
+        "citations": [
+          { "source": "onondaga-clan-mothers", "locator": "Selection and removal" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "athens-water",
+        "label": "Athens: who worked in public?",
+        "note": "Compare the people who sustained the city's daily work with those who held formal political standing."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Lotteries and Boundaries",
+      "question": "Make a claim: does choosing officials or jurors by lot make government more equal? Give one reason from the kleroterion and one limit from the citizenship rules.",
+      "starterStem": "Choosing officials by lot makes government more equal by..., yet Athenian citizenship rules still limited it because...",
+      "rubric": [
+        "Explain what random allotment prevents (wealth, faction, or campaigning advantage).",
+        "Name who was excluded by the deme register."
+      ],
+      "citations": [
+        { "source": "agora-i3967", "locator": "Kleroterion I 3967" },
+        { "source": "aristotle-athpol", "locator": "§§42–44" }
+      ]
+    }
+  },
+  {
+    "id": "dem-magna-carta-1215",
+    "pathwayId": "democracy",
+    "order": 3,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Who authorizes a law?",
+    "title": "Magna Carta (1215): May the King Make Law Alone?",
+    "subtitle": "Binding a monarch through baronial enforcement—and the pope's immediate annulment.",
+    "year": 1215,
+    "dateLabel": "15 June 1215 CE",
+    "place": "Runnymede, England",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Magna Carta (1215 contemporary engrossment on parchment, 320 × 505 mm)",
+      "institution": "British Library",
+      "identifier": "Cotton MS Augustus II 106",
+      "dateLabel": "15 June 1215",
+      "rightsStatus": "Physical parchment and 1215 Latin text public domain by age; British Library digital reproductions carry separate Board copyright/reuse notices (not verified CC0).",
+      "recordUrl": "https://searcharchives.bl.uk/catalog/040-001102110"
+    },
+    "lookFirstPrompt": "This document is one single sheet of parchment, with no pictures and no numbered clauses. Who would have needed to read or enforce something like this for it to matter?",
+    "summary": "Magna Carta was not a democratic bill of rights, but a peace settlement forced on King John by rebellious barons. Clause 61—the security clause—makes the question of authority unmistakable: twenty-five barons were empowered to seize the king's property if he failed to redress violations within forty days.",
+    "coreParagraphs": [
+      {
+        "text": "Rather than isolating clause 39 as if it announced universal civil liberty, clause 61 reveals who actually held coercive leverage in 1215: a baronial elite numbering only a few hundred in a population of millions.",
+        "citations": [
+          { "source": "tna-magna-carta-text", "locator": "Clause 61" },
+          {
+            "source": "uol-magna-carta-context",
+            "locator": "Social and political context of 1215"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Cotton MS Augustus II 106",
+        "primaryLabel": "Agreement sealed",
+        "primaryDate": "15 June 1215, Runnymede",
+        "secondLabel": "Surviving engrossment",
+        "secondDate": "1215 (contemporary engrossment, not a later copy)",
+        "note": "One of four surviving 1215 engrossments written out at the time of the settlement."
+      }
+    ],
+    "passage": {
+      "speaker": "King John and the Barons at Runnymede",
+      "work": "Magna Carta (1215)",
+      "dateLabel": "15 June 1215",
+      "text": "The barons shall elect twenty-five of their number to keep, and cause to be observed with all their might, the peace and liberties granted and confirmed to them by this charter.",
+      "locator": "Clause 61 (Security Clause)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/british-library-magna-carta-1215-runnymede/",
+      "citations": [{ "source": "tna-magna-carta-text", "locator": "Clause 61" }]
+    },
+    "objection": {
+      "heading": "Papal Annulment: Can Rebels Coerce a Sovereign?",
+      "challenger": "Pope Innocent III (24 August 1215)",
+      "text": "Ten weeks after Runnymede, Pope Innocent III annulled Magna Carta as 'shameful, demeaning, illegal and unjust,' arguing that an agreement extracted under armed compulsion from rebellious barons violated lawful monarchical and papal authority.",
+      "whoWasLeftOut": "Most inhabitants—unfree peasants (villeins) and women—were outside the baronial enforcement machinery; clause 54 explicitly restricted one category of a woman's legal appeal, and 'free men' did not mean everyone.",
+      "citations": [
+        { "source": "bl-innocent-annulment", "locator": "24 August 1215 papal bull" },
+        {
+          "source": "uol-magna-carta-context",
+          "locator": "Exclusions of peasants and women"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-magna-to-putney",
+        "kind": "documented",
+        "label": "Follow English constitutional debate: Putney (1647)",
+        "targetStopId": "dem-putney-1647",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Within later English constitutional politics, arguments moved from baronial privilege to whether every governed man had a right to consent.",
+        "citations": [
+          { "source": "putney-ms65-text", "locator": "29 October 1647 debate" }
+        ]
+      },
+      {
+        "id": "fork-magna-to-marsilius",
+        "kind": "parallel",
+        "label": "Compare another medieval answer: Marsilius of Padua (1324)",
+        "targetStopId": "dem-marsilius-1324",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Compare a feudal baronial charter with a systematic university treatise locating lawmaking in the citizen body.",
+        "citations": [
+          { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Limit on a Ruler or Power to the People?",
+      "question": "Was Magna Carta mainly a limit on one ruler, or a transfer of power to 'the people'? Choose one and defend it from clause 61.",
+      "starterStem": "Clause 61 shows that Magna Carta was mainly..., because enforcement was placed in the hands of...",
+      "rubric": [
+        "Cite the twenty-five barons in clause 61.",
+        "Avoid back-projecting modern universal suffrage into 1215."
+      ],
+      "citations": [{ "source": "tna-magna-carta-text", "locator": "Clause 61" }]
+    }
+  },
+  {
+    "id": "dem-marsilius-1324",
+    "pathwayId": "democracy",
+    "order": 4,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Who authorizes a law?",
+    "title": "Marsilius of Padua (1324): Who Is the Legislator?",
+    "subtitle": "Citing Aristotle to separate executing law from making it—and narrowing who counts as a citizen.",
+    "year": 1324,
+    "dateLabel": "24 June 1324 · c. 1400 manuscript",
+    "place": "Paris & Padua, Europe",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Marsilius of Padua, Defensor pacis (paper manuscript, 157 folios)",
+      "institution": "Couvent des Cordeliers / Franziskanerkloster, Fribourg (e-codices)",
+      "identifier": "Ms. 28 · DOI: 10.5076/e-codices-fcc-0028",
+      "dateLabel": "Copied c. 1400 (corrected by Friedrich von Amberg)",
+      "rightsStatus": "Physical manuscript public domain by age; e-codices digital images licensed CC BY-NC (not CC0; commercial republication requires owning-library permission).",
+      "recordUrl": "https://www.e-codices.ch/en/list/one/fcc/0028"
+    },
+    "lookFirstPrompt": "Look for corrections and marginal notes around the handwritten text of Ms. 28. What does it tell you that a political argument finished in 1324 was still being copied, corrected, and studied generations later?",
+    "summary": "Completed on 24 June 1324, Marsilius of Padua's Defensor pacis explicitly invoked Aristotle to argue that the ultimate author of coercive civil law—the 'human legislator'—is the whole body of citizens or its 'prevailing part' (valentior pars), not the pope or an unchecked ruler. Immediately afterward, he excluded children, slaves, foreigners, and women.",
+    "coreParagraphs": [
+      {
+        "text": "Marsilius's decisive move separates executive authority from legislative authority: a ruler who enforces law is not its ultimate source. While he names Aristotle explicitly, modern scholarship stresses that Marsilius transforms Aristotle by giving the popular 'human legislator' supreme coercive authority in civil affairs.",
+        "citations": [
+          { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12, §3" },
+          {
+            "source": "sep-marsilius",
+            "locator": "Human legislator and transformation of Aristotle"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Defensor pacis & Fribourg Ms. 28",
+        "primaryLabel": "Text completed",
+        "primaryDate": "24 June 1324",
+        "secondLabel": "Surviving manuscript (Ms. 28)",
+        "secondDate": "c. 1400 (75+ years later)",
+        "note": "Copied in a German textual tradition and corrected by Friedrich von Amberg, showing active manuscript circulation decades after Marsilius's condemnation."
+      }
+    ],
+    "passage": {
+      "speaker": "Marsilius of Padua",
+      "work": "Defensor pacis (Defender of the Peace)",
+      "dateLabel": "24 June 1324",
+      "text": "The legislator, or the primary and proper efficient cause of the law, is the people or the whole body of citizens, or the weightier part thereof, through its election or will expressed by words in the general assembly of the citizens.",
+      "locator": "Discourse I, Chapter 12, §3 (citing Aristotle)",
+      "url": "https://sourcebooks.web.fordham.edu/source/marsiglio4.asp",
+      "citations": [
+        { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12, §§3–4" }
+      ]
+    },
+    "objection": {
+      "heading": "Papal Condemnation and Excommunication (1327)",
+      "challenger": "Pope John XXII (1327)",
+      "text": "Pope John XXII condemned key propositions from Marsilius and John of Jandun in 1327 and excommunicated Marsilius—rejecting his claim that ecclesiastical temporal power was subordinate to civil authority and that a pope could be corrected or deposed.",
+      "whoWasLeftOut": "In Discourse I.12.4, Marsilius immediately follows an Aristotelian definition of citizenship to exclude children, slaves, foreigners, and women—showing that 'the people' did not mean universal adult inclusion.",
+      "citations": [
+        { "source": "sep-marsilius", "locator": "1327 condemnation" },
+        { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12, §4" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-marsilius-to-putney",
+        "kind": "parallel",
+        "label": "Compare another answer: The Putney Debates (1647)",
+        "targetStopId": "dem-putney-1647",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Parallel comparison: no documented evidence that Putney speakers read Marsilius, though both ask how governed people authorize law.",
+        "citations": [{ "source": "putney-ms65-text", "locator": "29 October 1647" }]
+      },
+      {
+        "id": "fork-marsilius-to-athens",
+        "kind": "documented",
+        "label": "Trace back to his source: Aristotle's Politics",
+        "targetStopId": "dem-athens-lot",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "The clearest documented transmission link in Branch A: Marsilius explicitly cites Aristotle's Politics while adapting it to medieval church-state conflict.",
+        "citations": [
+          { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12, §3" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Radical Shift or Narrow Circle?",
+      "question": "Marsilius says law comes from 'the people,' yet immediately excludes children, slaves, foreigners, and women. Is his argument still a major shift in political authority? Defend your answer.",
+      "starterStem": "Even with those exclusions, Marsilius's argument shifted authority by..., while its limits show...",
+      "rubric": [
+        "Explain the separation of ruler (executive) from citizen body (legislator).",
+        "Quote or reference the explicit exclusions in I.12.4."
+      ],
+      "citations": [
+        { "source": "fordham-marsilius-i12", "locator": "Discourse I, ch. 12, §§3–4" }
+      ]
+    }
+  },
+  {
+    "id": "dem-putney-1647",
+    "pathwayId": "democracy",
+    "order": 5,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Who authorizes a law?",
+    "title": "Putney (1647): Does Being Governed Give You a Voice?",
+    "subtitle": "Soldiers and officers of the New Model Army argue face to face over birthright, property, and consent.",
+    "year": 1647,
+    "dateLabel": "28–29 October 1647 · 1662 fair copy",
+    "place": "Putney, England",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Clarke Papers: Longhand record of the Putney Debates (ff. 34v–35r)",
+      "institution": "Worcester College, Oxford",
+      "identifier": "Worcester College MS 65, ff. 34v–35r",
+      "dateLabel": "Fair copy written 1662 from 1647 shorthand notes",
+      "rightsStatus": "Physical manuscript public domain by age; Worcester College digital image rights unverified / permission likely required (not CC0).",
+      "recordUrl": "https://www.davidmhart.com/liberty/Levellers/PutneyDebates/T111.html"
+    },
+    "lookFirstPrompt": "This page was written up in longhand fifteen years after the meeting from earlier shorthand notes. What might a reconstructed written record preserve well, and what might it lose about a heated spoken argument?",
+    "summary": "Inside St Mary's Church at Putney in October 1647, officers and elected soldier-agitators debated who should vote in a post-civil-war England. Colonel Thomas Rainborough argued that 'the poorest he that is in England hath a life to live as the greatest he,' while Commissary-General Henry Ireton warned that detaching voting from a permanent property stake would destabilize settled law.",
+    "coreParagraphs": [
+      {
+        "text": "Putney documents a live internal reply: Rainborough, Ireton, and Leveller spokesman Maximilian Petty answer one another directly in the surviving transcript. Yet even the radical side did not propose universal adult suffrage—accepting exclusions for apprentices, servants, alms-takers, and women.",
+        "citations": [
+          {
+            "source": "putney-ms65-text",
+            "locator": "29 October 1647 exchange (MS 65, ff. 34v–35r)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Putney Debates & Worcester College MS 65",
+        "primaryLabel": "Spoken debate",
+        "primaryDate": "28–29 October 1647",
+        "secondLabel": "Surviving fair longhand copy",
+        "secondDate": "1662 (15-year gap)",
+        "note": "Secretary William Clarke transcribed the surviving fair copy in 1662 from his 1647 shorthand notes—not verbatim at the table that morning."
+      }
+    ],
+    "passage": {
+      "speaker": "Colonel Thomas Rainborough (replying to Henry Ireton)",
+      "work": "The Putney Debates (Clarke Papers, MS 65)",
+      "dateLabel": "29 October 1647",
+      "text": "Really I think that the poorest he that is in England hath a life to live as the greatest he; and therefore truly, sir, I think it's clear, that every man that is to live under a government ought first by his own consent to put himself under that government.",
+      "locator": "29 October 1647, MS 65, ff. 34v–35r",
+      "url": "https://davidmhart.com/liberty/Books/1647-PutneyDebates/Officers_PutneyDebates-T111-ebook.html",
+      "citations": [{ "source": "putney-ms65-text", "locator": "29 October 1647" }]
+    },
+    "objection": {
+      "heading": "Ireton's 'Permanent Fixed Interest' Objection",
+      "challenger": "Henry Ireton (29 October 1647)",
+      "text": "Ireton replied inside the same meeting that voting rights belonged to those with a 'permanent fixed interest' in the kingdom, warning that if political power were detached from property and settled stakes, property and lawful order could become insecure.",
+      "whoWasLeftOut": "Women were outside the proposed franchise, and even radical spokesman Maximilian Petty accepted excluding apprentices, servants, and people receiving alms on the ground of economic dependence.",
+      "citations": [
+        {
+          "source": "putney-ms65-text",
+          "locator": "Ireton and Petty speeches, 29 October 1647"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-putney-to-contract",
+        "kind": "parallel",
+        "label": "Compare another answer: Locke, Rousseau & Madison",
+        "targetStopId": "dem-locke-rousseau-madison",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "See how later printed political philosophy formalized consent, majority rule, and representation.",
+        "citations": [{ "source": "locke-second-treatise", "locator": "§§95–99" }]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Consent vs. Stake in Society",
+      "question": "Rainborough says people who live under government should have a voice. Ireton says political power must be tied to a recognized stake in society. Which rule produces a more legitimate government, and what danger does the other side see?",
+      "starterStem": "I think ...'s rule is more legitimate because..., though the other side's warning about ... also matters.",
+      "rubric": [
+        "Represent both Rainborough's and Ireton's arguments fairly without reducing either to a slogan."
+      ],
+      "citations": [{ "source": "putney-ms65-text", "locator": "29 October 1647" }]
+    }
+  },
+  {
+    "id": "dem-locke-rousseau-madison",
+    "pathwayId": "democracy",
+    "order": 6,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Who authorizes a law?",
+    "title": "Consent, Sovereignty & Representation: Locke, Rousseau, Madison",
+    "subtitle": "Three incompatible answers to one problem: if I lose the vote, in what sense did I govern myself?",
+    "year": 1787,
+    "dateLabel": "1689–1787 CE",
+    "place": "London, Geneva & New York",
+    "region": "Americas",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Jean-Jacques Rousseau, Du contract social (1762 first edition, Amsterdam, Marc Michel Rey)",
+      "institution": "Bibliothèque de Genève (e-rara)",
+      "identifier": "Df 92 · DOI: 10.3931/e-rara-7948",
+      "dateLabel": "1762 first edition (paired with Locke 1690 & Madison 1787)",
+      "rightsStatus": "Public Domain Mark on e-rara (freely downloadable; scholarly attribution requested). Supporting LOC 1690 Locke & 1788 Federalist scans carry 'no known restrictions on publication.'",
+      "recordUrl": "https://www.e-rara.ch/gep_r/rousseau/content/titleinfo/2089949"
+    },
+    "lookFirstPrompt": "Put Locke's 1690 title page, Rousseau's 1762 Du contract social, and Madison's Federalist No. 10 side by side. All three talk about 'the people'—but ask: are the people supposed to make law themselves, authorize a majority, or choose representatives to filter their views?",
+    "summary": "Locke, Rousseau, and Madison do not form a neat relay; they clash sharply over representation. Locke makes initial consent and majority rule foundational; Rousseau insists legislative sovereignty cannot be represented at all; Madison argues that elected representatives in a large republic restrain the dangers of 'pure democracy' and majority faction.",
+    "coreParagraphs": [
+      {
+        "text": "In Second Treatise §§95–99, John Locke argues that no one enters political power without consent, and once a community is formed, the majority must be able to act for the whole. In Social Contract III.15, Rousseau answers the representation problem starkly: 'Sovereignty cannot be represented,' so laws not ratified by the people in person are void.",
+        "citations": [
+          { "source": "locke-second-treatise", "locator": "§§95–99" },
+          {
+            "source": "rousseau-social-contract-iii15",
+            "locator": "Book III, Chapter 15"
+          }
+        ]
+      },
+      {
+        "text": "In Federalist No. 10 (23 November 1787), James Madison flips Rousseau's ideal: a small direct 'pure democracy' has no cure for passionate majority factions, whereas a large representative republic refines public views and makes it harder for a single faction to dominate.",
+        "citations": [
+          {
+            "source": "loc-federalist-10",
+            "locator": "Federalist No. 10 (23 November 1787)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Locke (1689/90), Rousseau (1762) & Madison (1787)",
+        "primaryLabel": "First published",
+        "primaryDate": "1689/90, 1762 & 23 November 1787",
+        "secondLabel": "Featured surviving edition",
+        "secondDate": "1762 first edition (Bibliothèque de Genève Df 92)",
+        "note": "Composition and surviving physical object coincide in Rousseau's 1762 first edition."
+      }
+    ],
+    "passage": {
+      "speaker": "Jean-Jacques Rousseau (contrasted with James Madison)",
+      "work": "Du contract social (1762)",
+      "dateLabel": "1762",
+      "text": "Sovereignty cannot be represented, for the same reason that it cannot be alienated... The deputies of the people, therefore, are not and cannot be its representatives: they are merely its stewards, and can carry through no definitive acts.",
+      "locator": "Book III, Chapter 15",
+      "url": "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_III/Chapitre_15",
+      "citations": [
+        { "source": "rousseau-social-contract-iii15", "locator": "Book III, ch. 15" }
+      ]
+    },
+    "objection": {
+      "heading": "Anti-Federalist Brutus No. 1: Too Large to Represent",
+      "challenger": "Brutus No. 1 (18 October 1787)",
+      "text": "Answering the proposed U.S. Constitution, Brutus argued that a republic stretched across an immense territory could not sustain knowledgeable, equal representation: representatives would grow distant from ordinary constituents and great wealth would magnify elite power.",
+      "whoWasLeftOut": "Locke's 'freemen' sat inside 17th-century gender hierarchy and property rules; Rousseau did not propose women's equal suffrage; and the 1787 Constitution defended by Madison rested on a political order that excluded women, protected slavery, and left voting qualifications to the states.",
+      "citations": [
+        { "source": "brutus-no-1", "locator": "18 October 1787" },
+        { "source": "loc-federalist-10", "locator": "Property and faction" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-madison-to-haudenosaunee",
+        "kind": "debated",
+        "label": "Test a disputed link: Haudenosaunee confederacy & the 1787 Constitution",
+        "targetStopId": "dem-haudenosaunee",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Colonial contact and diplomacy are documented, but historians actively dispute whether specific structures of the 1787 U.S. Constitution were modeled on the Confederacy.",
+        "citations": [
+          { "source": "wmq-1996-forum", "locator": "Vol. 53, No. 3 (July 1996)" }
+        ]
+      },
+      {
+        "id": "fork-contract-to-paris",
+        "kind": "parallel",
+        "label": "Compare in practice: Paris 1789 & 1791",
+        "targetStopId": "dem-paris-1789-1791",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "See how Rousseau's 'general will' entered France's 1789 Declaration—and immediately drew Olympe de Gouges's reply.",
+        "citations": [{ "source": "elysee-ddhc-1789", "locator": "Article 6" }]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Direct Lawmaking vs. Representation",
+      "question": "Which is more democratic: making laws directly, or choosing representatives to make them? Use Rousseau for one side and Madison for the other, then state what problem Locke's majority rule solves.",
+      "starterStem": "Rousseau argues direct ratification matters because..., while Madison defends representatives because...",
+      "rubric": [
+        "Contrast Rousseau III.15 with Madison's Federalist No. 10.",
+        "Explain the role of consent and majority decision in Locke §§95–99."
+      ],
+      "citations": [
+        { "source": "locke-second-treatise", "locator": "§§95–99" },
+        { "source": "rousseau-social-contract-iii15", "locator": "III.15" },
+        { "source": "loc-federalist-10", "locator": "Federalist No. 10" }
+      ]
+    }
+  },
+  {
+    "id": "dem-haudenosaunee",
+    "pathwayId": "democracy",
+    "order": 7,
+    "branchId": "authority",
+    "branchLabel": "Branch A · Parallel Sovereign Order",
+    "title": "Onondaga Nation & Haudenosaunee Governance: Selection, Counsel & Removal",
+    "subtitle": "A living sovereign constitutional order—studied beside, not as a footnote to, European-American theory.",
+    "year": 1794,
+    "dateLabel": "Living institution · 1794 treaty & 1989 belt return",
+    "place": "Onondaga Nation, Haudenosaunee Confederacy",
+    "region": "Americas",
+    "grade": "tradition",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "The Hiawatha Belt (national Haudenosaunee wampum belt)",
+      "institution": "Onondaga Nation (repatriated from New York State custody in 1989)",
+      "identifier": "Onondaga Nation, national Hiawatha Belt; no public museum accession number located (repatriated cultural patrimony, not a museum specimen).",
+      "dateLabel": "Manufacture date unknown ('extremely old'); returned to Onondaga in 1989",
+      "rightsStatus": "Living cultural record and cultural patrimony; image reuse unverified—cultural authority and protocol must be confirmed directly with the Onondaga Nation before publication (not CC0).",
+      "recordUrl": "https://www.onondaganation.org/culture/wampum/hiawatha-belt/"
+    },
+    "lookFirstPrompt": "Consider the Hiawatha Belt as a living record, not as decoration. The Onondaga Nation says it is present at Grand Council when leaders meet. What can a shared physical record do in governing that a written law book might do differently?",
+    "summary": "The Onondaga Nation governs itself through its traditional sovereign order rather than an imposed elective tribal system. Clan Mothers select male Hoyane (chiefs) based on demonstrated character rather than campaigning, work with them in council, warn leaders who fail their responsibilities, and can remove ('de-horn') them.",
+    "coreParagraphs": [
+      {
+        "text": "A European franchise vocabulary ('who got the vote?') fits poorly here. Authority is differentiated across complementary responsibilities: clan membership passes through women, Clan Mothers select and can recall Hoyane, chiefs speak in council, and Grand Council deliberation proceeds through designated benches and consensus.",
+        "citations": [
+          {
+            "source": "onondaga-clan-mothers",
+            "locator": "Clan Mothers and council roles"
+          }
+        ]
+      },
+      {
+        "text": "The Nation describes wampum belts—including the Hiawatha Belt, returned to Onondaga in 1989 after decades in New York State custody—as living records through which agreements and peace are remembered across generations.",
+        "citations": [
+          {
+            "source": "onondaga-hiawatha-belt",
+            "locator": "Hiawatha Belt & 1989 repatriation"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Hiawatha Belt & Haudenosaunee Confederacy",
+        "primaryLabel": "Confederacy & belt origin",
+        "primaryDate": "Unknown Gregorian date ('extremely old,' long before European explorers)",
+        "secondLabel": "Documented modern custody",
+        "secondDate": "1794 Canandaigua Treaty anchor · 1989 return of 12 national wampum belts",
+        "note": "Chronos preserves the Nation's own chronology rather than silently substituting contested modern date reconstructions such as 1142."
+      }
+    ],
+    "passage": {
+      "speaker": "Onondaga Nation",
+      "work": "Government — Clan Mothers",
+      "dateLabel": "Living institutional account",
+      "text": "The Clan Mother selects their spokesman... to represent them in council.",
+      "locator": "Clan Mothers overview (paired with removal after warnings)",
+      "url": "https://www.onondaganation.org/government/clan-mothers/",
+      "citations": [
+        {
+          "source": "onondaga-clan-mothers",
+          "locator": "Selection and removal of Hoyane"
+        }
+      ]
+    },
+    "objection": {
+      "toggleLabel": "Accountability challenge",
+      "heading": "How Authority Is Withdrawn: Warning and 'De-Horning'",
+      "challenger": "Onondaga Nation internal accountability process",
+      "text": "Rather than staging an adversarial European 'opposition party' debate, the Onondaga account centers accountability on responsibility: a Hoyane who ceases to fulfill his obligations to the clan and future generations is counseled, warned, and—if he fails to change—removed, symbolized by taking away the antlers of office.",
+      "whoWasLeftOut": "Rather than a single ballot-based electorate, political roles are differentiated by clan, gender, and council bench—asking 'who holds which responsibility, and how can it be withdrawn?'",
+      "citations": [
+        { "source": "onondaga-clan-mothers", "locator": "Warnings and removal" }
+      ]
+    },
+    "whatEvidenceCannotShow": "Documented colonial-era diplomacy (such as Benjamin Franklin's engagement with Haudenosaunee treaties) does not by itself settle the historiographical dispute over whether specific mechanisms of the 1787 U.S. Constitution were modeled on the Confederacy.",
+    "forks": [
+      {
+        "id": "fork-haudenosaunee-to-madison",
+        "kind": "debated",
+        "label": "Test a disputed link: 1787 U.S. constitutional debates",
+        "targetStopId": "dem-locke-rousseau-madison",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "The 1996 William and Mary Quarterly forum staged competing pro and con scholarly arguments on direct U.S. constitutional borrowing.",
+        "citations": [
+          { "source": "wmq-1996-forum", "locator": "Vol. 53, No. 3 (July 1996)" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "haudenosaunee-canandaigua",
+        "label": "Haudenosaunee diplomacy: Canandaigua, wampum and a promise",
+        "note": "Read the 1794 treaty and wampum record in the main Chronos atlas."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Where Does Authority Sit?",
+      "question": "A Clan Mother chooses a chief and can help remove him if he fails his responsibilities. Make a claim about where political authority sits in this system: is it concentrated in the chief, or shared?",
+      "starterStem": "In Onondaga governance, political authority is..., as shown by how...",
+      "rubric": [
+        "Explain the complementary roles of Clan Mothers, Hoyane, and Grand Council.",
+        "Avoid collapsing Indigenous governance into European election vocabulary."
+      ],
+      "citations": [{ "source": "onondaga-clan-mothers", "locator": "Clan Mothers" }]
+    }
+  },
+  {
+    "id": "dem-haiti-1805",
+    "pathwayId": "democracy",
+    "order": 8,
+    "branchId": "people",
+    "branchLabel": "Branch B · Who counts as 'the people'?",
+    "title": "Haiti (1791–1805): Freedom from Slavery, Discipline After Emancipation",
+    "subtitle": "Abolishing servitude forever while contesting labor control, national sovereignty, and property.",
+    "year": 1805,
+    "dateLabel": "1801 & 20 May 1805 CE",
+    "place": "Saint-Domingue / Haiti, Caribbean",
+    "region": "Americas",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Lithograph '1er. Juillet 1801…' (proclaiming the 1801 Constitution) & 1805 Constitution d'Haïti",
+      "institution": "Library of Congress & Bibliothèque nationale de France (Gallica)",
+      "identifier": "LOC LCCN 2004669332 / LC-DIG-ppmsca-31021 · BnF Gallica bpt6k316887c (physical shelfmark unresolved)",
+      "dateLabel": "1801 & 20 May 1805 (plus LOC 1801 Laws, LCCN 2021666967)",
+      "rightsStatus": "LOC lithograph: 'No known restrictions on publication' (not the same label as CC0). BnF 1805 scan: underlying text PD, Gallica reuse terms apply.",
+      "recordUrl": "https://www.loc.gov/resource/ppmsca.31021/"
+    },
+    "namedParticipant": {
+      "name": "Marie-Jeanne Lamartinière",
+      "role": "Soldier at Crête-à-Pierrot (1802, non-officeholder)",
+      "note": "One of the few named women soldiers of the Haitian Revolution; she held no constitutional office. Survives in fragmentary historical records (later portraits are modern retrospective interpretations, not eyewitness likenesses).",
+      "citations": [
+        {
+          "source": "spencer-lamartiniere",
+          "locator": "Collection note on Marie-Jeanne Lamartinière"
+        }
+      ]
+    },
+    "lookFirstPrompt": "Compare Haiti's 1801 Constitution (still inside the French Empire, tying cultivators to plantations) with the 1805 Constitution (independent state, permanent abolition, emperor). What changed—and what remained hard to win?",
+    "summary": "Haiti proves that legal emancipation from slavery did not automatically bring freedom from coercive labor rules. The 1801 Constitution abolished servitude forever (Art. 3) yet authorized police controls to keep agricultural workers on plantations (Arts. 14–16). After independence, the 1805 Constitution declared a free, sovereign state and permanent abolition (Arts. 1–2) while barring most white foreigners from acquiring property (Arts. 12–13) to prevent any restoration of slavery.",
+    "coreParagraphs": [
+      {
+        "text": "Article 3 of the 1801 Constitution declared that slavery could never exist in Saint-Domingue and made men of all colors eligible for public employment (Art. 4). Yet Articles 14–16 defined the colony as 'essentially agricultural,' treated plantations as manufactories requiring an assembled workforce, and authorized regulations against cultivators changing domicile.",
+        "citations": [
+          { "source": "haiti-const-1801", "locator": "Articles 1, 3–4, 14–17" }
+        ]
+      },
+      {
+        "text": "By 20 May 1805, after defeating French forces that had sought to reimpose slavery in the Caribbean, Haiti's Preliminary Declaration constituted a free, sovereign, and independent state (Art. 1) and abolished slavery forever (Art. 2)—combining universal antislavery claims with race-specific exclusions on foreign white property ownership (Arts. 12–13, with exceptions for naturalized white women and their children).",
+        "citations": [
+          {
+            "source": "bnf-haiti-1805",
+            "locator": "Preliminary Declaration Arts. 1–2, 12–13"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "1801 & 1805 Haitian Constitutions",
+        "primaryLabel": "Promulgated",
+        "primaryDate": "July 1801 & 20 May 1805",
+        "secondLabel": "Surviving objects",
+        "secondDate": "19th-century LOC lithograph (ppmsca.31021) · printed 1805 edition (Gallica)",
+        "note": "The LOC lithograph represents 1 July 1801 retrospectively, whereas the 1805 BnF/Gallica digitization preserves a printed constitutional edition."
+      }
+    ],
+    "passage": {
+      "speaker": "Constitution de la colonie française de Saint-Domingue",
+      "work": "1801 Constitution",
+      "dateLabel": "1801",
+      "text": "There cannot exist slaves on this territory; servitude is therein forever abolished. All men are born, live, and die free and French.",
+      "locator": "Article 3 (contrasted with Arts. 14–16 on plantation labor)",
+      "url": "https://www.haiti-reference.info/pages/plan/histoire-et-societe/documents-historiques/constitutions/1801-texte/",
+      "citations": [{ "source": "haiti-const-1801", "locator": "Article 3" }]
+    },
+    "objection": {
+      "heading": "Emancipation vs. Coercive Labor Discipline",
+      "challenger": "Agricultural cultivators vs. post-emancipation state",
+      "text": "Even after abolishing slavery, the 1801 state asserted authority over where formerly enslaved cultivators could live and work in the name of preserving export agriculture, while the 1805 settlement entrusted executive power to an emperor.",
+      "whoWasLeftOut": "Plantation cultivators faced legal restrictions on mobility in 1801; women like Marie-Jeanne Lamartinière fought in the revolution but held no constitutional office; and 1805 barred most white foreigners from acquiring property to block a planter restoration.",
+      "citations": [
+        { "source": "haiti-const-1801", "locator": "Articles 14–17" },
+        { "source": "bnf-haiti-1805", "locator": "Articles 12–13" }
+      ]
+    },
+    "whatEvidenceCannotShow": "Constitutional articles show what rulers claimed authority to do—not how strictly labor regulations were enforced on each plantation, how cultivators themselves defined freedom, or whether a promulgation lithograph reflects mass consent.",
+    "forks": [
+      {
+        "id": "fork-haiti-to-nz",
+        "kind": "parallel",
+        "label": "Compare another answer: Aotearoa New Zealand (1893)",
+        "targetStopId": "dem-nz-1893",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Examine how mass petitioning won women the parliamentary vote—and what the electoral archive did and did not count.",
+        "citations": [{ "source": "anz-suffrage-petition", "locator": "LE1 1893/7a" }]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "haitian-revolution",
+        "label": "Haiti: freedom fought for in a plantation world",
+        "note": "Explore the existing Chronos dossier on enslaved people's resistance and post-emancipation labor."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Three Distinct Freedoms",
+      "question": "In Haiti between 1801 and 1805, how were emancipation from slavery, freedom of labor, and national sovereignty related—yet not identical?",
+      "starterStem": "One freedom secured permanently was..., while a separate struggle remained over...",
+      "rubric": [
+        "Cite both Article 3 (abolition) and Articles 14–16 (labor discipline) of 1801, or the 1805 sovereignty settlement."
+      ],
+      "citations": [
+        { "source": "haiti-const-1801", "locator": "Articles 3, 14–16" },
+        { "source": "bnf-haiti-1805", "locator": "Preliminary Declaration Arts. 1–2" }
+      ]
+    }
+  },
+  {
+    "id": "dem-nz-1893",
+    "pathwayId": "democracy",
+    "order": 9,
+    "branchId": "people",
+    "branchLabel": "Branch B · Who counts as 'the people'?",
+    "title": "Aotearoa New Zealand (1893): Winning the Vote & Measuring Who Used It",
+    "subtitle": "The 1893 Women's Suffrage Petition, rapid 82% turnout, and why general and Māori rolls recorded women unevenly.",
+    "year": 1893,
+    "dateLabel": "1893 CE",
+    "place": "Wellington & Ōtaki, Aotearoa New Zealand",
+    "region": "Southeast Asia/Oceania",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "1893 Women's Suffrage Petition — Sheet 304 (signature of Mere Ruiha Hakaraia / Mary Bevan)",
+      "institution": "Archives New Zealand (displayed at He Tohu, National Library of New Zealand)",
+      "identifier": "Archives NZ LE1 1893/7a · AEBE 25903 LE1 · Item digital ID R24946368 (Sheet 304)",
+      "dateLabel": "1893 CE",
+      "rightsStatus": "Archives New Zealand digitized archival material is licensed CC BY 2.0 unless otherwise stated (permissive, but not CC0; National Library derivative card marked CC BY 3.0).",
+      "recordUrl": "https://www.archives.govt.nz/discover-our-stories/womens-suffrage-petition"
+    },
+    "namedParticipant": {
+      "name": "Mere Ruiha Hakaraia (signed as Mary Bevan)",
+      "role": "Ngāti Raukawa resident of Ōtaki, Sheet 304 signatory (non-officeholder)",
+      "note": "One of at least six Māori women currently known to have signed the surviving 1893 petition; registered on the Ōtaki and Manakau general roll in 1893. Her signature turns 'women' from an abstract statistic into a recoverable political act.",
+      "citations": [{ "source": "nzh-mary-bevan", "locator": "Sheet 304 & biography" }]
+    },
+    "lookFirstPrompt": "Inspect Sheet 304 of the 'monster petition,' assembled from hundreds of glued sheets. What can a physical signature prove about a person's political action—and what can't it prove?",
+    "summary": "The 1893 Women's Suffrage Petition directly bridges popular demand and measurable participation. On 28 November 1893, 109,461 women enrolled on general rolls (~80% of eligible adult women) and 90,290 voted (82% turnout). Yet voting in the four Māori electorates on 20 December had no individual electoral rolls—leaving Māori women's turnout an estimate (~4,000 of ~11,000 votes).",
+    "coreParagraphs": [
+      {
+        "text": "The surviving main petition held at He Tohu preserves thousands of individual names and addresses, yet twelve smaller contemporary petitions did not survive—an immediate reminder that the surviving roll is substantial but not the whole campaign.",
+        "citations": [
+          { "source": "anz-suffrage-petition", "locator": "LE1 1893/7a overview" }
+        ]
+      },
+      {
+        "text": "'Women won the vote' is true, but the archive measures different women unevenly: general rolls allow exact counts, while most Māori women voted in Māori electorates where no comparable individual roll existed.",
+        "citations": [
+          {
+            "source": "nzh-women-vote-1893",
+            "locator": "28 November & 20 December 1893 turnout"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "1893 Women's Suffrage Petition & First Election",
+        "primaryLabel": "Petition presented & votes cast",
+        "primaryDate": "July–December 1893",
+        "secondLabel": "Surviving archival roll",
+        "secondDate": "1893 original sheets (Archives NZ LE1 1893/7a)",
+        "note": "The original 1893 petition sheets survive directly, though 12 companion petitions were lost."
+      }
+    ],
+    "passage": {
+      "speaker": "Signatories of the 1893 Women's Suffrage Petition (including Mary Bevan, Sheet 304)",
+      "work": "Women's Suffrage Petition to the House of Representatives",
+      "dateLabel": "1893",
+      "text": "Your Petitioners therefore humbly pray that your Honourable House will pass a measure extending the electoral franchise to women.",
+      "locator": "Archives New Zealand LE1 1893/7a, Sheet 304",
+      "url": "https://nzhistory.govt.nz/suffragist/mary-bevan",
+      "citations": [
+        { "source": "anz-suffrage-petition", "locator": "LE1 1893/7a" },
+        { "source": "nzh-mary-bevan", "locator": "Sheet 304" }
+      ]
+    },
+    "objection": {
+      "heading": "Uneven Electoral Machinery and Archival Gaps",
+      "challenger": "Electoral administration & archival evidence",
+      "text": "Enfranchisement did not produce equally complete documentation across all voters: Māori seats lacked individual electoral rolls, making precise sex-disaggregated turnout impossible, and women still could not stand for Parliament in 1893.",
+      "whoWasLeftOut": "Māori women voting in Māori seats went unrecorded on individual rolls; twelve smaller petitions vanished from the archive.",
+      "citations": [
+        {
+          "source": "nzh-women-vote-1893",
+          "locator": "Māori electorates without rolls"
+        }
+      ]
+    },
+    "whatEvidenceCannotShow": "A petition signature proves support for suffrage at that moment—not that the signer later cast a ballot. Conversely, a Māori woman's absence from the surviving petition cannot prove she opposed suffrage, given twelve lost petitions and under-recording.",
+    "forks": [
+      {
+        "id": "fork-nz-to-india",
+        "kind": "parallel",
+        "label": "Compare another answer: India's 1949–1952 universal franchise",
+        "targetStopId": "dem-india-1949",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "See how another massive registration effort collided with social conventions over women's names.",
+        "citations": [
+          { "source": "eci-first-election-1951", "locator": "Vol. I (General)" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "tiriti",
+        "label": "Te Tiriti o Waitangi: texts, signatures and authority",
+        "note": "See how earlier signatures and competing language texts shaped political authority in Aotearoa."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "What Can a Signature Prove?",
+      "question": "How does finding Mere Ruiha Hakaraia's signature on Sheet 304 change how we read national voting statistics from 1893?",
+      "starterStem": "Her signature proves..., while the missing Māori electoral rolls remind us that...",
+      "rubric": [
+        "Distinguish petition support from verified ballot casting.",
+        "Note the difference between general-roll counts and Māori-seat estimates."
+      ],
+      "citations": [
+        { "source": "nzh-mary-bevan", "locator": "Sheet 304" },
+        { "source": "nzh-women-vote-1893", "locator": "Turnout comparison" }
+      ]
+    }
+  },
+  {
+    "id": "dem-india-1949",
+    "pathwayId": "democracy",
+    "order": 10,
+    "branchId": "people",
+    "branchLabel": "Branch B · Who counts as 'the people'?",
+    "title": "India (1949–1952): 'One Person, One Vote' Meets the Registration Desk",
+    "subtitle": "B. R. Ambedkar's warning of a 'life of contradictions' beside the world's largest democratic voter roll.",
+    "year": 1949,
+    "dateLabel": "25 November 1949 & 1951–1952 CE",
+    "place": "New Delhi & Kinnaur, India",
+    "region": "South Asia",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Election Commission of India, Report on the First General Elections in India 1951–52, Volume I (General)",
+      "institution": "Election Commission of India",
+      "identifier": "Official title and volume (no archival accession or shelfmark exposed in the ECI web catalog)",
+      "dateLabel": "1951–52 election · 1955 official report",
+      "rightsStatus": "Under Section 28 of India's Copyright Act (60-year government term), the mid-1950s report's underlying term may be exhausted, but the current ECI website carries its own copyright notice and no item-level CC0 declaration.",
+      "recordUrl": "https://www.eci.gov.in/eci-publication/"
+    },
+    "namedParticipant": {
+      "name": "Shyam Saran Negi of Kalpa, Kinnaur",
+      "role": "Schoolteacher; ECI-acknowledged 'first voter' (non-officeholder)",
+      "note": "Because polling in snowbound Kinnaur was brought forward to October 1951, the Election Commission officially commemorates Negi as an acknowledged 'first voter' of independent India (best framed as 'ECI-acknowledged first voter' rather than claiming archival proof he was literally first everywhere).",
+      "citations": [
+        {
+          "source": "eci-first-election-1951",
+          "locator": "Early polling in Kinnaur, October 1951"
+        }
+      ]
+    },
+    "lookFirstPrompt": "Put B. R. Ambedkar's 25 November 1949 warning beside the Election Commission's tally of 173,212,343 registered electors. How can both universal adult suffrage and the deletion of ~2.8 million women's names happen in the very same election?",
+    "summary": "On 25 November 1949, B. R. Ambedkar warned India's Constituent Assembly that entering 'one man one vote' while keeping deep caste and economic inequality created a dangerous 'life of contradictions.' Two years later, India enrolled 173.2 million adults (about 45% women) for 489 Lok Sabha seats—yet roughly 2.8 million women were excluded when social conventions led them to register relationally ('wife of' / 'mother of') instead of by personal name.",
+    "coreParagraphs": [
+      {
+        "text": "Ambedkar's closing address (§§11.165.325, 11.165.329–330) did not predict democracy would fail; it argued that constitutional democracy requires social equality and fraternity, not merely periodic ballots, because the 'down-trodden classes' were impatient to govern themselves.",
+        "citations": [
+          { "source": "india-ambedkar-1949", "locator": "§§11.165.325, 11.165.329–330" }
+        ]
+      },
+      {
+        "text": "Replacing restricted colonial property and tax franchises with universal adult suffrage (age 21+) was a radical legal breakthrough. Yet implementing it through administrative rolls collided with prevailing naming conventions in Bihar, Uttar Pradesh, Madhya Pradesh, Rajasthan, and Vindhya Pradesh, resulting in the deletion of roughly 2.8 million relational female entries.",
+        "citations": [
+          {
+            "source": "eci-first-election-1951",
+            "locator": "Vol. I (General), elector totals and relational entry deletions"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Ambedkar's Address & ECI First Election Report",
+        "primaryLabel": "Speech & first general election",
+        "primaryDate": "25 November 1949 · October 1951 – February 1952",
+        "secondLabel": "Official ECI Report published",
+        "secondDate": "1955 (Vol. I, General)",
+        "note": "Pairs a constitutional debate transcript with the administrative record compiled after the ballots were counted."
+      }
+    ],
+    "passage": {
+      "speaker": "Dr. B. R. Ambedkar",
+      "work": "Constituent Assembly Debates (Final Address)",
+      "dateLabel": "25 November 1949",
+      "text": "On the 26th of January 1950, we are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality. In politics we will be recognizing the principle of one man one vote and one vote one value.",
+      "locator": "Paragraph 11.165.325",
+      "url": "https://www.constitutionofindia.net/debates/25-nov-1949/",
+      "citations": [{ "source": "india-ambedkar-1949", "locator": "§11.165.325" }]
+    },
+    "objection": {
+      "heading": "Administrative Identity vs. Social Convention",
+      "challenger": "Electoral roll rules & social naming practices",
+      "text": "A formally sex-neutral franchise collided with local conventions that discouraged women from giving their personal names to strangers, and with the Election Commission's insistence on individualized legal names.",
+      "whoWasLeftOut": "Approximately 2.8 million eligible women were excluded from the first electoral rolls after relational entries ('wife of' / 'mother of') were deleted.",
+      "citations": [
+        {
+          "source": "eci-first-election-1951",
+          "locator": "Vol. I (General), female roll deletions"
+        }
+      ]
+    },
+    "whatEvidenceCannotShow": "A national registration total of 173.2 million cannot tell us whether individual voters acted free of family, caste, employer, or local pressure—nor does enrollment alone prove social equality.",
+    "forks": [
+      {
+        "id": "fork-india-to-sa",
+        "kind": "parallel",
+        "label": "Compare another answer: South Africa (1994–1996)",
+        "targetStopId": "dem-south-africa-1994",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Compare India's massive pre-election roll-making with South Africa's improvised 1994 election held without a final national voters' roll.",
+        "citations": [
+          { "source": "omalley-sa-1994", "locator": "1994 election administration" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "partition-1947",
+        "label": "1947: independence and the disruption of home",
+        "note": "Read the wider historical context surrounding India's independence and constitutional assembly."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "What Can a Vote Accomplish Alone?",
+      "question": "How did the deletion of roughly 2.8 million women's entries from India's first voter rolls illustrate the exact kind of 'life of contradictions' Ambedkar warned about in 1949?",
+      "starterStem": "Even with universal adult suffrage written into law, millions of women were left off the rolls because...",
+      "rubric": [
+        "Connect Ambedkar's political vs. social equality distinction to the concrete registration desk evidence."
+      ],
+      "citations": [
+        { "source": "india-ambedkar-1949", "locator": "§11.165.325" },
+        { "source": "eci-first-election-1951", "locator": "Vol. I (General)" }
+      ]
+    }
+  },
+  {
+    "id": "dem-south-africa-1994",
+    "pathwayId": "democracy",
+    "order": 11,
+    "branchId": "people",
+    "branchLabel": "Branch B · Who counts as 'the people'?",
+    "title": "South Africa (1994–1996): Becoming an Elector, Then Constitutionalizing the Right",
+    "subtitle": "An improvised nonracial mass election (~19.7 million ballots) followed by Section 19 of the 1996 Constitution.",
+    "year": 1996,
+    "dateLabel": "April 1994 · Certified Dec 1996 / In force Feb 1997",
+    "place": "South Africa",
+    "region": "Africa",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "South African Voting Ballot, April 1994 (with late Inkatha Freedom Party sticker)",
+      "institution": "National Trust for Scotland & South African History Archive (SAHA)",
+      "identifier": "NTS/02/25/BRN/05/01/352 · SAHA AL2446_0686",
+      "dateLabel": "April 1994 CE",
+      "rightsStatus": "No item-level CC0 or public-domain declaration located for either ballot archive; image clearance treated as unresolved until the holding institution supplies a license.",
+      "recordUrl": "https://www.nts.org.uk/collections/object/object-110006314"
+    },
+    "namedParticipant": {
+      "name": "Dorah Kubela (69, Soweto), Francina Malatye (49) & Zibani Dube (19)",
+      "role": "First-time national voters in April 1994 (non-officeholders)",
+      "note": "Contemporary April 1994 reporting recorded Dorah Kubela (a 69-year-old domestic worker) and Francina Malatye casting ballots after a lifetime under racial disenfranchisement, and 19-year-old Zibani Dube voting from a hospital bed after being injured in election-period violence.",
+      "citations": [
+        {
+          "source": "latimes-sa-1994-voters",
+          "locator": "27 April 1994 election-day report"
+        }
+      ]
+    },
+    "lookFirstPrompt": "Notice the chronology: South Africa's first nonracial national election happened in April 1994—more than two years BEFORE the final 1996 Constitution took effect. Why does the order of events matter?",
+    "summary": "April 1994 ended apartheid's racial franchise at national level under extraordinary improvised conditions: no conventional final national voters' roll, temporary identity documents issued at mass scale, violence, and late ballot stickers—yet roughly 19.7 million ballots (19,533,498 valid National Assembly votes) were cast. The final 1996 Constitution (in force 4 February 1997) then entrenched free, fair, regular elections, secret voting, and the right to form parties and stand for office in Section 19.",
+    "coreParagraphs": [
+      {
+        "text": "Section 19 did not cause the 1994 election; rather, the mass nonracial election preceded and anchored the final constitutional settlement. Section 19(2) guarantees free, fair, and regular elections; Section 19(3)(a) guarantees every adult citizen the right to vote in secret; and 19(3)(b) protects standing for and holding public office.",
+        "citations": [
+          { "source": "sa-const-1996-s19", "locator": "Chapter 2, Section 19(2)–(3)" },
+          { "source": "omalley-sa-1994", "locator": "1994 returns and administration" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "1994 Ballot & 1996 Constitution",
+        "primaryLabel": "First nonracial national election",
+        "primaryDate": "26–29 April 1994 (~19.7 million ballots)",
+        "secondLabel": "Final Constitution certified & in force",
+        "secondDate": "Certified 4 December 1996 · In force 4 February 1997",
+        "note": "Shows political participation arriving first through an improvised transition, then locked in as a justiciable constitutional right."
+      }
+    ],
+    "passage": {
+      "speaker": "Constitution of the Republic of South Africa",
+      "work": "Chapter 2: Bill of Rights",
+      "dateLabel": "Certified 4 December 1996; in force 4 February 1997",
+      "text": "Every citizen has the right to free, fair and regular elections for any legislative body established in terms of the Constitution. Every adult citizen has the right—(a) to vote in elections for any legislative body established in terms of the Constitution, and to do so in secret; and (b) to stand for public office and, if elected, to hold office.",
+      "locator": "Section 19(2)–(3)",
+      "url": "https://www.gov.za/documents/constitution/chapter-2-bill-rights",
+      "citations": [{ "source": "sa-const-1996-s19", "locator": "Section 19(2)–(3)" }]
+    },
+    "objection": {
+      "heading": "Improvised Administration, Violence & Citizenship Boundaries",
+      "challenger": "1994 transition conditions & Section 19 scope",
+      "text": "Ending the racial franchise did not make participation frictionless: there was no conventional final national voters' roll (so turnout percentages depend on estimated eligible populations), temporary IDs had to be issued urgently, and election-period violence injured voters like 19-year-old Zibani Dube.",
+      "whoWasLeftOut": "Section 19's voting guarantee applies specifically to adult citizens—not every resident present in South Africa—and formal rights alone do not guarantee equal access to information, transport, or economic power.",
+      "citations": [
+        {
+          "source": "omalley-sa-1994",
+          "locator": "Missing roll, temporary IDs, and violence"
+        },
+        { "source": "sa-const-1996-s19", "locator": "Adult citizens requirement" }
+      ]
+    },
+    "whatEvidenceCannotShow": "A surviving 1994 ballot shows the party choices presented, not whether every voter had equal access to information, transport, or safety from intimidation; without a final national roll, even turnout percentages require caution.",
+    "forks": [
+      {
+        "id": "fork-sa-to-paris",
+        "kind": "parallel",
+        "label": "Return to the opening dilemma: Paris 1789 & 1791",
+        "targetStopId": "dem-paris-1789-1791",
+        "targetPathwayId": "democracy",
+        "evidenceNote": "Compare how two centuries of struggles changed what 'making law' and 'the people' required—from legal categories to institutions and archives.",
+        "citations": [{ "source": "an-degouges-1791", "locator": "Article VI" }]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "south-africa-rights",
+        "label": "South Africa: making rights a constitutional commitment",
+        "note": "Inspect the 1994 election photograph and constitutional dossier in the main Chronos atlas."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "After Election Day",
+      "question": "Why does Section 19 protect the right to form parties, campaign, and stand for office—not just cast a ballot once?",
+      "starterStem": "For a democracy to last beyond a single historic election, a losing party and its voters must remain free to...",
+      "rubric": [
+        "Explain why ongoing political organization and regular elections are required alongside voting day.",
+        "Note the distinction between 1994's improvised election and the 1996 constitutional guarantee."
+      ],
+      "citations": [{ "source": "sa-const-1996-s19", "locator": "Section 19(1)–(3)" }]
+    }
+  }
+]

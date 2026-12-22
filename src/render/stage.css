@@ -465,3 +465,36 @@
 .callout-marker {
   fill: var(--ink);
 }
+
+/* Keep the full note in the accessible description and the record inspector. */
+.stage:not(.stage-print) .callout-blurb {
+  display: none;
+}
+
+@media (max-width: 740px) {
+  .stage:not(.stage-print) .band-label {
+    display: none;
+  }
+}
+.stage:not(.stage-print) .ribbon-label,
+.stage:not(.stage-print) .axis-label {
+  paint-order: stroke;
+  stroke: var(--paper);
+  stroke-width: calc(3px * var(--sheet-boost));
+  fill: var(--ink);
+  stroke-linejoin: round;
+}
+
+@media (max-width: 740px) {
+  .stage:not(.stage-print) .era-name:last-child {
+    display: none;
+  }
+  .chart-chrome .zoom-bar {
+    flex-direction: row;
+    gap: 5px;
+  }
+  .zoom-bar button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}

@@ -20,7 +20,8 @@ import { printMedia } from './print-media';
 import { PrintCatalog } from './PrintCatalog';
 import { RegionalPrint } from './RegionalPrint';
 import { PrintLesson200 } from './PrintLesson200';
-import { PrintChristmas } from './christmas/print-view';
+import { PrintChristmas } from './christmas/PrintChristmas';
+import { PrintIdeas } from './ideas/PrintIdeas';
 function PrintImage({ m, c }: { m: Media; c: Corpus }) {
   return (
     <figure className="print-object">
@@ -314,16 +315,6 @@ function Family({ c, p }: { c: Corpus; p: Pack }) {
 export function PrintAtlas() {
   const q = new URLSearchParams(window.location.search);
   const mode = q.get('print');
-  if (mode === 'christmas' || mode === 'christmas-family')
-    return (
-      <main className="print-document print-christmas">
-        <div className="print-toolbar">
-          <a href="?page=christmas">Return to the exhibition</a>
-          <button onClick={() => window.print()}>Print or save PDF</button>
-        </div>
-        <PrintChristmas family={mode === 'christmas-family'} />
-      </main>
-    );
   if (mode === 'catalog')
     return (
       <main className="print-document print-catalog">
@@ -362,6 +353,8 @@ function PrintComposition({
       <div className="print-toolbar">
         {mode === 'lesson-200' ? (
           <a href="?page=lesson-200">Return to the 200 CE lesson</a>
+        ) : mode === 'christmas' || mode === 'christmas-family' ? (
+          <a href="?page=christmas">Return to A History of Christmas</a>
         ) : (
           <a href="?">Return to atlas</a>
         )}
@@ -385,6 +378,10 @@ function PrintComposition({
       </div>
       {mode === 'lesson-200' ? (
         <PrintLesson200 corpus={c} />
+      ) : mode === 'christmas' || mode === 'christmas-family' ? (
+        <PrintChristmas family={mode === 'christmas-family'} />
+      ) : mode === 'ideas' ? (
+        <PrintIdeas pathway={q.get('pathway') ?? undefined} />
       ) : mode === 'regional' ? (
         <RegionalPrint corpus={c} chapter={q.get('pack')} />
       ) : mode === 'reader' ? (

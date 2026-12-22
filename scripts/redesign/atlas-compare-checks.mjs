@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global document, HTMLInputElement, Event, performance, requestAnimationFrame */
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -28,13 +29,15 @@ try {
 
     await page.goto(root + '/' + timeline);
     await pinRome.click();
-    await expect(pinRome).toHaveAttribute('aria-pressed', 'true');
+    await expect(
+      page.getByRole('button', { name: /Pinned · Remove The Roman world around 200/ }),
+    ).toHaveAttribute('aria-pressed', 'true');
     await expect(tray).toBeInViewport();
     await expect(tray.getByRole('status')).toHaveText(
       'Pinned: The Roman world around 200. Pin one more to compare.',
     );
     await pinHan.click();
-    await tray.getByRole('button', { name: 'Compare', exact: true }).click();
+    await tray.getByRole('button', { name: 'Compare 2 →', exact: true }).click();
     await expect(page.locator('.comparison h1')).toBeFocused();
     const params = new URL(page.url()).searchParams;
     assert.equal(params.get('subject'), 'roman-world');
@@ -71,9 +74,7 @@ try {
     await expect(pinHan).toHaveAttribute('aria-pressed', 'false');
     await expect(tray).toHaveCount(0);
 
-    await page
-      .getByRole('button', { name: 'Meanwhile elsewhere', exact: true })
-      .click();
+    await page.getByRole('button', { name: 'Map', exact: true }).click();
     await pinHan.click();
     await expect(tray.getByRole('status')).toHaveText(
       'Pinned: Eastern Han. Pin one more to compare.',
@@ -83,7 +84,9 @@ try {
     await expect(page.locator('.meanwhile-view h1')).toHaveText(
       'Meanwhile, around 201 CE…',
     );
-    await expect(pinHan).toHaveAttribute('aria-pressed', 'true');
+    await expect(
+      page.getByRole('button', { name: 'Pinned · Remove Eastern Han' }),
+    ).toHaveAttribute('aria-pressed', 'true');
     await tray.getByRole('button', { name: 'Clear comparison pins' }).click();
     await expect(tray).toHaveCount(0);
 
@@ -121,8 +124,7 @@ try {
     for (const theme of ['light', 'dark']) {
       await page.goto(root);
       await expect(page.locator('.living-timeline')).toBeVisible();
-      if (theme === 'dark')
-        await page.getByRole('button', { name: 'Use dark appearance' }).click();
+      if (theme === 'dark') await clickAtlasNavigation(page, 'Use dark appearance');
       for (const [label, query, ready] of routes) {
         await page.goto(root + '/' + query);
         await expect(page.locator(ready).first()).toBeVisible();

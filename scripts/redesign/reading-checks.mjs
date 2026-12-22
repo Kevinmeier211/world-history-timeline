@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 import process from 'node:process';
 /* global document, console, Storage */
 import { chromium } from 'playwright';
@@ -141,7 +142,7 @@ try {
     await page
       .getByRole('button', { name: 'Save on this device', exact: true })
       .click();
-    await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+    await clickAtlasNavigation(page, 'Notebook');
     await expect(page.locator('.notebook-list article')).toHaveCount(2);
     const download = page.waitForEvent('download');
     await page.getByRole('button', { name: 'Export notebook' }).click();

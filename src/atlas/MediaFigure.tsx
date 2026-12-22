@@ -1,6 +1,13 @@
 /* eslint-disable jsx-a11y/no-noninteractive-tabindex -- The named image scroll region needs keyboard focus for native arrow-key panning. */
-import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { CSSProperties, RefObject } from 'react';
+import {
+  useImperativeHandle,
+  useCallback,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
+import type { CSSProperties, RefObject, Ref } from 'react';
 import type { Media, MediaSummary, Source } from './model';
 import type { MediaFailure } from './useMediaDetails';
 import { asset } from './data';
@@ -155,7 +162,10 @@ const sameStrings = (left?: string[], right?: string[]) =>
     left.length === right.length &&
     left.every((value, index) => value === right[index]));
 
+export type InspectionHandle = { open: () => void };
+
 export function MediaFigure({
+  inspectionRef,
   object,
   details,
   source,
@@ -167,6 +177,7 @@ export function MediaFigure({
   source?: Source;
   sources?: Source[];
   observationOnly?: boolean;
+  inspectionRef?: Ref<InspectionHandle>;
 }) {
   const [inspect, setInspect] = useState(false);
   const [zoom, setZoom] = useState(1);
@@ -209,6 +220,16 @@ export function MediaFigure({
   const measuredViewport = useRef<ImageSize>({ width: 0, height: 0 });
   const previousLayout = useRef<{ key: string; layout: InspectionLayout } | null>(null);
   const pendingCentre = useRef<{ key: string; point: ImagePoint } | null>(null);
+  const openInspection = useCallback(() => {
+    setZoom(1);
+    setView(0);
+    previousLayout.current = null;
+    pendingCentre.current = null;
+    setInspect(true);
+  }, []);
+  useImperativeHandle(inspectionRef, () => ({ open: openInspection }), [
+    openInspection,
+  ]);
   const verifiedViews = record
     ? {
         additional: record.additionalImages ?? [],
@@ -303,7 +324,7 @@ export function MediaFigure({
       data-media-recovery={details.status === 'failed' ? details.recovery : undefined}
     >
       <AnnotatedImage
-        object={object}
+        object={observationOnly ? { ...object, hasAnnotations: undefined } : object}
         annotations={observationOnly ? undefined : record?.annotations}
         status={details.status}
       >
@@ -311,13 +332,7 @@ export function MediaFigure({
           ref={imageTrigger}
           className="image-open"
           aria-label={`Inspect object: ${object.title}`}
-          onClick={() => {
-            setZoom(1);
-            setView(0);
-            previousLayout.current = null;
-            pendingCentre.current = null;
-            setInspect(true);
-          }}
+          onClick={openInspection}
         >
           <ObjectImage
             key={object.id}
@@ -327,7 +342,7 @@ export function MediaFigure({
             retryKey={imageAttempt}
             onImageError={setFailedImage}
           />
-          <span>Inspect object ↗</span>
+          <span>{observationOnly ? 'Inspect' : 'Inspect object'}</span>
         </button>
       </AnnotatedImage>
       {failedImage === object.image && (

@@ -1,4 +1,4 @@
-/* global document, innerWidth */
+/* global document, innerWidth, window */
 import { expect } from '@playwright/test';
 import { chromium } from 'playwright';
 import fs from 'node:fs/promises';
@@ -17,7 +17,7 @@ try {
     const page = await desktop.newPage();
     const button = (name) => page.getByRole('button', { name, exact: true });
     const date = () => new URL(page.url()).searchParams.get('year');
-    for (const action of ['Meanwhile elsewhere', 'Map this year ↗']) {
+    for (const action of ['Map', 'Map this year →']) {
       await page.goto(start);
       await page.getByRole('slider').press('End');
       await expect(page.getByRole('slider')).toHaveAttribute(
@@ -52,7 +52,7 @@ try {
     await button('Read this case →').click();
     await expect(page.locator('.dossier h1')).toHaveText('Eastern Han');
     expect(date()).toBe('201 CE');
-    await button('Stories & objects').click();
+    await button('Stories').click();
     await expect(page.locator('.story-gallery h1')).toBeVisible();
     await expect(page.locator('.dossier')).toHaveCount(0);
 
@@ -63,6 +63,7 @@ try {
       'A building for another life',
     );
     await button('Journeys').click();
+    await page.locator('.short-activity-choices summary').first().click();
     await page
       .locator('.short-activity-choices article')
       .filter({ hasText: 'Uruk and the work of recordkeeping' })
@@ -143,7 +144,7 @@ try {
       'Guided comparison',
     );
     await button('Pin to compare: Eastern Han').click();
-    await button('Compare').click();
+    await button('Compare 2 →').click();
     await expect(page.locator('.comparison-dimension')).toHaveCount(4);
     await button('← Return to exploration').click();
     await expect(chart.locator('.living-region')).toHaveCount(7);
@@ -163,11 +164,17 @@ try {
   try {
     const page = await phone.newPage();
     await page.goto(origin);
-    await expect(page.locator('.preview-read')).toBeInViewport({ ratio: 1 });
+    await expect(page.getByRole('button', { name: 'Read Eastern Han' })).toBeInViewport(
+      { ratio: 1 },
+    );
     await expect(
-      page.getByRole('button', { name: /^Start the 200 CE lesson/ }),
+      page.getByRole('button', { name: /^Start the 8-minute lesson/ }),
     ).toBeInViewport({ ratio: 1 });
-    await expect(page.getByLabel('Go to year')).toBeInViewport({ ratio: 1 });
+    const editYear = page.getByRole('button', { name: 'Edit year, 200 CE' });
+    await expect(editYear).toBeInViewport({ ratio: 1 });
+    await editYear.tap();
+    await expect(page.getByLabel('Go to year')).toBeFocused();
+    await page.evaluate(() => window.scrollTo(0, 0));
     await expect(
       page.getByRole('link', { name: 'Find East Asia on the timeline ↓' }),
     ).toHaveAttribute('href', '#timeline-east-asia');
@@ -191,7 +198,7 @@ try {
     await expect(
       chart.locator('[data-region="Europe"] .timeline-frame-name'),
     ).toContainText(/Roman imperial rule/);
-    await page.getByRole('button', { name: 'Meanwhile elsewhere', exact: true }).tap();
+    await page.getByRole('button', { name: 'Map', exact: true }).tap();
     const jump = page.getByRole('link', { name: 'Jump to map ↓' });
     await expect(jump).toBeInViewport({ ratio: 1 });
     await jump.tap();

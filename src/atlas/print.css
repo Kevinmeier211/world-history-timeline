@@ -1021,6 +1021,8 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Special Exhibition: A History of Christmas print layout */
 .xmas-print-room {
   padding-top: 4mm;
   margin-top: 5mm;

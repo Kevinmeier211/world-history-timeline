@@ -3,6 +3,10 @@
 :root {
   color-scheme: light;
   --paper: #f1e8d2;
+  --map-water: #e6eef2;
+  --map-point: #162d43;
+  --map-selected: #99380e;
+  --dialog-shade: rgb(15 25 26 / 55%);
   --paper-shade: #e6dbc0;
   --ink: #2a241c;
   --ink-muted: #6b6154;
@@ -102,6 +106,8 @@ body {
   --atlas-c-f4f2e9: #f4f2e9;
   --atlas-c-fbfaf4: #fbfaf4;
   --atlas-c-fff: #fff;
+
+  /* History of Christmas winter exhibition pigments (AA-verified on light paper and indigo stage). */
   --xmas-indigo: #182139;
   --xmas-indigo-deep: #11182b;
   --xmas-indigo-line: #314266;
@@ -122,4 +128,32 @@ body {
   --xmas-rotor-coral: #d9644a;
   --xmas-rotor-amber: #f2c56b;
   --xmas-rotor-cream: #fdf6e4;
+}
+
+:root[data-theme='dark'] {
+  --xmas-evergreen: #85bfa1;
+  --xmas-evergreen-soft: #1c3127;
+  --xmas-madder: #eb9387;
+  --xmas-madder-soft: #361d1c;
+  --xmas-gilt: #e5c172;
+  --xmas-gilt-ink: #e5c172;
+  --xmas-gilt-soft: #2e2514;
+  --xmas-sky: #9ec0ea;
+  --xmas-sky-soft: #1a2738;
+  --xmas-broadside: #342123;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --xmas-evergreen: #85bfa1;
+    --xmas-evergreen-soft: #1c3127;
+    --xmas-madder: #eb9387;
+    --xmas-madder-soft: #361d1c;
+    --xmas-gilt: #e5c172;
+    --xmas-gilt-ink: #e5c172;
+    --xmas-gilt-soft: #2e2514;
+    --xmas-sky: #9ec0ea;
+    --xmas-sky-soft: #1a2738;
+    --xmas-broadside: #342123;
+  }
 }

@@ -100,7 +100,7 @@ describe('living timeline exploration', () => {
     expect(
       within(preview).getByText('Different dates: this case does not span 150 CE.'),
     ).toBeVisible();
-    fireEvent.click(screen.getByRole('button', { name: 'Map this year ↗' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Map this year →' }));
     expect(compareWorld).toHaveBeenCalledWith(150, 'roman-world');
     fireEvent.click(within(preview).getByRole('button', { name: 'Read this case →' }));
     expect(openSubject).toHaveBeenCalledWith(

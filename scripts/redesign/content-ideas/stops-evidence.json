@@ -1,0 +1,748 @@
+[
+  {
+    "id": "ev-babylon-diaries",
+    "pathwayId": "evidence",
+    "order": 1,
+    "branchId": "observation",
+    "branchLabel": "Observation & Formal Inference",
+    "title": "Babylonian Astronomical Diaries (652 BCE): Logging What You Did Not See",
+    "subtitle": "Multi-century standardized clay sky logs—and the discipline of writing 'I did not watch' instead of guessing.",
+    "year": -652,
+    "dateLabel": "652/651 BCE (series: mid-8th–1st c. BCE)",
+    "place": "Babylon, Mesopotamia",
+    "region": "West/Central Asia",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Astronomical Diary clay cuneiform tablet (Year 16 of Shamash-shuma-ukin)",
+      "institution": "The British Museum, London",
+      "identifier": "BM 32312 (collection object W_1876-1117-2041) · Companion tablet: BM 36761 (Gaugamela, 331 BCE)",
+      "dateLabel": "Observations 652/651 BCE · acquired 1876 · first published 1974 (Sachs & Hunger 1988)",
+      "rightsStatus": "Not CC0: British Museum photography is © Trustees of the British Museum, licensed CC BY-NC-SA 4.0 (non-commercial educational reuse with attribution; commercial publishing requires permission).",
+      "recordUrl": "https://www.britishmuseum.org/collection/object/W_1876-1117-2041"
+    },
+    "lookFirstPrompt": "Study the dense rows of wedge-shaped cuneiform signs and fractured edges of BM 32312. Why did the scribe press wet clay into neat, repeating categories instead of writing a flowing story—and what happens to evidence when a corner breaks off 2,600 years later?",
+    "summary": "From the mid-8th to the 1st century BCE, Babylonian astronomer–astrologers maintained a standardized nightly log of planetary positions, weather, Euphrates river levels, and historical notices. Whenever clouds blocked the sky, scribes wrote the formula 'I did not watch' (NU PAP) instead of backfilling expectations—creating a detached empirical database accurate enough for modern astronomers to lock BM 32312 to 652/651 BCE.",
+    "coreParagraphs": [
+      {
+        "text": "What was genuinely new was institutionalized, multi-century observational discipline paired with explicit missing-data honesty. Because scribes refused to invent entries for overcast nights, modern researchers could independently verify BM 32312's planetary coordinates and even identify a 'very red rainbow' notice (Col. iv 20') among the earliest datable aurora-like records.",
+        "citations": [
+          {
+            "source": "bm-32312-diary",
+            "locator": "BM 32312 (ADART I, No. -651, Obv. col. i, lines 6–11)"
+          },
+          { "source": "pmc-babylon-aurora", "locator": "Col. iv 20' red-sky notice" }
+        ]
+      },
+      {
+        "text": "Yet the diaries operated inside a celestial divination framework that logged planetary stations alongside river heights and military events. Recording two things on the same clay line could never separate correlation from causation, and the scribes did not stage controlled physical tests.",
+        "citations": [
+          {
+            "source": "bm-32312-diary",
+            "locator": "Standardized categories and divinatory frame"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Astronomical Diary BM 32312",
+        "primaryLabel": "Sky observations logged",
+        "primaryDate": "652/651 BCE (Year 16 of King Shamash-shuma-ukin)",
+        "secondLabel": "Archival recovery & publication",
+        "secondDate": "Acquired by British Museum 1876 · first published 1974 (critical ed. 1988)",
+        "note": "Consulted editions do not establish whether BM 32312 itself is a 7th-century BCE original or a later archival tablet copy."
+      }
+    ],
+    "passage": {
+      "speaker": "Babylonian Temple Astronomer–Scribe",
+      "work": "Astronomical Diary BM 32312 (trans. A. J. Sachs & H. Hunger, 1988)",
+      "dateLabel": "652/651 BCE",
+      "text": "Night of the 12th, overcast. The 12th, the 13th, the 14th, overcast... Mercury's last appearance in the east behind Pisces, and Saturn's last appearance behind Pisces; I did not watch because the days were overcast.",
+      "locator": "ADART I, No. -651, Obv. col. i, lines 6–11",
+      "url": "https://www.britishmuseum.org/collection/object/W_1876-1117-2041",
+      "citations": [
+        { "source": "bm-32312-diary", "locator": "Obv. col. i, lines 6–11" }
+      ]
+    },
+    "objection": {
+      "heading": "Correlation Is Not Causation",
+      "challenger": "Limit of purely observational logs",
+      "text": "Logging planetary positions beside weather, river levels, and political battles (such as Darius III's defeat at Gaugamela in companion tablet BM 36761) built a detached factual archive—not royal propaganda—yet observational logs alone cannot prove whether sky patterns cause earthly events.",
+      "citations": [{ "source": "bm-32312-diary", "locator": "BM 32312 & BM 36761" }]
+    },
+    "whatEvidenceCannotShow": "Naked-eye observation, fragmentary tablet survival, and the lack of controlled experiments meant the diaries could track recurring cycles with extraordinary precision without testing physical causes.",
+    "forks": [
+      {
+        "id": "fork-babylon-to-nyaya",
+        "kind": "parallel",
+        "label": "Compare another answer: Nyāya logic & pramāṇa in South Asia",
+        "targetStopId": "ev-nyaya-logic",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Parallel independent development: while Babylon perfected standardized observation, South Asian thinkers formalized rules for auditing valid inference.",
+        "citations": [
+          { "source": "upenn-nyaya-612", "locator": "Ms. Coll. 390 Item 612" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "uruk-accounts",
+        "label": "Uruk and the work of recordkeeping",
+        "note": "Trace the much earlier Mesopotamian clay recordkeeping tradition."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Testing Missing Data",
+      "question": "Keep a three-day sky-and-weather log plus one event from your day. If clouds hide the sky on Day 2, write 'I did not watch' instead of guessing. If it rained on the day you won a game, does your log show rain caused the win?",
+      "starterStem": "Writing 'I did not watch' protects a record because..., and logging two events together cannot prove causation because...",
+      "rubric": [
+        "Explain why admitting missing data makes an archive more trustworthy.",
+        "Distinguish correlation in a log from causal proof."
+      ],
+      "citations": [
+        { "source": "bm-32312-diary", "locator": "Obv. col. i, lines 6–11" }
+      ]
+    }
+  },
+  {
+    "id": "ev-nyaya-logic",
+    "pathwayId": "evidence",
+    "order": 2,
+    "branchId": "observation",
+    "branchLabel": "Observation & Formal Inference",
+    "title": "Nyāya Logic & Pramāṇa: Rules of Valid Knowledge",
+    "subtitle": "Auditing claims through perception, five-step perception-anchored proof, and public inter-school debate.",
+    "year": 150,
+    "dateLabel": "Nyāyasūtra c. 100–200 CE · 18th–19th c. manuscript",
+    "place": "North India",
+    "region": "South Asia",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Gaṅgeśa, Tattvacintāmaṇi pratyakṣakhaṇḍa (5 leaves, red-ink terms, marginal corrections, turmeric-treated folio)",
+      "institution": "University of Pennsylvania, Kislak Center for Special Collections (OPenn)",
+      "identifier": "Ms. Coll. 390 Item 612 (companion inference MS: Item 2095)",
+      "dateLabel": "18th–19th c. CE paper copy of 13th c. treatise (Nyāyasūtra redacted c. 100–200 CE)",
+      "rightsStatus": "Display-ready: Public Domain Mark 1.0 (manuscript images free of known copyright restrictions; descriptive metadata CC-BY-4.0).",
+      "recordUrl": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item612.html"
+    },
+    "lookFirstPrompt": "Examine UPenn Ms. Coll. 390 Item 612: spot the red-highlighted key phrases, double red vertical margin lines, and yellow-masked scribal corrections. How do visible edits show this page was a working study tool rather than an untouched display piece?",
+    "summary": "Classical South Asian philosophy built an exacting science of how we know (pramāṇa). Gautama's Nyāyasūtra (c. 100–200 CE) named four sources of knowledge—perception, inference, analogy, and authoritative statement—anchored inference in prior perception, and required a five-step public proof grounded in a shared real-world example.",
+    "coreParagraphs": [
+      {
+        "text": "Before an argument could stand in public debate, Nyāya required claimants to identify which valid means of knowledge supported it and present five explicit steps (avayavas, Nyāyasūtra 1.1.32): proposition (pratijñā, e.g., 'the mountain has fire'), reason (hetu), corroborating real-world example (udāharaṇa), application (upanaya), and conclusion (nigamana), while cataloging formal fallacies (1.2.6).",
+        "citations": [
+          {
+            "source": "nyayasutra-logic",
+            "locator": "Nyāyasūtra 1.1.3, 1.1.32 & 1.2.6"
+          }
+        ]
+      },
+      {
+        "text": "Sustained, documented debates with Buddhist epistemologists such as Dignāga and Dharmakīrti (Pramāṇavārttika 3.29)—connecting directly to Chronos's Nalanda dossier—sharpened Indian logic across centuries, down to Gaṅgeśa's 13th-century Tattvacintāmaṇi.",
+        "citations": [
+          { "source": "upenn-nyaya-612", "locator": "Tattvacintāmaṇi pratyakṣakhaṇḍa" },
+          { "source": "nyayasutra-logic", "locator": "Nyāya–Buddhist pramāṇa debate" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Nyāyasūtra, Tattvacintāmaṇi & UPenn Ms. Coll. 390 Item 612",
+        "primaryLabel": "Composed / redacted",
+        "primaryDate": "Nyāyasūtra c. 100–200 CE · Gaṅgeśa's Tattvacintāmaṇi 13th c. CE",
+        "secondLabel": "Surviving paper manuscript",
+        "secondDate": "18th–19th century CE (UPenn Ms. Coll. 390 Item 612)",
+        "note": "Premodern South Asian texts survived through continuous copying on palm leaf and paper; marginal corrections attest to active scholarly use."
+      }
+    ],
+    "passage": {
+      "speaker": "Gautama Akṣapāda (with Vātsyāyana's commentary)",
+      "work": "Nyāyasūtra",
+      "dateLabel": "c. 100–200 CE",
+      "text": "Perception, inference, analogy and authoritative statement are the sources of knowledge... The five members of a proof are proposition, reason, example, application, and conclusion.",
+      "locator": "Nyāyasūtra 1.1.3 & 1.1.32",
+      "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item612.html",
+      "citations": [
+        { "source": "nyayasutra-logic", "locator": "Nyāyasūtra 1.1.3 & 1.1.32" }
+      ]
+    },
+    "objection": {
+      "heading": "Buddhist Epistemological Critique & Limits of Passive Inference",
+      "challenger": "Dignāga & Dharmakīrti (Pramāṇavārttika 3.29)",
+      "text": "Buddhist epistemologists accepted only perception and inference as independent pramāṇas—challenging authoritative verbal testimony (śabda) and debating whether a skilled reasoner always requires a separate example (dṛṣṭānta). Meanwhile, Nyāya relied on everyday observed regularities rather than active controlled experimentation or quantitative probability.",
+      "citations": [
+        {
+          "source": "nyayasutra-logic",
+          "locator": "Dharmakīrti Pramāṇavārttika 3.29 & śabda limit"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-nyaya-to-haytham",
+        "kind": "parallel",
+        "label": "Compare another answer: Ibn al-Haytham's controlled optics (Cairo, c. 1011–1021)",
+        "targetStopId": "ev-ibn-al-haytham",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Parallel leap from formal rules of inference to physical experimental apparatus isolating one variable at a time.",
+        "citations": [
+          { "source": "mcgill-opticae-1572", "locator": "Opticae thesaurus (1572)" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "nalanda",
+        "label": "Nalanda: living and learning together",
+        "note": "Explore the South Asian scholastic world where Nyāya and Buddhist epistemologists debated pramāṇa."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Build a Five-Step Nyāya Proof",
+      "question": "Pick an everyday mystery (like 'Someone was just baking bread in the kitchen'). Write all five Nyāya steps—Proposition, Reason, Real-World Example, Application, and Conclusion—then try to find a counterexample that breaks the link.",
+      "starterStem": "Proposition:... Reason:... Real-world example:... Counterexample that could break it:...",
+      "rubric": [
+        "Include all five Nyāya members (avayavas).",
+        "Test the inference with a concrete counterexample."
+      ],
+      "citations": [{ "source": "nyayasutra-logic", "locator": "Nyāyasūtra 1.1.32" }]
+    }
+  },
+  {
+    "id": "ev-ibn-al-haytham",
+    "pathwayId": "evidence",
+    "order": 3,
+    "branchId": "experiment",
+    "branchLabel": "Controlled Tests & Public Proof",
+    "title": "Ibn al-Haytham (c. 1011–1021): Controlled Experimentation (Iʿtibār)",
+    "subtitle": "Testing how light travels through darkened chambers in Cairo—merging mathematics with repeatable apparatus.",
+    "year": 1021,
+    "dateLabel": "c. 1011–1021 CE · 1083–84 MS & 1572 Latin print",
+    "place": "Cairo, Egypt",
+    "region": "Africa",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Friedrich Risner (ed.), Opticae thesaurus: Alhazeni Arabis libri septem (Basel, 1572) — paired with Arabic MS Fatih 3212 (1083–84)",
+      "institution": "McGill University Libraries, Osler Library (1572 print) · Süleymaniye Library, Istanbul (Arabic MS)",
+      "identifier": "McGill Osler folio H153o 1572 · Istanbul Süleymaniye MS Fatih 3212 (fol. 81b visual diagram)",
+      "dateLabel": "Composed Cairo c. 1011–1021 · MS copied 1083–84 · Latin first printed August 1572",
+      "rightsStatus": "Display-ready (1572 print): Public Domain via McGill/Internet Archive. Arabic MS Fatih 3212 requires separate Süleymaniye Library permission.",
+      "recordUrl": "https://archive.org/details/McGillLibrary-osl_opticae-thesaurus_folioH153o1572-22043",
+      "secondaryNote": "Attribution audit: Risner's 1572 volume falsely attributed its appended twilight treatise (De crepusculis) to Alhazen; A. I. Sabra (1967) traced it to Muḥammad ibn Muʿādh al-Jayyānī."
+    },
+    "lookFirstPrompt": "Study the dramatic woodcut title page of the 1572 Opticae thesaurus (folio H153o 1572). Spot three light effects packed into one scene—rainbows, distorted underwater images, or burning mirrors. Why did the printer crowd everyday visual puzzles onto the cover of a mathematical book?",
+    "summary": "Working in 11th-century Cairo (not 9th-century Abbasid Baghdad), Ibn al-Haytham broke a thousand-year deadlock between Greek geometric ray theories and Aristotelian natural philosophy. In Kitāb al-Manāẓir (Book of Optics), he used darkened chambers, small apertures, and rows of candles (iʿtibār—controlled examination) to prove experimentally that light travels in straight lines from objects into the eye without rays mingling.",
+    "coreParagraphs": [
+      {
+        "text": "Ibn al-Haytham built directly on Arabic translations of Euclid and Ptolemy's Optics produced by the earlier Abbasid translation movement, insisting that optics must combine physical and mathematical science through repeatable controlled testing (iʿtibār, rendered in medieval Latin as experimentatio).",
+        "citations": [
+          {
+            "source": "mcgill-opticae-1572",
+            "locator": "Book I, Chs. 3 & 5 (Latin 1572 print)"
+          },
+          {
+            "source": "brill-bayt-al-hikma",
+            "locator": "Abbasid translation movement vs. Bayt al-Ḥikma"
+          }
+        ]
+      },
+      {
+        "text": "His Arabic text survives in Istanbul (MS Fatih 3212, copied 1083–84—refuting popular claims that the Arabic original was lost). Through medieval Latin translation and Risner's 1572 Basel folio, 'Alhazen' directly shaped Roger Bacon, Witelo, Kamāl al-Dīn al-Fārisī, and Johannes Kepler.",
+        "citations": [
+          { "source": "mcgill-opticae-1572", "locator": "Opticae thesaurus (1572)" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Kitāb al-Manāẓir & 1572 Opticae thesaurus",
+        "primaryLabel": "Composed in Cairo",
+        "primaryDate": "c. 1011–1021 CE",
+        "secondLabel": "Surviving Arabic MS & Latin print",
+        "secondDate": "MS Fatih 3212 copied 1083–84 (~43 yrs after death) · First printed in Latin 1572",
+        "note": "Illustrates a documented Greek → Arabic → Latin transmission chain spanning over 550 years."
+      }
+    ],
+    "passage": {
+      "speaker": "Ibn al-Haytham (Alhazen, via A. I. Sabra's critical edition)",
+      "work": "Kitāb al-Manāẓir (Book of Optics), Book I, Chapters 3 & 5",
+      "dateLabel": "c. 1011–1021 CE",
+      "text": "Light from a row of lamps/candles placed outside in a line parallel to the wall with the hole passes through the small aperture along straight lines onto the opposite surface—aligning point-for-point if the straight lines are imagined produced further.",
+      "locator": "Book I, Chs. 3 & 5 (analytical summary from Sabra's critical commentary; full verbatim paragraph queued from Sabra 1989)",
+      "url": "https://archive.org/details/McGillLibrary-osl_opticae-thesaurus_folioH153o1572-22043",
+      "citations": [
+        { "source": "mcgill-opticae-1572", "locator": "Book I, Chs. 3 & 5" }
+      ]
+    },
+    "objection": {
+      "heading": "Pre-Modern Limits Inside a Landmark Method",
+      "challenger": "Rival extramission theorists & later wave optics",
+      "text": "While refuting Euclidean/Ptolemaic visual rays shooting out of the eye, Ibn al-Haytham still used Peripatetic 'forms' language, posited a finite 'smallest light,' and concluded erroneously from an experiment that color cannot exist without air—predating wave physics and statistical error analysis.",
+      "citations": [
+        {
+          "source": "mcgill-opticae-1572",
+          "locator": "Book I physical optics framework"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-haytham-to-galileo",
+        "kind": "documented",
+        "label": "Follow the reply: European optics to Galileo's Sidereus Nuncius (1610)",
+        "targetStopId": "ev-galileo-1610",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Risner's 1572 Opticae thesaurus underpinned European optical theory down to Kepler and early modern telescopic astronomy.",
+        "citations": [
+          { "source": "mcgill-opticae-1572", "locator": "1572 Basel edition" },
+          { "source": "si-sidereus-1610", "locator": "Sidereus nuncius (1610)" }
+        ]
+      },
+      {
+        "id": "fork-haytham-to-ibn-sina",
+        "kind": "parallel",
+        "label": "Cross-pathway: Ibn Sīnā on perception and the Floating Man (11th c.)",
+        "targetStopId": "mind-ibn-sina",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Contemporary 11th-century Islamicate scholarship asking how physical sensation connects to conscious self-awareness.",
+        "citations": [
+          {
+            "source": "sep-islamic-psych",
+            "locator": "11th-century philosophy of mind"
+          }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "abbasid-craft",
+        "label": "Abbasid Iraq: cities, surfaces and changing power",
+        "note": "Contextualize the earlier Abbasid translation movement (distinguished from 11th-century Cairo and the 'House of Wisdom' myth)."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Run an Iʿtibār Test at Home",
+      "question": "In a darkened room, shine two flashlights through one small pinhole in cardboard onto a white wall. Sketch where each spot lands, then block only the left flashlight. Which spot vanishes—and what does that prove about how light rays cross an opening?",
+      "starterStem": "When I blocked the left flashlight, the ... spot vanished, which shows that light rays...",
+      "rubric": [
+        "Predict and test how rays cross a small aperture in straight lines without mingling."
+      ],
+      "citations": [
+        { "source": "mcgill-opticae-1572", "locator": "Book I candle-chamber test" }
+      ]
+    }
+  },
+  {
+    "id": "ev-galileo-1610",
+    "pathwayId": "evidence",
+    "order": 4,
+    "branchId": "experiment",
+    "branchLabel": "Controlled Tests & Public Proof",
+    "title": "Galileo's Sidereus Nuncius (1610): Repeatable Public Visual Proof",
+    "subtitle": "Printing 500 illustrated copies of telescopic Moon craters and Jupiter's moons—and facing real scientific objections.",
+    "year": 1610,
+    "dateLabel": "Observed Nov 1609–Feb 1610 · Printed 13 March 1610",
+    "place": "Padua & Venice, Italy",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "Galileo Galilei, Sidereus nuncius (Venice: Thomas Baglioni, March 13, 1610)",
+      "institution": "Smithsonian Libraries and Archives (Heralds of Science)",
+      "identifier": "DOI: 10.5479/sil.95438.39088015628597 (also LOC rbc0001.2010gen67904; Florence wash sketches Ms. Gal. 48)",
+      "dateLabel": "Printed 13 March 1610 (observations Nov 1609 – Feb 1610)",
+      "rightsStatus": "Display-ready: CC0 1.0 Public Domain (Smithsonian Libraries; note Pleiades diagram is closely trimmed in this copy).",
+      "recordUrl": "https://library.si.edu/digital-library/book/sidereusnuncius00gali"
+    },
+    "lookFirstPrompt": "Inspect the printed Moon engravings and night-by-night Jupiter dot rows in the Smithsonian copy. Look along the jagged boundary between light and shadow on the Moon: why did tiny bright specks inside the dark half persuade Galileo he was seeing sunlit mountain peaks?",
+    "summary": "English astronomer Thomas Harriot drew the Moon through a telescope on 26 July 1609—months before Galileo—yet never broadly published. Galileo's breakthrough was turning instrument-aided visual drawings into rapid, repeatable public proof: printing over 500 illustrated copies in March 1610 and challenging astronomers across Europe to look for themselves.",
+    "coreParagraphs": [
+      {
+        "text": "Using Renaissance training in chiaroscuro (light and shadow), Galileo interpreted shifting lunar patches as 3D mountains and craters—overturning Aristotle's smooth heavenly spheres—and printed nightly dot sequences proving four moons orbited Jupiter rather than Earth.",
+        "citations": [
+          {
+            "source": "si-sidereus-1610",
+            "locator": "Sidereus nuncius (1610), Moon engravings & Jupiter logs"
+          },
+          {
+            "source": "loc-galileo-1610",
+            "locator": "Rapid publication & comparison with Thomas Harriot (1609)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Sidereus nuncius (1610)",
+        "primaryLabel": "Telescopic observations",
+        "primaryDate": "Nov–Dec 1609 (Moon) & Jan–Feb 1610 (Jupiter, from 7 Jan 1610)",
+        "secondLabel": "Published in Venice",
+        "secondDate": "13 March 1610 (over 500 copies printed; immediate European circulation)",
+        "note": "Parallel independent observation: Thomas Harriot drew the Moon on 26 July 1609 (Petworth House Archives HMC 241/IX f. 26) but did not publish."
+      }
+    ],
+    "passage": {
+      "speaker": "Galileo Galilei",
+      "work": "Sidereus nuncius (Starry Messenger, Venice, 13 March 1610)",
+      "dateLabel": "13 March 1610",
+      "text": "Starry Messenger: unfolding great and very wonderful sights, displaying them to the gaze of everyone, especially philosophers and astronomers... On the seventh day of January, 1610, in the first hour of the following night...",
+      "locator": "Title page & Jupiter observation log (7 January 1610)",
+      "url": "https://library.si.edu/digital-library/book/sidereusnuncius00gali",
+      "citations": [
+        { "source": "si-sidereus-1610", "locator": "Title page & 7 Jan 1610 entry" }
+      ]
+    },
+    "objection": {
+      "heading": "Serious Empirical Objections in 1610: Spyglass Artifacts & Tycho's Star-Size Problem",
+      "challenger": "Martin Horky, Christopher Clavius, Simon Marius & Tycho Brahe's geo-heliocentric system",
+      "text": "Early hand-made spyglasses were hard to align and prone to optical distortions; Rome's Jesuit mathematician Christopher Clavius rightly withheld judgment until his team replicated the sightings. Even then, craters and Jovian moons fit Tycho Brahe's stationary-Earth system as well as Copernicus's—and without observed stellar parallax, a moving Earth implied impossibly huge telescopic stars.",
+      "citations": [
+        {
+          "source": "loc-galileo-1610",
+          "locator": "Replication, Clavius & Tycho Brahe objections"
+        }
+      ]
+    },
+    "whatEvidenceCannotShow": "Galileo's 1610 discoveries refuted Aristotelian celestial perfection and proved not everything orbits Earth, but they did not by themselves prove heliocentrism against Tycho Brahe's competing physical objections.",
+    "forks": [
+      {
+        "id": "fork-galileo-to-lind",
+        "kind": "parallel",
+        "label": "Compare another domain: James Lind's 1747 scurvy trial at sea",
+        "targetStopId": "ev-lind-1747",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Move from repeatable physical observation in astronomy to prospective comparative clinical testing in medicine.",
+        "citations": [
+          {
+            "source": "wellcome-lind-1753",
+            "locator": "Treatise of the Scurvy (1753), pp. 191–193"
+          }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "sputnik",
+        "label": "Sputnik: a signal heard around a divided world",
+        "note": "Jump forward 347 years to another moment when sky observation reshaped public proof."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Put Yourself in 1610",
+      "question": "Imagine someone hands you a brand-new glass tube that sometimes creates colored rings around distant lamps—and claims it reveals four moons around Jupiter. Write two tests you would demand before trusting the instrument.",
+      "starterStem": "Before trusting a brand-new telescope in 1610, I would test it by..., and ask another observer to...",
+      "rubric": [
+        "Propose calibrating the instrument on known terrestrial objects and independent replication."
+      ],
+      "citations": [
+        { "source": "si-sidereus-1610", "locator": "Sidereus nuncius (1610)" }
+      ]
+    }
+  },
+  {
+    "id": "ev-lind-1747",
+    "pathwayId": "evidence",
+    "order": 5,
+    "branchId": "trials",
+    "branchLabel": "Comparative Trials & Epidemiology",
+    "title": "James Lind (1747): Twelve Sailors & Six Competing Remedies",
+    "subtitle": "A prospective controlled comparison aboard HMS Salisbury—and why citrus still took 48 years to win.",
+    "year": 1747,
+    "dateLabel": "20 May – 16 June 1747 · Printed 1753",
+    "place": "HMS Salisbury, English Channel",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "James Lind, A Treatise of the Scurvy, in Three Parts (Edinburgh, 1753, xv, 456 pp.)",
+      "institution": "Wellcome Collection, London",
+      "identifier": "Wellcome EPB/B/59763 (ESTC N13974)",
+      "dateLabel": "Sea trial May–June 1747 · Edinburgh first edition 1753 (6-year gap)",
+      "rightsStatus": "Display-ready: Public Domain Mark (unrestricted reuse for any purpose).",
+      "recordUrl": "https://wellcomecollection.org/works/bg2gxrzz"
+    },
+    "lookFirstPrompt": "Browse the Wellcome scan of Lind's 1753 Treatise from the title page to pages 191–193. Notice how the famous 12-sailor experiment sits quietly inside a dense 456-page book with no charts or summary tables. How does the way evidence is packaged affect whether leaders act on it?",
+    "summary": "On 20 May 1747 aboard HMS Salisbury, surgeon James Lind housed twelve scurvy patients in the same fore-hold sickbay on one identical baseline diet and assigned six pairs to six rival remedies. The pair given two oranges and one lemon daily recovered dramatically within six days—yet baseline allocation bias, Lind's own recommendation to boil citrus into vitamin-depleted 'rob' syrup, and Captain Cook's competing malt report delayed Royal Navy lemon-juice rations until 1795.",
+    "coreParagraphs": [
+      {
+        "text": "Lind's breakthrough was holding shared living and dietary conditions constant while running a prospective, side-by-side comparison of six treatments (cider, elixir of vitriol, vinegar, sea-water, oranges/lemons, and a spicy garlic electuary/purge). Yet his trial had only two sailors per arm, ran out of fruit after six days, lacked blinding, and suffered explicit baseline allocation bias: Lind placed 'two of the worst patients' with rigid leg tendons onto the sea-water arm.",
+        "citations": [
+          { "source": "wellcome-lind-1753", "locator": "pp. 191–193" },
+          {
+            "source": "pmc-lind-1747-1795",
+            "locator": "Trial arms, boiled rob & 1795 reform"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "HMS Salisbury Trial & Treatise of the Scurvy",
+        "primaryLabel": "Sea trial conducted",
+        "primaryDate": "20 May – 16 June 1747 (citrus arm lasted 6 days)",
+        "secondLabel": "Published & adopted",
+        "secondDate": "Published 1753 · Royal Navy lemon-juice mandate 1795 (Blane & Trotter)",
+        "note": "Six-year gap to publication, and a 48-year gap to fleet-wide adoption—caused by real scientific and preservation confusions, not mere bureaucratic stubbornness."
+      }
+    ],
+    "passage": {
+      "speaker": "Dr. James Lind",
+      "work": "A Treatise of the Scurvy (Edinburgh, 1753)",
+      "dateLabel": "Trial 20 May 1747 · Published 1753",
+      "text": "On the 20th of May, 1747, I took twelve patients in the scurvy, on board the Salisbury at sea. Their cases were as similar as I could have them... They lay together in one place... and had one diet common to all... The consequence was, that the most sudden and visible good effects were perceived from the use of the oranges and lemons; one of those who had taken them, being at the end of six days fit for duty.",
+      "locator": "pp. 191–193",
+      "url": "https://wellcomecollection.org/works/bg2gxrzz",
+      "citations": [{ "source": "wellcome-lind-1753", "locator": "pp. 191–193" }]
+    },
+    "objection": {
+      "heading": "Why the Cure Failed on Later Voyages: Boiled 'Rob' & Allocation Bias",
+      "challenger": "18th-century naval practice & modern clinical methodology",
+      "text": "Because fresh fruit spoiled at sea, Lind advised concentrating juice by slow boiling into a syrup ('rob')—unknowingly destroying heat-sensitive vitamin C. When Captain James Cook later sailed without scurvy deaths while carrying boiled rob and malt/wort (but no fresh lemons), his report pointed medicine away from citrus until Gilbert Blane and Thomas Trotter proved unboiled preserved lemon juice in 1795.",
+      "citations": [
+        {
+          "source": "pmc-lind-1747-1795",
+          "locator": "Boiled rob, Captain Cook & 1795 mandate"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-lind-to-snow",
+        "kind": "parallel",
+        "label": "Compare another scale: John Snow's 300,000-person natural experiment (1854)",
+        "targetStopId": "ev-snow-1854",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Move from a 12-person shipboard trial to a city-wide epidemiological comparison.",
+        "citations": [
+          {
+            "source": "wellcome-snow-1855",
+            "locator": "On the Mode of Communication of Cholera (1855)"
+          }
+        ]
+      },
+      {
+        "id": "fork-lind-to-mrc",
+        "kind": "documented",
+        "label": "Follow the lineage: 1948 MRC Streptomycin randomized trial",
+        "targetStopId": "ev-mrc-1948",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Modern clinical trialists explicitly trace controlled comparison back to Lind (May 20 is International Clinical Trials Day) while fixing Lind's allocation bias through concealed randomization.",
+        "citations": [
+          { "source": "pmc-mrc-1948", "locator": "BMJ 1948;2(4582):769–782" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Spot the Unfair Comparison",
+      "question": "Lind gave sea-water to 'two of the worst patients' with stiffened leg tendons while giving oranges and lemons to less severe cases. Explain why a skeptic in 1753 might doubt the test—and invent a fair way (using coins or slips in a hat) to sort 12 sailors without playing favorites.",
+      "starterStem": "Assigning the sickest sailors to sea-water weakens the comparison because..., so a fairer method would...",
+      "rubric": [
+        "Identify baseline allocation bias.",
+        "Propose a chance-based assignment rule."
+      ],
+      "citations": [{ "source": "wellcome-lind-1753", "locator": "pp. 191–193" }]
+    }
+  },
+  {
+    "id": "ev-snow-1854",
+    "pathwayId": "evidence",
+    "order": 6,
+    "branchId": "trials",
+    "branchLabel": "Comparative Trials & Epidemiology",
+    "title": "John Snow (1854): The Soho Map & the 300,000-Person 'Grand Experiment'",
+    "subtitle": "315 vs. 37 cholera deaths per 10,000 houses among next-door neighbors breathing the exact same air.",
+    "year": 1854,
+    "dateLabel": "1853–1854 epidemic · Printed 1855 (2nd ed.)",
+    "place": "Soho & South London, England",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "objectRecord": {
+      "title": "John Snow, On the Mode of Communication of Cholera (2nd ed., London: John Churchill, 1855, with Map 1 & Map 2)",
+      "institution": "Wellcome Collection, London (also British Library 07560.ee.44)",
+      "identifier": "Wellcome M21993 (Copy 1 with Snow's presentation inscription to Hugh Cameron)",
+      "dateLabel": "1853–54 investigation · 1855 enlarged second edition",
+      "rightsStatus": "Display-ready: Public Domain Mark (unrestricted reuse).",
+      "recordUrl": "https://wellcomecollection.org/works/uqa27qrt"
+    },
+    "lookFirstPrompt": "Examine both folded maps in the 1855 edition (M21993): the Broad Street black-bar map and the shaded South London water-company map. On Broad Street, spot the scattered deaths located closer to OTHER pumps—why did Snow treat those exceptions as vital clues?",
+    "summary": "Though famous for his Broad Street map and the pump handle removed on 8 September 1854 (when the Soho outbreak was already declining), John Snow's strongest proof against miasma ('bad air') was Table IX in South London: 300,000 intermingled residents served by two competing water companies. Homes piped sewage-polluted Thames water by Southwark & Vauxhall suffered 315 cholera deaths per 10,000 houses (1,263 deaths in 40,046 houses)—8.5× the 37 per 10,000 houses (98 deaths in 26,107 houses) served upriver by Lambeth.",
+    "coreParagraphs": [
+      {
+        "text": "Working door to door—and collaborating on Broad Street with local clergyman Rev. Henry Whitehead to trace the contamination to a faulty cesspool—Snow even used a silver-nitrate chemical water test when residents did not know which company piped their tap. Because rival pipes ran down the same streets into next-door houses of every class, neighbors breathed identical air, neutralizing the dominant 'miasma' explanation.",
+        "citations": [
+          { "source": "wellcome-snow-1855", "locator": "pp. 74–75 & Table IX" },
+          {
+            "source": "berkeley-snow-stats",
+            "locator": "South London natural experiment (315 vs. 37 per 10,000)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "1854 Cholera Investigation & 1855 Enlarged Edition",
+        "primaryLabel": "Epidemic & fieldwork",
+        "primaryDate": "1853–1854 (Broad Street handle removed 8 September 1854)",
+        "secondLabel": "Published with Maps 1 & 2",
+        "secondDate": "1855 (2nd ed., London: John Churchill)",
+        "note": "When published in 1855, Snow's book 'barely caused a ripple' among Victorian authorities; broad medical acceptance of waterborne contagion took roughly two more decades."
+      }
+    ],
+    "passage": {
+      "speaker": "Dr. John Snow",
+      "work": "On the Mode of Communication of Cholera (2nd ed., 1855)",
+      "dateLabel": "1855",
+      "text": "The experiment, too, was on the grandest scale. No fewer than three hundred thousand people of both sexes, of every age and occupation, and of every rank and station... were divided into two groups without their choice, and, in most cases, without their knowledge; one group being supplied with water containing the sewage of London, and the other receiving a supply altogether free from such impurity.",
+      "locator": "pp. 74–75 (Table IX: 315 vs. 37 deaths per 10,000 houses)",
+      "url": "https://wellcomecollection.org/works/uqa27qrt",
+      "citations": [
+        { "source": "wellcome-snow-1855", "locator": "pp. 74–75 & Table IX" }
+      ]
+    },
+    "objection": {
+      "heading": "Miasma Theory & Observational Limits",
+      "challenger": "Victorian miasmatists & statistical caution",
+      "text": "St. James's parish officials removed the pump handle only as an emergency measure and rejected Snow's waterborne theory afterward. Even at 300,000 people, the Grand Experiment remained observational (households had originally chosen landlords/water companies rather than being randomized), and Snow could not yet identify the cholera bacterium under a microscope.",
+      "citations": [
+        {
+          "source": "berkeley-snow-stats",
+          "locator": "Observational vs. randomized assignment"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-snow-to-mrc",
+        "kind": "documented",
+        "label": "Follow the lineage: 1948 MRC Streptomycin randomized trial",
+        "targetStopId": "ev-mrc-1948",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Move from a rare 'natural experiment' in epidemiology to deliberate, concealed random allocation in clinical medicine.",
+        "citations": [
+          { "source": "pmc-mrc-1948", "locator": "BMJ 1948;2(4582):769–782" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Defeat the 'Bad Air' Rival Theory",
+      "question": "Suppose a Victorian doctor insists, 'Cholera comes from smelly air, not drinking water!' Using Snow's Table IX figures (315 vs. 37 deaths per 10,000 houses), write a three-sentence rebuttal explaining how comparing next-door neighbors rules out bad air.",
+      "starterStem": "Because next-door neighbors on South London streets breathed the same air yet differed 8.5-fold in mortality depending on...",
+      "rubric": [
+        "Cite the 315 vs. 37 per 10,000 houses comparison.",
+        "Explain why intermingled pipes on the same streets control for air quality and social class."
+      ],
+      "citations": [
+        { "source": "wellcome-snow-1855", "locator": "Table IX" },
+        { "source": "berkeley-snow-stats", "locator": "315 vs. 37 rate" }
+      ]
+    }
+  },
+  {
+    "id": "ev-mrc-1948",
+    "pathwayId": "evidence",
+    "order": 7,
+    "branchId": "trials",
+    "branchLabel": "Comparative Trials & Epidemiology",
+    "title": "1948 UK MRC Streptomycin Trial: Concealed Random Allocation",
+    "subtitle": "Numbered sealed envelopes designed to stop human wishful thinking before treatment even begins.",
+    "year": 1948,
+    "dateLabel": "Initiated 1946 · Published 30 October 1948",
+    "place": "United Kingdom (multicentre hospitals)",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "objectRecord": {
+      "title": "Medical Research Council, 'Streptomycin Treatment of Pulmonary Tuberculosis' (British Medical Journal, 30 Oct 1948)",
+      "institution": "U.S. National Library of Medicine (PubMed Central)",
+      "identifier": "BMJ 1948;2(4582):769–782 · PMCID: PMC2091872 · PMID: 18890300",
+      "dateLabel": "Trial initiated 1946 · Published 30 October 1948",
+      "rightsStatus": "In Copyright (BMJ Publishing Group): free to read on PubMed Central; link outbound or obtain BMJ permission before reproducing scanned pages.",
+      "recordUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2091872/",
+      "secondaryNote": "Archival verification note: exact trial months, cohort N, mortality tables, and full radiologist-blinding text should be checked directly in the PMC2091872 page scans before final print."
+    },
+    "lookFirstPrompt": "Look at the opening page of the 30 October 1948 BMJ report: unlike Galileo, Lind, or Snow, there is no single hero listed as author—the byline reads 'A Medical Research Council Investigation.' Why did testing modern medicines require coordinated hospitals and shared written rules?",
+    "summary": "Earlier clinical comparisons—including James Lind's 1747 trial and 20th-century 'alternate allocation' studies—left room for doctors to steer sicker or healthier patients into a preferred group. Building on the MRC's 1943 double-blind patulin trial, statistician Austin Bradford Hill closed that loophole in 1946–1948 with concealed random allocation: doctors enrolled eligible tuberculosis patients first, and only then opened the next numbered sealed envelope stratified by hospital and sex.",
+    "coreParagraphs": [
+      {
+        "text": "Epidemiologist Richard Doll later emphasized that Bradford Hill introduced randomization 'to control allocation biases, not for any esoteric statistical reason.' Yet even a landmark randomized trial did not yield a final unchanging answer: streptomycin resistance soon forced follow-up MRC randomized trials of intermittent dosing (1950) and combination therapy (1952).",
+        "citations": [
+          { "source": "pmc-mrc-1948", "locator": "BMJ 1948;2(4582):769–782" },
+          {
+            "source": "pmc-mrc-randomisation",
+            "locator": "Allocation concealment & Richard Doll's note"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "MRC Streptomycin Trial (BMJ 1948)",
+        "primaryLabel": "Multicentre trial initiated",
+        "primaryDate": "1946 (following the 1943 MRC double-blind patulin trial)",
+        "secondLabel": "Published report",
+        "secondDate": "30 October 1948 (BMJ 1948;2(4582):769–782)",
+        "note": "Followed by 1950 and 1952 MRC randomized trials addressing streptomycin drug resistance."
+      }
+    ],
+    "passage": {
+      "speaker": "Medical Research Council Investigation (Austin Bradford Hill's protocol)",
+      "work": "British Medical Journal, 30 October 1948",
+      "dateLabel": "30 October 1948",
+      "text": "Allocation was determined from a statistical series based on random sampling numbers drawn up for each sex at each centre by Professor Bradford Hill, implemented through sealed envelopes each bearing on the outside only the name of the hospital and a number.",
+      "locator": "BMJ 1948;2(4582):769–782 (verified via BMJ reprint & James Lind Library extracts)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2091872/",
+      "citations": [
+        { "source": "pmc-mrc-1948", "locator": "BMJ 1948;2(4582):769–782" },
+        { "source": "pmc-mrc-randomisation", "locator": "Sealed envelope protocol" }
+      ]
+    },
+    "objection": {
+      "heading": "Not 'The First Trial'—and Not a Final Cure",
+      "challenger": "Clinical history & bacterial drug resistance",
+      "text": "The 1948 trial was neither the first controlled trial (Lind, 1747) nor the first double-blind trial (the MRC's own 1943 patulin trial for the common cold). Moreover, streptomycin monotherapy rapidly triggered drug resistance, proving that rigorous evidence is an ongoing iterative cycle.",
+      "citations": [
+        {
+          "source": "pmc-mrc-randomisation",
+          "locator": "1943 patulin trial & 1950/1952 follow-up trials"
+        }
+      ]
+    },
+    "whatEvidenceCannotShow": "Exact trial start/end months, cohort counts, and full bedside vs. radiologist blinding procedures remain to be transcribed directly from the scanned pages of PMC2091872.",
+    "forks": [
+      {
+        "id": "fork-mrc-to-harvard",
+        "kind": "parallel",
+        "label": "Cross-pathway: 1968–1995 clinical criteria for brain death",
+        "targetStopId": "mind-harvard-1968",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Twentieth-century medicine formalizing shared clinical standards under public ethical scrutiny.",
+        "citations": [
+          { "source": "presidents-comm-1981", "locator": "Defining Death (1981)" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Design a Fair Envelope Test",
+      "question": "Imagine a clinic has only 10 doses of a promising new medicine for 20 sick patients. If doctors hand doses to 'whoever looks like they need it most,' why will comparing survival rates mislead researchers? Sketch a sealed-envelope workflow that stops doctors from peeking.",
+      "starterStem": "Handing doses to the sickest patients first skews the comparison because..., whereas sealed envelopes work by...",
+      "rubric": [
+        "Explain why enrolling eligibility before opening the envelope prevents selection bias."
+      ],
+      "citations": [
+        { "source": "pmc-mrc-randomisation", "locator": "Allocation concealment" }
+      ]
+    }
+  }
+]

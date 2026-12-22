@@ -217,15 +217,89 @@ h1[tabindex]:focus {
   border-color: transparent;
   background: transparent;
 }
-.app-header nav button small {
-  display: block;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.app-header {
+  flex-wrap: wrap;
+}
+.app-header :is(button, a) {
+  min-height: 44px;
+  min-width: 44px;
 }
 .search-trigger {
-  margin-left: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  order: 1;
+}
+.menu-trigger,
+.current-location,
+.theme-label {
+  display: none;
+}
+.bibliography-status {
+  margin: 8px auto;
+  max-width: min(100% - 32px, 65rem);
+  flex-wrap: wrap;
+}
+@media (max-width: 70rem) {
+  .app-header {
+    padding: 8px 12px;
+    gap: 6px;
+    min-height: 60px;
+  }
+  .app-header .brand {
+    font-size: 1rem;
+    letter-spacing: 0.09em;
+    margin-right: auto;
+  }
+  .app-header .brand small {
+    display: none;
+  }
+  .current-location {
+    display: block;
+    font-size: 0.8125rem;
+    margin-top: 4px;
+    color: var(--muted);
+    letter-spacing: normal;
+    text-transform: capitalize;
+  }
+  .app-header .search-trigger,
+  .menu-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 10px;
+    font-size: 1rem;
+    order: 0;
+  }
+  .app-header nav {
+    width: 100%;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .app-header nav[data-expanded='false'] {
+    display: none;
+  }
+  .app-header nav button {
+    width: auto;
+    font-size: 1rem;
+    padding-inline: 6px;
+    overflow-wrap: anywhere;
+  }
+  .theme-label {
+    display: inline;
+  }
+}
+@media (max-width: 26rem) {
+  .app-header .brand-mark {
+    display: none;
+  }
+  .app-header .search-trigger,
+  .menu-trigger {
+    padding-inline: 8px;
+  }
 }
 .theme-button {
   width: 44px;
@@ -1483,39 +1557,6 @@ html[data-theme='dark'] .time-track.selected {
   }
 }
 @media (max-width: 800px) {
-  .app-header {
-    gap: 8px;
-    padding: 10px 16px;
-    flex-wrap: wrap;
-  }
-  .brand {
-    font-size: 19px;
-    letter-spacing: 0.1em;
-  }
-  .brand small {
-    font-size: 10px;
-  }
-  .brand-mark {
-    width: 34px;
-    height: 34px;
-  }
-  .app-header nav {
-    order: 2;
-    width: 100%;
-    margin: 0;
-    justify-content: center;
-    border-top: 1px solid var(--line);
-    padding-top: 6px;
-  }
-  .app-header nav button {
-    flex: 1;
-  }
-  .search-trigger {
-    margin-left: auto;
-  }
-  .search-trigger span {
-    display: none;
-  }
   .orientation {
     gap: 8px;
     padding: 10px 16px;
@@ -1767,28 +1808,8 @@ html[data-theme='dark'] .time-track.selected {
   .app-message button {
     font-size: 14px;
   }
-  .app-header nav button {
-    font-size: 16px;
-  }
 }
 @media (max-width: 360px) {
-  .brand small {
-    display: none;
-  }
-  .brand {
-    font-size: 17px;
-  }
-  .brand-mark {
-    width: 30px;
-    height: 30px;
-  }
-  .theme-button {
-    width: 40px;
-    padding: 8px;
-  }
-  .search-trigger {
-    padding: 8px 12px;
-  }
   .view-switch {
     width: 100%;
   }
@@ -2767,4 +2788,57 @@ html[data-theme='dark'] .app-header nav button[aria-current='page'] {
   height: 340px;
   padding: 12px;
   object-fit: contain;
+}
+.app-footer > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  margin-right: 18px;
+}
+.app-message.bibliography-status {
+  font-size: 1rem;
+  box-shadow: none;
+  gap: 10px;
+  padding: 8px 12px;
+}
+.bibliography-status span {
+  flex-basis: 15rem;
+}
+.app-header button:focus-visible,
+.map-anchor:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.claim-links {
+  display: grid;
+  gap: 6px;
+}
+.claim-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+  text-decoration: underline;
+}
+.guided-pins summary {
+  padding-block: 10px;
+  min-height: 44px;
+}
+.story-gallery-intro .actions {
+  margin-top: 12px;
+}
+.story-gallery-intro button[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--paper);
+}
+.xmas-room-header,
+.xmas-section-head,
+.ideas-stop-title {
+  scroll-margin-top: 16px;
+}
+
+#search-help {
+  display: block;
+  margin-top: 0.6rem;
 }

@@ -95,6 +95,7 @@ const checks = process.argv.includes('--axe-only')
       ['atlas-compare-checks.mjs'],
       ['atlas-dossier-context-checks.mjs'],
       ['lesson-200-checks.mjs'],
+      ['atlas-ux-checks.mjs'],
       ['visual-exploration-checks.mjs'],
       ['citizenship-checks.mjs'],
       ['early-cities-checks.mjs'],

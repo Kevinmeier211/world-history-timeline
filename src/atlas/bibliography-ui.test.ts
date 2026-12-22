@@ -163,8 +163,8 @@ describe('bibliography status', () => {
     expect(
       within(feature as HTMLElement).queryByRole('link', { name: /original record/ }),
     ).not.toBeInTheDocument();
-    fireEvent.click(screen.getByRole('button', { name: 'Living timeline' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Stories & objects' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Timeline' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Stories' }));
     await act(async () => {
       await new Promise((resolve) => requestAnimationFrame(() => resolve(undefined)));
     });

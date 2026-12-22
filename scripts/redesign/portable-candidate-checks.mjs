@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 import { chromium } from 'playwright';
 import { URL, URLSearchParams } from 'node:url';
 import { expect } from '@playwright/test';
@@ -588,7 +589,7 @@ try {
   await page.locator('textarea[name=answer]').fill('Fictional offline first answer.');
   await page.getByRole('button', { name: 'Save on this device', exact: true }).click();
   await expect(page.locator('.save-dialog')).not.toBeVisible();
-  await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+  await clickAtlasNavigation(page, 'Notebook');
   await page.getByRole('button', { name: 'Revise thinking', exact: true }).click();
   await page
     .getByRole('textbox', { name: 'Your thinking now', exact: true })
@@ -597,7 +598,7 @@ try {
     .getByRole('button', { name: 'Return to evidence; keep draft', exact: true })
     .click();
   await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
-  await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+  await clickAtlasNavigation(page, 'Notebook');
   await expect(
     page.getByRole('textbox', { name: 'Your thinking now', exact: true }),
   ).toHaveValue('Fictional revised explanation.');

@@ -28,16 +28,21 @@ export function PrintCatalog() {
     };
   }, []);
   const installed = new Map(files?.map((file) => [file.id, file]));
-  const items = files?.length ? files : livePrintItems(index);
+  // A partial archive must still expose the live student worksheet.
+  const items = files?.length
+    ? [...files, ...livePrintItems().filter((item) => !installed.has(item.id))]
+    : livePrintItems(index);
   const term = query.trim().toLowerCase();
   const visible = items.filter(
     (item) =>
       (kind === 'all' || item.kind === kind) &&
-      `${item.title} ${item.chapter}`.toLowerCase().includes(term),
+      `${item.title} ${item.chapter} ${item.id === 'lesson-200' ? '200 CE' : ''}`
+        .toLowerCase()
+        .includes(term),
   );
   return (
     <section className="download-catalog">
-      <h1>Readers and activity sheets</h1>
+      <h1>Readers &amp; worksheets</h1>
       <p>
         Find an individual case, a chapter guide, or an activity. Open a print view to
         print it or save a PDF.
@@ -46,7 +51,7 @@ export function PrintCatalog() {
         <p>Printable views are available in this build.</p>
       )}
       <label>
-        Find a download
+        Find a printable
         <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} />
       </label>
       <label htmlFor="download-format">Format</label>

@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 import process from 'node:process';
 /* global document, innerWidth, innerHeight, console, matchMedia, window */
 import { URL, URLSearchParams } from 'node:url';
@@ -213,7 +214,7 @@ try {
     .locator('textarea[name=answer]')
     .fill('An estate model does not describe every home.');
   await page.getByRole('button', { name: 'Save on this device' }).click();
-  await page.getByRole('button', { name: 'Notebook', exact: true }).click();
+  await clickAtlasNavigation(page, 'Notebook');
   const dlPromise = page.waitForEvent('download');
   await page.getByRole('button', { name: 'Export notebook' }).click();
   const dl = await dlPromise;
@@ -378,7 +379,7 @@ try {
     await page.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches),
     true,
   );
-  await page.getByRole('button', { name: 'Use dark appearance' }).click();
+  await clickAtlasNavigation(page, 'Use dark appearance');
   const darkAxe = await new AxeBuilder({ page }).analyze();
   findings.push({
     mode: 'dark reduced-motion',

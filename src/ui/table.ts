@@ -1,7 +1,7 @@
 import { visibleFamilyIds, type FamilyColumn } from '../layout/columns.ts';
 import { toT } from '../lib/years.ts';
 
-export const TABLE_ROW_PX = 36;
+export const TABLE_ROW_PX = 50;
 export const TABLE_FALLBACK_ROWS = 24;
 
 export type TableSortKey = 'name' | 'start' | 'end' | 'family' | 'importance';
@@ -100,7 +100,8 @@ export function filterTable(rows: readonly TableRow[], query: string): TableRow[
     .filter((token) => token.length > 0);
   if (tokens.length === 0) return [...rows];
   return rows.filter((row) => {
-    const hay = `${row.name} ${row.familyName} ${row.kind}`.toLowerCase();
+    const hay =
+      `${row.name} ${row.familyName} ${row.kind} ${row.kind === 'callout' ? 'note' : ''}`.toLowerCase();
     return tokens.every((token) => hay.includes(token));
   });
 }

@@ -1,9 +1,10 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState, useEffectEvent } from 'react';
 
 import { AXIS_START } from '../layout/constants.ts';
 import { columnChoices, withFold, withPin } from '../layout/columns.ts';
 import { clientDataset } from '../data/clientDataset.ts';
 import families from '../data/families.json';
+import { ChartFocus, type ChartSelection } from './ChartFocus';
 import { ChartViewport, type SheetSize } from '../render/ChartViewport.tsx';
 import {
   pushRecent,
@@ -65,6 +66,8 @@ function typingTarget(target: EventTarget | null): boolean {
 
 export function PosterApp() {
   const [query, setQuery] = useState('');
+  const [selection, setSelection] = useState<ChartSelection | null>(null);
+  const [tableQuery, setTableQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
   const [dossierId, setDossierId] = useState<string | null>(null);
   const [recents, setRecents] = useState<readonly string[]>([]);
@@ -225,8 +228,15 @@ export function PosterApp() {
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
+      if (selection && event.key === '/') {
+        event.preventDefault();
+        setSelection(null);
+        setSearchOpen(true);
+        return;
+      }
       if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
         event.preventDefault();
+        setSelection(null);
         setSearchOpen(true);
         return;
       }
@@ -238,24 +248,38 @@ export function PosterApp() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, []);
+  }, [selection]);
 
   const pickHit = useCallback(
     (hit: SearchHit) => {
       setRecents((prev) => pushRecent(prev, query));
+      if (hit.kind === 'callout' || hit.kind === 'polity') {
+        setSelection({ kind: hit.kind, id: hit.id, query });
+      }
       setQuery('');
       const current = useView.getState().link;
       const next: ViewLink = { ...current, y: hit.year };
       if (hit.polityId) next.sel = hit.polityId;
+      else delete next.sel;
       setLink(next);
       setSearchOpen(false);
     },
     [query, setLink],
   );
 
+  const returnFromRecord = useEffectEvent(() => {
+    if (selection?.query) {
+      setQuery(selection.query);
+      setSearchOpen(true);
+    }
+    setSelection(null);
+  });
   useEffect(() => {
     useView.getState().readHash();
-    const onHash = () => useView.getState().readHash();
+    const onHash = () => {
+      useView.getState().readHash();
+      returnFromRecord();
+    };
     window.addEventListener('hashchange', onHash);
     window.addEventListener('popstate', onHash);
     return () => {
@@ -333,13 +357,16 @@ export function PosterApp() {
         {view === 'table' ? (
           <TableView
             rows={tableRows}
+            query={tableQuery}
+            setQuery={setTableQuery}
             onOpen={(row) => {
               const current = useView.getState().link;
               const next: ViewLink = { ...current, y: row.start };
               const selected = row.kind === 'polity' ? row.id : row.attachTo;
               if (selected) next.sel = selected;
+              else delete next.sel;
               setLink(next);
-              if (row.kind === 'polity') setDossierId(row.id);
+              setSelection({ kind: row.kind, id: row.id });
             }}
           />
         ) : (
@@ -385,6 +412,27 @@ export function PosterApp() {
         onClose={() => setEraOpen(false)}
       />
       <CreditsGate />
+      {selection && (
+        <ChartFocus
+          selection={selection}
+          onReturn={() => {
+            setSelection(null);
+            if (selection.query) {
+              setQuery(selection.query);
+              setSearchOpen(true);
+            }
+          }}
+          onView={(next) => {
+            if (next === 'table' && selection.query) setTableQuery(selection.query);
+            setView(next);
+            setSelection(null);
+          }}
+          onRead={(id) => {
+            setSelection(null);
+            setDossierId(id);
+          }}
+        />
+      )}
       {dossier ? <Dossier model={dossier} onClose={() => setDossierId(null)} /> : null}
     </div>
   );

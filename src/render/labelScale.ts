@@ -1,3 +1,4 @@
+import type { WorldBox } from '../camera/camera.ts';
 import type { LabelPaint } from './ribbonInk.ts';
 
 const SLACK = 0.5;
@@ -76,4 +77,70 @@ export function labelsAtScale(
     kept.push({ box, label: { ...label, fontSize: label.fontSize * boost } });
   }
   return kept.map((item) => item.label);
+}
+
+// The fitted screen uses full-size, straight type. Curved glyph positions are
+// authored at 1:1 and would otherwise pile up after counter-scaling the font.
+export function screenLabels(
+  labels: readonly LabelPaint[],
+  scale: number,
+  world: WorldBox,
+  pinned?: string,
+) {
+  if (!(scale > 0)) scale = 1;
+  const accepted: LabelPaint[] = [];
+  const occupied: Box[] = [];
+  const sorted = labels
+    .filter((l) => l.fitted)
+    .sort(
+      (a, b) =>
+        Number(b.polityId === pinned) - Number(a.polityId === pinned) ||
+        (b.importance ?? 2) - (a.importance ?? 2) ||
+        b.height - a.height,
+    );
+  for (const label of sorted) {
+    if (scale < 0.5 && label.polityId !== pinned && (label.importance ?? 2) < 3)
+      continue;
+    const fontSize = Math.max(label.fontSize, 14 / scale);
+    const vertical = label.orientation === 'rotated';
+    const extent = Math.max(
+      vertical ? label.height : label.width,
+      label.text.length * fontSize * 0.68,
+    );
+    const width = vertical ? 1.5 * fontSize : extent;
+    const height = vertical ? extent : 1.5 * fontSize;
+    const box = {
+      x: vertical ? label.x + (label.width - width) / 2 : label.x,
+      y: vertical ? label.y + (label.height - height) / 2 : label.y,
+      width,
+      height,
+    };
+    if (
+      scale < 0.7 &&
+      label.polityId !== pinned &&
+      ((box.x - world.x) * scale < 85 ||
+        box.x + box.width > world.x + world.width - 80 / scale)
+    )
+      continue;
+    if (
+      scale < 0.5 &&
+      label.polityId !== pinned &&
+      (box.y < world.y || box.y + height > world.y + world.height)
+    )
+      continue;
+    if (occupied.some((other) => overlaps(box, other))) continue;
+    const gap = (scale < 0.7 ? 22 : 8) / scale;
+    occupied.push({
+      x: box.x - gap,
+      y: box.y - gap,
+      width: box.width + 2 * gap,
+      height: box.height + 2 * gap,
+    });
+    accepted.push({
+      ...label,
+      fontSize,
+      glyphs: scale < 1 || fontSize !== label.fontSize ? undefined : label.glyphs,
+    });
+  }
+  return { accepted, occupied };
 }

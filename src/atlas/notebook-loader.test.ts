@@ -56,6 +56,8 @@ function props(): LoaderProps {
     book: { version: 1, notes: [note] },
     session: { draft: null, removed: [] },
     persisted: true,
+    hasLessonDraft: false,
+    openLesson: vi.fn(),
     onChange: vi.fn().mockResolvedValue(true),
     navigate: vi.fn(),
     onSessionChange: vi.fn(),

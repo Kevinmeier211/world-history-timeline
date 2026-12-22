@@ -36,10 +36,10 @@ output/
 
 # Compact generated static release payloads. Authoring sources are formatted.
 public/atlas/*.json
-public/atlas/christmas/
-src/atlas/christmas/exhibition-view.ts
-src/atlas/christmas/print-view.ts
 public/atlas/subjects/
+public/atlas/christmas/exhibition.json
+public/atlas/ideas/exhibition.json
+docs/redesign/CHRISTMAS-EXHIBITION-PLAN.md
 tmp/
 .playwright-cli/
 docs/reference/local-only/

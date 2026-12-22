@@ -7,6 +7,8 @@ import type { RuntimePack as Pack, RuntimeCorpus, Subject } from './model';
 import type { Location } from './navigation';
 import { regionalCasePassages } from './regional-case-passages';
 import { StoryPreview } from './StoryPreview';
+import { ObjectImage } from './MediaFigure';
+import { lesson200 } from './lesson-200';
 import { TimeNavigator } from './TimeExplorer';
 
 export function LivingTimeline({
@@ -59,23 +61,82 @@ export function LivingTimeline({
   const position = (value: number) =>
     (100 * (toT(value) - toT(window.start))) / (toT(window.end) - toT(window.start));
   const line = position(year);
+  const opening =
+    startLesson &&
+    year === lesson200.year &&
+    location.year === year &&
+    !location.preview &&
+    location.scale === 'era' &&
+    location.region === 'all' &&
+    !location.journey;
+  const han = opening && available.find((s) => s.id === lesson200.watchtower.subjectId);
+
   return (
     <section className="living-timeline" aria-label="Living timeline">
+      {opening && han && (
+        <section className="model-opening" aria-label="Start with two objects">
+          <div>
+            <p className="eyebrow">Around 200 CE · Two building models</p>
+            <h1 data-reading-title tabIndex={-1}>
+              Does a small building have to be a toy?
+            </h1>
+          </div>
+          <div className="opening-pair">
+            {[lesson200.watchtower, lesson200.temple].map((example, index) => {
+              const object = corpus.media.find((item) => item.id === example.objectId);
+              const subject = available.find((item) => item.id === example.subjectId);
+              if (!object || !subject) return null;
+              return (
+                <button
+                  key={object.id}
+                  onClick={() => openSubject(subject, object.id, year)}
+                >
+                  <ObjectImage
+                    object={object}
+                    thumb
+                    priority
+                    fallbackControls={false}
+                  />
+                  <strong>{index === 0 ? 'Han watchtower' : 'Colima model'}</strong>
+                  <span>{object.date.label}</span>
+                </button>
+              );
+            })}
+          </div>
+          <div>
+            <div className="actions">
+              <button className="active" onClick={startLesson}>
+                Start the 8-minute lesson →
+              </button>
+              <button onClick={() => openSubject(han, undefined, year)}>
+                Read Eastern Han
+              </button>
+            </div>
+            <p className="scope-note">
+              Object dates from The Met. A shared year does not establish contact.
+            </p>
+          </div>
+        </section>
+      )}
       <header className="exploration-heading">
         <div>
           <p className="eyebrow">
             {location.scale === 'world' ? '3300 BCE–2000 CE' : pack.title}
           </p>
-          <h1 data-context-title tabIndex={-1}>
-            Living timeline
-          </h1>
+          {opening && han ? (
+            <h2>Living timeline</h2>
+          ) : (
+            <h1 data-context-title tabIndex={-1}>
+              Living timeline
+            </h1>
+          )}
         </div>
         <div className="exploration-heading-actions">
           <button
             className="comparison-invitation"
             onClick={() => compareWorld(year, selected?.id ?? null)}
           >
-            Map this year ↗
+            Map this year →
           </button>
         </div>
       </header>
@@ -101,7 +162,7 @@ export function LivingTimeline({
               year={year}
               openSubject={(subject, object) => openSubject(subject, object, year)}
               priority
-              startLesson={year === 200 ? startLesson : undefined}
+              startLesson={year === 200 && !opening ? startLesson : undefined}
               locateRegion={timelineRegionId(selected.region)}
             />
           </aside>

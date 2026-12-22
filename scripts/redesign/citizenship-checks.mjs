@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global document */
 import { URL } from 'node:url';
 import { chromium } from 'playwright';
@@ -150,9 +151,7 @@ try {
     if (width === 390) {
       await page.goto(root + '/?pack=C8&subject=ghana-independence&scale=local');
       await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
-      await page
-        .getByRole('button', { name: 'Use dark appearance', exact: true })
-        .click();
+      await clickAtlasNavigation(page, 'Use dark appearance');
       const violations = (await new AxeBuilder({ page }).analyze()).violations;
       assert.deepEqual(violations, []);
       await fs.writeFile(out + '/axe-dark-390.json', JSON.stringify(violations));

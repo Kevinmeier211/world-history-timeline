@@ -1,9 +1,10 @@
-/** Room titles and terms from the public exhibition search index. */
-export const CHRISTMAS_SEARCH_INDEX: {
+export interface ChristmasSearchEntry {
   section: string;
   title: string;
   terms: string;
-}[] = [
+}
+
+export const CHRISTMAS_SEARCH_INDEX: ChristmasSearchEntry[] = [
   {
     section: 'room-1',
     title: 'Room 1 · Who came to Bethlehem? (Ethiopian Gospels & Los Reyes Magos)',

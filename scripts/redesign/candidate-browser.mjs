@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 import { URL } from 'node:url';
 /* global document */
 import { chromium } from 'playwright';
@@ -77,8 +78,11 @@ try {
         `${width}: one to four cases per home region`,
       );
     }
-    await page.locator('.living-preview img').evaluate((image) => image.decode());
-    const firstImage = await page.locator('.living-preview img').boundingBox();
+    await page
+      .locator('.opening-pair img')
+      .first()
+      .evaluate((image) => image.decode());
+    const firstImage = await page.locator('.opening-pair img').first().boundingBox();
     assert.ok(
       firstImage.y < 850,
       `${width}: historical image appears on the first screen`,
@@ -88,7 +92,7 @@ try {
     await page.locator('.living-track[data-subject="roman-world"]').click();
     await expect(page.locator('.living-preview h2')).toBeFocused();
     assert.equal(new URL(page.url()).searchParams.get('subject'), null);
-    await page.getByRole('button', { name: 'Map this year ↗', exact: true }).click();
+    await page.getByRole('button', { name: 'Map this year →', exact: true }).click();
     await expect(page.locator('.meanwhile-view')).toBeVisible();
     await expect(page.locator('.story-preview')).toHaveAttribute(
       'data-preview-subject',
@@ -191,19 +195,14 @@ try {
       null,
       'Locating a place keeps the reader in the map',
     );
-    const labelContained = await page
-      .locator('.map-hit.selected .map-label')
-      .evaluate((label) => {
-        const a = label.getBoundingClientRect(),
-          b = label.closest('.map-canvas').getBoundingClientRect();
-        return (
-          a.left >= b.left - 1 &&
-          a.right <= b.right + 1 &&
-          a.top >= b.top - 1 &&
-          a.bottom <= b.bottom + 1
-        );
-      });
-    assert.ok(labelContained, 'Focused locator label stays inside the map');
+    await expect(page.locator('.named-places [aria-pressed=true]')).toContainText(
+      'Eastern Han',
+    );
+    await expect(page.locator('.map-anchor[aria-pressed=true]')).toHaveAttribute(
+      'aria-label',
+      'Eastern Han',
+    );
+    await expect(page.locator('.map-selection')).toContainText('Eastern Han');
     await axe('focused-geography');
     await page.screenshot({
       path: `${out}/focused-geography-${width}.png`,
@@ -228,12 +227,7 @@ try {
       'viewBox',
       '0 0 720 360',
     );
-    const clustered = await page
-      .locator('.map-hit')
-      .first()
-      .getAttribute('data-cluster');
-    await page.locator('.map-hit').first().click();
-    if (clustered) await page.locator('.map-cluster-choices button').first().click();
+    await page.locator('.named-places button').first().click();
     await page.locator('.meanwhile-preview .preview-read').click();
     await expect(page.locator('.dossier[data-reading-ready=true]')).toBeVisible();
     assert.equal(
@@ -329,15 +323,13 @@ try {
       }
     }
     if (width === 390) {
-      await page
-        .getByRole('button', { name: 'Use dark appearance', exact: true })
-        .click();
+      await clickAtlasNavigation(page, 'Use dark appearance');
       await page.locator('.place-index button').last().click();
       await axe('dark-place-map');
       await page.screenshot({ path: `${out}/partition-dark-map-390.png` });
       await visit();
       await axe('dark-living');
-      await page.getByRole('button', { name: 'Map this year ↗', exact: true }).click();
+      await page.getByRole('button', { name: 'Map this year →', exact: true }).click();
       await axe('dark-meanwhile');
     }
     assert.deepEqual(errors, []);

@@ -4,7 +4,8 @@ import type {
   RuntimeCorpus,
   Subject,
 } from './model';
-import type { Location } from './navigation';
+import { caseLocation, type Location } from './navigation';
+import { includesYear } from './chronology';
 import { formatYear } from '../lib/years';
 import { ObjectImage } from './MediaFigure';
 import { storySelection } from './story-selection';
@@ -43,6 +44,8 @@ export function StoryGallery({
   pack,
   openSubject,
   openPack,
+  openChristmas,
+  changeScope,
 }: {
   corpus: RuntimeCorpus;
   location: Location;
@@ -54,14 +57,37 @@ export function StoryGallery({
     options?: { section?: string },
   ) => void;
   openPack: (pack: Pack) => void;
+  changeScope: (moment: boolean) => void;
+  openChristmas?: (track?: 'full' | 'family') => void;
 }) {
   const allHistory = location.scale === 'world';
-  const { entries, featured } = storySelection(
+  const selection = storySelection(
     corpus,
     allHistory ? null : pack.id,
     location.region,
   );
+  const moment = location.storyMoment === true;
+  const entries = moment
+    ? selection.entries.filter(({ subject }) =>
+        includesYear(subject.interval, location.year),
+      )
+    : selection.entries;
+  const featured = moment
+    ? entries
+        .filter((entry) => entry.object)
+        .sort(
+          (a, b) =>
+            Number(b.subject.id === location.preview) -
+            Number(a.subject.id === location.preview),
+        )
+    : selection.featured;
   const [first, ...rest] = featured;
+  const opensAt = (subject: Subject) => {
+    const chapter = subject.packs.includes(location.pack)
+      ? pack
+      : corpus.packs.find((entry) => entry.id === subject.packs[0]);
+    return formatYear(caseLocation(location, subject, chapter).year);
+  };
   return (
     <section className="story-gallery" aria-label="Stories and objects">
       <header className="story-gallery-intro">
@@ -73,9 +99,35 @@ export function StoryGallery({
           {allHistory ? 'A world made by people.' : 'Find a story. Look closer.'}
         </h1>
         <p>
-          Start with something people made, a place they built or a moment someone
-          recorded. Follow it into a story of work, belief and everyday life.
+          {moment
+            ? 'Cases whose dates include ' +
+              formatYear(location.year) +
+              '. Object dates may differ.'
+            : 'Browsing ' +
+              (allHistory ? 'all chapters' : 'the whole chapter') +
+              ' across dates. Your timeline is at ' +
+              formatYear(location.year) +
+              '.'}
+          {first && (
+            <>
+              {' '}
+              The featured case opens at <strong>{opensAt(first.subject)}</strong>.
+            </>
+          )}
         </p>
+        <div className="actions" role="group" aria-label="Story dates">
+          <button aria-pressed={moment} onClick={() => changeScope(true)}>
+            Around {formatYear(location.year)}
+          </button>
+          <button aria-pressed={!moment} onClick={() => changeScope(false)}>
+            {allHistory
+              ? 'All chapters'
+              : 'Entire chapter · ' +
+                formatYear(pack.start) +
+                '–' +
+                formatYear(pack.end)}
+          </button>
+        </div>
       </header>
       {first?.object && (
         <article className="story-feature" data-subject={first.subject.id}>
@@ -91,14 +143,16 @@ export function StoryGallery({
                 priority
                 fallbackControls={false}
               />
-              <span>Look closer ↗</span>
+              <span>Look closer →</span>
             </button>
             <ImageProvenance object={first.object} corpus={corpus} />
           </div>
           <div className="story-feature-reading">
             <p className="eyebrow">Start here · {first.subject.region}</p>
             <h2>{first.subject.question}</h2>
-            <p className="story-feature-name">{first.subject.name}</p>
+            <p className="story-feature-name">
+              {first.subject.name} · {first.subject.interval.label}
+            </p>
             <p>{first.subject.summary}</p>
             <p className="story-object-date">
               <strong>Pictured:</strong> {first.object.date.label}
@@ -107,7 +161,7 @@ export function StoryGallery({
               className="story-read-button"
               onClick={() => openSubject(first.subject, first.object!.id)}
             >
-              Read this case →
+              Read this case at {opensAt(first.subject)} →
             </button>
           </div>
         </article>
@@ -139,7 +193,9 @@ export function StoryGallery({
                       {subject.question} <span aria-hidden="true">→</span>
                     </button>
                   </h3>
-                  <p>{subject.name}</p>
+                  <p>
+                    {subject.name} · Opens at {opensAt(subject)}
+                  </p>
                   <p className="story-object-date">Pictured: {object!.date.label}</p>
                   <ImageProvenance object={object!} corpus={corpus} />
                 </div>
@@ -195,7 +251,32 @@ export function StoryGallery({
         </div>
       </details>
       {!entries.length && (
-        <p>No cases match this chapter and region. Choose another selection.</p>
+        <p>
+          {moment
+            ? 'No matching cases at this date. Try the broader selection.'
+            : 'No cases match this chapter and region. Choose another selection.'}
+        </p>
+      )}
+      {openChristmas && (
+        <aside className="story-exhibition-banner" aria-label="Special exhibition">
+          <div>
+            <p className="eyebrow">Special exhibition · 1–2000 CE · 34 museum plates</p>
+            <h2>A History of Christmas: how a festival was assembled</h2>
+            <p>
+              Follow ten rooms of primary objects—from an Ethiopian Gospel folio and the
+              354 CE Roman calendar to Jan Steen, Harriet Jacobs, and giant star
+              lanterns in Pampanga.
+            </p>
+          </div>
+          <div className="actions">
+            <button className="story-read-button" onClick={() => openChristmas('full')}>
+              Enter the exhibition →
+            </button>
+            <button onClick={() => openChristmas('family')}>
+              12-minute family walk
+            </button>
+          </div>
+        </aside>
       )}
     </section>
   );

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run content:build && tsc -b && vite build",
+    "build": "npm run content:build && npm run christmas:build && npm run ideas:build && tsc -b && vite build",
     "build:release": "python3 scripts/redesign/print-release.py build",
     "preview": "vite preview",
     "typecheck": "tsc -b --pretty false --noEmit",
@@ -32,6 +32,8 @@
     "export:all": "tsx scripts/export-all.ts",
     "check": "npm run typecheck && npm run lint && npm run design:lint && npm run palette:check && npm run test && npm run validate:data && npm run validate:atlas -- --complete",
     "content:build": "node --import tsx scripts/redesign/compile.ts && python3 scripts/redesign/legacy-ledger.py && python3 scripts/redesign/manifests.py && node scripts/redesign/topic-registry.mjs",
+    "christmas:build": "node --import tsx scripts/christmas/compile-christmas.ts",
+    "ideas:build": "node --import tsx scripts/ideas/compile-ideas.ts",
     "validate:atlas": "node --import tsx scripts/redesign/validate-release.ts",
     "test:atlas": "vitest run --config vitest.atlas.config.ts --coverage",
     "test:legacy": "vitest run --config vitest.legacy.config.ts --coverage",

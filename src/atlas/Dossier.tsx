@@ -495,23 +495,26 @@ export function Dossier({
         <h2 data-evidence-title tabIndex={-1}>
           How do we know?
         </h2>
-        <p>
-          Claims below were checked by Codex against the cited material. This is agent
-          source consultation and self-review, not independent historian approval.
-          Historical uncertainty can remain after a source is checked.
+        <p className="scope-note">
+          Codex checked these claims against the cited material. No independent
+          historian review is claimed.
         </p>
-        {s.review && (
-          <p className="scope-note">
-            {s.review.scope} Consulted {s.review.consultedOn}.{' '}
-            {s.review.limitations.join(' ')}
-          </p>
-        )}
         {location.evidence && (
           <div className="claims">
             {s.claims.map((c) => (
               <article key={c.id}>
                 <h3>{c.text}</h3>
                 {c.uncertainty && <p className="uncertainty">{c.uncertainty}</p>}
+                <div className="claim-links">
+                  {[...new Set(c.citations.map((ref) => ref.source))].map((id) => {
+                    const source = corpus.sources.find((row) => row.id === id);
+                    return source?.url ? (
+                      <a href={source.url} key={id} target="_blank" rel="noreferrer">
+                        {source.title} ↗
+                      </a>
+                    ) : null;
+                  })}
+                </div>
                 <Citations citations={c.citations} sources={corpus.sources} />
                 <small>
                   {c.checkedBy} · {c.checkedOn}
@@ -523,6 +526,17 @@ export function Dossier({
         <button onClick={() => navigate({ evidence: !location.evidence })}>
           {location.evidence ? 'Fold claim notes' : 'Open claim-specific evidence'}
         </button>
+        {s.review && (
+          <details className="review-log">
+            <summary>Full review history and limitations</summary>
+            <p>
+              {s.review.scope} Consulted {s.review.consultedOn}.
+            </p>
+            {s.review.limitations.map((item, index) => (
+              <p key={index}>{item}</p>
+            ))}
+          </details>
+        )}
       </section>
       {s.terms.length > 0 && (
         <section className="dossier-section glossary">

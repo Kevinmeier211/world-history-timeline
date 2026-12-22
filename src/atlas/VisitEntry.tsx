@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import { readResume } from './visit-state';
-import { readLocation, type Location } from './navigation';
+
 export function VisitEntry({
   moment,
   investigate,
-  navigate,
+  clearResume,
 }: {
   moment: () => void;
   investigate: () => void;
-  navigate: (location: Location) => void;
+  clearResume: () => void;
 }) {
   const [intro, setIntro] = useState(() => {
     try {
@@ -32,11 +32,6 @@ export function VisitEntry({
       <div className="actions">
         <button onClick={moment}>Explore this moment</button>
         <button onClick={investigate}>Try one investigation stop</button>
-        {resume && (
-          <button onClick={() => navigate(readLocation(resume))}>
-            Continue previous reading
-          </button>
-        )}
         <button
           aria-expanded={intro}
           onClick={() => (intro ? dismiss() : setIntro(true))}
@@ -62,6 +57,7 @@ export function VisitEntry({
                 try {
                   localStorage.removeItem('chronos.resume');
                   setResume(null);
+                  clearResume();
                 } catch {
                   setMessage(
                     'The reading position could not be reset in browser storage.',

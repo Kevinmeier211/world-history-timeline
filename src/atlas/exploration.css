@@ -1015,7 +1015,9 @@
   }
   .exploration-controls .view-switch button {
     padding: 8px 5px;
-    font-size: 13px;
+    font-size: 1rem;
+    min-height: 44px;
+    overflow-wrap: anywhere;
     line-height: 1.25;
   }
   .exploration-controls .explore-refine {
@@ -1025,9 +1027,9 @@
     width: 100%;
   }
   .explore-refine > summary {
-    min-height: 36px;
-    padding: 6px;
-    font-size: 13px;
+    min-height: 44px;
+    padding: 10px 6px;
+    font-size: 15px;
   }
   .explore-refine > .scope-controls {
     right: 16px;
@@ -1290,4 +1292,313 @@
   align-items: center;
   min-height: 44px;
   max-width: 100%;
+}
+
+.map-and-list {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.map-and-list .map-canvas svg {
+  display: block;
+  width: 100%;
+  padding: 0;
+  height: 100%;
+}
+.map-and-list .map-canvas {
+  background: var(--map-water);
+  border-radius: 6px;
+}
+.map-and-list .map-anchor {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+  width: 12px;
+  height: 12px;
+  background: var(--map-point);
+  border: 2px solid white;
+  box-shadow: 0 0 0 1px var(--map-point);
+  border-radius: 50%;
+}
+.map-and-list .map-anchor[data-nearby='true'] {
+  background: white;
+  border-color: var(--map-point);
+}
+.map-and-list .map-anchor[aria-pressed='true'] {
+  outline: 3px solid var(--map-selected);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px white;
+  z-index: 1;
+}
+.map-selection,
+.map-key {
+  font-size: 0.9375rem;
+  margin: 10px 0 0;
+}
+.map-key,
+.map-selection p {
+  color: var(--muted);
+}
+.map-selection p {
+  margin: 0;
+}
+.named-places {
+  display: grid;
+  gap: 5px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+}
+.named-places button {
+  min-height: 44px;
+  text-align: left;
+  font-size: 1rem;
+  padding: 7px 10px;
+  overflow-wrap: anywhere;
+}
+.named-places button[aria-pressed='true'] {
+  color: var(--paper);
+  background: var(--accent);
+}
+.named-places small {
+  color: inherit;
+}
+.map-panel .map-navigation > summary,
+.map-panel .map-conventions > summary {
+  font-size: 1rem;
+  min-height: 44px;
+  padding-block: 10px;
+}
+@media (min-width: 1200px) {
+  .map-and-list {
+    grid-template-columns: minmax(0, 1fr) minmax(11rem, 29%);
+  }
+  .named-places {
+    grid-template-columns: 1fr;
+  }
+}
+
+.model-opening {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 16px 5%;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0 28px;
+  margin-bottom: 24px;
+}
+.model-opening h1 {
+  font-size: clamp(2rem, 3.9vw, 3.8rem);
+  line-height: 1.04;
+  margin: 0;
+}
+.model-opening .eyebrow {
+  margin: 0 0 10px;
+}
+.opening-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-row: 1/3;
+  grid-column: 2;
+  gap: 12px;
+}
+.opening-pair button {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  padding: 0 0 10px;
+  border: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.opening-pair img {
+  width: 100%;
+  height: clamp(116px, 22vw, 300px);
+  object-fit: contain;
+  background: var(--object);
+  border-radius: 5px 5px 0 0;
+}
+.opening-pair strong {
+  margin: 8px 9px 1px;
+  font-size: 1.125rem;
+}
+.opening-pair span {
+  margin: 0 9px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+.model-opening .scope-note {
+  margin: 12px 0 0;
+  max-width: 48ch;
+}
+.continue-reading {
+  padding: 12px 16px 0;
+  max-width: 1440px;
+  margin: auto;
+}
+.edit-visible-year {
+  min-height: 44px;
+}
+@media (max-width: 800px) {
+  .model-opening {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding-top: 0;
+  }
+  .opening-pair {
+    grid-row: auto;
+    grid-column: auto;
+    gap: 8px;
+  }
+  .opening-pair img {
+    height: clamp(108px, 36vw, 242px);
+  }
+  .opening-pair strong,
+  .opening-pair span {
+    margin-inline: 6px;
+    font-size: 1rem;
+  }
+  .opening-pair span {
+    font-size: 0.875rem;
+  }
+  .model-opening .actions button {
+    flex: auto;
+    min-height: 44px;
+  }
+  .model-opening h1 {
+    font-size: clamp(1.625rem, 7.4vw, 2.5rem);
+  }
+  .model-opening .eyebrow {
+    font-size: 0.75rem;
+    margin-bottom: 6px;
+  }
+  .exploration-controls .explore-scope {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 520px) {
+  .exploration-controls .explore-scope {
+    width: auto;
+    flex: 1;
+    gap: 2px;
+  }
+  .exploration-controls .explore-scope > button,
+  .exploration-controls .edit-visible-year {
+    font-size: 15px;
+    padding: 8px 6px;
+    min-height: 44px;
+  }
+  .exploration-controls .explore-refine {
+    margin: 0;
+  }
+  .living-label strong {
+    font-size: 1rem;
+  }
+  .living-label small {
+    font-size: 0.875rem;
+  }
+  .living-axis > div > span:not(:first-child):not(:last-child) {
+    display: none;
+  }
+  .living-axis > div > span:last-child {
+    display: block;
+  }
+}
+
+.investigation-search label {
+  display: grid;
+  gap: 6px;
+  max-width: 38rem;
+  font-weight: 600;
+}
+.investigation-search input {
+  min-width: 0;
+  width: 100%;
+  font-weight: 400;
+}
+.filter-disclosure,
+.exhibition-choices,
+.review-log {
+  margin-block: 14px;
+  border-block: 1px solid var(--line);
+}
+.filter-disclosure summary,
+.exhibition-choices summary,
+.review-log summary {
+  min-height: 44px;
+  padding-block: 10px;
+}
+.pin-names,
+.compare-pin-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.pin-names button,
+.compare-pin-actions button {
+  min-height: 44px;
+  font-size: 1rem;
+  padding: 5px 10px;
+}
+.pin-names button {
+  flex: 1 1 7rem;
+  overflow-wrap: anywhere;
+}
+.compare-pin-tray {
+  max-height: 40dvh;
+  overflow: auto;
+}
+html:has(.compare-pin-tray) {
+  scroll-padding-bottom: min(42dvh, 14rem);
+}
+@media (max-width: 650px) {
+  .comparison-dimension .compare-pair,
+  .compare-background .compare-pair {
+    grid-template-columns: 1fr;
+  }
+  .comparison-dimension .compare-pair p {
+    font-size: 1rem;
+  }
+  .compare-pin-tray {
+    bottom: 4px;
+    padding: 6px;
+    gap: 4px;
+  }
+  .pin-names,
+  .compare-pin-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .pin-names button {
+    font-size: 0.9375rem;
+    line-height: 1.1;
+  }
+}
+
+.journeys-page {
+  padding-inline: clamp(1rem, 5vw, 4rem);
+  max-width: 90rem;
+  margin: auto;
+}
+.journeys-page .chapter-intro {
+  padding-inline: 0;
+}
+.journeys-page .chapter-intro h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+.journeys-page .chapter-intro .lead {
+  font-size: 1.125rem;
+}
+@media (max-width: 650px) {
+  .journeys-page .chapter-intro {
+    padding-block: 16px;
+  }
+  .journeys-page .chapter-intro p {
+    margin-bottom: 8px;
+  }
+  .journeys-page .chapter-intro .eyebrow {
+    font-size: 0.8125rem;
+  }
 }

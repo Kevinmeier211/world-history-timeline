@@ -22,13 +22,13 @@ export function ComparePinButton({
     <div className="case-pin-controls">
       <button
         className="case-pin"
-        aria-label={`Pin to compare: ${subject.name}`}
+        aria-label={(pinned ? 'Pinned · Remove ' : 'Pin to compare: ') + subject.name}
         aria-describedby={hint ? hintId : undefined}
         aria-pressed={pinned}
         disabled={pins.ids.length === 2 && !pinned}
         onClick={() => pins.toggle(subject.id)}
       >
-        Pin to compare
+        {pinned ? '✓ Pinned' : 'Pin to compare'}
       </button>
       {hint && <small id={hintId}>{hint}</small>}
     </div>
@@ -37,10 +37,16 @@ export function ComparePinButton({
 
 export function ComparePinTray({
   names,
+  remove,
+  partners,
+  pin,
   compare,
   clear,
 }: {
   names: string[];
+  remove: (index: number) => void;
+  partners: Subject[];
+  pin: (id: string) => void;
   compare: () => void;
   clear: () => void;
 }) {
@@ -52,16 +58,45 @@ export function ComparePinTray({
         : '';
   return (
     <div className={names.length ? 'compare-pin-tray' : undefined}>
-      <p role="status" className={names.length ? undefined : 'sr-only'}>
+      <p role="status" className="sr-only">
         {announcement}
       </p>
       {names.length > 0 && (
-        <div className="compare-pin-actions">
-          <button aria-label="Clear comparison pins" onClick={clear}>
-            Clear
-          </button>
-          {names.length === 2 && <button onClick={compare}>Compare</button>}
-        </div>
+        <>
+          <div className="pin-names">
+            {names.map((name, index) => (
+              <button
+                key={name}
+                aria-label={'Remove ' + name + ' from comparison'}
+                onClick={() => remove(index)}
+              >
+                {name} ×
+              </button>
+            ))}
+          </div>
+          {partners.length > 0 && (
+            <details className="guided-pins">
+              <summary>Guided partners ({partners.length})</summary>
+              {partners.map((s) => (
+                <button key={s.id} onClick={() => pin(s.id)}>
+                  Add {s.name}
+                </button>
+              ))}
+            </details>
+          )}
+          <div className="compare-pin-actions">
+            {names.length === 2 ? (
+              <button className="active" onClick={compare}>
+                Compare 2 →
+              </button>
+            ) : (
+              <span>Pin one more</span>
+            )}
+            <button aria-label="Clear comparison pins" onClick={clear}>
+              Clear
+            </button>
+          </div>
+        </>
       )}
     </div>
   );

@@ -1,0 +1,931 @@
+[
+  {
+    "id": "mind-edwin-smith",
+    "pathwayId": "mind",
+    "order": 1,
+    "branchId": "heart-vs-brain",
+    "branchLabel": "Heart vs. Brain in Antiquity",
+    "title": "The Edwin Smith Surgical Papyrus",
+    "subtitle": "The earliest known written description of the brain—compared to corrugations in molten copper.",
+    "year": -1600,
+    "dateLabel": "c. 1600 BCE copy · estimated c. 3000–2500 BCE original",
+    "place": "Thebes / Luxor, Egypt",
+    "region": "Africa",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "familyFramingNote": "Moderate sensitivity (skull fractures, exposed brain, fatal prognosis 'an ailment not to be treated'). Present as a careful doctor's notebook focusing on its examine–diagnose–decide structure rather than wound detail.",
+    "objectRecord": {
+      "title": "Edwin Smith Surgical Papyrus (backup display: Breasted 1930 facsimile plates)",
+      "institution": "New York Academy of Medicine (NYAM) Library, New York",
+      "identifier": "Reported Inv. 217 (unverified on NYAM site) · Backup: Breasted 1930 facsimile, HathiTrust 001575902",
+      "dateLabel": "c. 1600 BCE (Dynasties 16–17); purchased Luxor 1862; given to NYAM 1948",
+      "rightsStatus": "Ancient object public domain; NYAM photographs are © 2016 NYAM (permission required). Breasted 1930 facsimile listed 'Public domain' on HathiTrust/DPLA (worldwide vs. US-only scope to confirm).",
+      "recordUrl": "https://nyam.org/library-resources/library-collections/edwin-smith-surgical-papyrus/",
+      "secondaryNote": "Translation caution: Breasted translated Egyptian 'ais' in Case 6 as 'brain,' whereas Iversen (1947) and Faulkner (1962) read it as 'viscera' ('viscera of the skull'). Safer label: earliest known written description of the brain."
+    },
+    "lookFirstPrompt": "Find the red ink on the scroll. Why might an ancient medical scribe mark specific headings and verdicts in red ink?",
+    "summary": "Copied around 1600 BCE from an older Egyptian trauma treatise (estimated c. 3000–2500 BCE from archaic language and glosses), the Edwin Smith Surgical Papyrus gives the earliest known written description of the brain's folds—even while wider Egyptian culture treated the heart (ib) as the seat of thought, memory, and moral judgment.",
+    "coreParagraphs": [
+      {
+        "text": "Organized case by case from head to torso, the papyrus follows a disciplined examine–diagnose–verdict structure. In Case 6 (a gaping head wound), the scribe describes the exposed brain surface as resembling 'those corrugations which form in molten copper' and notes the torn membrane surrounding it.",
+        "citations": [
+          { "source": "breasted-edwin-smith-1930", "locator": "Case 6 and Gloss B" }
+        ]
+      },
+      {
+        "text": "Calling Case 6 the 'earliest surviving word for brain' overstates a translation debate: Breasted rendered the Egyptian term 'ais' as 'brain,' while later Egyptologists read it as 'viscera' ('viscera of the skull'). What is firmly established is that Case 6 preserves the earliest known written description of the brain.",
+        "citations": [
+          {
+            "source": "nyam-edwin-smith",
+            "locator": "Collection overview and dating (c. 1600 BCE)"
+          },
+          { "source": "breasted-edwin-smith-1930", "locator": "Case 6" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Edwin Smith Surgical Papyrus",
+        "primaryLabel": "Estimated original composition",
+        "primaryDate": "c. 3000–2500 BCE (Breasted's linguistic estimate, not a dated object)",
+        "secondLabel": "Surviving papyrus copy",
+        "secondDate": "c. 1600 BCE (Dynasties 16–17 per James P. Allen, 2005)",
+        "note": "A gap of roughly 1,000 years or more inferred from archaic vocabulary and explanatory glosses."
+      }
+    ],
+    "passage": {
+      "speaker": "Ancient Egyptian Trauma Treatise (Case 6)",
+      "work": "Edwin Smith Surgical Papyrus (trans. James Henry Breasted, 1930)",
+      "dateLabel": "c. 1600 BCE copy",
+      "text": "Those corrugations which form in molten copper...",
+      "locator": "Case 6 (Gloss B explains the comparison of the exposed brain surface)",
+      "url": "https://catalog.hathitrust.org/Record/001575902",
+      "translationNote": "Breasted's 1930 translation reads 'ais' as 'brain'; later Egyptologists (Iversen, Faulkner) read 'viscera of the skull.'",
+      "citations": [
+        { "source": "breasted-edwin-smith-1930", "locator": "Case 6, Gloss B" }
+      ]
+    },
+    "objection": {
+      "heading": "The Egyptian Heart (ib) as Seat of Thought & Judgment",
+      "challenger": "Mainstream Egyptian funerary & religious thought",
+      "text": "In wider Egyptian thought, the heart (ib)—not the brain—was the seat of thought, will, and memory. In the Book of the Dead, the heart is weighed against Ma'at's feather at judgment, while the brain was typically discarded during mummification.",
+      "citations": [{ "source": "nyam-edwin-smith", "locator": "Historical context" }]
+    },
+    "whatEvidenceCannotShow": "No surviving evidence shows that classical Greek authors read the Edwin Smith Papyrus; popular web claims that 'the Greeks knew its contents' are unsourced.",
+    "forks": [
+      {
+        "id": "fork-smith-to-antiquity",
+        "kind": "parallel",
+        "label": "Compare another answer: Brain vs. Heart in Classical Greece",
+        "targetStopId": "mind-heart-vs-brain",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Parallel comparison (no documented contact): Greek physicians and philosophers explicitly debated whether the brain or the heart governed thought.",
+        "citations": [
+          { "source": "bnf-aristotle-grec1853", "locator": "De partibus animalium" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "old-kingdom",
+        "label": "Old Kingdom Egypt: lives in a tomb wall",
+        "note": "Contextualize the earlier Egyptian period to which the papyrus's archaic language is often linked."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Describing Something New",
+      "question": "“This doctor described the brain by comparing it to something he already knew.” Support this claim with the Case 6 comparison and note why the heart still mattered in Egyptian belief.",
+      "starterStem": "In Case 6, the scribe described the brain's surface as..., showing careful observation even while...",
+      "rubric": [
+        "Cite the molten-copper corrugation comparison in Case 6.",
+        "Note the ~1,000-year manuscript gap between estimated composition and the c. 1600 BCE copy."
+      ],
+      "citations": [{ "source": "breasted-edwin-smith-1930", "locator": "Case 6" }]
+    }
+  },
+  {
+    "id": "mind-heart-vs-brain",
+    "pathwayId": "mind",
+    "order": 2,
+    "branchId": "heart-vs-brain",
+    "branchLabel": "Heart vs. Brain in Antiquity",
+    "title": "Brain vs. Heart: Hippocratic Medicine & Aristotle",
+    "subtitle": "A two-sided ancient debate where Aristotle argued for the heart from real observations—not prejudice.",
+    "year": -340,
+    "dateLabel": "c. 400–322 BCE · 10th c. CE manuscripts",
+    "place": "Cos & Athens, Greece",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "familyFramingNote": "Low to moderate sensitivity: the Hippocratic text discusses epilepsy (frame as a common medical condition whose key point is that seizures are not caused by gods) and Aristotle's evidence involves chick embryos and animal dissection. Avoid mocking either seizures or Aristotle.",
+    "objectRecord": {
+      "title": "Aristotle, De partibus animalium (Parts of Animals) — 10th-century Byzantine parchment codex (453 folios)",
+      "institution": "Bibliothèque nationale de France (BnF / Gallica)",
+      "identifier": "BnF Grec 1853 (ark:/12148/btv1b84192492) · Hippocratic witnesses: Marc. gr. 269 & Vienna ÖNB Cod. med. gr. 4",
+      "dateLabel": "10th century CE codex (~1,300 years after composition)",
+      "rightsStatus": "Physical codex public domain; Gallica item rights wording unverified (Gallica generally permits free noncommercial reuse with credit 'Source gallica.bnf.fr / BnF'; commercial reuse requires BnF license).",
+      "recordUrl": "https://gallica.bnf.fr/ark:/12148/btv1b84192492"
+    },
+    "lookFirstPrompt": "In a 10th-century medieval Greek manuscript copied 1,300 years after Aristotle died, find where a scribe's hand or ink changes. How many people might have copied this text before the oldest copy we still own?",
+    "summary": "Around 400 BCE, the Hippocratic treatise On the Sacred Disease declared that joys, griefs, and thought come from the brain alone. Aristotle later argued for the heart—not from superstition, but from careful observations: opening fertilized eggs showed the heart beating first, a fresh brain felt cold and bloodless, and touching the brain's surface produced no sensation.",
+    "coreParagraphs": [
+      {
+        "text": "The Hippocratic author argued that epilepsy ('the sacred disease') had natural physical causes in the brain, not divine ones, and placed all emotion and intellect there. On the brain side stood earlier thinker Alcmaeon of Croton (c. 500 BCE) and later Alexandrian anatomists Herophilus and Erasistratus.",
+        "citations": [
+          {
+            "source": "hippocrates-sacred-disease",
+            "locator": "Ch. XVII (Littré ch. 14), trans. Francis Adams (1849)"
+          }
+        ]
+      },
+      {
+        "text": "Aristotle argued from what he could actually observe: in chick embryos the heart forms and beats first; the heart is warm, central, and connected to blood vessels; a fresh brain is bloodless and cool to the touch and does not feel when touched (modern anatomy confirms the brain's surface lacks pain receptors!). He therefore concluded the brain cooled the heart's heat and induced sleep.",
+        "citations": [
+          {
+            "source": "aristotle-animals-pd",
+            "locator": "History of Animals I.16 (495a5-6) & VI.3; Parts of Animals II.7 (652a35, 652b21-25)"
+          },
+          { "source": "bnf-aristotle-grec1853", "locator": "De partibus animalium" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Hippocratic & Aristotelian Treatises",
+        "primaryLabel": "Composed",
+        "primaryDate": "On the Sacred Disease c. 400 BCE · Aristotle 4th c. BCE (d. 322 BCE)",
+        "secondLabel": "Earliest surviving Byzantine codices",
+        "secondDate": "10th century CE (BnF Grec 1853; Marc. gr. 269)",
+        "note": "A manuscript transmission gap of roughly 1,300 years for both sides of the debate."
+      }
+    ],
+    "passage": {
+      "speaker": "Hippocratic Author (contrasted with Aristotle)",
+      "work": "On the Sacred Disease (trans. Francis Adams, 1849, public domain)",
+      "dateLabel": "c. 400 BCE",
+      "text": "Men ought to know that from nothing else but the brain come joys, delights, laughter and sports, and sorrows, griefs, despondency, and lamentations.",
+      "locator": "Ch. XVII (Jones) = Littré ch. 14",
+      "translationNote": "Uses Francis Adams's 1849 translation (public domain worldwide) rather than W. H. S. Jones's 1923 Loeb edition (in copyright in life-plus-70 jurisdictions until 2033).",
+      "citations": [
+        {
+          "source": "hippocrates-sacred-disease",
+          "locator": "Littré ch. 14 (Adams 1849)"
+        }
+      ]
+    },
+    "objection": {
+      "heading": "Aristotle's Observational Case for the Heart",
+      "challenger": "Aristotle (History of Animals & Parts of Animals)",
+      "text": "“The brain in all animals is bloodless, devoid of veins, and naturally cold to the touch.” Because the heart beats first in fertilized eggs, sits centrally, and reacts to emotion—while the brain feels nothing when touched—Aristotle judged the heart to be the primary organ of sensation and life.",
+      "citations": [
+        {
+          "source": "aristotle-animals-pd",
+          "locator": "History of Animals I.16 (495a5-6); Parts of Animals II.7"
+        }
+      ]
+    },
+    "whatEvidenceCannotShow": "Aristotle knew and rejected brain-centrism in general (Metaphysics Δ.1, 1013a4-6), but no surviving passage proves he read On the Sacred Disease specifically.",
+    "forks": [
+      {
+        "id": "fork-aristotle-to-galen",
+        "kind": "documented",
+        "label": "Follow the reply: Galen refutes Aristotle & the Stoics (2nd c. CE)",
+        "targetStopId": "mind-galen",
+        "targetPathwayId": "mind",
+        "evidenceNote": "In On the Doctrines of Hippocrates and Plato, Galen explicitly defends Hippocrates and Plato and rebuts Chrysippus and Aristotle.",
+        "citations": [{ "source": "galen-php-kuhn", "locator": "PHP Books II–III" }]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Good Evidence for a Wrong Conclusion",
+      "question": "“Aristotle had good evidence for the heart.” List two of his actual observations and say what new tool or experiment would have changed his mind.",
+      "starterStem": "Aristotle favored the heart based on real observations such as..., which could only be overturned once someone tested...",
+      "rubric": [
+        "Name two real observations Aristotle made (embryo heartbeat, coolness/insensitivity of brain, central vessels).",
+        "Identify what kind of evidence (nerve tracing / surgical demonstration) was missing."
+      ],
+      "citations": [
+        {
+          "source": "aristotle-animals-pd",
+          "locator": "History of Animals I.16 & VI.3; Parts of Animals II.7"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mind-galen",
+    "pathwayId": "mind",
+    "order": 3,
+    "branchId": "heart-vs-brain",
+    "branchLabel": "Heart vs. Brain in Antiquity",
+    "title": "Galen of Pergamon (2nd c. CE): Tracing the Nerves of Voice",
+    "subtitle": "Public nerve demonstrations refuting Stoic cardiocentrism—without localizing separate faculties in the ventricles.",
+    "year": 170,
+    "dateLabel": "Late 2nd century CE · medieval & 1541–42 copies",
+    "place": "Rome, Roman Empire",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyFramingNote": "High sensitivity (live-animal vivisection performed before Roman audiences without anesthesia). Do not display a vivisection plate by default; explain historically that it was accepted then while modern animal research requires ethical review, anesthesia, and justification, and invite learners to weigh what was learned against the animal's suffering.",
+    "objectRecord": {
+      "title": "Galen, Opera omnia (Giunta Venice edition title-page border, 1541–42) / Kühn Greek-Latin edition (1821–33)",
+      "institution": "Early digitized Greek/Arabic manuscript record unverified; Kühn 1821–33 public domain by age",
+      "identifier": "Giunta 1541–42 holding shelfmark/license unverified; Kühn Vol. V (PHP)",
+      "dateLabel": "Composed late 2nd c. CE · Greek Byzantine & 9th c. Arabic traditions (700–1,000 year gap)",
+      "rightsStatus": "Early manuscript & Giunta scan licenses unverified; Kühn's 1821–33 text is public domain by age (De Lacy 1978–84 English translation is in copyright—short quote only).",
+      "recordUrl": "https://www.nlm.nih.gov/hmd/arabic/E8.html"
+    },
+    "lookFirstPrompt": "Galen performed his nerve experiments in front of Roman crowds and rival philosophers. Why might an anatomist want public witnesses—and what ethical questions does live-animal demonstration raise today?",
+    "summary": "Galen traced the recurrent laryngeal nerves in live pigs, showing that tying or cutting them silenced the animal's cry—and releasing a ligature restored it—proving voice and speech were governed by nerves from the brain, not the heart. Crucially, Galen did NOT assign separate mental faculties to separate ventricles (a later 4th-century development); he placed faculties in the brain substance while viewing ventricles as reservoirs of psychic pneuma.",
+    "coreParagraphs": [
+      {
+        "text": "In On the Doctrines of Hippocrates and Plato (PHP) Book II, Galen contrasts his anatomical 'rough and long road' with the Stoics' 'short and smooth' verbal argument that because voice rises from the chest, thought must live in the heart.",
+        "citations": [
+          { "source": "galen-php-kuhn", "locator": "PHP Book II (II.4.19–II.6.17)" }
+        ]
+      },
+      {
+        "text": "A common textbook error credits Galen with medieval ventricular faculty localization. Scholarship (Christopher Green, 2003) shows Galen viewed the four ventricles as stores of pneuma psychikon ('the first instrument of the soul') while placing mental faculties in the brain substance itself; assigning distinct faculties to distinct ventricles began later with Posidonius of Byzantium and Nemesius of Emesa (c. 390–400 CE).",
+        "citations": [
+          { "source": "green-ventricular-2003", "locator": "JHBS 39(2), pp. 131–142" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Galen's Anatomical & Polemical Works",
+        "primaryLabel": "Composed",
+        "primaryDate": "Later 2nd century CE (Galen lived c. 129–c. 216 CE)",
+        "secondLabel": "Surviving manuscript traditions",
+        "secondDate": "Medieval Byzantine Greek codices & 9th c. Arabic translations (Ḥunayn ibn Isḥāq circle)",
+        "note": "A survival gap of roughly 700 to 1,000 years between composition and surviving codices."
+      }
+    ],
+    "passage": {
+      "speaker": "Galen of Pergamon",
+      "work": "On the Doctrines of Hippocrates and Plato (PHP), Book II",
+      "dateLabel": "Late 2nd century CE",
+      "text": "Contrasting his anatomical 'rough and long road' (tracheia kai makra hodos) of dissection against the Stoics' 'short and smooth' verbal argument from chest to windpipe.",
+      "locator": "PHP Book II (within II.4.19–II.6.17; brief phrase only—De Lacy translation in copyright)",
+      "citations": [{ "source": "galen-php-kuhn", "locator": "PHP Book II" }]
+    },
+    "objection": {
+      "heading": "Stoic Cardiocentrism (Chrysippus)",
+      "challenger": "Chrysippus and the Stoic school",
+      "text": "Chrysippus argued that because breath and articulated speech rise from the chest through the windpipe, the governing part of the soul (hegemonikon) must reside in the heart—an argument Galen attacked by name across PHP Books II and III.",
+      "citations": [{ "source": "galen-php-kuhn", "locator": "PHP Books II–III" }]
+    },
+    "forks": [
+      {
+        "id": "fork-galen-to-ibn-sina",
+        "kind": "documented",
+        "label": "Follow the reply: Ibn Sīnā synthesizes Galen & Aristotle (early 11th c.)",
+        "targetStopId": "mind-ibn-sina",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Ibn Sīnā's Canon of Medicine systematizes Galenic anatomy and explicitly cites Galen while retaining an Aristotelian role for the heart.",
+        "citations": [
+          {
+            "source": "nlm-avicenna-msa53",
+            "locator": "Canon of Medicine (NLM MS A 53)"
+          }
+        ]
+      },
+      {
+        "id": "fork-galen-to-vesalius",
+        "kind": "documented",
+        "label": "Follow the reply: Vesalius checks Galen on human bodies (1543)",
+        "targetStopId": "mind-vesalius-1543",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Vesalius explicitly names and corrects Galen, showing Galen had extrapolated animal structures like the ox's rete mirabile to humans.",
+        "citations": [
+          {
+            "source": "nlm-vesalius-1543",
+            "locator": "De humani corporis fabrica (1543), Preface & Book VII"
+          }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "roman-world",
+        "label": "The Roman world around 200",
+        "note": "See the broader Roman imperial context around Galen's lifetime."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "Testing a Philosophical Claim with Anatomy",
+      "question": "“Galen's experiment showed that the voice is controlled by nerves from the brain, not by the heart.” Support this claim with the cut-or-tied nerve result—and note what ethical question his method raises.",
+      "starterStem": "Tying and releasing the recurrent laryngeal nerve proved..., though modern readers also ask...",
+      "rubric": [
+        "Explain how reversible ligature strengthened the causal proof.",
+        "Avoid misattributing later ventricular faculty localization to Galen."
+      ],
+      "citations": [
+        { "source": "galen-php-kuhn", "locator": "PHP Book II" },
+        { "source": "green-ventricular-2003", "locator": "pp. 131–142" }
+      ]
+    }
+  },
+  {
+    "id": "mind-ibn-sina",
+    "pathwayId": "mind",
+    "order": 4,
+    "branchId": "anatomy",
+    "branchLabel": "Dissection, Ventricles & Cortex",
+    "title": "Ibn Sīnā (Avicenna): Internal Senses & the Floating Man",
+    "subtitle": "Five internal senses in the ventricles (al-Shifāʾ) and a thought experiment on self-awareness—blending Galen with Aristotle.",
+    "year": 1025,
+    "dateLabel": "Early 11th c. CE · early 15th c. manuscript",
+    "place": "Iran / Central & West Asia",
+    "region": "West/Central Asia",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "familyFramingNote": "Low sensitivity—the best pure philosophical thought experiment in the pathway for ages 10–14, with zero gore.",
+    "objectRecord": {
+      "title": "Ibn Sīnā, al-Qānūn fī al-ṭibb (Canon of Medicine) — 492 leaves, Timurid workshop in Iran",
+      "institution": "U.S. National Library of Medicine (NLM)",
+      "identifier": "NLM MS A 53 (NLM Unique ID 9403778)",
+      "dateLabel": "Early 15th century copy (~400 years after Ibn Sīnā's death in 1037)",
+      "rightsStatus": "Display-ready: NLM states it 'believes this item to be in the public domain' (Public Domain Mark 1.0). Note: the Floating Man appears in al-Shifāʾ (Kitāb al-Nafs), not the Canon.",
+      "recordUrl": "http://resource.nlm.nih.gov/9403778"
+    },
+    "lookFirstPrompt": "Look at the decorated headings and wide margins of NLM MS A 53. Where did later readers write notes, and what does that tell you about how medical books were studied and debated?",
+    "summary": "Ibn Sīnā (Avicenna, d. 1037) bridged medicine and philosophy. In Kitāb al-Nafs (the De anima of al-Shifāʾ), he mapped five 'internal senses' (common sense, retentive and compositive imagination, estimation, and memory) across the brain's three ventricles—while arguing that pure rational self-awareness has no bodily organ, illustrated by his famous 'Floating Man' thought experiment.",
+    "coreParagraphs": [
+      {
+        "text": "The systematic five internal senses and the Floating Man thought experiment appear primarily in Kitāb al-Nafs (al-Shifāʾ, Nafs I.1 and V.7) and al-Ishārāt wa-l-Tanbīhāt—not in the Canon of Medicine, which treats brain faculties medically while systematizing Galenic medicine.",
+        "citations": [
+          {
+            "source": "sep-islamic-psych",
+            "locator": "Internal senses and rational faculty"
+          },
+          {
+            "source": "nlm-avicenna-msa53",
+            "locator": "NLM MS A 53 (Canon of Medicine)"
+          }
+        ]
+      },
+      {
+        "text": "Rather than simply rejecting Aristotle for Galen, Ibn Sīnā blended both: treating the heart as the root of life and vital spirit while placing sensory and motor faculties in the brain.",
+        "citations": [
+          { "source": "sep-islamic-psych", "locator": "Heart and brain synthesis" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Canon of Medicine & al-Shifāʾ",
+        "primaryLabel": "Composed",
+        "primaryDate": "Early 11th century CE (Ibn Sīnā died 1037)",
+        "secondLabel": "Surviving copy (NLM MS A 53)",
+        "secondDate": "Early 15th century (Timurid Iran; ~400-year gap)",
+        "note": "One of the few complete early Arabic copies of the Canon recorded by NLM."
+      }
+    ],
+    "passage": {
+      "speaker": "Ibn Sīnā (Avicenna)",
+      "work": "al-Shifāʾ, Kitāb al-Nafs (The Book of Healing: On the Soul)",
+      "dateLabel": "Early 11th century CE",
+      "text": "A person just created at a stroke, fully developed and perfectly formed but with his vision shrouded from perceiving all external objects... floating in the air... his limbs separated and kept out of contact with one another—would still affirm his own existence.",
+      "locator": "al-Shifāʾ, Nafs I.1 (short excerpt)",
+      "citations": [
+        {
+          "source": "sep-islamic-psych",
+          "locator": "Floating Man (al-Shifāʾ, Nafs I.1 & V.7)"
+        }
+      ]
+    },
+    "objection": {
+      "heading": "Aristotelian Heart-Centrism & Averroes's Critique",
+      "challenger": "Aristotle (partly retained) & Ibn Rushd / Averroes",
+      "text": "Ibn Sīnā himself retained Aristotle's heart as the root of life and vital spirit, and a century later Ibn Rushd (Averroes) sharply criticized Avicenna's five-part internal-senses scheme.",
+      "citations": [
+        { "source": "sep-islamic-psych", "locator": "Avicenna and Averroes" }
+      ]
+    },
+    "whatEvidenceCannotShow": "Scholars note striking resemblances between the Floating Man and Descartes's cogito ('I think, therefore I am'), along with medieval Latin reception, but no proof demonstrates that Descartes read Avicenna's passage directly.",
+    "forks": [
+      {
+        "id": "fork-ibn-sina-to-vesalius",
+        "kind": "documented",
+        "label": "Follow the reply: Renaissance anatomists check classical texts (1543)",
+        "targetStopId": "mind-vesalius-1543",
+        "targetPathwayId": "mind",
+        "evidenceNote": "The Canon and Galen formed the standard university curriculum that Andreas Vesalius tested against direct human dissection.",
+        "citations": [{ "source": "nlm-vesalius-1543", "locator": "Fabrica (1543)" }]
+      },
+      {
+        "id": "fork-ibn-sina-to-haytham",
+        "kind": "parallel",
+        "label": "Cross-pathway: Ibn al-Haytham tests how light enters the eye",
+        "targetStopId": "ev-ibn-al-haytham",
+        "targetPathwayId": "evidence",
+        "evidenceNote": "Contemporary 11th-century Islamicate scholarship testing physical sensation and optics.",
+        "citations": [
+          { "source": "sep-islamic-psych", "locator": "11th-century context" }
+        ]
+      }
+    ],
+    "atlasLinks": [
+      {
+        "subjectId": "bukhara-books",
+        "label": "Bukhara: books, markets and water",
+        "note": "Explore the Central Asian book-culture region where Ibn Sīnā was born and trained."
+      }
+    ],
+    "notebookPrompt": {
+      "title": "The Floating Man",
+      "question": "“You could know you exist even if you could not feel your body.” Agree or disagree, and give one reason from Ibn Sīnā's Floating Man thought experiment.",
+      "starterStem": "I agree / disagree with the Floating Man argument because...",
+      "rubric": [
+        "Distinguish bodily sensation from self-awareness in the thought experiment."
+      ],
+      "citations": [{ "source": "sep-islamic-psych", "locator": "Floating Man" }]
+    }
+  },
+  {
+    "id": "mind-vesalius-1543",
+    "pathwayId": "mind",
+    "order": 5,
+    "branchId": "anatomy",
+    "branchLabel": "Dissection, Ventricles & Cortex",
+    "title": "Andreas Vesalius (1543): Reversing His Own Mistake",
+    "subtitle": "Direct human dissection in De humani corporis fabrica challenges Galen's animal rete mirabile.",
+    "year": 1543,
+    "dateLabel": "1543 CE (original printing)",
+    "place": "Padua & Basel, Europe",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyFramingNote": "High sensitivity: full-body flayed figures and bodies taken largely from executed criminals without consent. Show the clean Book VII brain plates (hold back flayed bodies unless adult-previewed) and discuss how modern body donation depends on consent.",
+    "objectRecord": {
+      "title": "Andreas Vesalius, De humani corporis fabrica libri septem (Basel: Oporinus, 1543 — Book VII brain plates)",
+      "institution": "U.S. National Library of Medicine (backup: Wellcome Collection EPB/D/6560)",
+      "identifier": "NLM Unique ID 2295005R (call no. WZ 240 V575dh 1543 OVR) · Wellcome EPB/D/6560",
+      "dateLabel": "1543 first edition (no manuscript gap)",
+      "rightsStatus": "Display-ready: NLM states it 'believes this item to be in the public domain'; Wellcome Collection copy carries Public Domain Mark.",
+      "recordUrl": "http://resource.nlm.nih.gov/2295005R"
+    },
+    "lookFirstPrompt": "In the Book VII brain plates, count the layers being peeled back from skull to cortex. What is the artist showing first, and what last?",
+    "summary": "In 1538, young Andreas Vesalius himself drew Galen's rete mirabile (a blood-vessel net at the base of the brain) in a human diagram. Five years later, in De humani corporis fabrica (1543), he reversed himself after dissecting human bodies directly—admitting his own earlier blindness and showing that the rete belonged to sheep and oxen, not humans (a doubt Berengario da Carpi had already raised in 1521).",
+    "coreParagraphs": [
+      {
+        "text": "Vesalius did not merely attack Galen; he scolded himself for having trusted books over his own eyes in 1538. Even so, 'overturned overnight' overstates the speed: Vesalius still printed a Galenic rete schematic out of context to illustrate the error, and later copyists kept the nonexistent human rete circulating in diagrams.",
+        "citations": [
+          { "source": "nlm-vesalius-1543", "locator": "Preface & Book VII" },
+          { "source": "lanska-vesalius-2022", "locator": "JHN 31(2–3), 2022" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "De humani corporis fabrica (1543)",
+        "primaryLabel": "Composed & printed",
+        "primaryDate": "1542–1543 (compared with his own 1538 Tabulae anatomicae sex)",
+        "secondLabel": "Surviving copy (NLM 2295005R)",
+        "secondDate": "1543 original Basel printing (0-year gap)",
+        "note": "Printing technology eliminated the centuries-long manuscript gap, though revised 1555 editions updated his conclusions further."
+      }
+    ],
+    "passage": {
+      "speaker": "Andreas Vesalius",
+      "work": "De humani corporis fabrica (Preface)",
+      "dateLabel": "1543",
+      "text": "How much has been attributed to Galen, easily leader of the professors of dissection, by those physicians and anatomists who have followed him, and often against reason!",
+      "locator": "Preface (1543; Garrison & Hast 2014 translation copyrighted—short public reference excerpt)",
+      "url": "http://resource.nlm.nih.gov/2295005R",
+      "citations": [{ "source": "nlm-vesalius-1543", "locator": "Preface (1543)" }]
+    },
+    "objection": {
+      "heading": "Galenist Defense: Jacobus Sylvius (1551)",
+      "challenger": "Jacobus Sylvius (Vesalius's former teacher, Paris 1551)",
+      "text": "Traditional Galenists fought back fiercely: Vesalius's own former teacher Jacobus Sylvius published a 1551 attack titled 'A rebuttal of the calumnies of a madman' defending Hippocratic and Galenic anatomy against Vesalius's corrections.",
+      "whoWasLeftOut": "The people dissected in Renaissance anatomy theaters were largely executed criminals who never consented—an ethical gap that modern medical body-donation rules explicitly address.",
+      "citations": [
+        {
+          "source": "lanska-vesalius-2022",
+          "locator": "Galenist reception & Sylvius 1551"
+        }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-vesalius-to-willis",
+        "kind": "documented",
+        "label": "Follow the tradition: Thomas Willis & Christopher Wren (1664)",
+        "targetStopId": "mind-willis-1664",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Willis worked in the post-Vesalian human-dissection tradition, shifting focus from hollow ventricles to brain tissue and blood supply.",
+        "citations": [
+          { "source": "wellcome-willis-1664", "locator": "Cerebri anatome (1664)" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Changing Your Own Mind",
+      "question": "“Vesalius trusted what he saw in human bodies over what Galen wrote.” Support this claim with the rete mirabile story—including Vesalius's own 1538 mistake.",
+      "starterStem": "In 1538 Vesalius drew..., but by 1543 direct human dissection led him to...",
+      "rubric": [
+        "Explain why Galen saw the rete mirabile (sheep/oxen) and why Vesalius reversed his own 1538 plate."
+      ],
+      "citations": [
+        { "source": "lanska-vesalius-2022", "locator": "1538 vs. 1543 reversal" }
+      ]
+    }
+  },
+  {
+    "id": "mind-willis-1664",
+    "pathwayId": "mind",
+    "order": 6,
+    "branchId": "anatomy",
+    "branchLabel": "Dissection, Ventricles & Cortex",
+    "title": "Thomas Willis & Christopher Wren (1664): Cerebri Anatome",
+    "subtitle": "Dye-injected arteries, solid brain tissue, and the Greek-to-English birth of 'neurology.'",
+    "year": 1664,
+    "dateLabel": "1664 Latin original · 1681 English translation",
+    "place": "Oxford & London, England",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "familyFramingNote": "Low to moderate sensitivity: clean anatomical engravings of human and sheep brains. Mention carefully that Willis's Oxford circle studied bodies of executed people (including Anne Greene, who revived after hanging in 1650).",
+    "objectRecord": {
+      "title": "Thomas Willis, Cerebri anatome: cui accessit nervorum descriptio et usus (London, 1664 — base of brain plate)",
+      "institution": "Wellcome Collection",
+      "identifier": "Wellcome EPB/B/54960 (548 images) · Single-plate record: we9zexsd",
+      "dateLabel": "1664 original printing",
+      "rightsStatus": "Display-ready: Public Domain Mark ('You can use this work for any purpose without restriction under copyright law. Source: Wellcome Collection.').",
+      "recordUrl": "https://wellcomecollection.org/works/kv8rzxwe"
+    },
+    "lookFirstPrompt": "In Christopher Wren's engraved plate of the base of the brain, find the ring of blood vessels (the Circle of Willis). Why might a connected ring be useful if one supply pipe gets blocked?",
+    "summary": "Working in Oxford with anatomist Richard Lower (dissecting) and architect Christopher Wren (drawing many of the plates), Thomas Willis injected colored dye into carotid arteries to map the brain's blood supply and assigned mental and involuntary functions to solid brain parts rather than hollow ventricles. Willis coined the Greek-Latin term νευρολογία (1664), which Samuel Pordage first rendered in English as 'Neurology or the Doctrine of the Nerves' (1681).",
+    "coreParagraphs": [
+      {
+        "text": "Willis's 1664 Latin text introduced the Greek word νευρολογία (p. 229) to mean the anatomical doctrine of the nerves—not yet a modern clinical specialty. In 1681, translator Samuel Pordage brought 'Neurology' into English.",
+        "citations": [
+          {
+            "source": "wellcome-willis-1664",
+            "locator": "Preface & p. 229 (Pordage 1681, p. 123)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Cerebri anatome (1664) & Pordage Translation (1681)",
+        "primaryLabel": "Latin original & Wren plates",
+        "primaryDate": "1664 (London)",
+        "secondLabel": "First English translation ('Neurology')",
+        "secondDate": "1681 (Samuel Pordage)",
+        "note": "Shows how a Greek-Latin scientific coinage entered English seventeen years later."
+      }
+    ],
+    "passage": {
+      "speaker": "Thomas Willis (trans. Samuel Pordage, 1681, public domain)",
+      "work": "Cerebri anatome (Preface & p. 123)",
+      "dateLabel": "1664 / 1681",
+      "text": "Dr. Wren, was pleased out of his singular humanity, wherewith he abounds, to delineate with his own most skilful hands many Figures of the Brain and Skull... when we shall institute the whole Neurology or the Doctrine of the Nerves.",
+      "locator": "Preface & p. 123 (rendering 1664 Latin p. 229)",
+      "url": "https://wellcomecollection.org/works/kv8rzxwe",
+      "citations": [{ "source": "wellcome-willis-1664", "locator": "Preface & p. 229" }]
+    },
+    "objection": {
+      "heading": "Descartes's Pineal Gland & Lingering Ventricular Doctrine",
+      "challenger": "René Descartes (Traité de l'homme, published 1664) & ventricular theorists",
+      "text": "In the very same year (1664), Descartes's posthumous Traité de l'homme placed mind-body interaction in the pineal gland, while medieval ventricular 'cell doctrine' still lingered across European medicine.",
+      "citations": [
+        { "source": "wellcome-willis-1664", "locator": "1664 intellectual context" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-willis-to-broca",
+        "kind": "parallel",
+        "label": "Compare another answer: Paul Broca & Louis Victor Leborgne (1861)",
+        "targetStopId": "mind-broca-1861",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Parallel jump (no direct citation found): two centuries later, clinical-pathological correlation tied articulated speech to a specific cortical area.",
+        "citations": [
+          { "source": "broca-1861-paper", "locator": "Bull. Soc. Anat. 36 (1861)" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Art & Precision in Science",
+      "question": "“An architect helped make better science.” Support this claim using Christopher Wren's role and what his engraved plate of the base of the brain makes visible.",
+      "starterStem": "Pairing Thomas Willis's dissections with Christopher Wren's drawings improved scientific evidence because...",
+      "rubric": [
+        "Explain how accurate visual plates (like the Circle of Willis) let other scientists check anatomical claims."
+      ],
+      "citations": [
+        { "source": "wellcome-willis-1664", "locator": "Preface & base-of-brain plate" }
+      ]
+    }
+  },
+  {
+    "id": "mind-broca-1861",
+    "pathwayId": "mind",
+    "order": 7,
+    "branchId": "cells-and-boundaries",
+    "branchLabel": "Localization, Neurons & Redefining Death",
+    "title": "Paul Broca & Louis Victor Leborgne (1861): Speech & Localization",
+    "subtitle": "Leading with Leborgne as a person, Broca's cautious 1861 claim, and the ethics of preserved remains.",
+    "year": 1861,
+    "dateLabel": "April–August 1861 CE",
+    "place": "Bicêtre Hospital, Paris, France",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyFramingNote": "High sensitivity: a real man's preserved brain kept without consent after 21 years of institutional disability and neglect (his fatal leg gangrene was missed because bed sheets were changed weekly). Lead with Leborgne as a person, do not display a specimen photo by default, and discuss modern consent and dignity rules.",
+    "objectRecord": {
+      "title": "Paul Broca, 'Remarques sur le siége de la faculté du langage articulé...' (Bulletins de la Société anatomique, Aug 1861)",
+      "institution": "Société anatomique de Paris (specimen in Sorbonne Université reserves; Musée Dupuytren closed 2016)",
+      "identifier": "Bull. Soc. Anat. 36 (1861): 330–357 · Specimen reported SU.MD.T.2015.0.367 (unverified on Sorbonne catalog)",
+      "dateLabel": "April–August 1861 (no gap)",
+      "rightsStatus": "1861 published paper is public domain by age (preferred display artifact). Specimen photo license unverified AND omitted by default on ethical grounds for human remains.",
+      "recordUrl": "https://www.sorbonne-universite.fr/sites/default/files/media/2020-09/z%20-%20collection%20pathologies%20dupuytren%20-%20depliant%20A4%20-%20E%20-%20BD.pdf"
+    },
+    "namedParticipant": {
+      "name": "Louis Victor Leborgne (1809–1861)",
+      "role": "Patient at Bicêtre Hospital for ~21 years (often reduced to the nickname 'Tan')",
+      "note": "Archival research (Domanski, 2013) recovered his life story: 51 at death, able to understand speech while speaking mainly the syllable 'tan.' Modern MRI (Dronkers et al., Brain 2007) showed his brain lesion extended deeper than Broca's surface inspection saw—possible only because Broca preserved the brain intact without his consent.",
+      "citations": [
+        {
+          "source": "broca-1861-paper",
+          "locator": "Bull. Soc. Anat. 36 (1861), pp. 330–357"
+        }
+      ]
+    },
+    "lookFirstPrompt": "On the first page of Broca's 1861 paper, find the French word 'siége' (seat) in the title. What is being given a 'seat'—and why did Broca still hedge his conclusion?",
+    "summary": "After Louis Victor Leborgne died at Bicêtre on 17 April 1861, surgeon Paul Broca presented his brain the next day and published a landmark August 1861 paper linking his loss of spoken language to a left frontal-lobe lesion. Broca actually hedged ('we cannot yet know' which exact convolution), and his case opened a fierce debate with holists—alongside lasting ethical questions about patient consent.",
+    "coreParagraphs": [
+      {
+        "text": "Broca built explicitly on earlier localization claims by Jean-Baptiste Bouillaud and Ernest Auburtin, whom he named in the paper. A second patient (Lelong) followed in November 1861, strengthening the case that brain regions specialize for distinct functions.",
+        "citations": [
+          {
+            "source": "broca-1861-paper",
+            "locator": "Bull. Soc. Anat. 36 (1861), pp. 330–357 & 398–407"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Leborgne Case & Broca's 1861 Paper",
+        "primaryLabel": "Clinical exam & presentation",
+        "primaryDate": "11–18 April 1861 (full paper August 1861)",
+        "secondLabel": "Modern MRI re-examination",
+        "secondDate": "2007 (Dronkers et al., Brain 130(5))",
+        "note": "Because Broca never sectioned the brain, modern MRI could re-examine the same 1861 specimen 146 years later—revealing deeper damage than surface inspection showed."
+      }
+    ],
+    "passage": {
+      "speaker": "Paul Broca",
+      "work": "Bulletins de la Société anatomique de Paris (August 1861, public domain)",
+      "dateLabel": "August 1861",
+      "text": "Il est donc possible que la faculté du langage articulé siége dans l'une ou l'autre de ces deux circonvolutions; mais on ne peut le savoir encore. (“So the faculty of articulate language may reside in one or the other of these two convolutions; but we cannot yet know.”)",
+      "locator": "Vol. 36 (1861), within pp. 330–357",
+      "citations": [
+        {
+          "source": "broca-1861-paper",
+          "locator": "Bull. Soc. Anat. 36 (1861), pp. 330–357"
+        }
+      ]
+    },
+    "objection": {
+      "heading": "Holism: Does the Brain Act as a Single Whole?",
+      "challenger": "Pierre Flourens (1820s), Pierre Gratiolet (1861) & Pierre Marie (1906)",
+      "text": "Earlier lesion experiments by Pierre Flourens held that the cerebral hemispheres acted as an undivided whole. At the 1861 Paris debates Pierre Gratiolet resisted localization, and in 1906 Pierre Marie still declared that the third left frontal convolution played 'no special role' in language.",
+      "citations": [
+        { "source": "broca-1861-paper", "locator": "1861–1906 localization debate" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-broca-to-cajal",
+        "kind": "parallel",
+        "label": "Compare another answer: Santiago Ramón y Cajal's neurons (1888–1894)",
+        "targetStopId": "mind-cajal-1888",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Parallel zoom from whole cortical regions down to individual microscopic nerve cells.",
+        "citations": [{ "source": "cajal-nobel-1906", "locator": "1906 Nobel Lecture" }]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Scientific Gain & Ethical Fairness",
+      "question": "“One patient's brain changed science, but it also raises a fairness question.” Give one scientific gain from Leborgne's case and one ethical problem.",
+      "starterStem": "Scientifically, Leborgne's case showed..., while ethically it raises the question of...",
+      "rubric": [
+        "Name Louis Victor Leborgne as a person, not merely a specimen.",
+        "Note both Broca's cautious localization claim and the absence of consent."
+      ],
+      "citations": [
+        { "source": "broca-1861-paper", "locator": "Bull. Soc. Anat. 36 (1861)" }
+      ]
+    }
+  },
+  {
+    "id": "mind-cajal-1888",
+    "pathwayId": "mind",
+    "order": 8,
+    "branchId": "cells-and-boundaries",
+    "branchLabel": "Localization, Neurons & Redefining Death",
+    "title": "Santiago Ramón y Cajal (1888–1894): Individual Neurons",
+    "subtitle": "Using Camillo Golgi's own silver stain to overturn Golgi's continuous-net theory of the brain.",
+    "year": 1888,
+    "dateLabel": "1 May 1888 – 1894 CE",
+    "place": "Barcelona & Madrid, Spain",
+    "region": "Europe",
+    "grade": "documented",
+    "status": "verified",
+    "familyStop": true,
+    "familyFramingNote": "Low sensitivity: stained tissue drawings resemble delicate ink trees. Mention gently that some specimens came from animal and human tissue.",
+    "objectRecord": {
+      "title": "Santiago Ramón y Cajal, 1888 neural histology paper & Legado Cajal original ink drawings",
+      "institution": "Legado Cajal, Instituto Cajal (CSIC), Madrid",
+      "identifier": "1 May 1888 Revista trimestral de Histología normal y patológica 1:1–10 · CSIC Simurg sample oai-2053267",
+      "dateLabel": "1888–1894 originals (small gap)",
+      "rightsStatus": "CSIC reproductions require request and some Simurg digitizations carry CC BY-NC-SA 4.0 (blocking commercial use), while heirs assert © on physical/CSIC photos. Preferred display: public-domain 1888 published figure.",
+      "recordUrl": "https://cajal.csic.es/en/the-cajal-legacy-in-pictures/"
+    },
+    "lookFirstPrompt": "Trace one neuron's branches with your finger. Do the branches fuse into the next cell, or stop just short across a tiny gap?",
+    "summary": "Applying Camillo Golgi's silver stain to simpler embryonic tissue, Santiago Ramón y Cajal published his breakthrough 1 May 1888 paper in a journal he funded himself—proving the brain consists of discrete individual cells (neurons) communicating across tiny gaps rather than a single fused net. Cajal wrote directly to Golgi enclosing his papers, and the two shared the 1906 Nobel Prize while rebutting each other from the podium.",
+    "coreParagraphs": [
+      {
+        "text": "After winning over leading anatomist Albert von Kölliker in Berlin (October 1889) and delivering the 1894 Croonian Lecture to the Royal Society, Cajal's Neuron Doctrine transformed neuroscience. Yet Golgi used his own 11 December 1906 Nobel lecture to defend the continuous reticular theory the day before Cajal spoke.",
+        "citations": [
+          { "source": "cajal-nobel-1906", "locator": "12 December 1906 Nobel Lecture" }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Cajal's Neuron Doctrine Papers & Nobel Debate",
+        "primaryLabel": "First neuron paper & Croonian Lecture",
+        "primaryDate": "1 May 1888 & 8 March 1894",
+        "secondLabel": "Shared Nobel Prize lectures",
+        "secondDate": "11–12 December 1906 (Golgi & Cajal rebutting each other)",
+        "note": "Direct documented exchange: Cajal used Golgi's stain and wrote to Golgi on 22 May 1888."
+      }
+    ],
+    "passage": {
+      "speaker": "Santiago Ramón y Cajal",
+      "work": "Nobel Lecture: 'The Structure and Connexions of Neurons'",
+      "dateLabel": "12 December 1906",
+      "text": "I have never met a single observed fact contrary to these assertions.",
+      "locator": "12 December 1906 Nobel Lecture (short quotation)",
+      "url": "https://www.nobelprize.org/uploads/2018/06/cajal-lecture.pdf",
+      "citations": [{ "source": "cajal-nobel-1906", "locator": "12 December 1906" }]
+    },
+    "objection": {
+      "heading": "Camillo Golgi's Reticular Theory (1906)",
+      "challenger": "Camillo Golgi (11 December 1906 Nobel Lecture)",
+      "text": "The very scientist who invented the silver stain Cajal used insisted that nerve cells fused into a continuous protoplasmic network ('reticulum'), rejecting the neuron doctrine in his own 1906 Nobel lecture.",
+      "citations": [
+        { "source": "cajal-nobel-1906", "locator": "1906 Nobel contrast with Golgi" }
+      ]
+    },
+    "forks": [
+      {
+        "id": "fork-cajal-to-harvard",
+        "kind": "parallel",
+        "label": "Compare another answer: 1968–1995 Redefining Death Around the Brain",
+        "targetStopId": "mind-harvard-1968",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Parallel jump to where the mind-in-brain shift enters law, intensive care, and clinical definitions of death.",
+        "citations": [
+          { "source": "presidents-comm-1981", "locator": "Defining Death (July 1981)" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "Separate Cells vs. Continuous Web",
+      "question": "“Brain cells are separate units that communicate across tiny gaps.” Support this claim with what Cajal saw at the branch tips, and note why Golgi saw the same stained tissue differently.",
+      "starterStem": "Cajal's drawings of embryonic tissue showed..., whereas Golgi interpreted the stain as...",
+      "rubric": [
+        "Explain how Cajal and Golgi used the same stain yet reached opposite conclusions."
+      ],
+      "citations": [{ "source": "cajal-nobel-1906", "locator": "1906 Nobel Lecture" }]
+    }
+  },
+  {
+    "id": "mind-harvard-1968",
+    "pathwayId": "mind",
+    "order": 9,
+    "branchId": "cells-and-boundaries",
+    "branchLabel": "Localization, Neurons & Redefining Death",
+    "title": "1968–1995: Mechanical Ventilators & Redefining Death Around the Brain",
+    "subtitle": "From the 1968 Harvard report ('irreversible coma') to the 1981 UDDA whole-brain standard and 1995 AAN clinical criteria.",
+    "year": 1968,
+    "dateLabel": "1968 report · 1981 federal report & 1995 clinical parameter",
+    "place": "Boston & Washington, D.C., United States",
+    "region": "Americas",
+    "grade": "debated",
+    "status": "verified",
+    "familyFramingNote": "High emotional weight (death, ventilators, withdrawal of support, organ donation). Adult-led: use plain definitions ('brain death means the whole brain has permanently stopped working; it is death, not a deep sleep or a coma'), explain why 'irreversible coma' can mislead, avoid real patient photos, and check in about recent family losses first.",
+    "objectRecord": {
+      "title": "President's Commission, Defining Death (July 1981, US GPO — public-domain substitute for copyrighted 1968 JAMA article)",
+      "institution": "U.S. Government Printing Office (Internet Archive / HathiTrust)",
+      "identifier": "GPO S/N 040-000-00451-3 · HathiTrust 001815034 · Internet Archive definingdeathrep00unit",
+      "dateLabel": "July 1981 report (deliberately displayed in place of 1968 JAMA article, © AMA until 2063)",
+      "rightsStatus": "U.S. federal government work (public domain in the US under 17 U.S.C. § 105; host scan labels unverified). The 1968 JAMA report is AMA copyright through 2063 and is cited/briefly quoted only.",
+      "recordUrl": "https://archive.org/details/definingdeathrep00unit"
+    },
+    "lookFirstPrompt": "On the title page of the 1981 federal report Defining Death, notice who wrote it and for whom. Why might a government and legal system—not just doctors—need to define death?",
+    "summary": "When modern intensive-care ventilators could keep a heart beating after total brain failure (described by Mollaret and Goulon in 1959 as 'coma dépassé'), medicine and law confronted a 3,600-year shift. The 1968 Harvard Ad Hoc Committee defined 'irreversible coma' as a new criterion of death; the 1981 President's Commission endorsed the whole-brain Uniform Determination of Death Act (UDDA); and the 1995 AAN practice parameter refined the bedside clinical test.",
+    "coreParagraphs": [
+      {
+        "text": "The 1968 Harvard criteria (JAMA, 5 August 1968) required unreceptivity/unresponsivity, no movements or breathing (3-minute apnea test), absent brainstem AND absent tendon (spinal) reflexes, a flat EEG ('of great confirmatory value'), exclusion of hypothermia/depressants, and a mandatory 24-hour repeat test.",
+        "citations": [
+          {
+            "source": "harvard-1968-jama",
+            "locator": "JAMA 205(6):337–340 (5 August 1968)"
+          }
+        ]
+      },
+      {
+        "text": "Later pre-2000 standards changed significantly: the 1981 President's Commission separated the legal whole-brain standard (UDDA) from bedside medical guidelines, and the 1995 American Academy of Neurology (AAN) parameter defined a clinical diagnosis of coma, absent brainstem reflexes, and apnea (formal PaCO2 threshold)—recognizing that spinal reflexes are compatible with brain death and making EEG optional rather than required.",
+        "citations": [
+          {
+            "source": "presidents-comm-1981",
+            "locator": "Defining Death (July 1981), UDDA text"
+          },
+          {
+            "source": "aan-1995-parameter",
+            "locator": "Neurology 45(5):1012–1014 (1995)"
+          }
+        ]
+      }
+    ],
+    "twoDates": [
+      {
+        "subject": "Harvard 1968 Report vs. 1981 President's Commission Artifact",
+        "primaryLabel": "Original Harvard criteria",
+        "primaryDate": "5 August 1968 (precursor: Mollaret & Goulon, 1959)",
+        "secondLabel": "Displayed public-domain artifact",
+        "secondDate": "July 1981 (Defining Death, US GPO; followed by 1995 AAN parameter)",
+        "note": "Deliberate legal and pedagogical substitution: 1968 JAMA is AMA copyright through 2063, while the 1981 federal report is public domain and shows how law formalized whole-brain death."
+      }
+    ],
+    "passage": {
+      "speaker": "President's Commission (Uniform Determination of Death Act)",
+      "work": "Defining Death (July 1981, U.S. federal work, public domain)",
+      "dateLabel": "9 July 1981",
+      "text": "An individual who has sustained either (1) irreversible cessation of circulatory and respiratory functions, or (2) irreversible cessation of all functions of the entire brain, including the brain stem, is dead.",
+      "locator": "Defining Death (1981), UDDA model statute (paired with 1968 Harvard aim: 'Our primary purpose is to define irreversible coma as a new criterion for death.')",
+      "url": "https://archive.org/details/definingdeathrep00unit",
+      "citations": [
+        { "source": "presidents-comm-1981", "locator": "UDDA text (1981)" },
+        { "source": "harvard-1968-jama", "locator": "p. 337 (brief fair-use quote)" }
+      ]
+    },
+    "objection": {
+      "heading": "Philosophical Critique & Debated Motives",
+      "challenger": "Hans Jonas (1974) & historians of bioethics",
+      "text": "Philosopher Hans Jonas ('Against the Stream,' 1974) argued that no sharp line between life and death can be drawn in a ventilated body and warned that redefining death served organ procurement. Historians continue to debate the Harvard committee's primary motive—sparing families futile care and achieving clinical accuracy (Wijdicks, 2003) vs. expanding organ-donation access (Nair-Collins, 2022).",
+      "citations": [
+        {
+          "source": "jonas-1974-critique",
+          "locator": "Philosophical Essays (1974), pp. 132–140"
+        },
+        { "source": "harvard-1968-jama", "locator": "Historiographical debate" }
+      ]
+    },
+    "whatEvidenceCannotShow": "The 1981 UDDA represents the U.S. whole-brain legal formulation (not the UK brainstem formulation), and historical sources remain divided on how heavily organ transplantation weighed in the 1968 committee's deliberations.",
+    "forks": [
+      {
+        "id": "fork-harvard-to-smith",
+        "kind": "parallel",
+        "label": "Return to the start: Edwin Smith Surgical Papyrus (c. 1600 BCE)",
+        "targetStopId": "mind-edwin-smith",
+        "targetPathwayId": "mind",
+        "evidenceNote": "Compare ancient Egyptian heart-centered definitions of life and judgment with 20th-century whole-brain criteria.",
+        "citations": [
+          { "source": "nyam-edwin-smith", "locator": "Egyptian heart vs. brain" }
+        ]
+      }
+    ],
+    "atlasLinks": [],
+    "notebookPrompt": {
+      "title": "When Machines Change a Definition",
+      "question": "“Machines changed how we define death.” Support this claim using what a mechanical ventilator does and the two options written into the 1981 UDDA text.",
+      "starterStem": "Because a ventilator can keep circulation and breathing going after..., the 1981 UDDA defined death using two criteria:...",
+      "rubric": [
+        "Explain both cardiopulmonary and whole-brain branches of the 1981 UDDA.",
+        "Note one difference between 1968 Harvard criteria and 1995 clinical standards."
+      ],
+      "citations": [
+        { "source": "presidents-comm-1981", "locator": "UDDA (1981)" },
+        { "source": "aan-1995-parameter", "locator": "1995 clinical criteria" }
+      ]
+    }
+  }
+]

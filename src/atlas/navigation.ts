@@ -8,13 +8,26 @@ import {
   normalizeJourneyFilters,
   type JourneyFilters,
 } from './journey-filters';
+import type { ChristmasTrack } from './christmas-model';
+import { IDEA_PATHWAY_IDS, type IdeaPathwayId } from './ideas-model';
+const CHRISTMAS_TRACK_IDS: readonly ChristmasTrack[] = [
+  'full',
+  'family',
+  'magi',
+  'gifts',
+  'calendar',
+  'sound',
+];
 export interface Location {
   journeyFilters?: JourneyFilters;
   legacy: string | null;
-  destination: 'explore' | 'journeys' | 'notebook' | 'lesson-200' | 'christmas';
+  destination:
+    'explore' | 'journeys' | 'notebook' | 'lesson-200' | 'christmas' | 'ideas';
   lessonRevisit?: true;
-  christmasTrack?: 'family' | 'magi' | 'gifts' | 'calendar' | 'sound';
+  christmasTrack?: ChristmasTrack;
+  ideasPathway?: IdeaPathwayId;
   section?: string;
+  storyMoment?: true;
   pinnedComparison?: true;
   view: 'stories' | 'timeline' | 'world';
   scale: 'world' | 'era' | 'local';
@@ -50,16 +63,18 @@ export const initialLocation: Location = {
 export function readLocation(search: string): Location {
   const q = new URLSearchParams(search);
   const page = q.get('page');
-  const christmasTracks = ['family', 'magi', 'gifts', 'calendar', 'sound'] as const;
-  const requestedTrack = q.get('ctrack');
-  const christmasTrack = christmasTracks.find((track) => track === requestedTrack);
   const destination =
     page === 'notebook' ||
     page === 'journeys' ||
     page === 'lesson-200' ||
-    page === 'christmas'
+    page === 'christmas' ||
+    page === 'ideas'
       ? page
       : 'explore';
+  const rawTrack = q.get('ctrack');
+  const christmasTrack = CHRISTMAS_TRACK_IDS.find((t) => t === rawTrack);
+  const rawPathway = q.get('pathway');
+  const ideasPathway = IDEA_PATHWAY_IDS.find((p) => p === rawPathway);
   const section = q.get('section')?.trim();
   const rawYear = q.get('year') ?? '200';
   const year =
@@ -86,8 +101,14 @@ export function readLocation(search: string): Location {
     ...(destination === 'lesson-200' && q.get('revisit') === '1'
       ? { lessonRevisit: true as const }
       : {}),
-    ...(destination === 'christmas' && christmasTrack ? { christmasTrack } : {}),
+    ...(destination === 'christmas' && christmasTrack && christmasTrack !== 'full'
+      ? { christmasTrack }
+      : {}),
+    ...(destination === 'ideas' && ideasPathway ? { ideasPathway } : {}),
     ...(section && section.length <= 250 ? { section } : {}),
+    ...(q.get('scope') === 'moment' && q.get('view') === 'stories'
+      ? { storyMoment: true as const }
+      : {}),
     ...(q.get('pinned') === '1' ? { pinnedComparison: true as const } : {}),
     view:
       q.get('view') === 'world'
@@ -145,8 +166,10 @@ export function locationQuery(l: Location): string {
     if (l[k]) q.set(k, l[k]);
   if (l.evidence) q.set('evidence', '1');
   if (l.destination === 'lesson-200' && l.lessonRevisit) q.set('revisit', '1');
-  if (l.destination === 'christmas' && l.christmasTrack)
+  if (l.destination === 'christmas' && l.christmasTrack && l.christmasTrack !== 'full')
     q.set('ctrack', l.christmasTrack);
+  if (l.destination === 'ideas' && l.ideasPathway) q.set('pathway', l.ideasPathway);
+  if (l.view === 'stories' && l.storyMoment) q.set('scope', 'moment');
   if (l.section) q.set('section', l.section);
   if (l.compare && l.pinnedComparison) q.set('pinned', '1');
   if (l.journey) q.set('step', String(l.step));

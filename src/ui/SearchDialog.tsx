@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import type { SearchHit } from '../search/query.ts';
 
 const KIND: Record<SearchHit['kind'], string> = {
-  polity: 'State',
+  polity: 'Polity',
   person: 'Person',
   callout: 'Note',
   band: 'Band',
@@ -36,7 +36,8 @@ export function SearchDialog({
         onClose();
         return;
       }
-      if (count === 0) return;
+      if (count === 0 || event.isComposing) return;
+      if (event.key === 'Enter' && event.target instanceof HTMLButtonElement) return;
       if (event.key === 'ArrowDown') {
         event.preventDefault();
         setCursor({ query, index: Math.min(count - 1, active + 1) });
@@ -61,6 +62,11 @@ export function SearchDialog({
     return () => window.removeEventListener('keydown', onKey);
   }, [active, count, hits, onClose, onPick, onQuery, query, recents, showingRecents]);
 
+  useEffect(() => {
+    document
+      .querySelector<HTMLElement>('.search-hit[aria-selected="true"]')
+      ?.scrollIntoView?.({ block: 'nearest' });
+  }, [active, query]);
   return (
     <div className="search-pop" id="search-dialog" role="dialog" aria-label="Search">
       <div className="search-pop-head">

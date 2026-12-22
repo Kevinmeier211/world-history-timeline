@@ -40,6 +40,7 @@ it('announces a valid date and corrects zero without returning lexical matches',
         close: vi.fn(),
         openSubject: vi.fn(),
         startJourney: vi.fn(),
+        openLesson: vi.fn(),
       }),
     );
     await waitFor(() =>
@@ -57,6 +58,11 @@ it('announces a valid date and corrects zero without returning lexical matches',
     expect(status).toHaveTextContent('Go to 2000 CE by date.');
     fireEvent.click(screen.getByRole('button', { name: 'Go to 2000 CE' }));
     expect(goYear).toHaveBeenCalledWith(2000);
+    fireEvent.change(input, { target: { value: 'Colima' } });
+    expect(status).toHaveTextContent('2 results · 1 case · 1 lesson');
+    fireEvent.change(input, { target: { value: 'unfindablexyz' } });
+    expect(status).toHaveTextContent('0 results');
+    expect(screen.getByText(/No match in the current selection/)).toBeVisible();
   } finally {
     if (showModal)
       Object.defineProperty(HTMLDialogElement.prototype, 'showModal', showModal);
@@ -96,6 +102,7 @@ it('opens search without rerendering its parent, resets on reopen, and closes fo
         goYear: vi.fn(),
         openSubject: vi.fn(),
         startJourney: vi.fn(),
+        openLesson: vi.fn(),
       }),
     );
   }

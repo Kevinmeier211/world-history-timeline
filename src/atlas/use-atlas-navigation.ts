@@ -4,6 +4,8 @@ import { locationQuery, readBrowserLocation, type Location } from './navigation'
 
 export type ReadingTarget =
   | 'title'
+  | 'savedClaim'
+  | 'exhibition'
   | 'evidence'
   | 'context'
   | 'object'
@@ -14,6 +16,8 @@ export type ReadingTarget =
 
 const selectors: Record<ReadingTarget, string> = {
   title: '[data-reading-title]',
+  savedClaim: '[data-saved-claim]',
+  exhibition: '[data-reading-title]',
   evidence: '[data-evidence-title]',
   context: '[data-context-title]',
   object: '.dossier .image-open',
@@ -26,10 +30,44 @@ const browserLocation = () =>
   readBrowserLocation(window.location.search, window.location.hash);
 
 function readingTargetFor(location: Location): ReadingTarget {
+  if (
+    location.section &&
+    (location.destination === 'christmas' || location.destination === 'ideas')
+  )
+    return 'exhibition';
   if (location.destination !== 'explore' || location.compare) return 'title';
   if (location.evidence) return 'evidence';
   if (location.section) return 'passage';
   return location.journey ? 'journey' : 'title';
+}
+
+// A shared #inspect link brings the first action into view. It never opens a
+// dialog or substitutes a different object when a saved link becomes stale.
+function inspectionEntry(location: Location): HTMLElement | null {
+  if (location.destination === 'christmas' && location.section) {
+    const room = document.getElementById(location.section);
+    if (room?.dataset.roomId !== location.section || !room.closest('main')) return null;
+    return room.querySelector('.xmas-room-lead-plate [data-inspect-plate]');
+  }
+  if (location.destination === 'lesson-200' && location.lessonRevisit) {
+    return document.querySelector('.lesson-200 .lesson-panel .image-open');
+  }
+  if (
+    location.destination !== 'explore' ||
+    !location.subject ||
+    !location.object ||
+    location.compare ||
+    location.section ||
+    location.journey ||
+    location.evidence
+  )
+    return null;
+  const figure = document.querySelector<HTMLElement>(
+    '.dossier-opening [data-media-id]',
+  );
+  return figure?.dataset.mediaId === location.object
+    ? figure.querySelector('.image-open')
+    : null;
 }
 
 interface ReadingPosition {
@@ -43,6 +81,8 @@ interface ReadingPosition {
 // accessible text still matches after the destination has finished loading.
 function focusSelector(element: Element | null): string | null {
   if (!(element instanceof HTMLElement) || element === document.body) return null;
+  if (element.dataset.returnId)
+    return '[data-return-id="' + CSS.escape(element.dataset.returnId) + '"]';
   if (element.id) return '#' + CSS.escape(element.id);
   const parts: string[] = [];
   let current: Element | null = element;
@@ -78,7 +118,12 @@ export function useAtlasNavigation(ready: boolean) {
   const frame = useRef<number | null>(null);
   const refineControls = useRef<HTMLDetailsElement>(null);
   const readingTarget = useRef<ReadingTarget | null>(
-    location.journey || location.subject ? readingTargetFor(location) : null,
+    location.journey ||
+      location.subject ||
+      location.section ||
+      (location.lessonRevisit && window.location.hash === '#inspect')
+      ? readingTargetFor(location)
+      : null,
   );
 
   const cancelPendingFocus = useCallback(() => {
@@ -116,7 +161,25 @@ export function useAtlasNavigation(ready: boolean) {
       }
       const requested = readingTarget.current;
       if (!requested) return;
-      const requestedTarget = document.querySelector<HTMLElement>(selectors[requested]);
+      const section =
+        requested === 'exhibition'
+          ? document.getElementById(browserLocation().section ?? '')
+          : null;
+      const heading =
+        section?.closest('main') &&
+        (section.matches('h2,h3')
+          ? section
+          : section.querySelector<HTMLElement>('h2,h3'));
+      const inspection =
+        !restoration.current &&
+        window.location.hash === '#inspect' &&
+        (requested === 'exhibition' || requested === 'title')
+          ? inspectionEntry(browserLocation())
+          : null;
+      const requestedTarget =
+        inspection ??
+        heading ??
+        document.querySelector<HTMLElement>(selectors[requested]);
       const contextDisclosure =
         requested === 'context'
           ? requestedTarget?.closest<HTMLDetailsElement>('.dossier-context')
@@ -140,8 +203,15 @@ export function useAtlasNavigation(ready: boolean) {
         ? document.querySelector<HTMLElement>(saved.selector)
         : null;
       const target =
-        (previousTarget && focusLabel(previousTarget) === saved?.label
+        (previousTarget &&
+        (previousTarget.dataset.returnId ||
+          focusLabel(previousTarget) === saved?.label) &&
+        (!previousTarget.closest('nav[data-expanded]') ||
+          previousTarget.getClientRects().length)
           ? previousTarget
+          : null) ??
+        (saved && browserLocation().preview
+          ? document.querySelector<HTMLElement>('.story-preview h2')
           : null) ??
         requestedTarget ??
         document.querySelector<HTMLElement>('main h1') ??
@@ -162,13 +232,38 @@ export function useAtlasNavigation(ready: boolean) {
       target.focus({ preventScroll: true });
       if (saved) {
         window.scrollTo({ left: saved.x, top: saved.y, behavior: 'instant' });
+        // A transient picker, changed line wrapping or a collapsed disclosure
+        // can make the old pixel position unrelated to the original control.
+        const reveal = () => {
+          if (
+            generation !== focusGeneration.current ||
+            target !== document.activeElement
+          )
+            return;
+          const rect = target.getBoundingClientRect();
+          if (rect.top < 0 || rect.bottom > window.innerHeight) {
+            target.scrollIntoView({ block: 'center', behavior: 'instant' });
+          }
+        };
+        reveal();
+        frame.current = requestAnimationFrame(reveal);
+      } else if (inspection) {
+        const plate = inspection.closest('.xmas-plate');
+        (plate ?? inspection).scrollIntoView({
+          block: plate ? 'start' : 'center',
+          behavior: 'instant',
+        });
       } else {
         const surface =
-          requested === 'title' || requested === 'context' || requested === 'journey'
-            ? (target.closest(
-                '.dossier, .comparison, .chapter-intro, .timeline-intro, .page-reading, .journey-context',
-              ) ?? target)
-            : target;
+          requested === 'exhibition'
+            ? (target.closest('header') ?? target)
+            : requested === 'title' ||
+                requested === 'context' ||
+                requested === 'journey'
+              ? (target.closest(
+                  '.lesson-heading, .dossier, .comparison, .chapter-intro, .timeline-intro, .page-reading, .journey-context',
+                ) ?? target)
+              : target;
         surface.scrollIntoView({
           block: requested === 'preview' ? 'nearest' : 'start',
           behavior: 'instant',
@@ -220,7 +315,13 @@ export function useAtlasNavigation(ready: boolean) {
       setLocation(restored);
       setYearText(formatYear(restored.year));
     };
+    const takeOver = () => {
+      cancelPendingFocus();
+      readingTarget.current = null;
+      restoration.current = null;
+    };
     const pointer = (event: PointerEvent) => {
+      takeOver();
       // WebKit mouse activation can blur a focused button before its click handler.
       // Retain the activated control as the origin for the subsequent return.
       pointerOrigin.current =
@@ -231,6 +332,7 @@ export function useAtlasNavigation(ready: boolean) {
           : null;
     };
     const keyboard = () => {
+      takeOver();
       pointerOrigin.current = null;
     };
     const focusChanged = (event: FocusEvent) => {
@@ -244,6 +346,7 @@ export function useAtlasNavigation(ready: boolean) {
         pointerOrigin.current = null;
       rememberPosition();
     };
+    document.addEventListener('wheel', takeOver, { passive: true });
     document.addEventListener('pointerdown', pointer);
     document.addEventListener('keydown', keyboard);
     window.addEventListener('popstate', pop);
@@ -255,6 +358,7 @@ export function useAtlasNavigation(ready: boolean) {
       window.removeEventListener('popstate', pop);
       window.removeEventListener('scroll', rememberPosition);
       document.removeEventListener('focusin', focusChanged);
+      document.removeEventListener('wheel', takeOver);
       document.removeEventListener('pointerdown', pointer);
       document.removeEventListener('keydown', keyboard);
     };
@@ -279,25 +383,29 @@ export function useAtlasNavigation(ready: boolean) {
           (!!previous.compare && !next.compare) ||
           (previous.subject !== next.subject && !!next.subject));
       restoration.current = returning ? (routes.current.get(query) ?? null) : null;
-      readingTarget.current = changingStop
-        ? 'journey'
-        : next.subject &&
-            next.subject === previous.subject &&
-            next.destination === previous.destination &&
-            !next.compare &&
-            !previous.compare
-          ? next.evidence !== previous.evidence
-            ? 'evidence'
-            : next.object !== previous.object
-              ? 'object'
-              : next.view !== previous.view && next.view === 'world'
-                ? 'context'
-                : next.section
-                  ? 'passage'
-                  : 'title'
-          : next.destination === 'explore' && next.section && !next.compare
-            ? 'passage'
-            : 'title';
+      if (readingTargetFor(next) === 'exhibition') restoration.current = null;
+      readingTarget.current =
+        readingTargetFor(next) === 'exhibition'
+          ? 'exhibition'
+          : changingStop
+            ? 'journey'
+            : next.subject &&
+                next.subject === previous.subject &&
+                next.destination === previous.destination &&
+                !next.compare &&
+                !previous.compare
+              ? next.evidence !== previous.evidence
+                ? 'evidence'
+                : next.object !== previous.object
+                  ? 'object'
+                  : next.view !== previous.view && next.view === 'world'
+                    ? 'context'
+                    : next.section
+                      ? 'passage'
+                      : 'title'
+              : next.destination === 'explore' && next.section && !next.compare
+                ? 'passage'
+                : 'title';
       if (replace || query === locationKey.current)
         window.history.replaceState(window.history.state, '', query);
       else {

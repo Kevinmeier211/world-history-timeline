@@ -49,7 +49,9 @@ if (!d.startsWith('M')) throw new Error('watermark path is empty');
 const svg = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${box.x} ${box.y} ${box.width} ${box.height}" fill="currentColor">`,
-  `  <path d="${d}"/>`,
+  '  <g id="chronos-land">',
+  `    <path d="${d}"/>`,
+  '  </g>',
   '</svg>',
   '',
 ].join('\n');

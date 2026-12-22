@@ -1,3 +1,4 @@
+import { clickAtlasNavigation } from './atlas-navigation.mjs';
 /* global console, window */
 import { chromium } from 'playwright';
 import { URLSearchParams } from 'node:url';
@@ -230,7 +231,7 @@ try {
       result: 'pass: all stops, feedback states and saved question',
     });
   }
-  await p.getByRole('button', { name: 'Notebook', exact: true }).click();
+  await clickAtlasNavigation(p, 'Notebook');
   await expect(p.locator('.notebook-list article')).toHaveCount(journeyIds.length);
   const downloaded = p.waitForEvent('download');
   await p.getByRole('button', { name: 'Export notebook' }).click();

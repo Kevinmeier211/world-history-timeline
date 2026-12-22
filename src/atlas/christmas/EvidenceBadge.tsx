@@ -1,4 +1,10 @@
-const grades = {
+import type { Citation, Source } from '../model';
+import type { EvidenceGrade } from '../christmas-model';
+
+const GRADE_META: Record<
+  EvidenceGrade,
+  { symbol: string; label: string; description: string }
+> = {
   documented: {
     symbol: '●',
     label: 'Documented',
@@ -19,40 +25,38 @@ const grades = {
     label: 'Not supported',
     description: 'Contradicted by surviving primary evidence.',
   },
-} as const;
+};
 
-export type ChristmasGrade = keyof typeof grades;
-
-export function EvidenceGrade({
+export function EvidenceBadge({
   grade,
   compact = false,
 }: {
-  grade: ChristmasGrade;
+  grade: EvidenceGrade;
   compact?: boolean;
 }) {
-  const item = grades[grade];
+  const meta = GRADE_META[grade];
   return (
     <span
       className={`xmas-badge xmas-badge--${grade}${compact ? ' xmas-badge--compact' : ''}`}
-      title={item.description}
+      title={meta.description}
     >
       <span className="xmas-badge-shape" aria-hidden="true">
-        {item.symbol}
+        {meta.symbol}
       </span>
-      <span>{item.label}</span>
+      <span>{meta.label}</span>
     </span>
   );
 }
 
-export function GradeKey() {
+export function EvidenceKey() {
   return (
     <dl className="xmas-grade-key" aria-label="Evidence grade key">
-      {(Object.keys(grades) as ChristmasGrade[]).map((grade) => (
-        <div className="xmas-grade-key-item" key={grade}>
+      {(Object.keys(GRADE_META) as EvidenceGrade[]).map((grade) => (
+        <div key={grade} className="xmas-grade-key-item">
           <dt>
-            <EvidenceGrade grade={grade} />
+            <EvidenceBadge grade={grade} />
           </dt>
-          <dd>{grades[grade].description}</dd>
+          <dd>{GRADE_META[grade].description}</dd>
         </div>
       ))}
     </dl>
@@ -63,8 +67,8 @@ export function ChristmasCitations({
   citations,
   sources,
 }: {
-  citations: { source: string; locator: string }[];
-  sources: { id: string; title: string; url: string; institution?: string }[];
+  citations: Citation[];
+  sources: Source[];
 }) {
   if (!citations.length) return null;
   return (

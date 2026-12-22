@@ -25,24 +25,17 @@ try {
       const activate = (locator) => (mobile ? locator.tap() : locator.click());
       const button = (name) => page.getByRole('button', { name, exact: true });
       await page.goto(origin);
-      const start = page.getByRole('button', { name: /^Start the 200 CE lesson/ });
+      const start = page.getByRole('button', { name: /^Start the 8-minute lesson/ });
       await expect(start).toBeInViewport({ ratio: 1 });
       await activate(start);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(
         'Two building models',
       );
-      await expect(
-        page.getByText(/Luoyang and Han-ruled regions of China/),
-      ).toBeVisible();
-      await expect(page.getByText(/Colima, western Mexico/)).toBeVisible();
-      const watchtower = page.getByRole('region', { name: 'Look at the watchtower' });
-      const colima = page.getByRole('region', { name: 'Look at the Colima model' });
-      await expect(watchtower).toBeVisible();
-      await expect(colima).toBeVisible();
       await expect(page.getByRole('heading', { level: 1 })).toBeFocused();
-      await expect(
-        page.getByText('1st–early 3rd century', { exact: true }),
-      ).toBeHidden();
+      const pair = page.locator('.lesson-pair');
+      await expect(pair).toContainText('1st–early 3rd century');
+      await expect(pair).toContainText('200 BCE–200 CE');
+      await expect(pair).toBeInViewport({ ratio: 1 });
       await activate(button('Inspect object: Central Watchtower'));
       const inspection = page.getByRole('dialog', { name: 'Central Watchtower' });
       await expect(inspection).toBeVisible();
@@ -51,16 +44,12 @@ try {
       await activate(inspection.getByRole('button', { name: 'Close inspection' }));
       await expect(inspection).toBeHidden();
       await expect(button('Inspect object: Central Watchtower')).toBeFocused();
-      await activate(
-        watchtower.getByText('Read the museum’s interpretation', { exact: true }),
-      );
-      await expect(page.getByText('25–220 CE', { exact: true })).toBeVisible();
+      await activate(page.getByText('Read the museum’s interpretations and credits'));
+      const colima = page.locator('.lesson-objects details[open]');
+      await expect(colima.getByText('25–220 CE', { exact: true })).toBeVisible();
       await expect(
-        page.getByText('1st–early 3rd century', { exact: true }),
+        colima.getByText('1st–early 3rd century', { exact: true }),
       ).toBeVisible();
-      await activate(
-        colima.getByText('Read the museum’s interpretation', { exact: true }),
-      );
       await expect(
         colima.getByText('200 BCE–200 CE', { exact: true }).last(),
       ).toBeVisible();
@@ -71,10 +60,33 @@ try {
         'href',
         'https://www.metmuseum.org/art/collection/search/317600',
       );
-      await expect(button('Save my claim')).toBeDisabled();
-      await page.getByLabel('Your two sentences').fill(firstAnswer);
-      await activate(button('Save my claim'));
-      const saveDialog = page.getByRole('dialog', { name: 'Keep a question' });
+      await expect(button('Save to Notebook')).toBeDisabled();
+      const draft = page.getByLabel('Your two sentences');
+      const example = firstAnswer + '\nA second look · café';
+      await draft.fill(example);
+      if (mobile) {
+        const again = button('Inspect again: Han watchtower');
+        await activate(again);
+        await expect(inspection).toBeVisible();
+        await activate(inspection.getByRole('button', { name: 'Close inspection' }));
+        await expect(again).toBeFocused();
+        await expect(draft).toHaveValue(example);
+      }
+      await activate(button('View Notebook'));
+      await expect(button('Return to your draft')).toBeVisible();
+      await expect(button('Export notebook')).toHaveCount(0);
+      await page.goBack();
+      await expect(draft).toHaveValue(example);
+      await page.goForward();
+      await page.goBack();
+      await page.reload();
+      await expect(draft).toHaveValue(example);
+      await activate(button('Save to Notebook'));
+      await activate(button('Cancel'));
+      await expect(draft).toHaveValue(example);
+      await draft.fill(firstAnswer);
+      await activate(button('Save to Notebook'));
+      const saveDialog = page.getByRole('dialog', { name: 'Review your claim' });
       await expect(
         saveDialog.getByLabel('Your thinking, if you want to record it'),
       ).toHaveValue(firstAnswer);
@@ -85,10 +97,10 @@ try {
         expect(axe.violations.map((violation) => violation.id)).toEqual([]);
       }
       await activate(button('Save on this device'));
-      await expect(
-        page.getByText('Saved on this device. Revisit it from Notebook.'),
-      ).toBeVisible();
-      await activate(button('Open Notebook'));
+      await expect(page.getByText('Saved on this device')).toBeVisible();
+      await activate(button('View saved claim'));
+      await expect(page.locator('[data-saved-claim]')).toBeFocused();
+      await expect(page.locator('[data-saved-claim]')).toBeInViewport({ ratio: 1 });
       await expect(
         page.getByRole('heading', { name: 'Two building models' }),
       ).toBeVisible();
@@ -179,12 +191,15 @@ try {
       }
       await page.goto(`${origin}/?print=lesson-200`);
       await expect(page.locator('.lesson-print.print-page')).toHaveCount(2);
-      await expect(page.locator('.lesson-print.print-page').first()).not.toContainText(
-        'may have served as the lid',
-      );
-      await expect(page.locator('.lesson-print.print-page').first()).toContainText(
-        /adult page/i,
-      );
+      await page.emulateMedia({ media: 'print' });
+      await page
+        .locator('.lesson-print img')
+        .evaluateAll((nodes) => Promise.all(nodes.map((node) => node.decode())));
+      const pdf = await page.pdf({ printBackground: true, preferCSSPageSize: true });
+      expect(pdf.toString('latin1').match(/\/Type\s*\/Page\b/g)).toHaveLength(2);
+      const student = page.locator('.lesson-print.print-page').first();
+      await expect(student).toContainText('What possible use');
+      await expect(student).not.toContainText('may have served as the lid');
       await expect(page.locator('.lesson-print.print-page').last()).toContainText(
         'may have served as the lid',
       );

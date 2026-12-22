@@ -37,7 +37,7 @@ export function useNotebook(onMessage: (message: string) => void) {
     window.addEventListener('storage', refresh);
     return () => window.removeEventListener('storage', refresh);
   }, [onMessage]);
-  async function updateBook(n: Notebook) {
+  async function updateBook(n: Notebook, requirePersistence = false) {
     const base = bookRef.current;
     const version = ++bookVersion.current;
     pendingWrites.current++;
@@ -63,6 +63,14 @@ export function useNotebook(onMessage: (message: string) => void) {
       }
       return true;
     } catch {
+      // The lesson keeps a separate draft. Roll back its optimistic insert
+      // so retrying after a failed write cannot duplicate the note.
+      if (requirePersistence && version === bookVersion.current) {
+        bookRef.current = base;
+        setBook(base);
+        if (unsavedBase.current === base) unsavedBase.current = null;
+        return false;
+      }
       setNotebookPersisted(false);
       onMessage(
         'These entries are available for this visit, but browser storage could not save them safely. Export the notebook now to preserve them. Existing saved data has not been replaced.',

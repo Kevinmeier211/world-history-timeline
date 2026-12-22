@@ -28,6 +28,9 @@ export function NotebookView({
   onImport,
   persisted,
   onRecovered,
+  hasLessonDraft,
+  savedClaimId,
+  openLesson,
 }: {
   book: Notebook;
   onChange: (b: Notebook) => Promise<boolean>;
@@ -37,6 +40,9 @@ export function NotebookView({
   onImport: (incoming: Notebook) => Promise<boolean>;
   onRecovered: (book: Notebook) => void;
   persisted: boolean;
+  hasLessonDraft: boolean;
+  savedClaimId?: string;
+  openLesson: () => void;
 }) {
   const [message, setMessage] = useState('');
   const [revealed, setRevealed] = useState<string[]>([]);
@@ -53,6 +59,9 @@ export function NotebookView({
     if (editingId)
       editor.current?.querySelector<HTMLElement>('input, textarea')?.focus();
   }, [editingId, editingMode]);
+  const lessonAction = hasLessonDraft
+    ? 'Return to your draft'
+    : 'Start the 8-minute lesson';
   const collections = [...new Set(book.notes.map((n) => n.collection || 'Household'))];
   const activeFilter = collections.includes(filter) ? filter : '';
   const visible = book.notes.filter(
@@ -150,7 +159,11 @@ export function NotebookView({
   return (
     <section className="page-reading notebook-view">
       <p className="eyebrow">
-        {persisted ? 'Saved on this device' : 'Available for this visit'}
+        {!book.notes.length
+          ? '0 saved entries'
+          : persisted
+            ? 'Saved on this device'
+            : 'Available for this visit'}
       </p>
       <h1 tabIndex={-1}>Your notebook</h1>
       <p>
@@ -163,9 +176,26 @@ export function NotebookView({
           keep them.
         </p>
       )}
+      {(!book.notes.length || hasLessonDraft) && (
+        <div className="empty-note">
+          <h2>
+            {hasLessonDraft
+              ? 'Unfinished lesson · Two building models'
+              : 'No saved entries yet'}
+          </h2>
+          <p>
+            {hasLessonDraft
+              ? 'Your answer is a draft. Save it from the lesson to add it here.'
+              : 'Compare two museum objects and keep your first answer here.'}
+          </p>
+          <button className="active" aria-label={lessonAction} onClick={openLesson}>
+            {lessonAction}
+          </button>
+        </div>
+      )}
       <NotebookRecovery book={book} recovered={onRecovered} />
       <div className="actions">
-        <button onClick={download}>Export notebook</button>
+        {book.notes.length > 0 && <button onClick={download}>Export notebook</button>}
         <label className="file-button">
           Import notebook
           <input
@@ -378,34 +408,27 @@ export function NotebookView({
           </form>
         </section>
       )}
-      <div className="notebook-filters">
-        <label>
-          Collection{' '}
-          <select value={activeFilter} onChange={(e) => setFilter(e.target.value)}>
-            <option value="">All collections</option>
-            {collections.map((c) => (
-              <option key={c}>{c}</option>
-            ))}
-          </select>
-        </label>
-        <button disabled={!visible.length} onClick={revisit}>
-          Revisit an earlier question
-        </button>
-      </div>
+      {book.notes.length > 0 && (
+        <div className="notebook-filters">
+          <label>
+            Collection{' '}
+            <select value={activeFilter} onChange={(e) => setFilter(e.target.value)}>
+              <option value="">All collections</option>
+              {collections.map((c) => (
+                <option key={c}>{c}</option>
+              ))}
+            </select>
+          </label>
+          <button disabled={!visible.length} onClick={revisit}>
+            Revisit an earlier question
+          </button>
+        </div>
+      )}
       {visible.length > 0 && (
         <p className="scope-note">
           Revisit chooses the oldest saved update in this collection. Reveal earlier
           thinking when you are ready.
         </p>
-      )}
-      {!book.notes.length && (
-        <div className="empty-note">
-          <h2>Start with a question</h2>
-          <p>
-            Open a subject and save something to think about again. Journeys and
-            comparisons can be saved too.
-          </p>
-        </div>
       )}
       {book.notes.length > 0 && !visible.length && (
         <p>No entries in this collection. Choose All collections to see the rest.</p>
@@ -419,7 +442,11 @@ export function NotebookView({
               {n.updated && <> · Updated {new Date(n.updated).toLocaleDateString()}</>}
               {n.importedFrom && ' · Imported alternative'}
             </p>
-            <h2 id={'note-' + n.id} tabIndex={-1}>
+            <h2
+              data-saved-claim={n.id === savedClaimId || undefined}
+              id={'note-' + n.id}
+              tabIndex={-1}
+            >
               {n.title}
             </h2>
             <p className="question">{n.question}</p>

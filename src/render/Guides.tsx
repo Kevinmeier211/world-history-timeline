@@ -12,9 +12,28 @@ import { axisMarks } from './axis.ts';
 
 const PLOT_RIGHT = LEFT_GUTTER + PLOT_WIDTH;
 
-export function Guides({ scale }: { scale: number }) {
+// On screen the timeline crosses some of the ribbons at low zoom. Draw
+// dates last so a dark ribbon cannot hide a digit or the BCE/CE suffix.
+export function AxisDates({ scale }: { scale: number }) {
+  return (
+    <g className="axis-dates" pointerEvents="none">
+      {axisMarks(scale).labels.map((year) => (
+        <text
+          key={year}
+          className="axis-label"
+          x={LEFT_GUTTER + 8}
+          y={yOfYear(year)}
+          dy="-4"
+        >
+          {formatYear(year)}
+        </text>
+      ))}
+    </g>
+  );
+}
+
+export function Guides({ scale, print = false }: { scale: number; print?: boolean }) {
   const marks = axisMarks(scale);
-  const labelSet = new Set(marks.labels);
   return (
     <g className="guides">
       {POSTER_ERAS.map((era, index) => {
@@ -63,14 +82,10 @@ export function Guides({ scale }: { scale: number }) {
               y1={y}
               y2={y}
             />
-            {labelSet.has(year) ? (
-              <text className="axis-label" x={LEFT_GUTTER + 8} y={y} dy="-4">
-                {formatYear(year)}
-              </text>
-            ) : null}
           </g>
         );
       })}
+      {print && <AxisDates scale={scale} />}
     </g>
   );
 }

@@ -1,4 +1,4 @@
-import type { RefObject } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import {
   initialLocation,
   locationQuery,
@@ -22,6 +22,27 @@ export function AtlasHeader({
   openSearch: () => void;
   toggleTheme: () => void;
 }) {
+  const [expanded, setExpanded] = useState(false);
+  const menu = useRef<HTMLButtonElement>(null);
+  const current =
+    location.destination === 'lesson-200' ? 'Lesson' : location.destination;
+  function closeMenu() {
+    if (expanded) {
+      setExpanded(false);
+      menu.current?.focus();
+    }
+  }
+  useEffect(() => {
+    if (!expanded) return;
+    const escape = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setExpanded(false);
+        menu.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', escape);
+    return () => document.removeEventListener('keydown', escape);
+  }, [expanded]);
   return (
     <header className="app-header">
       <a
@@ -29,6 +50,7 @@ export function AtlasHeader({
         href="?"
         onClick={(e) => {
           e.preventDefault();
+          closeMenu();
           navigate(initialLocation);
         }}
       >
@@ -37,71 +59,89 @@ export function AtlasHeader({
         </span>
         <span>
           CHRONOS <small>A WORLD HISTORY ATLAS</small>
+          <span className="current-location">{current}</span>
         </span>
       </a>
-      <nav aria-label="Primary">
-        {(
-          [
-            ['explore', 'Explore'],
-            ['journeys', 'Journeys'],
-            ['christmas', 'Christmas'],
-            ['notebook', 'Notebook'],
-          ] as const
-        ).map(([d, label]) => (
-          <button
-            key={d}
-            aria-current={
-              location.destination === d ||
-              (d === 'explore' && location.destination === 'lesson-200')
-                ? 'page'
-                : undefined
-            }
-            onClick={() => {
-              if (
-                d === 'explore' &&
-                (location.destination === 'lesson-200' ||
-                  location.destination === 'christmas')
-              ) {
-                navigate(
-                  location.returnTo ? readLocation(location.returnTo) : initialLocation,
-                );
-                return;
-              }
-              if (d === 'christmas') {
-                navigate({
-                  ...initialLocation,
-                  destination: 'christmas',
-                  christmasTrack: location.christmasTrack,
-                  returnTo:
-                    location.destination === 'christmas'
-                      ? location.returnTo
-                      : locationQuery(location),
-                });
-                return;
-              }
-              navigate({ ...location, destination: d });
-            }}
-          >
-            {label}
-            {d === 'christmas' && <small>Special exhibition</small>}
-          </button>
-        ))}
-      </nav>
       <button
         className="search-trigger"
         aria-label="Search the atlas"
         ref={searchButton}
-        onClick={openSearch}
+        onClick={() => {
+          closeMenu();
+          openSearch();
+        }}
       >
-        ⌕ <span>Search</span>
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="19"
+          height="19"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+        >
+          <circle cx="10" cy="10" r="7" />
+          <path d="M15 15l6 6" />
+        </svg>
+        Search
       </button>
       <button
-        className="theme-button"
-        aria-label={dark ? 'Use light appearance' : 'Use dark appearance'}
-        onClick={toggleTheme}
+        className="menu-trigger"
+        ref={menu}
+        aria-expanded={expanded}
+        aria-controls="atlas-primary"
+        onClick={() => setExpanded(!expanded)}
       >
-        {dark ? '☀' : '☾'}
+        Menu <span aria-hidden="true">{expanded ? '−' : '+'}</span>
       </button>
+      <nav id="atlas-primary" aria-label="Primary" data-expanded={expanded}>
+        {(['explore', 'journeys', 'ideas', 'christmas', 'notebook'] as const).map(
+          (d) => (
+            <button
+              key={d}
+              aria-current={
+                location.destination === d ||
+                (d === 'explore' && location.destination === 'lesson-200')
+                  ? 'page'
+                  : undefined
+              }
+              onClick={() => {
+                closeMenu();
+                if (
+                  d === 'explore' &&
+                  ['christmas', 'ideas', 'lesson-200'].includes(location.destination)
+                ) {
+                  const origin = location.returnTo && readLocation(location.returnTo);
+                  navigate(
+                    origin && origin.destination === 'explore'
+                      ? origin
+                      : initialLocation,
+                  );
+                } else if (d === 'christmas' || d === 'ideas') {
+                  navigate({
+                    ...initialLocation,
+                    destination: d,
+                    returnTo:
+                      location.destination === d
+                        ? location.returnTo
+                        : locationQuery({ ...location, returnTo: null }),
+                  });
+                } else navigate({ ...location, destination: d, section: undefined });
+              }}
+            >
+              {d[0]!.toUpperCase() + d.slice(1)}
+            </button>
+          ),
+        )}
+        <button
+          className="theme-button"
+          aria-label={dark ? 'Use light appearance' : 'Use dark appearance'}
+          onClick={toggleTheme}
+        >
+          <span aria-hidden="true">{dark ? '☀' : '☾'}</span>
+          <span className="theme-label"> {dark ? 'Light' : 'Dark'} appearance</span>
+        </button>
+      </nav>
     </header>
   );
 }
@@ -110,6 +150,10 @@ export function AtlasFooter({ packId }: { packId: string }) {
   return (
     <footer className="app-footer">
       <span>Chronos Atlas · A selective history, 3300 BCE–2000 CE</span>
+      <a href="?print=catalog" target="_blank" rel="noreferrer">
+        Readers &amp; worksheets ↗
+      </a>
+      <a href="?chart=1">Open the lineage chart</a>
       <details>
         <summary>Reading conventions, credits and exports</summary>
         <p>
@@ -134,16 +178,18 @@ export function AtlasFooter({ packId }: { packId: string }) {
         <a href="?print=overview" target="_blank" rel="noreferrer">
           Open printable overview
         </a>
-        <a href="?print=catalog" target="_blank" rel="noreferrer">
-          Download readers and activity sheets
-        </a>
         <a href={`?print=chapter&pack=${packId}`} target="_blank" rel="noreferrer">
           Print this chapter
         </a>
         <a href={`?print=family&pack=${packId}`} target="_blank" rel="noreferrer">
           Print an exploration sheet
         </a>
-        <a href="?chart=1">Open the lineage chart</a>
+        <a href="?print=christmas" target="_blank" rel="noreferrer">
+          Print the History of Christmas reader
+        </a>
+        <a href="?print=ideas" target="_blank" rel="noreferrer">
+          Print the History of Ideas reader
+        </a>
       </details>
     </footer>
   );

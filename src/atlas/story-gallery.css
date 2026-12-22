@@ -197,6 +197,44 @@
   font-size: 14px;
   color: var(--muted);
 }
+.story-exhibition-banner {
+  margin-top: 40px;
+  padding: clamp(20px, 3vw, 32px);
+  background: var(--xmas-indigo);
+  color-scheme: only dark;
+  color: var(--xmas-indigo-ink);
+  accent-color: var(--xmas-indigo-gilt);
+  border-radius: 6px;
+  border-left: 4px solid var(--xmas-indigo-gilt);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) auto;
+  gap: 20px;
+  align-items: center;
+}
+.story-exhibition-banner .eyebrow {
+  color: var(--xmas-indigo-gilt);
+}
+.story-exhibition-banner h2 {
+  color: var(--xmas-indigo-ink);
+}
+.story-exhibition-banner p {
+  color: var(--xmas-indigo-muted);
+}
+.story-exhibition-banner .actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.story-exhibition-banner button:not(.story-read-button) {
+  background: var(--xmas-indigo-deep);
+  color: var(--xmas-indigo-ink);
+  border-color: var(--xmas-indigo-gilt);
+}
+@media (max-width: 800px) {
+  .story-exhibition-banner {
+    grid-template-columns: 1fr;
+  }
+}
 .orientation[data-presentation='stories'] .year-form {
   display: none;
 }

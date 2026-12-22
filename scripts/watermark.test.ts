@@ -12,6 +12,8 @@ describe('watermark file', () => {
     const box = watermarkBox(posterWorld().height);
     expect(svg).toContain(`viewBox="${box.x} ${box.y} ${box.width} ${box.height}"`);
     expect(svg).toContain(`<path d="${watermarkD}"/>`);
+    const fragment = /<g id="chronos-land">\s*<path d="([^"]+)"\/>\s*<\/g>/.exec(svg);
+    expect(fragment?.[1]).toBe(watermarkD);
     expect(svg).not.toMatch(/fonts\.googleapis|fonts\.gstatic|typekit/);
     expect(watermarkD.startsWith('M')).toBe(true);
     expect(watermarkD.length).toBeGreaterThan(1000);

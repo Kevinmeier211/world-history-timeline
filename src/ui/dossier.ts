@@ -64,7 +64,7 @@ const CONFIDENCE: Record<Confidence, string> = {
   debated: 'Debated',
 };
 
-const VERIFICATION: Record<Verification, string> = {
+export const VERIFICATION: Record<Verification, string> = {
   unverified: 'Not yet cross-checked',
   'cross-checked': 'Cross-checked',
   'primary-checked': 'Checked against a primary source',

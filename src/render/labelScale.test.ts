@@ -6,7 +6,12 @@ import { describe, expect, it } from 'vitest';
 import { posterWorld } from '../camera/camera.ts';
 import { Stage } from './Stage.tsx';
 import { cameraFromScroll } from './visible.ts';
-import { counterScaledPx, labelsAtScale, sheetBoost } from './labelScale.ts';
+import {
+  counterScaledPx,
+  labelsAtScale,
+  sheetBoost,
+  screenLabels,
+} from './labelScale.ts';
 import type { LabelPaint, RibbonPaint } from './ribbonInk.ts';
 
 function paint(id: string, y: number, importance: number, height = 40): LabelPaint {
@@ -86,14 +91,36 @@ describe('overview label scale', () => {
         scale: 0.2,
         world: posterWorld(),
         ribbons: [ribbon('high', 100, 200), ribbon('low', 110, 210)],
-        labels: [paint('low', 110, 2), paint('high', 100, 3)],
+        labels: [
+          { ...paint('low', 110, 3), x: 700 },
+          { ...paint('high', 100, 5), x: 700 },
+        ],
       }),
     );
     const svg = container.querySelector('svg');
     expect(svg?.style.getPropertyValue('--sheet-boost')).toBe('5');
     const texts = [...container.querySelectorAll('.ribbon-label')];
     expect(texts.map((node) => node.textContent)).toEqual(['high']);
-    expect(texts[0]?.getAttribute('font-size')).toBe('50');
+    expect(Number(texts[0]?.getAttribute('font-size')) * 0.2).toBeCloseTo(14);
+  });
+
+  it('reserves space for axes, suppresses overlapping text and keeps a selected name', () => {
+    const labels = [
+      paint('edge', 120, 5),
+      { ...paint('high', 130, 5), x: 700 },
+      { ...paint('low', 110, 2), x: 700 },
+    ];
+    const world = posterWorld();
+    const fitted = screenLabels(labels, 0.3, world);
+    expect(fitted.accepted.map((l) => l.text)).toEqual(['high']);
+    expect(screenLabels(labels, 0.3, world, 'low').accepted.map((l) => l.text)).toEqual(
+      ['low'],
+    );
+    expect(screenLabels(labels, 0.3, world, 'edge').accepted[0]?.text).toBe('edge');
+    expect(screenLabels(labels, 1, world).accepted.map((l) => l.text)).toEqual([
+      'edge',
+      'high',
+    ]);
   });
 
   it('uses the print boost for type and the sheet size in inches', () => {

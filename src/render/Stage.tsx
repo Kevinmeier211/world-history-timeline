@@ -7,12 +7,12 @@ import { Arcs } from './Arcs.tsx';
 import { MilestoneMarks } from './MilestoneMarks.tsx';
 import { Bands } from './Bands.tsx';
 import { Connectors } from './Connectors.tsx';
-import { Guides } from './Guides.tsx';
+import { AxisDates, Guides } from './Guides.tsx';
 import { Ribbons } from './Ribbons.tsx';
 import { Watermark } from './Watermark.tsx';
 import { Callouts } from './Callouts.tsx';
 import type { CalloutViewModel } from './calloutView.ts';
-import { labelsAtScale, sheetBoost } from './labelScale.ts';
+import { labelsAtScale, screenLabels, sheetBoost } from './labelScale.ts';
 import { lensOpacity } from './lensWeight.ts';
 import type { BandPaint } from './bandInk.ts';
 import type { ConnectorPaint } from './connectorInk.ts';
@@ -82,17 +82,45 @@ export function Stage({
   const extraIds = new Set(spans.map((span) => span.id));
   const drawnRibbons = ribbons.filter((ribbon) => shownIds.has(ribbon.id));
   const typeBoost = print?.boost ?? 1;
-  const drawnLabels = labelsAtScale(
-    labels.filter((label) => shownIds.has(label.polityId)),
-    typeBoost > 1 ? 1 / typeBoost : scale,
-    selectedId,
-  );
+  const fitted = print
+    ? null
+    : screenLabels(
+        labels.filter((label) => shownIds.has(label.polityId)),
+        scale,
+        world,
+        selectedId,
+      );
+  const drawnLabels =
+    fitted?.accepted ??
+    labelsAtScale(
+      labels.filter((label) => shownIds.has(label.polityId)),
+      typeBoost > 1 ? 1 / typeBoost : scale,
+      selectedId,
+    );
   const drawnConnectors = connectors.filter((connector) => shownIds.has(connector.id));
   const drawnBands = bands.filter((band) => shownIds.has(band.id));
-  const drawnCallouts =
-    print || sheetBoost(scale) < 2
-      ? callouts.filter((callout) => shownIds.has(callout.id))
-      : [];
+  const drawnCallouts = callouts
+    .filter((item) => shownIds.has(item.id))
+    .filter((item) => {
+      if (!fitted) return true;
+      // Give the overview to the ribbons. At reading zoom only admit cards
+      // with enough horizontal room and no conflict with higher priority type.
+      if (scale < 1.15) return false;
+      if (item.marker) return true;
+      if (item.title.length * 6.5 > item.width - 32) return false;
+      if (
+        fitted.occupied.some(
+          (box) =>
+            box.x < item.x + item.width + 4 &&
+            box.y < item.y + item.height + 4 &&
+            box.x + box.width + 4 > item.x &&
+            box.y + box.height + 4 > item.y,
+        )
+      )
+        return false;
+      fitted.occupied.push(item);
+      return true;
+    });
   const style = {
     '--sheet-boost': String(typeBoost > 1 ? typeBoost : sheetBoost(scale)),
   } as CSSProperties;
@@ -119,7 +147,7 @@ export function Stage({
         height={world.height}
         onClick={onClear}
       />
-      <Guides scale={scale} />
+      <Guides scale={scale} print={!!print} />
       <Watermark />
       <Bands bands={drawnBands} lens={lens} />
       <Connectors connectors={drawnConnectors} opacity={lensOpacity(lens, 'polity')} />
@@ -133,6 +161,7 @@ export function Stage({
       <Callouts callouts={drawnCallouts} />
       <Arcs lens={lens} />
       <MilestoneMarks marks={milestones} />
+      {!print && <AxisDates scale={scale} />}
       {shown
         .filter((span) => extraIds.has(span.id))
         .map((span) => (
