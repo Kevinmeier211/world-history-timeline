@@ -16,6 +16,20 @@ const plate = (id: string) =>
   });
 afterEach(cleanup);
 
+it('gives the native dialog its plate button when a tap skips focus', () => {
+  const { container } = render(plate('apollo-8-earthrise'));
+  const inspect = within(container).getByRole('button', { name: /Inspect full plate/ });
+  const dialog = container.querySelector('dialog')!;
+  let opener: Element | null = null;
+  Object.defineProperty(dialog, 'showModal', {
+    value: () => {
+      opener = document.activeElement;
+    },
+  });
+  fireEvent.click(inspect);
+  expect(opener).toBe(inspect);
+});
+
 it.each(['ethiopian-gospels-w850', 'apollo-8-earthrise', 'jan-steen-sk-a-385'])(
   'recovers %s on the page and in the open viewer without losing keyboard focus',
   (id) => {

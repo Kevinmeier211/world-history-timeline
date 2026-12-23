@@ -133,6 +133,22 @@ function open() {
 }
 
 describe('Fitted image inspection without metadata state loss', () => {
+  it('gives the native dialog its opener even when a click skips focus', () => {
+    const { container } = render(
+      h(MediaFigure, { object: summary, details: { status: 'ready', object } }),
+    );
+    const trigger = screen.getByRole('button', { name: /Inspect object:/ });
+    const dialog = container.querySelector('dialog')!;
+    let opener: Element | null = null;
+    Object.defineProperty(dialog, 'showModal', {
+      value: () => {
+        opener = document.activeElement;
+      },
+    });
+    fireEvent.click(trigger);
+    expect(opener).toBe(trigger);
+  });
+
   it('fits the full primary image and zooms its centre on the same mounted image', () => {
     render(h(MediaFigure, { object: summary, details: { status: 'ready', object } }));
     const { region, inside, image } = open();

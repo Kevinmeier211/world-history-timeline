@@ -332,7 +332,12 @@ export function MediaFigure({
           ref={imageTrigger}
           className="image-open"
           aria-label={`Inspect object: ${object.title}`}
-          onClick={openInspection}
+          onClick={(event) => {
+            // Safari can activate a button without focusing it. Give the dialog
+            // the actual opener to restore, as the separate recheck buttons do.
+            event.currentTarget.focus({ preventScroll: true });
+            openInspection();
+          }}
         >
           <ObjectImage
             key={object.id}

@@ -129,7 +129,11 @@ export function ExhibitionPlate({
           data-inspect-plate=""
           type="button"
           className="xmas-plate-action"
-          onClick={() => dialogRef.current?.showModal()}
+          onClick={(event) => {
+            // Safari needs a focused opener for the native dialog to return to.
+            event.currentTarget.focus({ preventScroll: true });
+            dialogRef.current?.showModal();
+          }}
         >
           Inspect full plate ↗
         </button>
